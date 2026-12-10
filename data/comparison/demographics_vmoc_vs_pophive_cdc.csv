@@ -1,0 +1,20 @@
+benchmark_date,period,metric,vmoc_pct,pophive_cdc_pct,diff_pct_pts
+2026-12-06,2026 YTD,Age <5 years (%),18.0,18.0,-0.0
+2026-12-06,2026 YTD,Age 5-19 years (%),40.0,39.77,0.23
+2026-12-06,2026 YTD,Age 20+ years (%),41.0,41.74,-0.74
+2026-12-06,2026 YTD,Unvaccinated / Unknown (%),96.0,97.0,-1.0
+2026-12-06,2026 YTD,1 MMR dose (%),2.0,2.0,0.0
+2026-12-06,2026 YTD,2 MMR doses (%),2.0,2.0,0.0
+2026-12-06,2026 YTD,Hospitalized (%),11.0,11.16,-0.16
+2026-08-23,2026 YTD,Age <5 years (%),20.0,18.8,1.2
+2026-08-23,2026 YTD,Age 5-19 years (%),48.0,47.32,0.68
+2026-08-23,2026 YTD,Age 20+ years (%),32.0,33.53,-1.53
+2026-08-23,2026 YTD,Unvaccinated / Unknown (%),93.0,94.0,-1.0
+2026-08-23,2026 YTD,Hospitalized (%),7.0,6.95,0.05
+2025-12-28,2025 Full Year,Age <5 years (%),26.0,25.45,0.55
+2025-12-28,2025 Full Year,Age 5-19 years (%),44.0,40.16,3.84
+2025-12-28,2025 Full Year,Age 20+ years (%),30.0,31.06,-1.06
+2025-12-28,2025 Full Year,Unvaccinated / Unknown (%),93.0,93.0,0.0
+2025-12-28,2025 Full Year,1 MMR dose (%),3.0,3.0,0.0
+2025-12-28,2025 Full Year,2 MMR doses (%),4.0,4.0,0.0
+2025-12-28,2025 Full Year,Hospitalized (%),11.0,11.03,-0.03

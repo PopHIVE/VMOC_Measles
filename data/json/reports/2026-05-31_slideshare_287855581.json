@@ -1,0 +1,1510 @@
+{
+  "report_id": "2026-05-31_slideshare_287855581",
+  "report_date": "2026-05-31",
+  "published_utc": "2026-06-01 10:14:09 UTC",
+  "source_platform": "slideshare",
+  "source_id": "287855581",
+  "title": "YSPH VMOC Special Report - Measles - The Americas 5-31-2026",
+  "description": "",
+  "source_url": "https://www.slideshare.net/slideshow/ysph-vmoc-special-report-measles-the-americas-5-31-2026/287855581",
+  "archived_pdf": "raw/2026-05-31_slideshare_287855581_vmoc-measles-americas.pdf",
+  "slide_count": 22,
+  "emergency_type": "LARGE MULTINATIONAL MEASLES OUTBREAK",
+  "risk_assessment": {
+    "localized_spread": "HIGH",
+    "unvaccinated_populations_in_outbreak_areas": "HIGH",
+    "children": "HIGH",
+    "sustained_transmission": "HIGH"
+  },
+  "geographies_mentioned": [
+    "United States",
+    "Canada",
+    "Mexico",
+    "Guatemala",
+    "Bolivia",
+    "Peru",
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Belize",
+    "Costa Rica",
+    "El Salvador",
+    "Honduras",
+    "Panama",
+    "Colombia",
+    "Chile",
+    "Uruguay",
+    "Caribbean",
+    "Texas",
+    "New Mexico",
+    "Kansas",
+    "Oklahoma",
+    "Arizona",
+    "Utah",
+    "South Carolina",
+    "Pennsylvania",
+    "Wisconsin",
+    "Ohio",
+    "New York",
+    "Indiana",
+    "Kentucky",
+    "Minnesota",
+    "Virginia",
+    "Florida",
+    "California",
+    "Washington",
+    "Oregon",
+    "Michigan",
+    "Montana",
+    "North Dakota",
+    "Colorado",
+    "North Carolina",
+    "Iowa",
+    "Maryland",
+    "Georgia",
+    "Illinois",
+    "Missouri",
+    "Tennessee",
+    "Idaho",
+    "Ontario",
+    "Alberta",
+    "Manitoba",
+    "British Columbia",
+    "Quebec",
+    "Saskatchewan",
+    "Nova Scotia",
+    "New Brunswick",
+    "Chihuahua",
+    "Jalisco",
+    "Sonora",
+    "Chiapas",
+    "Michoacán",
+    "Guerrero",
+    "Durango",
+    "Sinaloa",
+    "Puno",
+    "Santa Cruz",
+    "Sololá",
+    "Quiché",
+    "Quetzaltenango",
+    "Izabal"
+  ],
+  "contributors": {
+    "slide_number": 22,
+    "emails": [
+      "Joanne.McGovern@yale.edu"
+    ],
+    "credits_lines": [
+      "Key features of this report include:",
+      "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu",
+      "Shoa Moosavi (Advisor)",
+      "Emily Locke (TA)",
+      "US DESK",
+      "Emma Chapman-Banks",
+      "Kyle Abraham",
+      "Sam Radar (South Carolina)",
+      "Allison Traiger (Arizona and Utah)",
+      "CANADA DESK",
+      "Shannon Lee",
+      "Sasha Yeskel",
+      "Sinduja Devapal",
+      "Sofia Halepas",
+      "Aliana Manji",
+      "Gloria McComas",
+      "Kavya Raju",
+      "Islam Salem",
+      "MEXICO DESK AND MAPS",
+      "Liddy Boland",
+      "Lianna Baatz",
+      "Sinduja Devapal",
+      "Madison McCarthy",
+      "Olivia McCarthy",
+      "Amara Neal",
+      "Caroline Ratigan",
+      "Maya Tilley (Tulane University)",
+      "Ericka Kamanou-Tenta",
+      "GUATEMALA DESK",
+      "Ted Colavecchio",
+      "COPY EDITOR",
+      "Kaitlyn Flores",
+      "Emma Chapman-Banks",
+      "Allison Traiger",
+      "Kavya Raju",
+      "Janhavi Kulkarni",
+      "SPOTLIGHT TOPICS/ EDITORIALS",
+      "THE AMERICAS AND MEXICO",
+      "Tania de Jesús Espinosa",
+      "Aiya Ahmed",
+      "Tristan Aniano",
+      "Callie Annas",
+      "Lianna Baatz",
+      "Nicki Bajaj",
+      "Yiwei Bin",
+      "Nat Chairuengjitjaras",
+      "Ted Colavecchio",
+      "Malak Fisseha",
+      "Jane Fortna",
+      "Amy Guan",
+      "Hana Kim",
+      "Divya Jagadeesh",
+      "Beta Lomeda",
+      "Eunice Osei-Mensah",
+      "Aquielle Person",
+      "Caralie Price",
+      "Shivani Saluja",
+      "Riley Timken",
+      "Brian Trefry",
+      "Kendall Washington",
+      "Adrienne Yue (Tulane University)",
+      "Editor's Notes",
+      "#10 Measles Dashboard | South Carolina Department of Public Health",
+      "#13 Measles Dashboard | South Carolina Department of Public Health",
+      "#14 qw"
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_title": "Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that",
+      "slide_category": "cover_and_summary",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "El Salvador",
+        "Honduras",
+        "Panama",
+        "Colombia",
+        "Chile",
+        "Uruguay",
+        "Caribbean",
+        "Texas",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Virginia",
+        "Florida",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "DEATHS",
+          "content": [
+            "Totals"
+          ]
+        },
+        {
+          "heading": "NORTH AMERICA – 3 ACTIVE OUTBREAKS",
+          "content": [
+            "Includes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024"
+          ]
+        },
+        {
+          "heading": "PORTALS, BLOGS, AND RESOURCES",
+          "content": [
+            "• CIDRAP",
+            "• CORI",
+            "• FORCE OF INFECTION",
+            "• IVAC",
+            "• KAISER HEALTH NEWS",
+            "• MEDPAGE TODAY",
+            "• NY STATE GLOBAL HEALTH UPDATE",
+            "• YSPH POPHIVE",
+            "• THE PANDEMIC CENTER TRACKING REPORT",
+            "• YOUR LOCAL EPIDEMIOLOGIST",
+            "• THE MEASLES OUTBREAKS AND EXPOSU"
+          ]
+        },
+        {
+          "heading": "RES OF 2026 - VAXOPEDIA",
+          "content": [
+            "YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT"
+          ]
+        },
+        {
+          "heading": "MEASLES – THE AMERICAS 2025 - 2026",
+          "content": [
+            "5/31/2026",
+            "2300 HRS EDT"
+          ]
+        },
+        {
+          "heading": "MEASLES TESTING LABORATORIES",
+          "content": [
+            "• CDC MEASLES VIRUS LABORATORY"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR THE PUBLIC",
+          "content": [
+            "• CDC – MEASLES",
+            "• MEASLES CASES AND OUTBREAKS",
+            "• NYSDOH: YOU CAN PREVENT MEASLES",
+            "• CDC VIDEO: GET VACCINATED AND PREV"
+          ]
+        },
+        {
+          "heading": "ENT MEASLES",
+          "content": [
+            "• CDC VACCINE SHOT FOR MEASLES",
+            "• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR EMS PROVIDERS",
+          "content": [
+            "• GUIDANCE FOR SUSPECTED MEASLES PATIENT",
+            "• NYSDOH POLICY STATEMENT"
+          ]
+        },
+        {
+          "heading": "RISK ASSESSMENT IN OUTBREAK AREAS",
+          "content": [
+            "Risk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained transmission"
+          ]
+        },
+        {
+          "heading": "CANADA",
+          "content": [
+            "• MEASLES AND RUBELLA WEEKLY MONITORING REPORT",
+            "• ALBERTA DASHBOARD",
+            "• BRITISH COLUMBIA",
+            "• MANITOBA HEALTH",
+            "• NEW BRUNSWICK",
+            "• NOVA SCOTIA",
+            "• PUBLIC HEALTH ONTARIO",
+            "• PRINCE EDWARDS ISLAND",
+            "• QUEBEC",
+            "• SASKATCHEWAN"
+          ]
+        },
+        {
+          "heading": "MEXICO",
+          "content": [
+            "INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2025"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[DEATHS]\nTotals\n[NORTH AMERICA – 3 ACTIVE OUTBREAKS]\nIncludes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024\n[PORTALS, BLOGS, AND RESOURCES]\n• CIDRAP\n• CORI\n• FORCE OF INFECTION\n• IVAC\n• KAISER HEALTH NEWS\n• MEDPAGE TODAY\n• NY STATE GLOBAL HEALTH UPDATE\n• YSPH POPHIVE\n• THE PANDEMIC CENTER TRACKING REPORT\n• YOUR LOCAL EPIDEMIOLOGIST\n• THE MEASLES OUTBREAKS AND EXPOSU\n[RES OF 2026 - VAXOPEDIA]\nYALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\n[MEASLES – THE AMERICAS 2025 - 2026]\n5/31/2026\n2300 HRS EDT\n[MEASLES TESTING LABORATORIES]\n• CDC MEASLES VIRUS LABORATORY\n[RESOURCES FOR THE PUBLIC]\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREV\n[ENT MEASLES]\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS\n[RESOURCES FOR EMS PROVIDERS]\n• GUIDANCE FOR SUSPECTED MEASLES PATIENT\n• NYSDOH POLICY STATEMENT\n[RISK ASSESSMENT IN OUTBREAK AREAS]\nRisk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained transmission\n[CANADA]\n• MEASLES AND RUBELLA WEEKLY MONITORING REPORT\n• ALBERTA DASHBOARD\n• BRITISH COLUMBIA\n• MANITOBA HEALTH\n• NEW BRUNSWICK\n• NOVA SCOTIA\n• PUBLIC HEALTH ONTARIO\n• PRINCE EDWARDS ISLAND\n• QUEBEC\n• SASKATCHEWAN\n[MEXICO]\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2025",
+      "full_slide_text": "MORBIDITY AND MORTALITY\nCOUNTRY\nCONFIRMEDCASES\n2026\nDEATHS\n2026\nCONFIRMED\nCASES 2025\nDEATHS\n2025\n2025-2026\nTotals\nNORTH AMERICA – 3 ACTIVE OUTBREAKS\nUS 1996 (+35) 0 2,289 (+1) 3 4285\nCANADA 1054 (+12) 0 5,461 2 6515\nIncludes the probable cases reported by Canada under the clinically confirmed column, due to alignment with\nPAHO’s case definition\nCanada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that\nbegan in October 2024\nMEXICO 11,286 (253) 14 6,608 27 17,894\nCENTRAL AMERICA – ONE ACTIVE OUTBREAKS\nBELIZE 9 (+8) 0 44 0 53\nCOSTA RICA 5 0 1 0 6\nEL SALVADOR 18 (+4) 0 1 0 19\nGUATEMALA 6,562 (+125) 17 (+3) 9 0 6,571\nHONDURAS 1 0 0 0 1\nPANAMA 0 0 3 0 3\nSOUTH AMERICA – 3 ACTIVE OUTBREAKS\nARGENTINA 1 0 36 0 37\nBOLIVIA 70 (+8) 1 598 (+1) 0 668\nBRAZIL 3 0 38 0 41\nCHILE 1 0 1 0 2\nCOLOMBIA 7 0 0 0 7\nPARAGUAY 0 0 49 0 49\nPERU 410 (+80) 0 5 0 415\nURUGUAY 2 0 13 0 15\nTHE CARIBBEAN\nCARIBBEAN 1 0 44 0 45\nTOTAL 21,426 32 15,200 32 36,614\nPORTALS, BLOGS, AND RESOURCES\n• CIDRAP\n• CORI\n• FORCE OF INFECTION\n• IVAC\n• KAISER HEALTH NEWS\n• MEDPAGE TODAY\n• NY STATE GLOBAL HEALTH UPDATE\n• YSPH POPHIVE\n• THE PANDEMIC CENTER TRACKING REP\nORT\n• YOUR LOCAL EPIDEMIOLOGIST\n• THE MEASLES OUTBREAKS AND EXPOSU\nRES OF 2026 - VAXOPEDIA\nYALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\nMEASLES – THE AMERICAS 2025 - 2026\n5/31/2026\n2300 HRS EDT\nMEASLES TESTING LABORATORIES\n• CDC MEASLES VIRUS LABORATORY\nRESOURCES FOR THE PUBLIC\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREV\nENT MEASLES\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPART\nMENTS\nRESOURCES FOR EMS PROVIDERS\n• GUIDANCE FOR SUSPECTED MEASLES PA\nTIENT\n• NYSDOH POLICY STATEMENT\nRISK ASSESSMENT IN OUTBREAK AREAS\nRisk for\nLocalized\nSpread\nRisk to unvaccinated\npopulations in and\naround the outbreak\nareas\nRisk to\nChildren\nPotential for\nsustained\ntransmission\nHIGH HIGH HIGH HIGH\nLINKS\nMEXICO\nUNITED STATES\nCANADA\nUNITED STATES\nCDC\nARIZONA\nARIZONA DEPARTMENT OF HEALTH SERVICES\nFLORIDA\nFLORIDA DEPARTMENT OF HEALTH\nSOUTH CAROLINA\nSOUTH CAROLINA DEPARTMENT OF PUBLIC HEALTH\nTEXAS\nTEXAS DEPARTMENT OF STATE HEALTH SERVICES\nSOUTH CENTRAL TEXAS\nUTAH\nUTAH DEPARTMENT OF HEALTH AND HUMAN SERVICES\nCANADA\n• MEASLES AND RUBELLA WEEKLY MONITORING REP\nORT\n• ALBERTA DASHBOARD\n• BRITISH COLUMBIA\n• MANITOBA HEALTH\n• NEW BRUNSWICK\n• NOVA SCOTIA\n• PUBLIC HEALTH ONTARIO\n• PRINCE EDWARDS ISLAND\n• QUEBEC\n• SASKATCHEWAN\nBOLIVIA\nESTAMOS SALUD\nPARAGUAY\nSALUS PUBLICA\nMEXICO\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2025\nMEDICHIHUAHUA\nARIZONA AND UTAH\nSOUTH CAROLINA\n1,2,\n1.\n2.\nFLORIDA\nWHO\nIMMUNIZATION DATA\nPAHO\nPAHO MEASLES\nGUATEMALA\nTEXAS\nBACKGROUND\nPERU\nBOLIVIA\nVIRGINIA"
+    },
+    {
+      "slide_number": 2,
+      "slide_title": "BACKGROUND (2025– 2026)",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "El Salvador",
+        "Honduras",
+        "Panama",
+        "Colombia",
+        "Chile",
+        "Uruguay",
+        "Caribbean"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "MEXICO",
+          "content": [
+            ">4000"
+          ]
+        },
+        {
+          "heading": "TYPE OF PUBLIC HEALTH EMERGENCY",
+          "content": [
+            "LARGE MULTINATIONAL MEASLES OUTBREAK Between Epidemiological Weeks (EW) 1–53 of 2025 and EW 21 of 2026, a total of 36,614 measles cases and 64 deaths were reported across the Region of the Americas, affecting 17+ countries and the Caribbean Cases were distributed as follows: Argentina (37), Belize (45), Bolivia (668 and 1 death), Brazil (41), Canada (6515 and 2 deaths), Chile (2), Colombia (7), Costa Rica (6), El Salvador (19), Guatemala (6,571; 17 deaths), Honduras (1) Mexico (17,894",
+            "and 41 deaths), Panama (3), Paraguay (49), Peru (410), the United States (4285; 3 deaths), Uruguay (15), and the Caribbean This regional total underscores sustained, widespread transmission, with the largest burdens concentrated in Mexico, Canada, Guatemala, and the United States, and mortality driven primarily by outbreaks in Mexico and Guatemala."
+          ]
+        },
+        {
+          "heading": "VACCINATION COVERAGE GAPS",
+          "content": [
+            "• Outbreak scale and spread indicate sub-95% MMR coverage across multiple regions",
+            "• Clustering in specific communities (e.g., border regions, religious groups, mobile populations)"
+          ]
+        },
+        {
+          "heading": "OPERATIONAL NEED",
+          "content": [
+            "Targeted vaccination campaigns (ring/block)“Dose zero” strategies in outbreak zones"
+          ]
+        },
+        {
+          "heading": "MORTALITY SIGNAL (SEVERITY INDICATOR)",
+          "content": [
+            "• 64 deaths total, heavily concentrated in:",
+            "• Mexico (41)",
+            "• Guatemala (17)",
+            "• United States (3)",
+            "• Canada (2)",
+            "• Bolivia (1)",
+            "• Indicates severe disease burden in under- immunized populations",
+            "• Pediatric mortality (esp. <1 year) signals immunity gaps in vulnerable groups"
+          ]
+        },
+        {
+          "heading": "ELIMINATION STATUS RISK (STRATEGIC INDICATOR)",
+          "content": [
+            "• Sustained transmission across the Pan American Health Organization region",
+            "• Signals continued erosion of measles elimination status"
+          ]
+        },
+        {
+          "heading": "OPERATIONAL IMPLICATION",
+          "content": [
+            "• Increased international scrutiny",
+            "• Need for coordinated regional response"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MEXICO]\n>4000\n[TYPE OF PUBLIC HEALTH EMERGENCY]\nLARGE MULTINATIONAL MEASLES OUTBREAK Between Epidemiological Weeks (EW) 1–53 of 2025 and EW 21 of 2026, a total of 36,614 measles cases and 64 deaths were reported across the Region of the Americas, affecting 17+ countries and the Caribbean Cases were distributed as follows: Argentina (37), Belize (45), Bolivia (668 and 1 death), Brazil (41), Canada (6515 and 2 deaths), Chile (2), Colombia (7), Costa Rica (6), El Salvador (19), Guatemala (6,571; 17 deaths), Honduras (1) Mexico (17,894\nand 41 deaths), Panama (3), Paraguay (49), Peru (410), the United States (4285; 3 deaths), Uruguay (15), and the Caribbean This regional total underscores sustained, widespread transmission, with the largest burdens concentrated in Mexico, Canada, Guatemala, and the United States, and mortality driven primarily by outbreaks in Mexico and Guatemala.\n[VACCINATION COVERAGE GAPS]\n• Outbreak scale and spread indicate sub-95% MMR coverage across multiple regions\n• Clustering in specific communities (e.g., border regions, religious groups, mobile populations)\n[OPERATIONAL NEED]\nTargeted vaccination campaigns (ring/block)“Dose zero” strategies in outbreak zones\n[MORTALITY SIGNAL (SEVERITY INDICATOR)]\n• 64 deaths total, heavily concentrated in:\n• Mexico (41)\n• Guatemala (17)\n• United States (3)\n• Canada (2)\n• Bolivia (1)\n• Indicates severe disease burden in under- immunized populations\n• Pediatric mortality (esp. <1 year) signals immunity gaps in vulnerable groups\n[ELIMINATION STATUS RISK (STRATEGIC INDICATOR)]\n• Sustained transmission across the Pan American Health Organization region\n• Signals continued erosion of measles elimination status\n[OPERATIONAL IMPLICATION]\n• Increased international scrutiny\n• Need for coordinated regional response",
+      "full_slide_text": "6515\n17,894 53\n659\n37\nBACKGROUND (2025– 2026)\n6,571\n41\n48\n410\nCANADA\nUS\nMEXICO\n>4000\n1000-3999\nUNITED STATES\n100 - 999\n20 - 100\n1 - 19\n14\n4285\nTYPE OF PUBLIC HEALTH EMERGENCY: LARGE MULTINATIONAL MEASLES OUTBREAK\n19\n2\n6\n7\n45\nBetween Epidemiological Weeks (EW) 1–53 of 2025 and EW 21 of 2026, a total of 36,614 measles cases and 64 deaths were\nreported across the Region of the Americas, affecting 17+ countries and the Caribbean\nCases were distributed as follows: Argentina (37), Belize (45), Bolivia (668 and 1 death), Brazil (41), Canada (6515 and 2\ndeaths), Chile (2), Colombia (7), Costa Rica (6), El Salvador (19), Guatemala (6,571; 17 deaths), Honduras (1) Mexico (17,894\nand 41 deaths), Panama (3), Paraguay (49), Peru (410), the United States (4285; 3 deaths), Uruguay (15), and the Caribbean\n(45).\nThis regional total underscores sustained, widespread transmission, with the largest burdens concentrated in Mexico, Canada,\nGuatemala, and the United States, and mortality driven primarily by outbreaks in Mexico and Guatemala.\nVACCINATION COVERAGE GAPS\n• Outbreak scale and spread indicate sub-95% MMR coverage across multiple regions\n• Clustering in specific communities (e.g., border regions, religious groups, mobile populations)\nOPERATIONAL NEED: Targeted vaccination campaigns (ring/block)“Dose zero” strategies in outbreak zones\nMORTALITY SIGNAL (SEVERITY INDICATOR)\n• 64 deaths total, heavily concentrated in:\no Mexico (41)\no Guatemala (17)\no United States (3)\no Canada (2)\no Bolivia (1)\n• Indicates severe disease burden in under- immunized populations\n• Pediatric mortality (esp. <1 year) signals immunity gaps in vulnerable groups\nELIMINATION STATUS RISK (STRATEGIC INDICATOR)\n• Sustained transmission across the Pan American Health Organization region\n• Signals continued erosion of measles elimination status\nOPERATIONAL IMPLICATION:\n• Increased international scrutiny\n• Need for coordinated regional response\n1\n1"
+    },
+    {
+      "slide_number": 3,
+      "slide_title": "UNITED STATES –MEASLES IN THE NEWS",
+      "slide_category": "news_and_jurisdiction_updates",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Utah",
+        "Virginia",
+        "Florida",
+        "Colorado"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "UNITED STATES –MEASLES IN THE NEWS",
+          "content": [
+            "MEASLES IS STILL SPREADING IN FLORIDA AS MORE CASES REPORTED – USA TODAY: With 154 cases reported in 15 counties so far in 2026, Florida has reported nearly twice the total number",
+            "• f measles cases reported in the last 25 years, according to Florida Department of Health data.",
+            "The state ranks fourth in the nation for measles infections in 2026, per data from the Center for Outbreak Response Innovation (CORI) at the Johns Hopkins Center for Health Security. In April, the CDC warned state and local health departments that more cases can be expected soon as the busy summer travel season approaches. Since May 9, the FDOH has reported three cases in Orange County, one child four or under and two victims",
+            "aged 25 to 29, all acquired in Florida. These are the first cases reported in Orange County since",
+            "• ne in 2024. There were no cases reported in the decade before that. Another case was reported in Palm Beach County, bringing its 2026 total up to three. The new patient is between 45 and 49 years old, per FDOH data. (Bridges, 5/28)",
+            "COLORADO HEALTH OFFICIALS CONFIRM MEASLES CASE IN DELTA COUNTY CHILD - FOX: State health officials confirmed a new measles case in a vaccinated child who resides in Delta County. The Colorado Department of Public Health and Environment on Saturday said the child, who is under the age of 5, had not recently traveled to another state. The case is not believed to be connected to any recently reported measles cases in the state. (Godon, 5/31)",
+            "VIRGINIA MEASLES CASES CLIMB AS OUTBREAK HITS BUCKINGHAM COUNTY, OFFICIALS SAY –WSET : Measles cases are continuing to climb across Virginia this year (64 cases), with more than half of the state’s recorded cases reported in Central Virginia, according to the Virginia Department of Health. A state map of recorded measles cases shows Buckingham County has seen a major",
+            "• utbreak, with 32 reported cases so far this year. Numbers are also rising across the region, with six confirmed cases reported in the Lynchburg, Campbell, and Amherst area. By comparison, Virginia reported five total measles cases during all of last year. VDH said low vaccination rates, along with nationwide increases in the disease, are contributing to the spread. They warned that measles can lead to serious health complications if left untreated. VDH said about 11 percent of",
+            "patients reported this year have been hospitalized. (Mullet, 5/28)",
+            "IN UTAH, MEASLES SICKENS BABIES AND OTHERS WHO CAN’T BE VACCINA"
+          ]
+        },
+        {
+          "heading": "TED – NYT",
+          "content": [
+            ":A measles outbreak in Utah has sickened more than 670 people, including many children whose parents have chosen not to vaccinate them. But new data shows that people who can’t be vaccinated for various health reasons are also falling ill. Since the outbreak began last summer, measles has infected 23 babies under age 1, the age when children typically receive the first dose of the measles, mumps and rubella shot. Twelve pregnant women",
+            "have also been infected, including one who passed the virus on to her newborn, according to data from the state health department. These patients still represent a minority of the unvaccinated people who have been sickened. Still, these findings are concerning because many of the groups who can’t get the vaccine are also at high risk of developing severe complications from the virus. Pregnant women, for example, are",
+            "10 times more likely to die from measles than those who are not pregnant.",
+            "The virus can also cause women to miscarry or go into labor prematurely.",
+            "Young children are more likely to suffer severe complications from the virus.",
+            "And babies who contract measles before their first birthday are at much higher risk of developing a rare condition called subacute sclerosing panencephalitis that can occur years after an initial infection. (Rosenbluth, 5/27)."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[UNITED STATES –MEASLES IN THE NEWS]\nMEASLES IS STILL SPREADING IN FLORIDA AS MORE CASES REPORTED – USA TODAY: With 154 cases reported in 15 counties so far in 2026, Florida has reported nearly twice the total number\n• f measles cases reported in the last 25 years, according to Florida Department of Health data.\nThe state ranks fourth in the nation for measles infections in 2026, per data from the Center for Outbreak Response Innovation (CORI) at the Johns Hopkins Center for Health Security. In April, the CDC warned state and local health departments that more cases can be expected soon as the busy summer travel season approaches. Since May 9, the FDOH has reported three cases in Orange County, one child four or under and two victims\naged 25 to 29, all acquired in Florida. These are the first cases reported in Orange County since\n• ne in 2024. There were no cases reported in the decade before that. Another case was reported in Palm Beach County, bringing its 2026 total up to three. The new patient is between 45 and 49 years old, per FDOH data. (Bridges, 5/28)\nCOLORADO HEALTH OFFICIALS CONFIRM MEASLES CASE IN DELTA COUNTY CHILD - FOX: State health officials confirmed a new measles case in a vaccinated child who resides in Delta County. The Colorado Department of Public Health and Environment on Saturday said the child, who is under the age of 5, had not recently traveled to another state. The case is not believed to be connected to any recently reported measles cases in the state. (Godon, 5/31)\nVIRGINIA MEASLES CASES CLIMB AS OUTBREAK HITS BUCKINGHAM COUNTY, OFFICIALS SAY –WSET : Measles cases are continuing to climb across Virginia this year (64 cases), with more than half of the state’s recorded cases reported in Central Virginia, according to the Virginia Department of Health. A state map of recorded measles cases shows Buckingham County has seen a major\n• utbreak, with 32 reported cases so far this year. Numbers are also rising across the region, with six confirmed cases reported in the Lynchburg, Campbell, and Amherst area. By comparison, Virginia reported five total measles cases during all of last year. VDH said low vaccination rates, along with nationwide increases in the disease, are contributing to the spread. They warned that measles can lead to serious health complications if left untreated. VDH said about 11 percent of\npatients reported this year have been hospitalized. (Mullet, 5/28)\nIN UTAH, MEASLES SICKENS BABIES AND OTHERS WHO CAN’T BE VACCINA\n[TED – NYT]\n:A measles outbreak in Utah has sickened more than 670 people, including many children whose parents have chosen not to vaccinate them. But new data shows that people who can’t be vaccinated for various health reasons are also falling ill. Since the outbreak began last summer, measles has infected 23 babies under age 1, the age when children typically receive the first dose of the measles, mumps and rubella shot. Twelve pregnant women\nhave also been infected, including one who passed the virus on to her newborn, according to data from the state health department. These patients still represent a minority of the unvaccinated people who have been sickened. Still, these findings are concerning because many of the groups who can’t get the vaccine are also at high risk of developing severe complications from the virus. Pregnant women, for example, are\n10 times more likely to die from measles than those who are not pregnant.\nThe virus can also cause women to miscarry or go into labor prematurely.\nYoung children are more likely to suffer severe complications from the virus.\nAnd babies who contract measles before their first birthday are at much higher risk of developing a rare condition called subacute sclerosing panencephalitis that can occur years after an initial infection. (Rosenbluth, 5/27).",
+      "full_slide_text": "UNITED STATES –MEASLES IN THE NEWS\nMEASLES IS STILL SPREADING IN FLORIDA AS MORE CASES REPORTED – USA TODAY: With 154\ncases reported in 15 counties so far in 2026, Florida has reported nearly twice the total number\nof measles cases reported in the last 25 years, according to Florida Department of Health data.\nThe state ranks fourth in the nation for measles infections in 2026, per data from the\nCenter for Outbreak Response Innovation (CORI) at the Johns Hopkins Center for Health\nSecurity. In April, the CDC warned state and local health departments that\nmore cases can be expected soon as the busy summer travel season approaches. Since May 9,\nthe FDOH has reported three cases in Orange County, one child four or under and two victims\naged 25 to 29, all acquired in Florida. These are the first cases reported in Orange County since\none in 2024. There were no cases reported in the decade before that. Another case was reported\nin Palm Beach County, bringing its 2026 total up to three. The new patient is between 45 and 49\nyears old, per FDOH data. (Bridges, 5/28)\nCOLORADO HEALTH OFFICIALS CONFIRM MEASLES CASE IN DELTA COUNTY CHILD - FOX: State\nhealth officials confirmed a new measles case in a vaccinated child who resides in Delta\nCounty. The Colorado Department of Public Health and Environment on Saturday said the child,\nwho is under the age of 5, had not recently traveled to another state. The case is not believed to\nbe connected to any recently reported measles cases in the state. (Godon, 5/31)\nVIRGINIA MEASLES CASES CLIMB AS OUTBREAK HITS BUCKINGHAM COUNTY, OFFICIALS SAY –\nWSET\n: Measles cases are continuing to climb across Virginia this year (64 cases), with more than half of\nthe state’s recorded cases reported in Central Virginia, according to the Virginia Department of\nHealth. A state map of recorded measles cases shows Buckingham County has seen a major\noutbreak, with 32 reported cases so far this year. Numbers are also rising across the region, with\nsix confirmed cases reported in the Lynchburg, Campbell, and Amherst area. By comparison,\nVirginia reported five total measles cases during all of last year. VDH said low vaccination rates,\nalong with nationwide increases in the disease, are contributing to the spread. They warned that\nmeasles can lead to serious health complications if left untreated. VDH said about 11 percent of\npatients reported this year have been hospitalized. (Mullet, 5/28)\nIN UTAH, MEASLES SICKENS BABIES AND OTHERS WHO CAN’T BE VACCINA\nTED – NYT\n:A measles outbreak in Utah has sickened more than 670 people, including\nmany children whose parents have chosen not to vaccinate them. But new\ndata shows that people who can’t be vaccinated for various health reasons\nare also falling ill. Since the outbreak began last summer, measles has\ninfected 23 babies under age 1, the age when children typically receive the\nfirst dose of the measles, mumps and rubella shot. Twelve pregnant women\nhave also been infected, including one who passed the virus on to her\nnewborn, according to data from the state health department. These\npatients still represent a minority of the unvaccinated people who have\nbeen sickened. Still, these findings are concerning because many of the\ngroups who can’t get the vaccine are also at high risk of developing severe\ncomplications from the virus. Pregnant women, for example, are\n10 times more likely to die from measles than those who are not pregnant.\nThe virus can also cause women to miscarry or go into labor prematurely.\nYoung children are more likely to suffer severe complications from the virus.\nAnd babies who contract measles before their first birthday are\nat much higher risk of developing a rare condition called subacute\nsclerosing panencephalitis that can occur years after an initial\ninfection. (Rosenbluth, 5/27)."
+    },
+    {
+      "slide_number": 4,
+      "slide_title": "US Measles Outlook & State Summary",
+      "slide_category": "us_national_outlook",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Pennsylvania",
+        "Wisconsin",
+        "Ohio",
+        "New York",
+        "Indiana",
+        "Kentucky",
+        "Minnesota",
+        "Virginia",
+        "Florida",
+        "California",
+        "Washington",
+        "Oregon",
+        "Michigan",
+        "Montana",
+        "North Dakota",
+        "Colorado",
+        "North Carolina",
+        "Iowa",
+        "Maryland",
+        "Georgia",
+        "Illinois",
+        "Missouri",
+        "Tennessee",
+        "Idaho"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "Total: 1916"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "21% -Under 5",
+            "51.3% - 5-19 years of age 27.2% - 20+ years of age .5%- Unknown 92% of all cases were unvaccinated or had unknown vaccination status, 4% had 1 MMR dose, and 4% had 2 MMR doses.",
+            "6% of all cases required hospitalization"
+          ]
+        },
+        {
+          "heading": "NOTE",
+          "content": [
+            "The data presented on this page is preliminary.",
+            "Information has been compiled from state and local health departments, news media reports, the CDC, the Center for Outbreak Response Innovation (CORI), and the International Vaccine Access Center – US Measles Tracker. The numbers include confirmed and probable cases.",
+            "An outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked."
+          ]
+        },
+        {
+          "heading": "MEASLES CASES – AS OF 31 MAY 2026",
+          "content": [
+            "Total: 2289"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "26% - Under 5",
+            "44% - 5-19 years of age 30% - 20+ years of age 1% - Unknown 93% of all cases were unvaccinated or had unknown vaccination status, 3% had 1 MMR dose, and 4% had 2 MMR doses.",
+            "11% of all cases required hospitalization"
+          ]
+        },
+        {
+          "heading": "PROBABLE",
+          "content": [
+            "2025 CASES 2289 CONFIRMED + 4 PROBABLE"
+          ]
+        },
+        {
+          "heading": "AND 3 DEATHS",
+          "content": [
+            "2025 - 2026 CASES 4285 CONFIRMED +18 PROBABLE CASES and 3 DEATHS 2026 CASES 1996 CONFIRMED + 14 PROBABLE"
+          ]
+        }
+      ],
+      "narrative_text_clean": "Total: 1916\n[AGES]\n21% -Under 5\n51.3% - 5-19 years of age 27.2% - 20+ years of age .5%- Unknown 92% of all cases were unvaccinated or had unknown vaccination status, 4% had 1 MMR dose, and 4% had 2 MMR doses.\n6% of all cases required hospitalization\n[NOTE]\nThe data presented on this page is preliminary.\nInformation has been compiled from state and local health departments, news media reports, the CDC, the Center for Outbreak Response Innovation (CORI), and the International Vaccine Access Center – US Measles Tracker. The numbers include confirmed and probable cases.\nAn outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked.\n[MEASLES CASES – AS OF 31 MAY 2026]\nTotal: 2289\n[AGES]\n26% - Under 5\n44% - 5-19 years of age 30% - 20+ years of age 1% - Unknown 93% of all cases were unvaccinated or had unknown vaccination status, 3% had 1 MMR dose, and 4% had 2 MMR doses.\n11% of all cases required hospitalization\n[PROBABLE]\n2025 CASES 2289 CONFIRMED + 4 PROBABLE\n[AND 3 DEATHS]\n2025 - 2026 CASES 4285 CONFIRMED +18 PROBABLE CASES and 3 DEATHS 2026 CASES 1996 CONFIRMED + 14 PROBABLE",
+      "full_slide_text": "2026\nTotal: 1916\nAGES\n21% -Under 5\n51.3% - 5-19 years of age\n27.2% - 20+ years of age\n.5%- Unknown\n92% of all cases were unvaccinated or had\nunknown vaccination status, 4% had 1 MMR\ndose, and 4% had 2 MMR doses.\n6% of all cases required hospitalization\nSOUTH CAROLINA 0 1002 669 333\nUTAH 2 673 476 197\nTEXAS 0 987 182 805 2\nFLORIDA 2 148 140 14 8\nARIZONA 1 317 95 222\nVIRGINIA 21 70 64 6\nCALIFORNIA 2 77 51 26\nWASHINGTON 0 57 45 12\nNORTH DAKOTA 0 74 38 36\nPENNSYLVANIA 6 54 38 16\nOREGON 0 24 23 1 1\nCOLORADO 1 59 23 36\nNORTH CAROLINA 0 24 22 2\nMINNESOTA 0 43 17 26\nNEW MEXICO 0 116 16 100\nMICHIGAN 0 44 14 30\nOHIO 0 56 11 45\nIDAHO 0 23 9 14\nSOUTH DAKOTA 0 24 8 16\nNEW YORK CITY 0 26 6 20\nGEORGIA 0 15 5 10\nMAINE 0 5 5 0\nMONTANA 0 41 5 36\nNEW YORK 0 33 5 28\nKENTUCKY 0 18 4 14 1\nILLINOIS 0 18 4 14\nMARYLAND 0 6 3 3\nNEBRASKA 0 6 3 3\nMASSACHUSETTS 0 2 2 0\nRHODE ISLAND 0 3 2 1\nWISCONSIN 0 38 2 36\nALASKA 0 5 1 4\nDISTRICT OF COLUMBIA 0 1 1 0\nKANSAS 0 92 1 91\nLOUISIANA 0 4 1 3\nMISSOURI 0 8 1 7\nNEW JERSEY 0 13 1 12\nOKLAHOMA 0 18 1 17 3\nVERMONT 0 3 1 2\nWYOMING 0 16 1 15\nALABAMA 0 1 0 1\nARKANSAS 0 8 0 8\nCONNECTICUT 0 1 0 1\nHAWAII 0 2 0 2\nINDIANA 0 11 0 11\nIOWA 0 9 0 9\nNEVADA 0 2 0 2\nTENNESSEE 0 8 0 8\n4285 1996 14 2289 4 3\nOUTBREAKS\nNOTE: The data presented on this page is preliminary.\nInformation has been compiled from state and local health\ndepartments, news media reports, the CDC, the\nCenter for Outbreak Response Innovation (CORI), and the\nInternational Vaccine Access Center – US Measles Tracker. The\nnumbers include confirmed and probable cases.\nAn outbreak of measles is defined as three or more laboratory-\nconfirmed cases that are temporally related and\nepidemiologically or virologically linked.\nSMALL OUTBREAK (3-9)\nMEDIUM OUTBREAK (10 - 49)\nLARGE OUTBREAK (50 OR MORE)\nMEASLES CASES – AS OF 31 MAY 2026\n2025\nTotal: 2289\nAGES\n26% - Under 5\n44% - 5-19 years of age\n30% - 20+ years of age\n1% - Unknown\n93% of all cases were unvaccinated or had\nunknown vaccination status, 3% had 1 MMR\ndose, and 4% had 2 MMR doses.\n11% of all cases required hospitalization\nSTATE\nCASES DEATHS\nNEW CONFIRMED\n2025+2026\nCONFIRMED\n2026\nPROBABLE\n2026\nCONFIRMED\n2025\nPROBABLE\n2025\n2025\n2025 CASES\n2289 CONFIRMED + 4 PROBABLE\nAND 3 DEATHS\n2025 - 2026 CASES\n4285 CONFIRMED +18 PROBABLE CASES and 3 DEATHS\nAZ\nNM\nUT\nTX\nSC\nFL\nKS\n2026 CASES\n1996 CONFIRMED + 14 PROBABLE"
+    },
+    {
+      "slide_number": 5,
+      "slide_title": "UNITED STATES –ARIZONA AND UTAH OUTBREAK (2025-2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Arizona",
+        "Utah",
+        "Colorado"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "UNITED STATES –ARIZONA AND UTAH OUTBREAK (2025-2026)",
+          "content": [
+            "Arizona Utah Epidemiological Week"
+          ]
+        },
+        {
+          "heading": "MEASLESCASES",
+          "content": [
+            "Arizona Utah EPI CURVE FOR MEASLES CASES IN ARIZONA AND UTAH, 2025 -2026",
+            "MMWR year 2025, MMWR week 1 started on 12/29/2024. For MMWR year 2026, MMWR week 1 starts on 1/4/2026."
+          ]
+        },
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "The outbreak originated in communities in the Shore Creek area along the border between Hildale, Utah, and Colorado City, Arizona, where residents frequently cross state lines and vaccination coverage has historically been low. Utah reported its first cases in May and June 2025, followed by a marked increase after an",
+            "• utbreak in August. When schools reopened in August and September, transmission intensified among school-age children, who became the primary affected group.",
+            "Cross-border spread became evident in August 2025 when cases emerged in Colorado City, Arizona, confirming sustained transmission across state lines driven by community and household exposure rather than isolated clusters. Between these two border locations, there have been 549 cases since the outbreak began.",
+            "The combined total for both states is 987 cases."
+          ]
+        },
+        {
+          "heading": "LATEST UPDATE",
+          "content": [
+            "Parents with students at two Heber City schools in Utah are being encouraged to keep unvaccinated children at home after health officials identified two measles cases. In a letter sent to parents on Tuesday, 19 May 2026. The Wasatch County Health Department said one of the cases was confirmed at Timpanogos Middle School, where possible exposures may have happened on May 14 and 15. The other case was at Old Mill Elementary, with exposure",
+            "likely on May 15. County health officer Jonelle Fitzgerald said that, in an effort to reduce the likelihood of spreading the illness to additional staff and students at the two schools, anyone who has yet to receive the MMR vaccination is asked to stay home."
+          ]
+        },
+        {
+          "heading": "DRIVERS OF TRANSMISSION",
+          "content": [
+            "• Low vaccination rates in several counties.",
+            "• Tight-knit communities with limited trust of outside institutions, including areas linked to FLDS populations.",
+            "• Limited public health communication early in the outbreak.",
+            "• Decentralized state public health response, leaving local jurisdictions to lead containment efforts.",
+            "• Super spreader events and exposure at high-traffic locations.",
+            "• International travel to countries with high rates of disease, including Canada and Mexico."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[UNITED STATES –ARIZONA AND UTAH OUTBREAK (2025-2026)]\nArizona Utah Epidemiological Week\n[MEASLESCASES]\nArizona Utah EPI CURVE FOR MEASLES CASES IN ARIZONA AND UTAH, 2025 -2026\nMMWR year 2025, MMWR week 1 started on 12/29/2024. For MMWR year 2026, MMWR week 1 starts on 1/4/2026.\n[BACKGROUND]\nThe outbreak originated in communities in the Shore Creek area along the border between Hildale, Utah, and Colorado City, Arizona, where residents frequently cross state lines and vaccination coverage has historically been low. Utah reported its first cases in May and June 2025, followed by a marked increase after an\n• utbreak in August. When schools reopened in August and September, transmission intensified among school-age children, who became the primary affected group.\nCross-border spread became evident in August 2025 when cases emerged in Colorado City, Arizona, confirming sustained transmission across state lines driven by community and household exposure rather than isolated clusters. Between these two border locations, there have been 549 cases since the outbreak began.\nThe combined total for both states is 987 cases.\n[LATEST UPDATE]\nParents with students at two Heber City schools in Utah are being encouraged to keep unvaccinated children at home after health officials identified two measles cases. In a letter sent to parents on Tuesday, 19 May 2026. The Wasatch County Health Department said one of the cases was confirmed at Timpanogos Middle School, where possible exposures may have happened on May 14 and 15. The other case was at Old Mill Elementary, with exposure\nlikely on May 15. County health officer Jonelle Fitzgerald said that, in an effort to reduce the likelihood of spreading the illness to additional staff and students at the two schools, anyone who has yet to receive the MMR vaccination is asked to stay home.\n[DRIVERS OF TRANSMISSION]\n• Low vaccination rates in several counties.\n• Tight-knit communities with limited trust of outside institutions, including areas linked to FLDS populations.\n• Limited public health communication early in the outbreak.\n• Decentralized state public health response, leaving local jurisdictions to lead containment efforts.\n• Super spreader events and exposure at high-traffic locations.\n• International travel to countries with high rates of disease, including Canada and Mexico.",
+      "full_slide_text": "UNITED STATES –ARIZONA AND UTAH OUTBREAK (2025-2026)\n20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50 52 1 3 5 7 9 11 13 15 17 19\n0\n10\n20\n30\n40\n50\n60\n70\n80\nArizona\nUtah\nEpidemiological Week\nMEASLES\nCASES\nArizona\nUtah\nEPI CURVE FOR MEASLES CASES IN ARIZONA AND UTAH, 2025 -2026\nMMWR year 2025, MMWR week 1 started on 12/29/2024. For MMWR year 2026, MMWR week 1 starts on 1/4/2026.\n2025 2026\nBACKGROUND: The outbreak originated in communities in the Shore\nCreek area along the border between Hildale, Utah, and Colorado\nCity, Arizona, where residents frequently cross state lines and\nvaccination coverage has historically been low. Utah reported its first\ncases in May and June 2025, followed by a marked increase after an\noutbreak in August. When schools reopened in August and September,\ntransmission intensified among school-age children, who became the\nprimary affected group.\nCross-border spread became evident in August 2025 when cases\nemerged in Colorado City, Arizona, confirming sustained transmission\nacross state lines driven by community and household exposure rather\nthan isolated clusters. Between these two border locations, there\nhave been 549 cases since the outbreak began.\nThe combined total for both states is 987 cases.\nLATEST UPDATE: Parents with students at two Heber City schools in\nUtah are being encouraged to keep unvaccinated children at home\nafter health officials identified two measles cases. In a letter sent to\nparents on Tuesday, 19 May 2026. The Wasatch County Health\nDepartment said one of the cases was confirmed at Timpanogos\nMiddle School, where possible exposures may have happened on May\n14 and 15. The other case was at Old Mill Elementary, with exposure\nlikely on May 15. County health officer Jonelle Fitzgerald said that, in\nan effort to reduce the likelihood of spreading the illness to additional\nstaff and students at the two schools, anyone who has yet to receive\nthe MMR vaccination is asked to stay home.\nDRIVERS OF TRANSMISSION\n• Low vaccination rates in several counties.\n• Tight-knit communities with limited trust of outside institutions, including areas linked to FLDS populations.\n• Limited public health communication early in the outbreak.\n• Decentralized state public health response, leaving local jurisdictions to lead containment efforts.\n• Super spreader events and exposure at high-traffic locations.\n• International travel to countries with high rates of disease, including Canada and Mexico.\nARIZONA UTAH"
+    },
+    {
+      "slide_number": 6,
+      "slide_title": "UNITED STATES –ARIZONA (2025-2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Arizona",
+        "Utah",
+        "Colorado",
+        "Santa Cruz"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "ARIZONA OUTBREAK (2025-2026)",
+          "content": [
+            "317 CASES HOSPITALIZATIONS: 25 (8%) DEATHS: 0"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "• Unvaccinated = 304 (96%)",
+            "• Vaccinated = 13 (4%)"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "• <18 = 213 (67%)",
+            "• 18+ = 104 (33%)"
+          ]
+        },
+        {
+          "heading": "JURISDICTION",
+          "content": [
+            "Jurisdiction of Cases Apache 0 0",
+            "Cochise 0 0",
+            "Coconino 1 4",
+            "Gila 0 0",
+            "Graham 0 0",
+            "Greenlee 0 0",
+            "La Paz 0 0",
+            "Maricopa 0 15",
+            "Mohave 216 69",
+            "Navajo 4 0",
+            "Pima 1 2",
+            "Pinal 0 5",
+            "Santa Cruz 0 0",
+            "Yavapai 0 0",
+            "Yuma 0 0",
+            "Totals 222 95"
+          ]
+        },
+        {
+          "heading": "OUTBREAK OVERVIEWS",
+          "content": [
+            "• The measles outbreak in Mohave County began in early August 2025 in Colorado City. Ongoing contact between closely connected communities across the Utah– Arizona border facilitated spread; Utah public health officials have confirmed that the Utah and Arizona outbreaks are epidemiologically linked. Sustained community transmission is occurring. Mohave County has the largest total with 282 cases, but",
+            "the outbreak has now spread to other parts of Arizona.",
+            "• On 16 January 2026, the Pinal County Public Health Services District reported its first measles case in a decade. Since that time, two additional cases have been confirmed, all involving individuals in federal custody at the Florence Detention Center in Pinal County.",
+            "• On 20 March 2026, Coconino County reported its first measles case of the year near the state and county border. Coconino County Health and Human Services officials confirmed two new measles cases on 17 April 2026, bringing the county’s total to 4.",
+            "• On 23 January 2026, Maricopa County declared a measles outbreak, citing confirmation of community transmission, indicating spread beyond institutional settings. It has recently been reported that four new cases of measles are tied to a youth basketball game in Mesa earlier in April. Measles continues to spread throughout the county. New measles cases bring the number reported so far in 2026 in Arizona's most populous county to 15, which is the county's highest tally in",
+            "at least 30 years."
+          ]
+        },
+        {
+          "heading": "RESPONSE",
+          "content": [
+            "• Local and state health departments are working to conduct contact tracing, isolate cases, set up vaccination clinics, and raise awareness among local schools and businesses.",
+            "• Due to the ongoing outbreak and to provide additional surveillance, ADHS is currently testing wastewater for measles at select sites. This data is provided to county health departments, which determine if public health action is warranted."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[ARIZONA OUTBREAK (2025-2026)]\n317 CASES HOSPITALIZATIONS: 25 (8%) DEATHS: 0\n[VACCINATION STATUS]\n• Unvaccinated = 304 (96%)\n• Vaccinated = 13 (4%)\n[AGES]\n• <18 = 213 (67%)\n• 18+ = 104 (33%)\n[JURISDICTION]\nJurisdiction of Cases Apache 0 0\nCochise 0 0\nCoconino 1 4\nGila 0 0\nGraham 0 0\nGreenlee 0 0\nLa Paz 0 0\nMaricopa 0 15\nMohave 216 69\nNavajo 4 0\nPima 1 2\nPinal 0 5\nSanta Cruz 0 0\nYavapai 0 0\nYuma 0 0\nTotals 222 95\n[OUTBREAK OVERVIEWS]\n• The measles outbreak in Mohave County began in early August 2025 in Colorado City. Ongoing contact between closely connected communities across the Utah– Arizona border facilitated spread; Utah public health officials have confirmed that the Utah and Arizona outbreaks are epidemiologically linked. Sustained community transmission is occurring. Mohave County has the largest total with 282 cases, but\nthe outbreak has now spread to other parts of Arizona.\n• On 16 January 2026, the Pinal County Public Health Services District reported its first measles case in a decade. Since that time, two additional cases have been confirmed, all involving individuals in federal custody at the Florence Detention Center in Pinal County.\n• On 20 March 2026, Coconino County reported its first measles case of the year near the state and county border. Coconino County Health and Human Services officials confirmed two new measles cases on 17 April 2026, bringing the county’s total to 4.\n• On 23 January 2026, Maricopa County declared a measles outbreak, citing confirmation of community transmission, indicating spread beyond institutional settings. It has recently been reported that four new cases of measles are tied to a youth basketball game in Mesa earlier in April. Measles continues to spread throughout the county. New measles cases bring the number reported so far in 2026 in Arizona's most populous county to 15, which is the county's highest tally in\nat least 30 years.\n[RESPONSE]\n• Local and state health departments are working to conduct contact tracing, isolate cases, set up vaccination clinics, and raise awareness among local schools and businesses.\n• Due to the ongoing outbreak and to provide additional surveillance, ADHS is currently testing wastewater for measles at select sites. This data is provided to county health departments, which determine if public health action is warranted.",
+      "full_slide_text": "UNITED STATES –ARIZONA (2025-2026)\nARIZONA OUTBREAK (2025-2026)\n317 CASES HOSPITALIZATIONS: 25 (8%) DEATHS: 0\nVACCINATION STATUS:\n• Unvaccinated = 304 (96%)\n• Vaccinated = 13 (4%)\nAGES:\n• <18 = 213 (67%)\n• 18+ = 104 (33%)\nMEASLES CASES BY COUNTY\nJURISDICTION\nJurisdiction of\nCases\n2025 2026\nApache 0 0\nCochise 0 0\nCoconino 1 4\nGila 0 0\nGraham 0 0\nGreenlee 0 0\nLa Paz 0 0\nMaricopa 0 15\nMohave 216 69\nNavajo 4 0\nPima 1 2\nPinal 0 5\nSanta Cruz 0 0\nYavapai 0 0\nYuma 0 0\nTotals 222 95\nOUTBREAK OVERVIEWS:\n• The measles outbreak in Mohave County began in early August 2025 in Colorado\nCity. Ongoing contact between closely connected communities across the Utah–\nArizona border facilitated spread; Utah public health officials have confirmed that\nthe Utah and Arizona outbreaks are epidemiologically linked. Sustained community\ntransmission is occurring. Mohave County has the largest total with 282 cases, but\nthe outbreak has now spread to other parts of Arizona.\n• On 16 January 2026, the Pinal County Public Health Services District reported its first\nmeasles case in a decade. Since that time, two additional cases have been\nconfirmed, all involving individuals in federal custody at the Florence Detention\nCenter in Pinal County.\n• On 20 March 2026, Coconino County reported its first measles case of the year near\nthe state and county border. Coconino County Health and Human Services officials\nconfirmed two new measles cases on 17 April 2026, bringing the county’s total to 4.\n• On 23 January 2026, Maricopa County declared a measles outbreak, citing\nconfirmation of community transmission, indicating spread beyond institutional\nsettings. It has recently been reported that four new cases of measles are tied to a\nyouth basketball game in Mesa earlier in April. Measles continues to spread\nthroughout the county. New measles cases bring the number reported so far in\n2026 in Arizona's most populous county to 15, which is the county's highest tally in\nat least 30 years.\nRESPONSE:\n• Local and state health departments are working to conduct contact tracing, isolate cases, set up vaccination clinics, and raise awareness among local schools and businesses.\n• Due to the ongoing outbreak and to provide additional surveillance, ADHS is currently testing wastewater for measles at select sites. This data is provided to county health\ndepartments, which determine if public health action is warranted.\nCOCONINO\nNAVAJO\nMARICOPA\nPIMA\nPINAL\nMOHAVE\n5\n4\n285\n15\n5\n3\nARIZONA"
+    },
+    {
+      "slide_number": 7,
+      "slide_title": "UNITED STATES –UTAH (2025-2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Utah"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SITUATION OVERVIEW",
+          "content": [
+            "• Utah’s measles outbreak is in its 11th month, with active community transmission.",
+            "• 20 confirmed cases reported in the past 3 weeks, with additional cases likely undetected."
+          ]
+        },
+        {
+          "heading": "KEY EPIDEMIOLOGIC INDICATORS",
+          "content": [
+            "• Statewide dissemination across multiple health districts",
+            "• Magnitude & Burden of Disease - greater than 600 confirmed cases",
+            "• Incidence rate: ~19.5 cases per 100,000 population",
+            "• Vaccination Status:",
+            "• ~85%+ of cases are unvaccinated or of unknown status",
+            "• Declining MMR coverage in Utah over recent years",
+            "• Documented spread in:",
+            "• Schools - Theaters",
+            "• Sporting Events - Public venues",
+            "• Churches - Restaurants"
+          ]
+        },
+        {
+          "heading": "RESPONSE ACTIONS",
+          "content": [
+            "• Local officials are using talk radio and social media outreach to promote vaccination.",
+            "• Messaging now emphasizes protecting young children and vulnerable family members.",
+            "• Some counties have conducted targeted vaccine clinics, though demand remains limited."
+          ]
+        },
+        {
+          "heading": "VMOC ASSESSMENT",
+          "content": [
+            "Ongoing community transmission with expansion risk. Priority actions include targeted risk communication, culturally appropriate outreach, and rapid vaccination campaigns to raise coverage toward the 95% herd immunity threshold."
+          ]
+        },
+        {
+          "heading": "UTAH OUTBREAK (2025-2026)",
+          "content": [
+            "673 (+2) CASES HOSPITALIZATIONS: 54 (8%) DEATHS: 0"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "• Unvaccinated =577 (86%)",
+            "• Vaccinated = 65 (10%)",
+            "• Unknown = 31 (4%)"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "<18 years = 439 (65%)",
+            "18+ years = 234 (35%)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SITUATION OVERVIEW]\n• Utah’s measles outbreak is in its 11th month, with active community transmission.\n• 20 confirmed cases reported in the past 3 weeks, with additional cases likely undetected.\n[KEY EPIDEMIOLOGIC INDICATORS]\n• Statewide dissemination across multiple health districts\n• Magnitude & Burden of Disease - greater than 600 confirmed cases\n• Incidence rate: ~19.5 cases per 100,000 population\n• Vaccination Status:\n• ~85%+ of cases are unvaccinated or of unknown status\n• Declining MMR coverage in Utah over recent years\n• Documented spread in:\n• Schools - Theaters\n• Sporting Events - Public venues\n• Churches - Restaurants\n[RESPONSE ACTIONS]\n• Local officials are using talk radio and social media outreach to promote vaccination.\n• Messaging now emphasizes protecting young children and vulnerable family members.\n• Some counties have conducted targeted vaccine clinics, though demand remains limited.\n[VMOC ASSESSMENT]\nOngoing community transmission with expansion risk. Priority actions include targeted risk communication, culturally appropriate outreach, and rapid vaccination campaigns to raise coverage toward the 95% herd immunity threshold.\n[UTAH OUTBREAK (2025-2026)]\n673 (+2) CASES HOSPITALIZATIONS: 54 (8%) DEATHS: 0\n[VACCINATION STATUS]\n• Unvaccinated =577 (86%)\n• Vaccinated = 65 (10%)\n• Unknown = 31 (4%)\n[AGES]\n<18 years = 439 (65%)\n18+ years = 234 (35%)",
+      "full_slide_text": "UNITED STATES –UTAH (2025-2026)\nSITUATION OVERVIEW\n• Utah’s measles outbreak is in its 11th month, with active community transmission.\n• 20 confirmed cases reported in the past 3 weeks, with additional cases likely undetected.\nKEY EPIDEMIOLOGIC INDICATORS\n• Statewide dissemination across multiple health districts\n• Magnitude & Burden of Disease - greater than 600 confirmed cases\n• Incidence rate: ~19.5 cases per 100,000 population\n• Vaccination Status:\n- ~85%+ of cases are unvaccinated or of unknown status\n- Declining MMR coverage in Utah over recent years\n• Documented spread in:\n- Schools - Theaters\n- Sporting Events - Public venues\n- Churches - Restaurants\nRESPONSE ACTIONS\n• Local officials are using talk radio and social media outreach to promote vaccination.\n• Messaging now emphasizes protecting young children and vulnerable family members.\n• Some counties have conducted targeted vaccine clinics, though demand remains limited.\nVMOC ASSESSMENT: Ongoing community transmission with expansion risk. Priority actions include targeted risk communication, culturally appropriate outreach, and rapid vaccination campaigns to\nraise coverage toward the 95% herd immunity threshold.\nTOOLE COUNTY\n2\n5\n5\n3\n265\nBEAR RIVER\nSOUTHEAST UTAH\nCENTRAL UTAH\nSAN JUAN COUNTY\nSOUTHWEST UTAH\nWEBER - MORGAN\nDAVIS COUNTY\nWASATCH COUNTY\nUTAH COUNTY\n111\nSUMMIT COUNTY\nMEASLES BY THE LOCAL HEALTH DEPARTMENT\nSALT LAKE COUNTY\n62\n87\nTRI - COUNTY\n14\n19\n15\n73\nUTAH\nUTAH OUTBREAK (2025-2026)\n673 (+2) CASES HOSPITALIZATIONS: 54 (8%) DEATHS: 0\nVACCINATION STATUS:\n• Unvaccinated =577 (86%)\n• Vaccinated = 65 (10%)\n• Unknown = 31 (4%)\nAGES:\n<18 years = 439 (65%)\n18+ years = 234 (35%)\n12"
+    },
+    {
+      "slide_number": 8,
+      "slide_title": "Wastewater Surveillance",
+      "slide_category": "wastewater_surveillance",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Utah"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCE",
+          "content": [
+            "UTAH WASTEWATER SURVEILLANCE SYSTEM"
+          ]
+        },
+        {
+          "heading": "MEASLES DETECTION",
+          "content": [
+            "Bear River Health Dept. 2026-05-12 Detection 1-7 days before most recent sample Central Utah Public Health Dept. No sampling sites in this LHD Davis County Health Dept. 2026-05-12 Detection 8-14 days before most recent sample Salt Lake County Health Dept. 2026-05-12 Detection 8-14 days before most recent sample San Juan County Public Health Dept. No sampling sites in this LHD Southeast Utah Health Dept. 2026-05-12 Detection in most recent sample",
+            "Southwestern Utah Health Dept. 2026-05-12 Detection in most recent sample Summit County Health Dept. 2026-05-12 Detection 1-7 days before most recent sample Tooele County Health Dept. 2026-05-12 Detection 1-7 days before most recent sample TriCounty Health Dept. 2026-05-12 Detection 1-7 days before most recent sample Utah County Health Dept. 2026-05-12 Detection in the most recent sample Wasatch County Health Dept. 2026-05-12 Detection in most recent sample",
+            "Weber-Morgan Health Dept. 2026-05-12 Detection 8-14 days before most recent sample"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCE]\nUTAH WASTEWATER SURVEILLANCE SYSTEM\n[MEASLES DETECTION]\nBear River Health Dept. 2026-05-12 Detection 1-7 days before most recent sample Central Utah Public Health Dept. No sampling sites in this LHD Davis County Health Dept. 2026-05-12 Detection 8-14 days before most recent sample Salt Lake County Health Dept. 2026-05-12 Detection 8-14 days before most recent sample San Juan County Public Health Dept. No sampling sites in this LHD Southeast Utah Health Dept. 2026-05-12 Detection in most recent sample\nSouthwestern Utah Health Dept. 2026-05-12 Detection in most recent sample Summit County Health Dept. 2026-05-12 Detection 1-7 days before most recent sample Tooele County Health Dept. 2026-05-12 Detection 1-7 days before most recent sample TriCounty Health Dept. 2026-05-12 Detection 1-7 days before most recent sample Utah County Health Dept. 2026-05-12 Detection in the most recent sample Wasatch County Health Dept. 2026-05-12 Detection in most recent sample\nWeber-Morgan Health Dept. 2026-05-12 Detection 8-14 days before most recent sample",
+      "full_slide_text": "UNITED STATES –UTAH (2025-2026)\nMEASLES DETECTION TABLE\nSOURCE: UTAH WASTEWATER SURVEILLANCE SYSTEM\nLOCAL HEALTH DEPARTMENT MOST RECENT\nSAMPLE DATE\nMEASLES DETECTION\nBear River Health Dept. 2026-05-12 Detection 1-7 days before most recent sample\nCentral Utah Public Health Dept. No sampling sites in this LHD\nDavis County Health Dept. 2026-05-12 Detection 8-14 days before most recent sample\nSalt Lake County Health Dept. 2026-05-12 Detection 8-14 days before most recent sample\nSan Juan County Public Health Dept. No sampling sites in this LHD\nSoutheast Utah Health Dept. 2026-05-12 Detection in most recent sample\nSouthwestern Utah Health Dept. 2026-05-12 Detection in most recent sample\nSummit County Health Dept. 2026-05-12 Detection 1-7 days before most recent sample\nTooele County Health Dept. 2026-05-12 Detection 1-7 days before most recent sample\nTriCounty Health Dept. 2026-05-12 Detection 1-7 days before most recent sample\nUtah County Health Dept. 2026-05-12 Detection in the most recent sample\nWasatch County Health Dept. 2026-05-12 Detection in most recent sample\nWeber-Morgan Health Dept. 2026-05-12 Detection 8-14 days before most recent sample"
+    },
+    {
+      "slide_number": 9,
+      "slide_title": "UNITED STATES -FLORIDA (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Florida"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "COUNTYCASES",
+          "content": [
+            "Alachua 2",
+            "Broward 5",
+            "Collier 107",
+            "Duval 6",
+            "Escambia 5",
+            "Hillsborough 3",
+            "Lee 3",
+            "Manatee 3",
+            "Miami-Dade 1",
+            "Osceola 1",
+            "Orange 3",
+            "Palm Beach 1",
+            "Pasco 3",
+            "Pinellas County 6",
+            "St. Johns 3"
+          ]
+        },
+        {
+          "heading": "NOTE",
+          "content": [
+            "The numbers are from news reports (current) and the Florida Department of Health. We currently do not have visibility on vaccination status or hospitalization of those infected."
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "0-4 years: 12",
+            "5-19 years: 80",
+            "20-24 years: 47",
+            "25 and greater: 11",
+            "TOTAL 154*",
+            "*This consists of 138 confirmed cases throughout Florida and 14 probable cases in Collier County"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[COUNTYCASES]\nAlachua 2\nBroward 5\nCollier 107\nDuval 6\nEscambia 5\nHillsborough 3\nLee 3\nManatee 3\nMiami-Dade 1\nOsceola 1\nOrange 3\nPalm Beach 1\nPasco 3\nPinellas County 6\nSt. Johns 3\n[NOTE]\nThe numbers are from news reports (current) and the Florida Department of Health. We currently do not have visibility on vaccination status or hospitalization of those infected.\n[AGES]\n0-4 years: 12\n5-19 years: 80\n20-24 years: 47\n25 and greater: 11\nTOTAL 154*\n*This consists of 138 confirmed cases throughout Florida and 14 probable cases in Collier County",
+      "full_slide_text": "UNITED STATES -FLORIDA (2026)\n10\nCOUNTY\nCASES\nAlachua 2\nBroward 5\nCollier 107\nDuval 6\nEscambia 5\nHillsborough 3\nLee 3\nManatee 3\nMiami-Dade 1\nOsceola 1\nOrange 3\nPalm Beach 1\nPasco 3\nPinellas County 6\nSt. Johns 3\nTOTAL 154\nCOLLIER\nPINELLAS\nALACHUA\nLEE\nDUVAL\nST JOHNS\nBROWARD\nMIAMI-DADE\nHILLSBOROUGH\nMANATEE\nESCAMBIA\nNOTE: The numbers are from news reports (current) and the Florida Department of Health. We currently do not have\nvisibility on vaccination status or hospitalization of those infected.\n5 3\n6 3\n6\n5\n2\n3\n107\n1\n3\nOSCEOLA\n1\n4\nPASCO\nAGES:\n0-4 years: 12\n5-19 years: 80\n20-24 years: 47\n25 and greater: 11\nTOTAL 154*\n*This consists of 138 confirmed cases\nthroughout Florida and 14 probable cases\nin Collier County\nPALM BEACH\n2\nORANGE\n3"
+    },
+    {
+      "slide_number": 10,
+      "slide_title": "UNITED STATES –VIRGINIA (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "South Carolina",
+        "Virginia"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOUTH CAROLINA",
+          "content": [
+            "64 CASES = 41 LINKED TO OUTBREAK +23 CASES NOT LINKED TO OUTBREAK HOSPITALIZATIONS: 7 (11%) DEATHS: 0"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "• 0-4 years: 18",
+            "• 5-12 years: 22",
+            "• 13-17 years: 5",
+            "• 18+ years: 19"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "• Unvaccinated: 52",
+            "• Vaccinated with at least one dose: 2",
+            "• Unknown: 10"
+          ]
+        },
+        {
+          "heading": "SOURCE",
+          "content": [
+            "Virginia Department of Health"
+          ]
+        },
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "Virginia is experiencing a sharp rise in measles cases in 2026, with",
+            "• ver 60 confirmed cases reported by 29 May 2026 up from just five in all of 2025. .",
+            "Nearly half of these cases are in Central Virginia, with Buckingham County at the epicenter of an ongoing outbreak that has sickened at least 41 people"
+          ]
+        },
+        {
+          "heading": "CAUSES AND CONTRIBUTING FACTORS",
+          "content": [
+            "• Increased travel: Both international and domestic travel are bringing in infected individuals.",
+            "• Declining vaccination rates: Many infected patients have never been fully vaccinated; about 81% of known cases in Virginia are in unvaccinated people.",
+            "• Nationwide trend: Measles cases are rising across the U.S"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOUTH CAROLINA]\n64 CASES = 41 LINKED TO OUTBREAK +23 CASES NOT LINKED TO OUTBREAK HOSPITALIZATIONS: 7 (11%) DEATHS: 0\n[AGES]\n• 0-4 years: 18\n• 5-12 years: 22\n• 13-17 years: 5\n• 18+ years: 19\n[VACCINATION STATUS]\n• Unvaccinated: 52\n• Vaccinated with at least one dose: 2\n• Unknown: 10\n[SOURCE]\nVirginia Department of Health\n[BACKGROUND]\nVirginia is experiencing a sharp rise in measles cases in 2026, with\n• ver 60 confirmed cases reported by 29 May 2026 up from just five in all of 2025. .\nNearly half of these cases are in Central Virginia, with Buckingham County at the epicenter of an ongoing outbreak that has sickened at least 41 people\n[CAUSES AND CONTRIBUTING FACTORS]\n• Increased travel: Both international and domestic travel are bringing in infected individuals.\n• Declining vaccination rates: Many infected patients have never been fully vaccinated; about 81% of known cases in Virginia are in unvaccinated people.\n• Nationwide trend: Measles cases are rising across the U.S",
+      "full_slide_text": "UNITED STATES –VIRGINIA (2026)\nSOUTH CAROLINA\n64 CASES = 41 LINKED TO OUTBREAK +23 CASES NOT LINKED TO OUTBREAK HOSPITALIZATIONS: 7 (11%) DEATHS: 0\nAGES:\n• 0-4 years: 18\n• 5-12 years: 22\n• 13-17 years: 5\n• 18+ years: 19\nVACCINATION STATUS\n• Unvaccinated: 52\n• Vaccinated with at least one dose: 2\n• Unknown: 10\nSOURCE: Virginia Department of Health\nBACKGROUND: Virginia is experiencing a sharp rise in measles cases in 2026, with\nover 60 confirmed cases reported by 29 May 2026 up from just five in all of 2025. .\nNearly half of these cases are in Central Virginia, with Buckingham County at the\nepicenter of an ongoing outbreak that has sickened at least 41 people\nCAUSES AND CONTRIBUTING FACTORS:\n• Increased travel: Both international and domestic travel are bringing in infected\nindividuals.\n• Declining vaccination rates: Many infected patients have never been fully\nvaccinated; about 81% of known cases in Virginia are in unvaccinated people.\n• Nationwide trend: Measles cases are rising across the U.S"
+    },
+    {
+      "slide_number": 11,
+      "slide_title": "UNITED STATES –TEXAS (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Texas"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "COUNTYCASES",
+          "content": [
+            "Bandera 5",
+            "Bexar 1",
+            "Cameron 1",
+            "El Paso 24",
+            "Frio 2",
+            "Harris 5",
+            "Hudspeth 136",
+            "Kendall 1",
+            "Lubbock 1",
+            "Rockwall 6",
+            "Travis 1"
+          ]
+        },
+        {
+          "heading": "NOTES",
+          "content": [
+            "• The numbers are from news reports, CDC, and Texas Vaccine Preventable Diseases -Measles, which is updated each Thursday.",
+            "• A large majority of these confirmed cases are among individuals housed within federal detention facilities.",
+            "• Data is provisional and subject to change.",
+            "• We currently do not have visibility on age, vaccination status, or"
+          ]
+        },
+        {
+          "heading": "HARRIS",
+          "content": [
+            "1 CAMERON"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[COUNTYCASES]\nBandera 5\nBexar 1\nCameron 1\nEl Paso 24\nFrio 2\nHarris 5\nHudspeth 136\nKendall 1\nLubbock 1\nRockwall 6\nTravis 1\n[NOTES]\n• The numbers are from news reports, CDC, and Texas Vaccine Preventable Diseases -Measles, which is updated each Thursday.\n• A large majority of these confirmed cases are among individuals housed within federal detention facilities.\n• Data is provisional and subject to change.\n• We currently do not have visibility on age, vaccination status, or\n[HARRIS]\n1 CAMERON",
+      "full_slide_text": "UNITED STATES –TEXAS (2026)\nCOUNTY\nCASES\nBandera 5\nBexar 1\nCameron 1\nEl Paso 24\nFrio 2\nHarris 5\nHudspeth 136\nKendall 1\nLubbock 1\nRockwall 6\nTravis 1\nTOTAL 183\n24\n136\n1\n2\nFRIO\n1\n5\n1\n1\n6\n1\nKENDALL\nBEXAR\nROCKWALL\nBANDERA\nEL PASO\nLUBBOCK\nHUDSPETH\nNOTES:\n• The numbers are from news reports, CDC, and\nTexas Vaccine Preventable Diseases -Measles, which is updated each\nThursday.\n• A large majority of these confirmed cases are among individuals housed\nwithin federal detention facilities.\n• Data is provisional and subject to change.\n• We currently do not have visibility on age, vaccination status, or\nHARRIS\n5\n1 CAMERON\n1\nTRAVIS"
+    },
+    {
+      "slide_number": 12,
+      "slide_title": "TEXAS - LESSONSFROM THE 2025 MEASLES OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Texas"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "TEXAS - LESSONSFROM THE 2025 MEASLES OUTBREAK",
+          "content": [
+            "In a study published on 28 May 2026, in the Morbidity and Mortality Weekly Re port , state and federal researchers provided a detailed postmortem of last year’s massive multi-state measles outbreak that mushroomed out of West Texas.",
+            "The data reveals a disease that’s far from just a rash, with about 20 percent",
+            "• f people—mostly younger children—being hospitalized."
+          ]
+        },
+        {
+          "heading": "CHARACTERISTICS OF HOSPITALIZED MEASLES PATIENTS",
+          "content": [
+            "During the first 3 months of a large measles outbreak in the South Plains region of west Texas (January 20–March 18, 2025), 325 measles cases were reported; 60 (18.5%) patients were hospitalized. Among 54 hospitalized patients with available medical records, all were unvaccinated or had unknown vaccination status.",
+            "Overall, 34 (63.0%) hospitalized patients were female, and 49 (90.7%) were aged <18 years, including 30 (55.6%) aged 0–4 years and 19 (35.2%) aged 5– 17 years. All had received no documented MMR doses or had unknown vaccination status. Six (11.1%) patients had one or more underlying medical conditions, including asthma, diabetes, malignancy, genetic disorders, or significant congenital anomalies; no patient was severely",
+            "immunocompromised. By definition, all patients had fever and rash that were either self-reported or documented in the hospital record, and the majority had cough (51; 94.4%), coryza (42; 77.8%), or conjunctivitis (32;"
+          ]
+        },
+        {
+          "heading": "HOSPITAL COURSE",
+          "content": [
+            "Patients were initially admitted to the hospital a median of 2 days after reported rash onset (range = –2 to 10 days) and were hospitalized for a median of 2 days (range = 0 to 20 days); three patients were admitted All patients had clinical indications for hospitalization; no patient was admitted for isolation alone. Complications included pneumonia (39; 72.2%), dehydration (25; 46.3%), diarrhea (21;",
+            "38.9%), hepatitis (one; 1.9%), and febrile seizures (one; 1.9%). Thirty-seven (68.5%) patients experienced hypoxia, and 38 (70.4%) required supplemental oxygen. Among all hospitalized patients with measles, four (7.4%) were admitted to an ICU, all of whom were children aged <18 years. All of these children had cough, coryza, conjunctivitis, dyspnea, pneumonia, and hypoxia that required supplemental oxygen; three had dehydration, two required intubation and",
+            "mechanical ventilation (3.7%), and one child died (1.9% of all hospitalized patients.) A second measles-related death occurred in a child after March 18, 2025; that case is not included in this report."
+          ]
+        },
+        {
+          "heading": "CO-INFECTIONS AND PRESCRIBED MEDICATIONS",
+          "content": [
+            "Overall, 17 (31.5%) patients experienced co-infections. Co-infecting pathogens included Mycoplasma pneumoniae (five patients), influenza (four), respiratory syncytial virus (three), group A Streptococcus (three), human metapneumovirus (one), and rhinovirus/enterovirus (one), as well as sputum cultures (one) and blood cultures (two) that were positive for other pathogens. Twenty-eight (51.9%) patients received antibiotics during hospitalization. The most",
+            "common indications for antibiotic treatment were community-acquired pneumonia, otitis media, and pharyngitis. Thirteen (24.1%) patients (all children aged <18 years) received vitamin A during their hospitalization. Two (3.7%) patients, both infants aged <3 months, received immune globulin; information on the measles immunity status of their mothers was not available."
+          ]
+        },
+        {
+          "heading": "IMPLICATIONS FOR PUBLIC HEALTH PRACTICE",
+          "content": [
+            "Although many cases of measles are mild, approximately one in five persons with confirmed measles in this outbreak required hospitalization for pneumonia, dehydration, or other complications, including rare cases of serious illness or death. Measles vaccination remains a critical tool in both routine and outbreak settings for the prevention of measles infections, severe disease, and hospitalizations;",
+            "community coverage of >95% is necessary to achieve herd immunity."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[TEXAS - LESSONSFROM THE 2025 MEASLES OUTBREAK]\nIn a study published on 28 May 2026, in the Morbidity and Mortality Weekly Re port , state and federal researchers provided a detailed postmortem of last year’s massive multi-state measles outbreak that mushroomed out of West Texas.\nThe data reveals a disease that’s far from just a rash, with about 20 percent\n• f people—mostly younger children—being hospitalized.\n[CHARACTERISTICS OF HOSPITALIZED MEASLES PATIENTS]\nDuring the first 3 months of a large measles outbreak in the South Plains region of west Texas (January 20–March 18, 2025), 325 measles cases were reported; 60 (18.5%) patients were hospitalized. Among 54 hospitalized patients with available medical records, all were unvaccinated or had unknown vaccination status.\nOverall, 34 (63.0%) hospitalized patients were female, and 49 (90.7%) were aged <18 years, including 30 (55.6%) aged 0–4 years and 19 (35.2%) aged 5– 17 years. All had received no documented MMR doses or had unknown vaccination status. Six (11.1%) patients had one or more underlying medical conditions, including asthma, diabetes, malignancy, genetic disorders, or significant congenital anomalies; no patient was severely\nimmunocompromised. By definition, all patients had fever and rash that were either self-reported or documented in the hospital record, and the majority had cough (51; 94.4%), coryza (42; 77.8%), or conjunctivitis (32;\n[HOSPITAL COURSE]\nPatients were initially admitted to the hospital a median of 2 days after reported rash onset (range = –2 to 10 days) and were hospitalized for a median of 2 days (range = 0 to 20 days); three patients were admitted All patients had clinical indications for hospitalization; no patient was admitted for isolation alone. Complications included pneumonia (39; 72.2%), dehydration (25; 46.3%), diarrhea (21;\n38.9%), hepatitis (one; 1.9%), and febrile seizures (one; 1.9%). Thirty-seven (68.5%) patients experienced hypoxia, and 38 (70.4%) required supplemental oxygen. Among all hospitalized patients with measles, four (7.4%) were admitted to an ICU, all of whom were children aged <18 years. All of these children had cough, coryza, conjunctivitis, dyspnea, pneumonia, and hypoxia that required supplemental oxygen; three had dehydration, two required intubation and\nmechanical ventilation (3.7%), and one child died (1.9% of all hospitalized patients.) A second measles-related death occurred in a child after March 18, 2025; that case is not included in this report.\n[CO-INFECTIONS AND PRESCRIBED MEDICATIONS]\nOverall, 17 (31.5%) patients experienced co-infections. Co-infecting pathogens included Mycoplasma pneumoniae (five patients), influenza (four), respiratory syncytial virus (three), group A Streptococcus (three), human metapneumovirus (one), and rhinovirus/enterovirus (one), as well as sputum cultures (one) and blood cultures (two) that were positive for other pathogens. Twenty-eight (51.9%) patients received antibiotics during hospitalization. The most\ncommon indications for antibiotic treatment were community-acquired pneumonia, otitis media, and pharyngitis. Thirteen (24.1%) patients (all children aged <18 years) received vitamin A during their hospitalization. Two (3.7%) patients, both infants aged <3 months, received immune globulin; information on the measles immunity status of their mothers was not available.\n[IMPLICATIONS FOR PUBLIC HEALTH PRACTICE]\nAlthough many cases of measles are mild, approximately one in five persons with confirmed measles in this outbreak required hospitalization for pneumonia, dehydration, or other complications, including rare cases of serious illness or death. Measles vaccination remains a critical tool in both routine and outbreak settings for the prevention of measles infections, severe disease, and hospitalizations;\ncommunity coverage of >95% is necessary to achieve herd immunity.",
+      "full_slide_text": "TEXAS - LESSONSFROM THE 2025 MEASLES OUTBREAK\nIn\na study published on 28 May 2026, in the Morbidity and Mortality Weekly Re\nport\n, state and federal researchers provided a detailed postmortem of last year’s\nmassive multi-state measles outbreak that mushroomed out of West Texas.\nThe data reveals a disease that’s far from just a rash, with about 20 percent\nof people—mostly younger children—being hospitalized.\nCHARACTERISTICS OF HOSPITALIZED MEASLES PATIENTS\nDuring the first 3 months of a large measles outbreak in the South Plains\nregion of west Texas (January 20–March 18, 2025), 325 measles cases were\nreported; 60 (18.5%) patients were hospitalized. Among 54 hospitalized\npatients with available medical records, all were unvaccinated or had\nunknown vaccination status.\nOverall, 34 (63.0%) hospitalized patients were female, and 49 (90.7%) were\naged <18 years, including 30 (55.6%) aged 0–4 years and 19 (35.2%) aged 5–\n17 years. All had received no documented MMR doses or had unknown\nvaccination status. Six (11.1%) patients had one or more underlying medical\nconditions, including asthma, diabetes, malignancy, genetic disorders, or\nsignificant congenital anomalies; no patient was severely\nimmunocompromised. By definition, all patients had fever and rash that\nwere either self-reported or documented in the hospital record, and the\nmajority had cough (51; 94.4%), coryza (42; 77.8%), or conjunctivitis (32;\n59.3%).\nHOSPITAL COURSE\nPatients were initially admitted to the hospital a median of 2 days after\nreported rash onset (range = –2 to 10 days) and were hospitalized for a\nmedian of 2 days (range = 0 to 20 days); three patients were admitted\nAll patients had clinical indications for hospitalization; no patient was admitted for isolation\nalone. Complications included pneumonia (39; 72.2%), dehydration (25; 46.3%), diarrhea (21;\n38.9%), hepatitis (one; 1.9%), and febrile seizures (one; 1.9%). Thirty-seven (68.5%) patients\nexperienced hypoxia, and 38 (70.4%) required supplemental oxygen. Among all hospitalized\npatients with measles, four (7.4%) were admitted to an ICU, all of whom were children aged <18\nyears. All of these children had cough, coryza, conjunctivitis, dyspnea, pneumonia, and hypoxia\nthat required supplemental oxygen; three had dehydration, two required intubation and\nmechanical ventilation (3.7%), and one child died (1.9% of all hospitalized patients.) A second\nmeasles-related death occurred in a child after March 18, 2025; that case is not included in this\nreport.\nCO-INFECTIONS AND PRESCRIBED MEDICATIONS\nOverall, 17 (31.5%) patients experienced co-infections. Co-infecting pathogens included\nMycoplasma pneumoniae (five patients), influenza (four), respiratory syncytial virus (three),\ngroup A Streptococcus (three), human metapneumovirus (one), and rhinovirus/enterovirus\n(one), as well as sputum cultures (one) and blood cultures (two) that were positive for other\npathogens. Twenty-eight (51.9%) patients received antibiotics during hospitalization. The most\ncommon indications for antibiotic treatment were community-acquired pneumonia, otitis\nmedia, and pharyngitis. Thirteen (24.1%) patients (all children aged <18 years) received vitamin\nA during their hospitalization. Two (3.7%) patients, both infants aged <3 months, received\nimmune globulin; information on the measles immunity status of their mothers was not\navailable.\nIMPLICATIONS FOR PUBLIC HEALTH PRACTICE\nAlthough many cases of measles are mild, approximately one in five persons with confirmed\nmeasles in this outbreak required hospitalization for pneumonia, dehydration, or other\ncomplications, including rare cases of serious illness or death. Measles vaccination remains a\ncritical tool in both routine and outbreak settings for the prevention of measles infections,\nsevere disease, and hospitalizations;\ncommunity coverage of >95% is necessary to achieve herd immunity."
+    },
+    {
+      "slide_number": 13,
+      "slide_title": "BACKGROUND",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "South Carolina"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "The outbreak began on 1 October 2025, with initial cases reported in the Upstate region, particularly Spartanburg County. What started as a small cluster of linked cases rapidly evolved into sustained community transmission across northwest South Carolina, including Spartanburg, Greenville, and—more recently— Anderson, Cherokee, Pickens, Sumter, and Lancaster counties.",
+            "The outbreak was declared officially over on 26 April 2026."
+          ]
+        },
+        {
+          "heading": "WHY IT SPREAD",
+          "content": [
+            "• Low vaccination coverage: Measles herd immunity requires approximately 95% MMR coverage.",
+            "Immunization rates in some school and community settings in Upstate South Carolina fall below this threshold, creating pockets of susceptibility.",
+            "• Highly contagious virus: Measles is among the most infectious pathogens known. It can remain airborne for up to two hours and is transmissible before symptom onset, accelerating spread in under-immunized communities.",
+            "• Community exposure settings: Transmission has occurred in public spaces, schools, and shared facilities, allowing the virus to extend beyond initial clusters."
+          ]
+        },
+        {
+          "heading": "SOUTH CAROLINA",
+          "content": [
+            "1002 CASES: 997 OUNTBREAK CASES + 4 NON-OUTBREAK CASES HOSPITALIZATIONS: 21 DEATHS: 0"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "• 932 unvaccinated",
+            "• 25 fully vaccinated",
+            "• 21 partially vaccinated",
+            "• 10 unknown"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "• < 5: 253",
+            "• 5-11: 460",
+            "• 12-17: 186",
+            "• 18-29: 53",
+            "• 30-49: 32",
+            "• 50+ : 6",
+            "• Unknown: 7",
+            "On 4 May 2026, the South Carolina Department of Public Health on Monday confirmed a second measles case in Saluda County, saying it was linked to the initial case reported on April 17. It is not related to the outbreak."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[BACKGROUND]\nThe outbreak began on 1 October 2025, with initial cases reported in the Upstate region, particularly Spartanburg County. What started as a small cluster of linked cases rapidly evolved into sustained community transmission across northwest South Carolina, including Spartanburg, Greenville, and—more recently— Anderson, Cherokee, Pickens, Sumter, and Lancaster counties.\nThe outbreak was declared officially over on 26 April 2026.\n[WHY IT SPREAD]\n• Low vaccination coverage: Measles herd immunity requires approximately 95% MMR coverage.\nImmunization rates in some school and community settings in Upstate South Carolina fall below this threshold, creating pockets of susceptibility.\n• Highly contagious virus: Measles is among the most infectious pathogens known. It can remain airborne for up to two hours and is transmissible before symptom onset, accelerating spread in under-immunized communities.\n• Community exposure settings: Transmission has occurred in public spaces, schools, and shared facilities, allowing the virus to extend beyond initial clusters.\n[SOUTH CAROLINA]\n1002 CASES: 997 OUNTBREAK CASES + 4 NON-OUTBREAK CASES HOSPITALIZATIONS: 21 DEATHS: 0\n[VACCINATION STATUS]\n• 932 unvaccinated\n• 25 fully vaccinated\n• 21 partially vaccinated\n• 10 unknown\n[AGES]\n• < 5: 253\n• 5-11: 460\n• 12-17: 186\n• 18-29: 53\n• 30-49: 32\n• 50+ : 6\n• Unknown: 7\nOn 4 May 2026, the South Carolina Department of Public Health on Monday confirmed a second measles case in Saluda County, saying it was linked to the initial case reported on April 17. It is not related to the outbreak.",
+      "full_slide_text": "UNITED STATES –SOUTH CAROLINA OUTBREAK (2025-2026)\nBACKGROUND\nThe outbreak began on 1 October 2025, with initial cases reported in the Upstate region, particularly\nSpartanburg County. What started as a small cluster of linked cases rapidly evolved into sustained community\ntransmission across northwest South Carolina, including Spartanburg, Greenville, and—more recently—\nAnderson, Cherokee, Pickens, Sumter, and Lancaster counties.\nThe outbreak was declared officially over on 26 April 2026.\nWHY IT SPREAD\n• Low vaccination coverage: Measles herd immunity requires approximately 95% MMR coverage.\nImmunization rates in some school and community settings in Upstate South Carolina fall below this\nthreshold, creating pockets of susceptibility.\n• Highly contagious virus: Measles is among the most infectious pathogens known. It can remain airborne\nfor up to two hours and is transmissible before symptom onset, accelerating spread in under-immunized\ncommunities.\n• Community exposure settings: Transmission has occurred in public spaces, schools, and shared facilities,\nallowing the virus to extend beyond initial clusters.\nCASES BY COUNTY\nSOUTH CAROLINA\n1002 CASES: 997 OUNTBREAK CASES + 4 NON-OUTBREAK CASES HOSPITALIZATIONS: 21 DEATHS: 0\nVACCINATION STATUS:\n• 932 unvaccinated\n• 25 fully vaccinated\n• 21 partially vaccinated\n• 10 unknown\nAGES:\n• < 5: 253\n• 5-11: 460\n• 12-17: 186\n• 18-29: 53\n• 30-49: 32\n• 50+ : 6\n• Unknown: 7\nOn 4 May 2026, the South Carolina Department of Public Health on Monday confirmed a second measles case in\nSaluda County, saying it was linked to the initial case reported on April 17. It is not related to the outbreak.\nSOUTH CAROLINA"
+    },
+    {
+      "slide_number": 14,
+      "slide_title": "2025: A totalof 5,461 measles cases (5,081 confirmed, 380 with rash) have been reported by 10 jurisdictions (Alberta, British Columbia, Mani",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "2025: A totalof 5,461 measles cases (5,081 confirmed, 380 with rash) have been reported by 10 jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Northwest Territories, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) as of 25 April 2026.",
+            "As of 25 May 2026, cases have been reported in seven jurisdictions (Alberta, British Columbia, Manitoba, Nova Scotia, Ontario, Quebec, Saskatchewan). So far in 2026, there have been 1054 cases.",
+            "Measles was first eliminated in Canada in 1998. In 2025, Canada’s measles elimination status was lost due to sustained transmission of the measles virus strain associated with the multijurisdictional outbreak for more than 1 year."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA"
+          ]
+        }
+      ],
+      "narrative_text_clean": "2025: A totalof 5,461 measles cases (5,081 confirmed, 380 with rash) have been reported by 10 jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Northwest Territories, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) as of 25 April 2026.\nAs of 25 May 2026, cases have been reported in seven jurisdictions (Alberta, British Columbia, Manitoba, Nova Scotia, Ontario, Quebec, Saskatchewan). So far in 2026, there have been 1054 cases.\nMeasles was first eliminated in Canada in 1998. In 2025, Canada’s measles elimination status was lost due to sustained transmission of the measles virus strain associated with the multijurisdictional outbreak for more than 1 year.\n[SOURCES]\nMANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA",
+      "full_slide_text": "2025: A totalof 5,461 measles cases (5,081 confirmed, 380 with rash) have been reported by 10 jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Northwest\nTerritories, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) as of 25 April 2026.\nAs of 25 May 2026, cases have been reported in seven jurisdictions (Alberta, British Columbia, Manitoba, Nova Scotia, Ontario, Quebec, Saskatchewan). So far in 2026, there have\nbeen 1054 cases.\nMeasles was first eliminated in Canada in 1998. In 2025, Canada’s measles elimination status was lost due to sustained transmission of the measles virus strain associated with the\nmultijurisdictional outbreak for more than 1 year.\nCANADA – CURRENT SITUATION (2025 – 2026)\nSOURCES: MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA\nNORTHWEST TERRITORIES\nBRITISH\nCOLUMBIA ALBERTA\nNOVA SCOTIA\nPRINCE EDWARD ISLAND\nQUEBEC\nONTARIO\nMANITOBA\nSKATCHEWANAS\nNEW BRUNSWICK\n1,2,3\n4\nPROVINCE\n2026 2025 2026 +2025\nTOTAL CASES TOTALS\nALBERTA 309 (+5) 2014 2323\nBRITISH COLUMBIA 31 440 471\nMANITOBA 657 (+6) 358 1015\nNEW BRUNSWICK 0 16 16\nNORTHWEST TERRITORIES 0 1 1\nNOVA SCOTIA 10 62 72\nONTARIO 25 (+1) 2,396 2421\nPRINCE EDWARD ISLAND 0 3 3\nQUEBEC 17 45 62\nSASKATCHEWAN 5 126 131\nTOTALS 1054 5,461 6515\n1\n3\n2323\n1015\n2420\n62\n16\n72\n131\n471"
+    },
+    {
+      "slide_number": 15,
+      "slide_title": "MEXICO - CURRENTSITUATION (2025 – 2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "California",
+        "Chihuahua",
+        "Jalisco",
+        "Sonora",
+        "Chiapas",
+        "Michoacán",
+        "Guerrero",
+        "Durango",
+        "Sinaloa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "MEXICO - CURRENTSITUATION (2025 – 2026)",
+          "content": [
+            "Sinaloa Baja Baja Sur Durango Zacatecas Nayarit Jalisco Colima Michoacán Guerrero Oaxaca Chiapas Campeche Yucatan Quintana Roo Tabasco Sonora Chihuahua Coahuila Nuevo León Tamaulipas San Luis Potosí Aguascalientes Guanajuato Morelos Hidalgo Tlaxcala"
+          ]
+        },
+        {
+          "heading": "CONFIRMED PROBABLE CONFIRMED PROBABLE",
+          "content": [
+            "All 32 states in Mexico have now recorded at least one case as part of the national outbreak that began in February 2025.",
+            "Puebla México State Querétaro INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026",
+            "29 MAY 2026",
+            "México City Veracruz 17,894 (+253) CASES AND 41 DEATHS"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MEXICO - CURRENTSITUATION (2025 – 2026)]\nSinaloa Baja Baja Sur Durango Zacatecas Nayarit Jalisco Colima Michoacán Guerrero Oaxaca Chiapas Campeche Yucatan Quintana Roo Tabasco Sonora Chihuahua Coahuila Nuevo León Tamaulipas San Luis Potosí Aguascalientes Guanajuato Morelos Hidalgo Tlaxcala\n[CONFIRMED PROBABLE CONFIRMED PROBABLE]\nAll 32 states in Mexico have now recorded at least one case as part of the national outbreak that began in February 2025.\nPuebla México State Querétaro INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026\n29 MAY 2026\nMéxico City Veracruz 17,894 (+253) CASES AND 41 DEATHS",
+      "full_slide_text": "MEXICO - CURRENTSITUATION (2025 – 2026)\n72\n466\n22\n4592\n150\n80\n14\n60\n126 445\n385\n56\n1097\n41\n229\n24\n1097\nSinaloa\nBaja\nBaja Sur\nDurango\nZacatecas\nNayarit\nJalisco\nColima\nMichoacán\nGuerrero\nOaxaca\nChiapas\nCampeche\nYucatan\nQuintana Roo\nTabasco\nSonora Chihuahua\nCoahuila\nNuevo León\nTamaulipas\nSan Luis Potosí\nAguascalientes\nGuanajuato\nMorelos\nHidalgo\nTlaxcala\n2026 2025 2025-2026\nSTATE\nCASES CASES\nTOTAL CONFIRMED CASES\n2025-2026\nCONFIRMED PROBABLE CONFIRMED PROBABLE\nJALISCO 6296 10,036 736 1,831 7,032\nCHIHUAHUA 95 405 4,497 6,239 4592\nCHIAPAS 824 2,432 273 540 1,097\nCIUDAD DE MEXICO 965 2463 50 978 1015\nDURANGO 418 791 62 281 480\nSONORA 352 749 114 332 466\nMICHOACÁN 186 610 259 615 445\nGUERRERO 114 277 271 429 385\nSINALOA 283 542 91 224 374\nMÉXICO 332 1166 12 610 344\nPUEBLA 233 512 0 123 233\nQUINTANA ROO 227 440 2 76 229\nCOAHUILA 95 292 55 301 150\nZACATECAS 120 257 22 163 142\nCOLIMA 93 282 33 82 126\nTABASCO 102 497 4 91 106\nNUEVO LEÓN 78 999 2 297 80\nBAJA CALIFORNIA 51 552 21 252 72\nNAYARIT 53 219 7 99 60\nOAXACA 51 176 6 91 57\nMORELOS 31 266 26 252 57\nQUERÉTARO 44 284 12 163 56\nVERACRUZ 56 499 0 261 56\nTLAXCALA 51 175 0 43 51\nYUCATÁN 38 216 3 67 41\nAGUASCALIENTES 30 315 2 150 32\nCAMPECHE 9 56 15 99 24\nHIDALGO 21 212 1 118 22\nBAJA CALIFORNIA SUR 14 95 8 68 22\nSAN LUIS POTOSÍ 15 115 7 147 22\nGUANAJUATO 9 350 5 542 14\nTAMAULIPAS 0 125 12 130 12\nTOTAL 11,286 26,405 6608 15,695 17,894\nAll 32 states in Mexico have now recorded at least one case\nas part of the national outbreak that began in February 2025.\n142\nPuebla\n22\nMéxico State\nQuerétaro\n374 418\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026\n22\n12\n7032\n29 MAY 2026\n32\nMéxico City\n57\n233\n51\n55\n57\n106\nVeracruz\n17,894 (+253) CASES AND 41 DEATHS\n344"
+    },
+    {
+      "slide_number": 16,
+      "slide_title": "MEXICO - DEATHS(2025-2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Chihuahua",
+        "Jalisco",
+        "Sonora",
+        "Chiapas",
+        "Michoacán",
+        "Guerrero",
+        "Durango",
+        "Sinaloa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "MEXICO - DEATHS(2025-2026)",
+          "content": [
+            "32 DEATHS 41 DEATHS"
+          ]
+        },
+        {
+          "heading": "STATE MUNICIPALITY AGE SEX COMORBIDITIES DATE OF DEATH",
+          "content": [
+            "Chihuahua Ascensión 31 years Male Type 2 Diabetes, Hypertension 4/3/2025",
+            "Ojinaga 7 years Male Lymphoblastic Leukemia 5/2/2025",
+            "Namiquipa 11 months Male Malnutrition 5/6/2025",
+            "Ojinaga 2 years Female None 5/17/2025",
+            "Buena Aventura 5 years 5 months Male Severe Malnutrition, Anemia 6/15/2025",
+            "Meoqui 27 years Female None 6/16/2025",
+            "Cuauhtémoc 27 years Male None 5/29/2025",
+            "Cuauhtémoc 4 years 4 months Female Moderate Malnutrition 6/6/2025",
+            "Ojinaga 2 years Male Intestinal Parasitic Infection 6/27/2025",
+            "Chihuahua 48 years Female None 7/13/2025",
+            "Cuauhtémoc 46 years Male None 7/21/2025",
+            "Carichí 6 years 1 month Female None 7/21/2025",
+            "Bocoyna 54 years Male None 7/6/2025",
+            "Camargo 15 years 4 months Male None 8/13/2025",
+            "Camargo 19 years 9 months Female None 8/25/2025",
+            "Chihuahua 1 year 2 months Male Malnutrition 8/27/2025",
+            "Cuauhtémoc 1 year 4 months Male None 8/29/2025",
+            "Camargo 11 months Female Malnutrition 9/6/2025",
+            "Delicias 3 years 9 months Male Malnutrition 9/8/2025",
+            "Cuauhtémoc 4 years 5 months Female Malnutrition 9/9/2025",
+            "Ascensión 11 months Female Malnutrition 9/23/2025",
+            "INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026",
+            "Chihuahua Durango Tlaxcala Sonora Jalisco Michoacán Mexico City Chiapas Guerrero Sinaloa Zacatecas"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MEXICO - DEATHS(2025-2026)]\n32 DEATHS 41 DEATHS\n[STATE MUNICIPALITY AGE SEX COMORBIDITIES DATE OF DEATH]\nChihuahua Ascensión 31 years Male Type 2 Diabetes, Hypertension 4/3/2025\nOjinaga 7 years Male Lymphoblastic Leukemia 5/2/2025\nNamiquipa 11 months Male Malnutrition 5/6/2025\nOjinaga 2 years Female None 5/17/2025\nBuena Aventura 5 years 5 months Male Severe Malnutrition, Anemia 6/15/2025\nMeoqui 27 years Female None 6/16/2025\nCuauhtémoc 27 years Male None 5/29/2025\nCuauhtémoc 4 years 4 months Female Moderate Malnutrition 6/6/2025\nOjinaga 2 years Male Intestinal Parasitic Infection 6/27/2025\nChihuahua 48 years Female None 7/13/2025\nCuauhtémoc 46 years Male None 7/21/2025\nCarichí 6 years 1 month Female None 7/21/2025\nBocoyna 54 years Male None 7/6/2025\nCamargo 15 years 4 months Male None 8/13/2025\nCamargo 19 years 9 months Female None 8/25/2025\nChihuahua 1 year 2 months Male Malnutrition 8/27/2025\nCuauhtémoc 1 year 4 months Male None 8/29/2025\nCamargo 11 months Female Malnutrition 9/6/2025\nDelicias 3 years 9 months Male Malnutrition 9/8/2025\nCuauhtémoc 4 years 5 months Female Malnutrition 9/9/2025\nAscensión 11 months Female Malnutrition 9/23/2025\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026\nChihuahua Durango Tlaxcala Sonora Jalisco Michoacán Mexico City Chiapas Guerrero Sinaloa Zacatecas",
+      "full_slide_text": "MEXICO - DEATHS(2025-2026)\n32 DEATHS\n41 DEATHS\nSTATE MUNICIPALITY AGE SEX COMORBIDITIES DATE OF DEATH\nChihuahua\nAscensión 31 years Male Type 2 Diabetes, Hypertension 4/3/2025\nOjinaga 7 years Male Lymphoblastic Leukemia 5/2/2025\nNamiquipa 11 months Male Malnutrition 5/6/2025\nOjinaga 2 years Female None 5/17/2025\nBuena Aventura 5 years 5 months Male Severe Malnutrition, Anemia 6/15/2025\nMeoqui 27 years Female None 6/16/2025\nCuauhtémoc 27 years Male None 5/29/2025\nCuauhtémoc 4 years 4 months Female Moderate Malnutrition 6/6/2025\nOjinaga 2 years Male Intestinal Parasitic Infection 6/27/2025\nChihuahua 48 years Female None 7/13/2025\nCuauhtémoc 46 years Male None 7/21/2025\nCarichí 6 years 1 month Female None 7/21/2025\nBocoyna 54 years Male None 7/6/2025\nCamargo 15 years 4 months Male None 8/13/2025\nCamargo 19 years 9 months Female None 8/25/2025\nChihuahua 1 year 2 months Male Malnutrition 8/27/2025\nCuauhtémoc 1 year 4 months Male None 8/29/2025\nCamargo 11 months Female Malnutrition 9/6/2025\nDelicias 3 years 9 months Male Malnutrition 9/8/2025\nCuauhtémoc 4 years 5 months Female Malnutrition 9/9/2025\nAscensión 11 months Female Malnutrition 9/23/2025\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026\nChihuahua\nDurango\nTlaxcala\nSonora\nJalisco\nMichoacán\nMexico City\nChiapas\nGuerrero\n5\n21\nSinaloa\n2\n1\n1\n3 1\n1\n2\n1\n3\nZacatecas"
+    },
+    {
+      "slide_number": 17,
+      "slide_title": "STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Chihuahua",
+        "Jalisco",
+        "Sonora",
+        "Chiapas",
+        "Michoacán",
+        "Guerrero",
+        "Durango",
+        "Sinaloa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH",
+          "content": [
+            "Chiapas San Cristobal de las Casas 55 years Male Hypertension 12/29/2025",
+            "Durango Guadalupe y Calvo 19 years Female Malnutrition 09/24/2025",
+            "Mezquital 8 years Male Malnutrition 2/10/2026",
+            "Guerrero Cochoapa 2 years Male None 02/13/2026",
+            "Jalisco Arandas 11 months Female Malnutrition 11/10/2025",
+            "Valle de Juárez 2 months Male None 12/19/2025",
+            "Guadalajara 4 years Male None 2/11/2026",
+            "Tlaquepaque 8 months Female None 02/05/2026",
+            "Tonala 24 Years Male 3/24/2026",
+            "Mexico City Alvaro Obregón 14 months Female Severe malnutrition, Anemia 12/25/2025",
+            "Itzapalapa 7 Months Female None 3/9/2026",
+            "Not known at this time 2026",
+            "Michoacán Coalcomán de Vázquez Pallares 64 years Male Chronic Alcoholism 01/19/2026",
+            "Sinaloa Escuinapa 34 years Women Diabetes 02/27/2026",
+            "Sonora Cajeme 1 year 8 months Female Malnutrition 05/08/2025",
+            "Tlaxcala Tenancingo 13 months Male None 1/30/2026",
+            "Zacatecas Villa de Cos 7 years 2026",
+            "Villa de Cos 2 years 2026",
+            "Not known at this time 2026",
+            "Not known at this time 2026"
+          ]
+        },
+        {
+          "heading": "MEXICO - DEATHS (2025-2026)",
+          "content": [
+            "41 DEATHS INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026",
+            "Chihuahua Durango Tlaxcala Sonora Jalisco Michoacán Mexico City Chiapas Guerrero Sinaloa Zacatecas"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH]\nChiapas San Cristobal de las Casas 55 years Male Hypertension 12/29/2025\nDurango Guadalupe y Calvo 19 years Female Malnutrition 09/24/2025\nMezquital 8 years Male Malnutrition 2/10/2026\nGuerrero Cochoapa 2 years Male None 02/13/2026\nJalisco Arandas 11 months Female Malnutrition 11/10/2025\nValle de Juárez 2 months Male None 12/19/2025\nGuadalajara 4 years Male None 2/11/2026\nTlaquepaque 8 months Female None 02/05/2026\nTonala 24 Years Male 3/24/2026\nMexico City Alvaro Obregón 14 months Female Severe malnutrition, Anemia 12/25/2025\nItzapalapa 7 Months Female None 3/9/2026\nNot known at this time 2026\nMichoacán Coalcomán de Vázquez Pallares 64 years Male Chronic Alcoholism 01/19/2026\nSinaloa Escuinapa 34 years Women Diabetes 02/27/2026\nSonora Cajeme 1 year 8 months Female Malnutrition 05/08/2025\nTlaxcala Tenancingo 13 months Male None 1/30/2026\nZacatecas Villa de Cos 7 years 2026\nVilla de Cos 2 years 2026\nNot known at this time 2026\nNot known at this time 2026\n[MEXICO - DEATHS (2025-2026)]\n41 DEATHS INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026\nChihuahua Durango Tlaxcala Sonora Jalisco Michoacán Mexico City Chiapas Guerrero Sinaloa Zacatecas",
+      "full_slide_text": "STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH\nChiapas San Cristobal de las Casas 55 years Male Hypertension 12/29/2025\nDurango\nGuadalupe y Calvo 19 years Female Malnutrition 09/24/2025\nMezquital 8 years Male Malnutrition 2/10/2026\nGuerrero Cochoapa 2 years Male None 02/13/2026\nJalisco\nArandas 11 months Female Malnutrition 11/10/2025\nValle de Juárez 2 months Male None 12/19/2025\nGuadalajara 4 years Male None 2/11/2026\nTlaquepaque 8 months Female None 02/05/2026\nTonala 24 Years Male 3/24/2026\nMexico City\nAlvaro Obregón 14 months Female Severe malnutrition, Anemia 12/25/2025\nItzapalapa 7 Months Female None 3/9/2026\nNot known at this time 2026\nMichoacán Coalcomán de Vázquez\nPallares\n64 years Male Chronic Alcoholism 01/19/2026\nSinaloa Escuinapa 34 years Women Diabetes 02/27/2026\nSonora Cajeme 1 year 8 months Female Malnutrition 05/08/2025\nTlaxcala Tenancingo 13 months Male None 1/30/2026\nZacatecas\nVilla de Cos 7 years 2026\nVilla de Cos 2 years 2026\nNot known at this time 2026\nNot known at this time 2026\nMEXICO - DEATHS (2025-2026)\n41 DEATHS\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2026\nChihuahua\nDurango\nTlaxcala\nSonora\nJalisco\nMichoacán\nMexico City\nChiapas\nGuerrero\n5\n21\nSinaloa\n2\n1\n1\n3 1\n1\n2\n1\n4\nZacatecas"
+    },
+    {
+      "slide_number": 18,
+      "slide_title": "BACKGROUND:",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Guatemala",
+        "Sololá",
+        "Quiché",
+        "Quetzaltenango",
+        "Izabal"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "• Exposure source: 11-12 December 2025 – An Evangelical Church Retreat in Santiago Atitlán (~2,000 attendees) in Sololá Department, with participants from the U.S., Mexico, Central America, and all 22 Guatemalan departments.",
+            "• Index case 21 December 2025 - Case: 24-year-old Salvadoran national (resident of El Salvador). Guatemalans who attended the retreat began to develop symptoms.",
+            "• 2 January 2026 – First case confirmed in Guatemala - It activates to search for cases throughout the country."
+          ]
+        },
+        {
+          "heading": "CURRENT SITUATION",
+          "content": [
+            "• Total Confirmed Cases: 6,562 (as of 29 May 2026)",
+            "• Total Probable Cases: 9,797",
+            "• Deaths: 17 (+3)"
+          ]
+        },
+        {
+          "heading": "SPREAD AND SCALE",
+          "content": [
+            "• Transmission has now been confirmed in all 22 departments.",
+            "• Most infections are concentrated in the Guatemala Department, with 3,045 reported cases. Sololá = 365, Quiché = 446, Chimaltenango = 327, Huehuetenango = 313, Totonicapán = 301, and Quetzaltenango = 297 also stand out for maintaining high case numbers."
+          ]
+        },
+        {
+          "heading": "SEVERITY AND VULNERABLE GROUPS",
+          "content": [
+            "• Most infections occur in unvaccinated or under-vaccinated individuals.",
+            "• Ages 15-39, accounting for 56% of cases. Those under 15 make up nearly 30%.",
+            "• Measles poses a greater risk to children under 5 years of age. Their immune systems are not yet fully developed, which increases the likelihood of complications.",
+            "• In 2026, authorities confirmed 11 deaths in infants under one year of age or younger and 2 toddlers 2 years of age."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "GUATEMALA SALUD Y ASISTENCIA SOCIAL 27 MAY 2026SANTAROSA"
+          ]
+        },
+        {
+          "heading": "JUTIAPA",
+          "content": [
+            "112 CHIQUIMULA"
+          ]
+        },
+        {
+          "heading": "CHIMALTENANGO",
+          "content": [
+            "6,562 (+125) CASES AND 17 (+3) DEATHS"
+          ]
+        },
+        {
+          "heading": "OPERATIONAL IMPLICATIONS",
+          "content": [
+            "• Average daily detection remains high, suggesting active transmission and likely underreporting in low-access areas.",
+            "• Authorities have introduced ring vaccination and zero-dose MMR for infants aged 6 months to <1 year; about 261,209 doses have been given during the outbreak to date."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[BACKGROUND]\n• Exposure source: 11-12 December 2025 – An Evangelical Church Retreat in Santiago Atitlán (~2,000 attendees) in Sololá Department, with participants from the U.S., Mexico, Central America, and all 22 Guatemalan departments.\n• Index case 21 December 2025 - Case: 24-year-old Salvadoran national (resident of El Salvador). Guatemalans who attended the retreat began to develop symptoms.\n• 2 January 2026 – First case confirmed in Guatemala - It activates to search for cases throughout the country.\n[CURRENT SITUATION]\n• Total Confirmed Cases: 6,562 (as of 29 May 2026)\n• Total Probable Cases: 9,797\n• Deaths: 17 (+3)\n[SPREAD AND SCALE]\n• Transmission has now been confirmed in all 22 departments.\n• Most infections are concentrated in the Guatemala Department, with 3,045 reported cases. Sololá = 365, Quiché = 446, Chimaltenango = 327, Huehuetenango = 313, Totonicapán = 301, and Quetzaltenango = 297 also stand out for maintaining high case numbers.\n[SEVERITY AND VULNERABLE GROUPS]\n• Most infections occur in unvaccinated or under-vaccinated individuals.\n• Ages 15-39, accounting for 56% of cases. Those under 15 make up nearly 30%.\n• Measles poses a greater risk to children under 5 years of age. Their immune systems are not yet fully developed, which increases the likelihood of complications.\n• In 2026, authorities confirmed 11 deaths in infants under one year of age or younger and 2 toddlers 2 years of age.\n[SOURCES]\nGUATEMALA SALUD Y ASISTENCIA SOCIAL 27 MAY 2026SANTAROSA\n[JUTIAPA]\n112 CHIQUIMULA\n[CHIMALTENANGO]\n6,562 (+125) CASES AND 17 (+3) DEATHS\n[OPERATIONAL IMPLICATIONS]\n• Average daily detection remains high, suggesting active transmission and likely underreporting in low-access areas.\n• Authorities have introduced ring vaccination and zero-dose MMR for infants aged 6 months to <1 year; about 261,209 doses have been given during the outbreak to date.",
+      "full_slide_text": "GUATEMALA (2025-2026) OUTBREAK\nBACKGROUND:\n•Exposure source: 11-12 December 2025 – An Evangelical Church Retreat in Santiago\nAtitlán (~2,000 attendees) in Sololá Department, with participants from the U.S.,\nMexico, Central America, and all 22 Guatemalan departments.\n• Index case 21 December 2025 - Case: 24-year-old Salvadoran national (resident of El\nSalvador). Guatemalans who attended the retreat began to develop symptoms.\n• 2 January 2026 – First case confirmed in Guatemala - It activates to search for cases\nthroughout the country.\nCURRENT SITUATION:\n• Total Confirmed Cases: 6,562 (as of 29 May 2026)\n• Total Probable Cases: 9,797\n• Deaths: 17 (+3)\nSPREAD AND SCALE\n• Transmission has now been confirmed in all 22 departments.\n• Most infections are concentrated in the Guatemala Department, with 3,045 reported\ncases. Sololá = 365, Quiché = 446, Chimaltenango = 327, Huehuetenango = 313,\nTotonicapán = 301, and Quetzaltenango = 297 also stand out for maintaining high\ncase numbers.\nSEVERITY AND VULNERABLE GROUPS\n• Most infections occur in unvaccinated or under-vaccinated individuals.\n• Ages 15-39, accounting for 56% of cases. Those under 15 make up nearly 30%.\n• Measles poses a greater risk to children under 5 years of age. Their immune systems\nare not yet fully developed, which increases the likelihood of complications.\n• In 2026, authorities confirmed 11 deaths in infants under one year of age or younger\nand 2 toddlers 2 years of age.\nSOURCES: GUATEMALA SALUD Y ASISTENCIA SOCIAL 27 MAY 2026\n51\n30\n141\n72\n166\n113\nSANTA\nROSA\nJUTIAPA\n112 CHIQUIMULA\nZACAPA\nIZABAL\nPETEN\nHUEHUETENANGO\nQUICHE\nSAN MARCOS\nRETALHULEU\nALTA\nVERAPAZ\n313 446\nEL\nPROGRESO\nQUETZALTENANGO\nSOLOLAS\n365\nTOTONICAPAN\nSACATEPEQUEZ\n169\nESCUINTLA\n327\nGUATEMALA\n3,045\nJALAPA\n62\n201\nSUCHITEPEQUEZ\n89\n297\n153\n301\nBAJA VERAPAZ\n7 18\nCHIMALTENANGO\n180\n6,562 (+125) CASES AND 17 (+3) DEATHS\nOPERATIONAL IMPLICATIONS\n• Average daily detection remains high, suggesting active transmission and likely underreporting in\nlow-access areas.\n• Authorities have introduced ring vaccination and zero-dose MMR for infants aged 6 months to <1\nyear; about 261,209 doses have been given during the outbreak to date."
+    },
+    {
+      "slide_number": 19,
+      "slide_title": "GUATEMALA (2025-2026) OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Guatemala",
+        "Sololá",
+        "Quiché",
+        "Quetzaltenango"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "GUATEMALA (2025-2026) OUTBREAK",
+          "content": [
+            "Ofthe 1,014 infants under 1 year old who have fallen ill, cases surge starting at 4 months and reach their peak at 8 months—just before the age at which the first MMR dose is given in the regular schedule (12 months). For this reason, the MSPAS moved up the zero dose to begin at 6 months during the outbreak."
+          ]
+        },
+        {
+          "heading": "MEASLES BY AGE GROUP PER 100,000",
+          "content": [
+            "CONFIRMED DAILY CASES (3 DECEMBER 2025 – 29 MAY 2026)"
+          ]
+        },
+        {
+          "heading": "LOCATION AGE SEX COMPLICATION",
+          "content": [
+            "Guatemala 10 months Male Congenital heart condition 6 months Female No history of vaccination 42 Years Male Pneumonia 7 days Female Newborn – mother tested positive or measles (congenital)",
+            "6 months Female No history of vaccination Quetzaltenango 21 years Male Pneumonia.",
+            "2 year Female Pneumonia.",
+            "2 year Male Pneumonia Quiché 2 months Female Difficulty breathing, severe infection 11 months Male Mother was contagious 9 months Male Developed respiratory distress 27 years Male History of recurrent respiratory illnesses since childhood.. Died of pneumonia Retalhuleu 1 year Male Pneumonia Sololá 17 days Female Born premature, mother had measles 7 months Male Pneumonia Totonicapán 8 months Female congenital heart condition, pneumonia.",
+            "1 year Male Developed respiratory distress THE RISK IS CONCENTRATED BETWEEN 4 AND 11 MONTHS OF AGE"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[GUATEMALA (2025-2026) OUTBREAK]\nOfthe 1,014 infants under 1 year old who have fallen ill, cases surge starting at 4 months and reach their peak at 8 months—just before the age at which the first MMR dose is given in the regular schedule (12 months). For this reason, the MSPAS moved up the zero dose to begin at 6 months during the outbreak.\n[MEASLES BY AGE GROUP PER 100,000]\nCONFIRMED DAILY CASES (3 DECEMBER 2025 – 29 MAY 2026)\n[LOCATION AGE SEX COMPLICATION]\nGuatemala 10 months Male Congenital heart condition 6 months Female No history of vaccination 42 Years Male Pneumonia 7 days Female Newborn – mother tested positive or measles (congenital)\n6 months Female No history of vaccination Quetzaltenango 21 years Male Pneumonia.\n2 year Female Pneumonia.\n2 year Male Pneumonia Quiché 2 months Female Difficulty breathing, severe infection 11 months Male Mother was contagious 9 months Male Developed respiratory distress 27 years Male History of recurrent respiratory illnesses since childhood.. Died of pneumonia Retalhuleu 1 year Male Pneumonia Sololá 17 days Female Born premature, mother had measles 7 months Male Pneumonia Totonicapán 8 months Female congenital heart condition, pneumonia.\n1 year Male Developed respiratory distress THE RISK IS CONCENTRATED BETWEEN 4 AND 11 MONTHS OF AGE",
+      "full_slide_text": "GUATEMALA (2025-2026) OUTBREAK\nOfthe 1,014 infants under 1\nyear old who have fallen ill,\ncases surge starting at 4 months\nand reach their peak at 8\nmonths—just before the age at\nwhich the first MMR dose is\ngiven in the regular schedule\n(12 months). For this reason,\nthe MSPAS moved up the zero\ndose to begin at 6 months\nduring the outbreak.\nMEASLES BY AGE GROUP PER 100,000\nCONFIRMED DAILY CASES (3 DECEMBER 2025 – 29 MAY 2026)\nFATALITIES\nLOCATION AGE SEX COMPLICATION\nGuatemala\n10 months Male Congenital heart condition\n6 months Female No history of vaccination\n42 Years Male Pneumonia\n7 days Female Newborn – mother tested positive or measles\n(congenital)\n6 months Female No history of vaccination\nQuetzaltenango\n21 years Male Pneumonia.\n2 year Female Pneumonia.\n2 year Male Pneumonia\nQuiché\n2 months Female Difficulty breathing, severe infection\n11 months Male Mother was contagious\n9 months Male Developed respiratory distress\n27 years Male History of recurrent respiratory illnesses since\nchildhood.. Died of pneumonia\nRetalhuleu 1 year Male Pneumonia\nSololá\n17 days Female Born premature, mother had measles\n7 months Male Pneumonia\nTotonicapán\n8 months Female congenital heart condition, pneumonia.\n1 year Male Developed respiratory distress\nTHE RISK IS CONCENTRATED BETWEEN 4 AND 11 MONTHS OF AGE"
+    },
+    {
+      "slide_number": 20,
+      "slide_title": "BACKGROUND:",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Bolivia",
+        "Santa Cruz"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "Boliviais experiencing its largest measles outbreak in more than two decades. The",
+            "• utbreak began in April 2025 in the department of Santa Cruz and subsequently spread to multiple regions, including La Paz and Potosí. Transmission has been reported in rural Mennonite colonies, isolated Indigenous communities, and urban areas. 80% of all cases are concentrated in Sanat Cruz. A national health emergency was declared in response to the rapid increase in cases."
+          ]
+        },
+        {
+          "heading": "CURRENT STATUS",
+          "content": [
+            "• Confirmed cases: 668 confirmed cases ( 70 confirmed cases in 2026 and 598 in",
+            "• Deaths: A 7-year-old girl with measles, who had been hospitalized at the Mario Ortiz Children’s Hospital, died on Tuesday night, May 26, becoming the first death diagnosed with the disease.",
+            "• Geographic impact: Santa Cruz remains the primary hotspot, with additional transmission reported in several departments nationwide.",
+            "• Most affected population: Children and adolescents under 19 years of age, particularly children under five years old.",
+            "• Vaccination status: Many confirmed cases involve individuals who are unvaccinated",
+            "• r incompletely vaccinated.",
+            "• Vaccination coverage: Some affected areas report coverage levels of approximately 70%, below the threshold required for herd immunity."
+          ]
+        },
+        {
+          "heading": "DRIVERS OF THE OUTBREAK",
+          "content": [
+            "• Declining routine immunization coverage following COVID-19 pandemic disruptions.",
+            "• Vaccine hesitancy and misinformation.",
+            "• Limited healthcare access in remote and underserved communities.",
+            "• Gaps in surveillance and delayed identification of susceptible populations"
+          ]
+        },
+        {
+          "heading": "HIGH-RISK GROUPS",
+          "content": [
+            "• Children under five years old.",
+            "• School-aged children and adolescents with incomplete vaccination schedules.",
+            "• Residents of remote Indigenous communities.",
+            "• Populations with limited access to healthcare services."
+          ]
+        },
+        {
+          "heading": "RESPONSE ACTIONS",
+          "content": [
+            "Vaccination Operations",
+            "• Distribution of approximately 500,000 measles vaccine doses nationwide.",
+            "• Vaccination services available through more than 3,600 health centers.",
+            "• Priority vaccination campaigns targeting high-transmission and low-coverage areas.",
+            "Mobile Medical Deployment",
+            "• Mobile health brigades deployed to remote and hard-to-reach communities.",
+            "• Community outreach teams conducting vaccination and education activities.",
+            "International Coordination",
+            "• Technical support provided by Pan American Health Organization.",
+            "• Financial and operational support provided by the Canada.",
+            "• Regional coordination efforts aligned with broader measles control initiatives across the Americas."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[BACKGROUND]\nBoliviais experiencing its largest measles outbreak in more than two decades. The\n• utbreak began in April 2025 in the department of Santa Cruz and subsequently spread to multiple regions, including La Paz and Potosí. Transmission has been reported in rural Mennonite colonies, isolated Indigenous communities, and urban areas. 80% of all cases are concentrated in Sanat Cruz. A national health emergency was declared in response to the rapid increase in cases.\n[CURRENT STATUS]\n• Confirmed cases: 668 confirmed cases ( 70 confirmed cases in 2026 and 598 in\n• Deaths: A 7-year-old girl with measles, who had been hospitalized at the Mario Ortiz Children’s Hospital, died on Tuesday night, May 26, becoming the first death diagnosed with the disease.\n• Geographic impact: Santa Cruz remains the primary hotspot, with additional transmission reported in several departments nationwide.\n• Most affected population: Children and adolescents under 19 years of age, particularly children under five years old.\n• Vaccination status: Many confirmed cases involve individuals who are unvaccinated\n• r incompletely vaccinated.\n• Vaccination coverage: Some affected areas report coverage levels of approximately 70%, below the threshold required for herd immunity.\n[DRIVERS OF THE OUTBREAK]\n• Declining routine immunization coverage following COVID-19 pandemic disruptions.\n• Vaccine hesitancy and misinformation.\n• Limited healthcare access in remote and underserved communities.\n• Gaps in surveillance and delayed identification of susceptible populations\n[HIGH-RISK GROUPS]\n• Children under five years old.\n• School-aged children and adolescents with incomplete vaccination schedules.\n• Residents of remote Indigenous communities.\n• Populations with limited access to healthcare services.\n[RESPONSE ACTIONS]\nVaccination Operations\n• Distribution of approximately 500,000 measles vaccine doses nationwide.\n• Vaccination services available through more than 3,600 health centers.\n• Priority vaccination campaigns targeting high-transmission and low-coverage areas.\nMobile Medical Deployment\n• Mobile health brigades deployed to remote and hard-to-reach communities.\n• Community outreach teams conducting vaccination and education activities.\nInternational Coordination\n• Technical support provided by Pan American Health Organization.\n• Financial and operational support provided by the Canada.\n• Regional coordination efforts aligned with broader measles control initiatives across the Americas.",
+      "full_slide_text": "BOLIVIA (2025-2026) OUTBREAK\nBACKGROUND:\nBoliviais experiencing its largest measles outbreak in more than two decades. The\noutbreak began in April 2025 in the department of Santa Cruz and subsequently spread\nto multiple regions, including La Paz and Potosí. Transmission has been reported in rural\nMennonite colonies, isolated Indigenous communities, and urban areas. 80% of all cases\nare concentrated in Sanat Cruz. A national health emergency was declared in response\nto the rapid increase in cases.\nCURRENT STATUS\n• Confirmed cases: 668 confirmed cases ( 70 confirmed cases in 2026 and 598 in\n2025.\n• Deaths: A 7-year-old girl with measles, who had been hospitalized at the Mario\nOrtiz Children’s Hospital, died on Tuesday night, May 26, becoming the first death\ndiagnosed with the disease.\n• Geographic impact: Santa Cruz remains the primary hotspot, with additional\ntransmission reported in several departments nationwide.\n• Most affected population: Children and adolescents under 19 years of age,\nparticularly children under five years old.\n• Vaccination status: Many confirmed cases involve individuals who are unvaccinated\nor incompletely vaccinated.\n• Vaccination coverage: Some affected areas report coverage levels of approximately\n70%, below the threshold required for herd immunity.\nDRIVERS OF THE OUTBREAK\n• Declining routine immunization coverage following COVID-19 pandemic disruptions.\n• Vaccine hesitancy and misinformation.\n• Limited healthcare access in remote and underserved communities.\n• Gaps in surveillance and delayed identification of susceptible populations\nHIGH-RISK GROUPS\n• Children under five years old.\n• School-aged children and adolescents with incomplete vaccination\nschedules.\n• Residents of remote Indigenous communities.\n• Populations with limited access to healthcare services.\nRESPONSE ACTIONS\nVaccination Operations\n• Distribution of approximately 500,000 measles vaccine doses\nnationwide.\n• Vaccination services available through more than 3,600 health centers.\n• Priority vaccination campaigns targeting high-transmission and low-\ncoverage areas.\nMobile Medical Deployment\n• Mobile health brigades deployed to remote and hard-to-reach\ncommunities.\n• Community outreach teams conducting vaccination and education\nactivities.\nInternational Coordination\n• Technical support provided by Pan American Health Organization.\n• Financial and operational support provided by the Canada.\n• Regional coordination efforts aligned with broader measles control\ninitiatives across the Americas."
+    },
+    {
+      "slide_number": 21,
+      "slide_title": "BACKGROUND: Peru has reported 410 confirmed and 1,741 probable measles cases, with",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Bolivia",
+        "Peru",
+        "Puno"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "Peru has reported 410 confirmed and 1,741 probable measles cases, with the outbreak concentrated in the southern Puno region. Authorities have partially linked transmission to cross-border population movements from Bolivia, which reported more than 600 measles cases in 2025."
+          ]
+        },
+        {
+          "heading": "CURRENT SITUATION",
+          "content": [
+            "Peru declared a 90-day health emergency across Lima, Callao, and 11 additional regions as measles cases continue to increase. Nearly 300 cases have been reported in Puno. Control measures include home isolation of confirmed cases, contact tracing, epidemiological ring activation, school-based vaccination campaigns, and door-to-door immunization efforts. Schools in San Román Province that fail to maintain 90% student",
+            "vaccination coverage face suspension of in-person classes. The Ministry of Health has distributed more than 1.18 million measles vaccine doses nationwide and requested an additional 176,772 doses to support surge vaccination efforts."
+          ]
+        },
+        {
+          "heading": "SPREAD AND SCALE",
+          "content": [
+            "Transmission risk remains elevated due to declining temperatures, which increase respiratory disease spread, and upcoming mass-gathering events, including Cusco's June Jubilee celebrations, which are expected to attract large domestic and international crowds. Continued transmission increases the risk of further geographic spread and cross-border exportation of cases."
+          ]
+        },
+        {
+          "heading": "RISK FACTOR",
+          "content": [
+            "Low vaccination coverage remains the primary vulnerability. Regional second-dose measles coverage declined from 74.7% in 2024 to 71.25% in 2025, while preliminary 2026 estimates suggest coverage may be as low as 15–17%, leaving large portions of the population susceptible to infection and increasing the likelihood of sustained transmission."
+          ]
+        },
+        {
+          "heading": "ASSESSMENT",
+          "content": [
+            "Elevated risk of continued measles transmission and geographic expansion, driven by declining vaccination coverage, ongoing community transmission in Puno, and increased population movement associated with seasonal and mass-gathering events."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "PERU CDC MINSA – 29 MAY 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[BACKGROUND]\nPeru has reported 410 confirmed and 1,741 probable measles cases, with the outbreak concentrated in the southern Puno region. Authorities have partially linked transmission to cross-border population movements from Bolivia, which reported more than 600 measles cases in 2025.\n[CURRENT SITUATION]\nPeru declared a 90-day health emergency across Lima, Callao, and 11 additional regions as measles cases continue to increase. Nearly 300 cases have been reported in Puno. Control measures include home isolation of confirmed cases, contact tracing, epidemiological ring activation, school-based vaccination campaigns, and door-to-door immunization efforts. Schools in San Román Province that fail to maintain 90% student\nvaccination coverage face suspension of in-person classes. The Ministry of Health has distributed more than 1.18 million measles vaccine doses nationwide and requested an additional 176,772 doses to support surge vaccination efforts.\n[SPREAD AND SCALE]\nTransmission risk remains elevated due to declining temperatures, which increase respiratory disease spread, and upcoming mass-gathering events, including Cusco's June Jubilee celebrations, which are expected to attract large domestic and international crowds. Continued transmission increases the risk of further geographic spread and cross-border exportation of cases.\n[RISK FACTOR]\nLow vaccination coverage remains the primary vulnerability. Regional second-dose measles coverage declined from 74.7% in 2024 to 71.25% in 2025, while preliminary 2026 estimates suggest coverage may be as low as 15–17%, leaving large portions of the population susceptible to infection and increasing the likelihood of sustained transmission.\n[ASSESSMENT]\nElevated risk of continued measles transmission and geographic expansion, driven by declining vaccination coverage, ongoing community transmission in Puno, and increased population movement associated with seasonal and mass-gathering events.\n[SOURCES]\nPERU CDC MINSA – 29 MAY 2026",
+      "full_slide_text": "PERU ( 2026)OUTBREAK\nBACKGROUND: Peru has reported 410 confirmed and 1,741 probable measles cases, with\nthe outbreak concentrated in the southern Puno region. Authorities have partially linked\ntransmission to cross-border population movements from Bolivia, which reported more\nthan 600 measles cases in 2025.\nCURRENT SITUATION: Peru declared a 90-day health emergency across Lima, Callao, and 11\nadditional regions as measles cases continue to increase. Nearly 300 cases have been\nreported in Puno. Control measures include home isolation of confirmed cases, contact\ntracing, epidemiological ring activation, school-based vaccination campaigns, and door-to-\ndoor immunization efforts. Schools in San Román Province that fail to maintain 90% student\nvaccination coverage face suspension of in-person classes. The Ministry of Health has\ndistributed more than 1.18 million measles vaccine doses nationwide and requested an\nadditional 176,772 doses to support surge vaccination efforts.\nSPREAD AND SCALE: Transmission risk remains elevated due to declining temperatures,\nwhich increase respiratory disease spread, and upcoming mass-gathering events, including\nCusco's June Jubilee celebrations, which are expected to attract large domestic and\ninternational crowds. Continued transmission increases the risk of further geographic\nspread and cross-border exportation of cases.\nRISK FACTOR: Low vaccination coverage remains the primary vulnerability. Regional\nsecond-dose measles coverage declined from 74.7% in 2024 to 71.25% in 2025, while\npreliminary 2026 estimates suggest coverage may be as low as 15–17%, leaving large\nportions of the population susceptible to infection and increasing the likelihood of\nsustained transmission.\nASSESSMENT: Elevated risk of continued measles transmission and geographic expansion,\ndriven by declining vaccination coverage, ongoing community transmission in Puno, and\nincreased population movement associated with seasonal and mass-gathering events.\nSOURCES: PERU CDC MINSA – 29 MAY 2026"
+    },
+    {
+      "slide_number": 22,
+      "slide_title": "Contributors",
+      "slide_category": "contributors",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Washington"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CONTRIBUTORS",
+          "content": [
+            "The Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate students in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:",
+            "Disaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news articles, and web content— into a single, easily digestible document that can be widely shared and used interactively.",
+            "Key features of this report include:",
+            "• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.",
+            "• Accessibility: Designed for easy reading, wide distribution, and interactive use.",
+            "• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.",
+            "The students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.",
+            "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health This is an educational product. CC - attribution – noncommercial – share alike.",
+            "Shoa Moosavi (Advisor)",
+            "Emily Locke (TA)"
+          ]
+        },
+        {
+          "heading": "US DESK",
+          "content": [
+            "Emma Chapman-Banks Kyle Abraham Sam Radar (South Carolina)",
+            "Allison Traiger (Arizona and Utah)"
+          ]
+        },
+        {
+          "heading": "CANADA DESK",
+          "content": [
+            "Shannon Lee Sasha Yeskel Sinduja Devapal Sofia Halepas Aliana Manji Gloria McComas Kavya Raju Islam Salem"
+          ]
+        },
+        {
+          "heading": "MEXICO DESK AND MAPS",
+          "content": [
+            "Liddy Boland Lianna Baatz Sinduja Devapal Madison McCarthy Olivia McCarthy Amara Neal Caroline Ratigan Maya Tilley (Tulane University)",
+            "Ericka Kamanou-Tenta"
+          ]
+        },
+        {
+          "heading": "GUATEMALA DESK",
+          "content": [
+            "Ted Colavecchio"
+          ]
+        },
+        {
+          "heading": "COPY EDITOR",
+          "content": [
+            "Kaitlyn Flores Emma Chapman-Banks Allison Traiger Kavya Raju Janhavi Kulkarni"
+          ]
+        },
+        {
+          "heading": "THE AMERICAS AND MEXICO",
+          "content": [
+            "Tania de Jesús Espinosa Aiya Ahmed Tristan Aniano Callie Annas Lianna Baatz Nicki Bajaj Yiwei Bin Nat Chairuengjitjaras Ted Colavecchio Malak Fisseha Jane Fortna Amy Guan Hana Kim Divya Jagadeesh Beta Lomeda Eunice Osei-Mensah Aquielle Person Caralie Price Shivani Saluja Riley Timken Brian Trefry Kendall Washington Adrienne Yue (Tulane University)",
+            "Editor's Notes #10 Measles Dashboard | South Carolina Department of Public Health #13 Measles Dashboard | South Carolina Department of Public Health #14 qw"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CONTRIBUTORS]\nThe Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate students in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:\nDisaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news articles, and web content— into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health This is an educational product. CC - attribution – noncommercial – share alike.\nShoa Moosavi (Advisor)\nEmily Locke (TA)\n[US DESK]\nEmma Chapman-Banks Kyle Abraham Sam Radar (South Carolina)\nAllison Traiger (Arizona and Utah)\n[CANADA DESK]\nShannon Lee Sasha Yeskel Sinduja Devapal Sofia Halepas Aliana Manji Gloria McComas Kavya Raju Islam Salem\n[MEXICO DESK AND MAPS]\nLiddy Boland Lianna Baatz Sinduja Devapal Madison McCarthy Olivia McCarthy Amara Neal Caroline Ratigan Maya Tilley (Tulane University)\nEricka Kamanou-Tenta\n[GUATEMALA DESK]\nTed Colavecchio\n[COPY EDITOR]\nKaitlyn Flores Emma Chapman-Banks Allison Traiger Kavya Raju Janhavi Kulkarni\n[THE AMERICAS AND MEXICO]\nTania de Jesús Espinosa Aiya Ahmed Tristan Aniano Callie Annas Lianna Baatz Nicki Bajaj Yiwei Bin Nat Chairuengjitjaras Ted Colavecchio Malak Fisseha Jane Fortna Amy Guan Hana Kim Divya Jagadeesh Beta Lomeda Eunice Osei-Mensah Aquielle Person Caralie Price Shivani Saluja Riley Timken Brian Trefry Kendall Washington Adrienne Yue (Tulane University)\nEditor's Notes #10 Measles Dashboard | South Carolina Department of Public Health #13 Measles Dashboard | South Carolina Department of Public Health #14 qw",
+      "full_slide_text": "CONTRIBUTORS\nThe Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate\nstudents in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:\nDisaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news\narticles, and web content— into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu\nLecturer, Department of Environmental Health Sciences, Yale School of Public Health\nThis is an educational product. CC - attribution – noncommercial – share alike.\nShoa Moosavi (Advisor)\nEmily Locke (TA)\nUS DESK\nEmma Chapman-Banks\nKyle Abraham\nSam Radar (South Carolina)\nAllison Traiger (Arizona and Utah)\nCANADA DESK\nShannon Lee\nSasha Yeskel\nSinduja Devapal\nSofia Halepas\nAliana Manji\nGloria McComas\nKavya Raju\nIslam Salem\nMEXICO DESK AND MAPS\nLiddy Boland\nLianna Baatz\nSinduja Devapal\nMadison McCarthy\nOlivia McCarthy\nAmara Neal\nCaroline Ratigan\nMaya Tilley (Tulane University)\nEricka Kamanou-Tenta\nGUATEMALA DESK\nTed Colavecchio\nCOPY EDITOR\nKaitlyn Flores\nEmma Chapman-Banks\nAllison Traiger\nKavya Raju\nJanhavi Kulkarni\nSPOTLIGHT TOPICS/ EDITORIALS\nTHE AMERICAS AND MEXICO\nTania de Jesús Espinosa\nAiya Ahmed\nTristan Aniano\nCallie Annas\nLianna Baatz\nNicki Bajaj\nYiwei Bin\nNat Chairuengjitjaras\nTed Colavecchio\nMalak Fisseha\nJane Fortna\nAmy Guan\nHana Kim\nDivya Jagadeesh\nBeta Lomeda\nEunice Osei-Mensah\nAquielle Person\nCaralie Price\nShivani Saluja\nRiley Timken\nBrian Trefry\nKendall Washington\nAdrienne Yue (Tulane University)\n\nEditor's Notes\n#10 Measles Dashboard | South Carolina Department of Public Health\n#13 Measles Dashboard | South Carolina Department of Public Health\n#14 qw"
+    }
+  ]
+}

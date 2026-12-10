@@ -1,0 +1,789 @@
+{
+  "report_id": "2025-03-11_slideshare_276623927",
+  "report_date": "2025-03-11",
+  "published_utc": "2025-03-12 20:25:30 UTC",
+  "source_platform": "slideshare",
+  "source_id": "276623927",
+  "title": "VMOC - Special Report - West TX Measles Outbreak 3-11-2025 2300 HRS.pptx",
+  "description": "",
+  "source_url": "https://www.slideshare.net/slideshow/vmoc-special-report-west-tx-measles-outbreak-3-11-2025-2300-hrs-pptx/276623927",
+  "archived_pdf": "raw/2025-03-11_slideshare_276623927_vmoc-measles-west-tx.pdf",
+  "slide_count": 11,
+  "emergency_type": "MEASLES OUTBREAK",
+  "risk_assessment": null,
+  "geographies_mentioned": [
+    "Mexico",
+    "Texas",
+    "New Mexico",
+    "Oklahoma",
+    "Pennsylvania",
+    "New York",
+    "Kentucky",
+    "Florida",
+    "California",
+    "Washington",
+    "Maryland",
+    "Georgia"
+  ],
+  "contributors": {
+    "slide_number": 11,
+    "emails": [
+      "Joanne.McGovern@yale.edu"
+    ],
+    "credits_lines": [
+      "Key features of this report include:",
+      "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu",
+      "Yale MPH Student Contributors:",
+      "Vanessa Evardone",
+      "Lucy Gilchrist",
+      "Nayeli Gonzalez-Vazquez",
+      "Monica Gomes",
+      "Rachel Kane",
+      "Nathan Lai",
+      "Elly Maldur",
+      "Shoa Moosavi",
+      "Bryn Redal",
+      "Christina Tong",
+      "Editor's Notes",
+      "#1 SINCE 1 JAN TEST RESULTS = 42,211(2006)",
+      "TOTAL TEST RESULTS SICNE 1 AUG: 169,332"
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_title": "YALE ESF-8 VIRTUAL MEDICAL OPERATION CENTER (VMOC) SPECIAL REPORT",
+      "slide_category": "cover_and_summary",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "New York",
+        "Washington"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "TEXAS LINKS",
+          "content": [
+            "• TEXASDEPARTMENT OF HEALTH AND H"
+          ]
+        },
+        {
+          "heading": "UMAN SERVICES",
+          "content": [
+            "FACEBOOK | X",
+            "• HEALTH ALERTS",
+            "• THE SOUTH PLAINS PUBLIC HEALTH DISTRICT"
+          ]
+        },
+        {
+          "heading": "NEW MEXICO LINKS",
+          "content": [
+            "• NEW MEXICO DEPARTMENT OF HEALTH",
+            "• NMDOH NEWS RELEASE",
+            "• NMDOH GUIDANCE"
+          ]
+        },
+        {
+          "heading": "PORTALS, BLOGS, AND RESOURCES",
+          "content": [
+            "• CIDRAP",
+            "• FORCE OF INFECTION",
+            "• KHN",
+            "• MEDPAGE TODAY",
+            "• THE PANDEMIC CENTER TRACKING REPORT",
+            "• YLE"
+          ]
+        },
+        {
+          "heading": "MEASLES OUTBREAK WEST TEXAS - 2025",
+          "content": [
+            "• AP",
+            "• CBS NEWS",
+            "• CNN",
+            "• DALLAS MORNING NEWS",
+            "• FOX NEWS",
+            "• KCBD NEWS",
+            "• KERA NEWS",
+            "• NEW YORK TIMES"
+          ]
+        },
+        {
+          "heading": "AS OF",
+          "content": [
+            "2300 HRS EST 3/11/2025"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR HEALTHCARE PROVIDERS",
+          "content": [
+            "• CDC – MEASLES FOR THE HEALTHCARE PROFESSIONALS",
+            "• CDC VIDEO: MEASLES CLINICAL FEATURES AND DIAGNOSIS",
+            "• CDC CLINICAL IMAGES OF MEASLES",
+            "• CDC LABORATORY TESTING FOR MEASLES",
+            "• CDC ROUTINE VACCINATION RECOMMENDATIONS",
+            "• CDC ISOLATION RECOMMENDATIONS",
+            "• CDC: MEASLES CONTROL IN HEALTHCARE SETTINGS",
+            "• CDC ALERT SIGN INFOGRAPHIC",
+            "• CDC POSTER FOR OFFICE DISPLAY",
+            "• NY HEALTH; RECOGNIZING MEASLES FACT SHEET",
+            "• NY HEALTH: DEALING WITH VACCINE HESITANCY",
+            "• MEASLES POST-EXPOSURE PROPHYLAXIS",
+            "• MEASLES REVIEW FOR PROVIDERS"
+          ]
+        },
+        {
+          "heading": "MEASLES TESTING LABORATORIES",
+          "content": [
+            "• CDC MEASLES VIRUS LABORATORY"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR THE PUBLIC",
+          "content": [
+            "• CDC – MEASLES",
+            "• MEASLES CASES AND OUTBREAKS",
+            "• NYSDOH: YOU CAN PREVENT MEASLES",
+            "• CDC VIDEO: GET VACCINATED AND PREV"
+          ]
+        },
+        {
+          "heading": "ENT MEASLES",
+          "content": [
+            "• CDC VACCINE SHOT FOR MEASLES",
+            "• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR EMS PROVIDERS",
+          "content": [
+            "• GUIDANCE FOR SUSPECTED MEASLES PATIENT",
+            "• NYSDOH POLICY STATEMENT",
+            "• NEWSWEEK",
+            "• NBC NEWS",
+            "• NPR",
+            "• OUTBREAK NEWSTODAY",
+            "• PBS NEWS",
+            "• REUTERS",
+            "• TX PUBLIC RADIO",
+            "• USA TODAY",
+            "• WASHINGTON POST"
+          ]
+        },
+        {
+          "heading": "CURRENT SITUATION",
+          "content": [
+            "*Situation is still developing. Numbers are expected to increase"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[TEXAS LINKS]\n• TEXASDEPARTMENT OF HEALTH AND H\n[UMAN SERVICES]\nFACEBOOK | X\n• HEALTH ALERTS\n• THE SOUTH PLAINS PUBLIC HEALTH DISTRICT\n[NEW MEXICO LINKS]\n• NEW MEXICO DEPARTMENT OF HEALTH\n• NMDOH NEWS RELEASE\n• NMDOH GUIDANCE\n[PORTALS, BLOGS, AND RESOURCES]\n• CIDRAP\n• FORCE OF INFECTION\n• KHN\n• MEDPAGE TODAY\n• THE PANDEMIC CENTER TRACKING REPORT\n• YLE\n[MEASLES OUTBREAK WEST TEXAS - 2025]\n• AP\n• CBS NEWS\n• CNN\n• DALLAS MORNING NEWS\n• FOX NEWS\n• KCBD NEWS\n• KERA NEWS\n• NEW YORK TIMES\n[AS OF]\n2300 HRS EST 3/11/2025\n[RESOURCES FOR HEALTHCARE PROVIDERS]\n• CDC – MEASLES FOR THE HEALTHCARE PROFESSIONALS\n• CDC VIDEO: MEASLES CLINICAL FEATURES AND DIAGNOSIS\n• CDC CLINICAL IMAGES OF MEASLES\n• CDC LABORATORY TESTING FOR MEASLES\n• CDC ROUTINE VACCINATION RECOMMENDATIONS\n• CDC ISOLATION RECOMMENDATIONS\n• CDC: MEASLES CONTROL IN HEALTHCARE SETTINGS\n• CDC ALERT SIGN INFOGRAPHIC\n• CDC POSTER FOR OFFICE DISPLAY\n• NY HEALTH; RECOGNIZING MEASLES FACT SHEET\n• NY HEALTH: DEALING WITH VACCINE HESITANCY\n• MEASLES POST-EXPOSURE PROPHYLAXIS\n• MEASLES REVIEW FOR PROVIDERS\n[MEASLES TESTING LABORATORIES]\n• CDC MEASLES VIRUS LABORATORY\n[RESOURCES FOR THE PUBLIC]\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREV\n[ENT MEASLES]\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS\n[RESOURCES FOR EMS PROVIDERS]\n• GUIDANCE FOR SUSPECTED MEASLES PATIENT\n• NYSDOH POLICY STATEMENT\n• NEWSWEEK\n• NBC NEWS\n• NPR\n• OUTBREAK NEWSTODAY\n• PBS NEWS\n• REUTERS\n• TX PUBLIC RADIO\n• USA TODAY\n• WASHINGTON POST\n[CURRENT SITUATION]\n*Situation is still developing. Numbers are expected to increase",
+      "full_slide_text": "LINKS\nTEXAS LINKS\n• TEXASDEPARTMENT OF HEALTH AND H\nUMAN SERVICES\nFACEBOOK | X\n• HEALTH ALERTS\n• THE SOUTH PLAINS PUBLIC HEALTH DIST\nRICT\nBACKGROUND\nTIMELINE\nBY THE NUMBERS\nMORBIDITY AND MORTALITY\nSIGNS, SYMPTOMS AND COMPLICATIONS\nNEW MEXICO LINKS\n• NEW MEXICO DEPARTMENT OF HEALTH\n• NMDOH NEWS RELEASE\n• NMDOH GUIDANCE\nPORTALS, BLOGS, AND RESOURCES\n• CIDRAP\n• FORCE OF INFECTION\n• KHN\n• MEDPAGE TODAY\n• THE PANDEMIC CENTER TRACKING REPORT\n• YLE\nHOSPITALIZATIONS\nDEATHS\nYALE ESF-8 VIRTUAL MEDICAL OPERATION CENTER (VMOC) SPECIAL REPORT\nMEASLES OUTBREAK WEST TEXAS - 2025\n• AP\n• CBS NEWS\n• CNN\n• DALLAS MORNING NEWS\n• FOX NEWS\n• KCBD NEWS\n• KERA NEWS\n• NEW YORK TIMES\nAS OF: 2300 HRS EST\n3/11/2025\nCONTRIBUTORS\nRESOURCES FOR HEALTHCARE PROVIDERS\n• CDC – MEASLES FOR THE HEALTHCARE PROFESSIONALS\n• CDC VIDEO: MEASLES CLINICAL FEATURES AND DIAGNOSI\nS\n• CDC CLINICAL IMAGES OF MEASLES\n• CDC LABORATORY TESTING FOR MEASLES\n• CDC ROUTINE VACCINATION RECOMMENDATIONS\n• CDC ISOLATION RECOMMENDATIONS\n• CDC: MEASLES CONTROL IN HEALTHCARE SETTINGS\n• CDC ALERT SIGN INFOGRAPHIC\n• CDC POSTER FOR OFFICE DISPLAY\n• NY HEALTH; RECOGNIZING MEASLES FACT SHEET\n• NY HEALTH: DEALING WITH VACCINE HESITANCY\n• MEASLES POST-EXPOSURE PROPHYLAXIS\n• MEASLES REVIEW FOR PROVIDERS\nMEASLES TESTING LABORATORIES\n• CDC MEASLES VIRUS LABORATORY\nRESOURCES FOR THE PUBLIC\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREV\nENT MEASLES\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPART\nMENTS\nRESOURCES FOR EMS PROVIDERS\n• GUIDANCE FOR SUSPECTED MEASLES PA\nTIENT\n• NYSDOH POLICY STATEMENT\n• NEWSWEEK\n• NBC NEWS\n• NPR\n• OUTBREAK NEWS\nTODAY\n• PBS NEWS\n• REUTERS\n• TX PUBLIC RADIO\n• USA TODAY\n• WASHINGTON POS\nT\n\nNEWS SOURCES\nAS OF 3/11/2025 TX NM\n29\n1\nMMR VACCINE\nPRIORITY OF NEEDS\nCURRENT SITUATION\n1\n1\nOK\n0\n0\n*Situation is still developing. Numbers are expected to increase\n223 33 2\nCASES\nNATIONAL"
+    },
+    {
+      "slide_number": 2,
+      "slide_title": "BACKGROUND",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Oklahoma"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "BACKGROUND",
+          "content": [
+            "250 TX CasesNM Cases OK CASES"
+          ]
+        },
+        {
+          "heading": "TOTAL NUMBER ASSOCIATED WITH THIS OUTBREAK",
+          "content": [
+            "258",
+            "• TYPE OF PUBLIC HEALTH EMERGENCY: MEASLES OUTBREAK",
+            "• BACKGROUND: The measles outbreak in West Texas (TX) is linked with cases in New Mexico (NM), as well as new cases reported in Oklahoma (OK). This brings the total number of cases to 258 across three states.",
+            "• CURRENT SITUATION:",
+            "• TX - Reports 223 cases, the largest outbreak in the state for 30 years, with cases being reported across nine counties, primarily in the rural South Plains region. The outbreak has been largely concentrated in Gaines County, TX which accounts for 156 of the confirmed cases. The county's vaccination exemption rate is among the highest in Texas, with nearly 14% of incoming kindergartners in the 2023–2024 class not having received the MMR",
+            "(Measles, Mumps, and Rubella) vaccine.",
+            "• NM - The virus has spread to neighboring Lea and Eddy Counties in eastern New Mexico with 33 case. The cases have been linked both geographically and by the strain identified through genome sequencing to the outbreak in TX.",
+            "• OK – Two cases have been identified in the state and are associated with the West Texas",
+            "• utbreak.",
+            "• CHALLENGES: The outbreak has not swayed the strong antivaccine sentiment among many residents, driven by deep mistrust in government post-pandemic. Health officials continue to emphasize the importance of vaccination, noting that two doses of the MMR vaccine are highly effective at preventing measles. Despite these efforts, vaccine skepticism remains entrenched in certain communities, posing challenges to controlling the outbreak.",
+            "• CASES: 223 Cases in TX 33 Cases in NM 2 Cases in OK",
+            "• HOSPITALIZATIONS: 29 in TX and 1 in NM.",
+            "• FATALITIES: 1 in TX, 1 in NM"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[BACKGROUND]\n250 TX CasesNM Cases OK CASES\n[TOTAL NUMBER ASSOCIATED WITH THIS OUTBREAK]\n258\n• TYPE OF PUBLIC HEALTH EMERGENCY: MEASLES OUTBREAK\n• BACKGROUND: The measles outbreak in West Texas (TX) is linked with cases in New Mexico (NM), as well as new cases reported in Oklahoma (OK). This brings the total number of cases to 258 across three states.\n• CURRENT SITUATION:\n• TX - Reports 223 cases, the largest outbreak in the state for 30 years, with cases being reported across nine counties, primarily in the rural South Plains region. The outbreak has been largely concentrated in Gaines County, TX which accounts for 156 of the confirmed cases. The county's vaccination exemption rate is among the highest in Texas, with nearly 14% of incoming kindergartners in the 2023–2024 class not having received the MMR\n(Measles, Mumps, and Rubella) vaccine.\n• NM - The virus has spread to neighboring Lea and Eddy Counties in eastern New Mexico with 33 case. The cases have been linked both geographically and by the strain identified through genome sequencing to the outbreak in TX.\n• OK – Two cases have been identified in the state and are associated with the West Texas\n• utbreak.\n• CHALLENGES: The outbreak has not swayed the strong antivaccine sentiment among many residents, driven by deep mistrust in government post-pandemic. Health officials continue to emphasize the importance of vaccination, noting that two doses of the MMR vaccine are highly effective at preventing measles. Despite these efforts, vaccine skepticism remains entrenched in certain communities, posing challenges to controlling the outbreak.\n• CASES: 223 Cases in TX 33 Cases in NM 2 Cases in OK\n• HOSPITALIZATIONS: 29 in TX and 1 in NM.\n• FATALITIES: 1 in TX, 1 in NM",
+      "full_slide_text": "BACKGROUND\n0\n50\n100\n150\n200\n250 TX CasesNM Cases OK CASES\n223\n33\n2\nTOTAL NUMBER ASSOCIATED WITH THIS OUTBREAK: 258\n• TYPE OF PUBLIC HEALTH EMERGENCY: MEASLES OUTBREAK\n• BACKGROUND: The measles outbreak in West Texas (TX) is linked with cases in New Mexico\n(NM), as well as new cases reported in Oklahoma (OK). This brings the total number of cases to\n258 across three states.\n• CURRENT SITUATION:\no TX - Reports 223 cases, the largest outbreak in the state for 30 years, with cases being\nreported across nine counties, primarily in the rural South Plains region. The outbreak has\nbeen largely concentrated in Gaines County, TX which accounts for 156 of the confirmed\ncases. The county's vaccination exemption rate is among the highest in Texas, with nearly\n14% of incoming kindergartners in the 2023–2024 class not having received the MMR\n(Measles, Mumps, and Rubella) vaccine.\no NM - The virus has spread to neighboring Lea and Eddy Counties in eastern New Mexico\nwith 33 case. The cases have been linked both geographically and by the strain identified\nthrough genome sequencing to the outbreak in TX.\no OK – Two cases have been identified in the state and are associated with the West Texas\noutbreak.\n• CHALLENGES: The outbreak has not swayed the strong antivaccine sentiment among many\nresidents, driven by deep mistrust in government post-pandemic. Health officials continue to\nemphasize the importance of vaccination, noting that two doses of the MMR vaccine are highly\neffective at preventing measles. Despite these efforts, vaccine skepticism remains entrenched in\ncertain communities, posing challenges to controlling the outbreak.\n• CASES: 223 Cases in TX\n33 Cases in NM\n2 Cases in OK\n• HOSPITALIZATIONS: 29 in TX and 1 in NM.\n• FATALITIES: 1 in TX, 1 in NM\nSOURCES:\nTEXAS DEPARTMENT OF HEALTH AND HUMAN SERVICES\nNEW MEXICO DEPARTMENT OF HEALTH\nOKLAHOMA STATE DEPARTMENT OF HEALTH\nCENTER FOR OUTBREAK RESPONSE (CORI)"
+    },
+    {
+      "slide_number": 3,
+      "slide_title": "2025 WEST TEXASMEASLES OUTBREAK TIMELINE (TX & NM)",
+      "slide_category": "timeline",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Oklahoma"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "2025 WEST TEXASMEASLES OUTBREAK TIMELINE (TX & NM)"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "Texas DSHS, NMDOH, CBS NEWS 2/26/25",
+            "TX DSHS reports the death",
+            "• f a school-aged child who had been hospitalized in Lubbock.",
+            "1/29/25",
+            "South Plains Public Health District, TX reports a measles case in Gaines County 1/30/25",
+            "An additional measles case is reported in Gaines County:",
+            "2/3/25",
+            "New Mexico releases a measles health alert 2/5/25",
+            "TX DSHS first reports a measles outbreak. Six cases identified all among unvaccinated school-aged children from Gaines County.",
+            "2/11/25",
+            "First measles case is reported in New Mexico in an unvaccinated Lea County teenager.",
+            "2/15/25",
+            "NMDOH first reports a measles outbreak:",
+            "There are 14 cases in Lea County 2/25/25",
+            "TX DSHS reports 124 cases and 20 hospitalizations 2/28/25",
+            "TX DSHS updates",
+            "• utbreak to 146 cases, 1 fatality, and 20 hospitalizations.",
+            "3/4/25",
+            "NMDOH updates",
+            "• utbreak to 26 cases 3/4/25",
+            "TX DSHS updates",
+            "• utbreak to 159 cases, 1 fatality, and 20 hospitalized.",
+            "3/7/25",
+            "New Mexico NMDOH updates outbreak to 30 cases, 1 fatality 3/7/25",
+            "Texas DSHS updates",
+            "• utbreak to 198 cases, 1 fatality, 23 hospitalized.",
+            "3/11/25",
+            "Texas DSHS updates outbreak to 223 cases, 1 fatality, 29 hospitalized.",
+            "3/11/25",
+            "NMDOH updates",
+            "• utbreak to 33 cases, 1 fatality 3/6/25",
+            "NMDOH announces the death of a man who tested positive for measles postmortem 2/25/25",
+            "NMDOH reports 20 measles cases in Lea County 2/28/25",
+            "NMDOH updates",
+            "• utbreak to 20 cases 3/11/25",
+            "Oklahoma State Département of Health reports 2 cases associated with this outbreak"
+          ]
+        },
+        {
+          "heading": "NO OUTBREAK (1-2 CASES)DEATH",
+          "content": [
+            "2/11/25",
+            "11 Cases of measles reported in Gaines County, TX"
+          ]
+        }
+      ],
+      "narrative_text_clean": "2025 WEST TEXASMEASLES OUTBREAK TIMELINE (TX & NM)\n[SOURCES]\nTexas DSHS, NMDOH, CBS NEWS 2/26/25\nTX DSHS reports the death\n• f a school-aged child who had been hospitalized in Lubbock.\n1/29/25\nSouth Plains Public Health District, TX reports a measles case in Gaines County 1/30/25\nAn additional measles case is reported in Gaines County:\n2/3/25\nNew Mexico releases a measles health alert 2/5/25\nTX DSHS first reports a measles outbreak. Six cases identified all among unvaccinated school-aged children from Gaines County.\n2/11/25\nFirst measles case is reported in New Mexico in an unvaccinated Lea County teenager.\n2/15/25\nNMDOH first reports a measles outbreak:\nThere are 14 cases in Lea County 2/25/25\nTX DSHS reports 124 cases and 20 hospitalizations 2/28/25\nTX DSHS updates\n• utbreak to 146 cases, 1 fatality, and 20 hospitalizations.\n3/4/25\nNMDOH updates\n• utbreak to 26 cases 3/4/25\nTX DSHS updates\n• utbreak to 159 cases, 1 fatality, and 20 hospitalized.\n3/7/25\nNew Mexico NMDOH updates outbreak to 30 cases, 1 fatality 3/7/25\nTexas DSHS updates\n• utbreak to 198 cases, 1 fatality, 23 hospitalized.\n3/11/25\nTexas DSHS updates outbreak to 223 cases, 1 fatality, 29 hospitalized.\n3/11/25\nNMDOH updates\n• utbreak to 33 cases, 1 fatality 3/6/25\nNMDOH announces the death of a man who tested positive for measles postmortem 2/25/25\nNMDOH reports 20 measles cases in Lea County 2/28/25\nNMDOH updates\n• utbreak to 20 cases 3/11/25\nOklahoma State Département of Health reports 2 cases associated with this outbreak\n[NO OUTBREAK (1-2 CASES)DEATH]\n2/11/25\n11 Cases of measles reported in Gaines County, TX",
+      "full_slide_text": "2025 WEST TEXASMEASLES OUTBREAK TIMELINE (TX & NM)\nSOURCES: Texas DSHS, NMDOH, CBS NEWS\n2/26/25\nTX DSHS reports the death\nof a school-aged child who\nhad been hospitalized in\nLubbock.\n1/29/25\nSouth Plains\nPublic Health\nDistrict, TX\nreports a\nmeasles case\nin Gaines\nCounty\n1/30/25\nAn additional\nmeasles case is\nreported in\nGaines County:\n2/3/25\nNew Mexico\nreleases a measles\nhealth alert\n2/5/25\nTX DSHS first reports a\nmeasles outbreak. Six\ncases identified all\namong unvaccinated\nschool-aged children\nfrom Gaines County.\n2/11/25\nFirst measles case is reported\nin New Mexico in an\nunvaccinated Lea County\nteenager.\n2/15/25\nNMDOH first reports\na measles outbreak:\nThere are 14 cases in\nLea County\n2/25/25\nTX DSHS reports 124\ncases and 20\nhospitalizations\n2/28/25\nTX DSHS updates\noutbreak to 146\ncases, 1 fatality, and\n20 hospitalizations.\n3/4/25\nNMDOH updates\noutbreak to 26 cases\n3/4/25\nTX DSHS updates\noutbreak to 159 cases,\n1 fatality, and 20\nhospitalized.\n3/7/25\nNew Mexico NMDOH\nupdates outbreak to\n30 cases, 1 fatality\n3/7/25\nTexas DSHS updates\noutbreak to 198\ncases, 1 fatality, 23\nhospitalized.\n3/11/25\nTexas DSHS\nupdates outbreak\nto 223 cases, 1\nfatality, 29\nhospitalized.\n3/11/25\nNMDOH updates\noutbreak to 33\ncases, 1 fatality\n3/6/25\nNMDOH announces\nthe death of a man\nwho tested positive for\nmeasles postmortem\n2/25/25\nNMDOH reports 20\nmeasles cases in\nLea County\n2/28/25\nNMDOH updates\noutbreak to 20 cases\n3/11/25\nOklahoma State\nDépartement of\nHealth reports 2\ncases associated\nwith this outbreak\nSMALL OUTBREAK (3-9)\nMEDIUM OUTBREAK( 10-49)\nLARGE OUTBREAK (50 OR MORE)\nNO OUTBREAK (1-2 CASES)\nDEATH\n2/11/25\n11 Cases of measles\nreported in Gaines\nCounty, TX"
+    },
+    {
+      "slide_number": 4,
+      "slide_title": "CURRENT SITUATION",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Oklahoma"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCES",
+          "content": [
+            "With CrumblingPublic Health Infrastructure, Rural Texas Scrambles to Respond to Measles – TX Tribune (3/10);",
+            "Texas Department of State Health Services (3/11 Update); New Mexico Department of Health (11), NMHealth"
+          ]
+        },
+        {
+          "heading": "TEXAS",
+          "content": [
+            "0-4 Years 5-17 Years 18+ Years Pending Total"
+          ]
+        },
+        {
+          "heading": "NEW MEXICO",
+          "content": [
+            "0-4 Years 5-17 Years 18+ Years Pending Total",
+            "• TX and New Mexico cases are now considered a “Regional Outbreak” that is linked geographically and by the strain identified through genome sequencing.",
+            "• Situation is still developing. Numbers are expected to increase.",
+            "• 2 Cases in OK are linked to this outbreak (Contact Tracing)",
+            "• The total count is now up to 258 between the 3 states, but experts say these numbers are a severe undercount."
+          ]
+        },
+        {
+          "heading": "NOTE",
+          "content": [
+            "Little is known about the OK cases currently."
+          ]
+        },
+        {
+          "heading": "DEATHS",
+          "content": [
+            "• In TX, there has been one fatality in a school-aged child who lived in the outbreak area. The child was not vaccinated and had no known underlying conditions.",
+            "• In NM, an adult was identified with measles post modem. He had not sort treatment prior to death.",
+            "These two cases represent the first measles deaths since 2015, and the 1 death of a child from measles since 2003."
+          ]
+        },
+        {
+          "heading": "HOSPITALIZATION",
+          "content": [
+            "30",
+            "• In TX, 29 have been hospitalized.",
+            "• The Texas Department of State Health Services, South Plains Health District, Lubbock Public Health, local hospitals, and health care providers are working together to manage the outbreak.",
+            "• While the outbreak has increased the patient load in healthcare facilities, all hospitals are operational. More serious cases have been evacuated to Covenant Children's Hospital in Lubbock, TX. There, a number of patients' respiratory issues have progressed to bacterial pneumonia and have required oxygen to breathe. Children in critical condition have required intubation.",
+            "• In NM, 1 has been hospitalized."
+          ]
+        },
+        {
+          "heading": "CONTACT TRACING",
+          "content": [
+            "Texas, New Mexico, Oklahoma are conducting contact tracing to help identify and track positive cases and inform people who may have been exposed."
+          ]
+        },
+        {
+          "heading": "LABORATORY TESTING",
+          "content": [
+            "In TX - Texas Tech University Bioterrorism Response Laboratory, part of a national network of CDC-funded labs, began measles testing last Monday, 3/3/2025. Prior to that the only the state lab in Austin were performing the test which resulted in delays due to the distance involved."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCES]\nWith CrumblingPublic Health Infrastructure, Rural Texas Scrambles to Respond to Measles – TX Tribune (3/10);\nTexas Department of State Health Services (3/11 Update); New Mexico Department of Health (11), NMHealth\n[TEXAS]\n0-4 Years 5-17 Years 18+ Years Pending Total\n[NEW MEXICO]\n0-4 Years 5-17 Years 18+ Years Pending Total\n• TX and New Mexico cases are now considered a “Regional Outbreak” that is linked geographically and by the strain identified through genome sequencing.\n• Situation is still developing. Numbers are expected to increase.\n• 2 Cases in OK are linked to this outbreak (Contact Tracing)\n• The total count is now up to 258 between the 3 states, but experts say these numbers are a severe undercount.\n[NOTE]\nLittle is known about the OK cases currently.\n[DEATHS]\n• In TX, there has been one fatality in a school-aged child who lived in the outbreak area. The child was not vaccinated and had no known underlying conditions.\n• In NM, an adult was identified with measles post modem. He had not sort treatment prior to death.\nThese two cases represent the first measles deaths since 2015, and the 1 death of a child from measles since 2003.\n[HOSPITALIZATION]\n30\n• In TX, 29 have been hospitalized.\n• The Texas Department of State Health Services, South Plains Health District, Lubbock Public Health, local hospitals, and health care providers are working together to manage the outbreak.\n• While the outbreak has increased the patient load in healthcare facilities, all hospitals are operational. More serious cases have been evacuated to Covenant Children's Hospital in Lubbock, TX. There, a number of patients' respiratory issues have progressed to bacterial pneumonia and have required oxygen to breathe. Children in critical condition have required intubation.\n• In NM, 1 has been hospitalized.\n[CONTACT TRACING]\nTexas, New Mexico, Oklahoma are conducting contact tracing to help identify and track positive cases and inform people who may have been exposed.\n[LABORATORY TESTING]\nIn TX - Texas Tech University Bioterrorism Response Laboratory, part of a national network of CDC-funded labs, began measles testing last Monday, 3/3/2025. Prior to that the only the state lab in Austin were performing the test which resulted in delays due to the distance involved.",
+      "full_slide_text": "CURRENT SITUATION\nSOURCES:\nWith CrumblingPublic Health Infrastructure, Rural Texas Scrambles to Respond to Measles – TX Tribune (3/10);\nTexas Department of State Health Services (3/11 Update); New Mexico Department of Health (11), NMHealth\nTEXAS\n0-4 Years 5-17 Years 18+ Years Pending Total\n76( 34%) 98 (44%) 38 (14%) 11(17%) 223\nNEW MEXICO\n0-4 Years 5-17 Years 18+ Years Pending Total\n5(15%) 8 (24%) 18 (55%) 2 (6%) 33\n• TX and New Mexico cases are now considered a “Regional Outbreak” that is\nlinked geographically and by the strain identified through genome sequencing.\n• Situation is still developing. Numbers are expected to increase.\n• 2 Cases in OK are linked to this outbreak (Contact Tracing)\n• The total count is now up to 258 between the 3 states, but experts say these\nnumbers are a severe undercount.\nLATEST UPDATES:\nCASES:\nNOTE: Little is known about the OK cases currently.\nDEATHS:\n• In TX, there has been one fatality in a school-aged child who lived in the outbreak\narea. The child was not vaccinated and had no known underlying conditions.\n• In NM, an adult was identified with measles post modem. He had not sort treatment\nprior to death.\nThese two cases represent the first measles deaths since 2015, and the 1 death of a child\nfrom measles since 2003.\nHOSPITALIZATION: 30\n• In TX, 29 have been hospitalized.\no The Texas Department of State Health Services, South Plains Health District,\nLubbock Public Health, local hospitals, and health care providers are working\ntogether to manage the outbreak.\no While the outbreak has increased the patient load in healthcare facilities, all\nhospitals are operational. More serious cases have been evacuated to Covenant\nChildren's Hospital in Lubbock, TX. There, a number of patients' respiratory\nissues have progressed to bacterial pneumonia and have required oxygen to\nbreathe. Children in critical condition have required intubation.\n• In NM, 1 has been hospitalized.\nCONTACT TRACING: Texas, New Mexico, Oklahoma are conducting contact tracing to\nhelp identify and track positive cases and inform people who may have been exposed.\nLABORATORY TESTING: In TX - Texas Tech University Bioterrorism Response\nLaboratory, part of a national network of CDC-funded labs, began measles testing last\nMonday, 3/3/2025. Prior to that the only the state lab in Austin were performing the\ntest which resulted in delays due to the distance involved."
+    },
+    {
+      "slide_number": 5,
+      "slide_title": "CURRENT SITUATION",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "COMMUNITY ACTIONS",
+          "content": [
+            "Communitiesin New Mexico and Texas are actively implementing various measures to combat the ongoing measles outbreak.",
+            "• TX",
+            "• Enhanced Surveillance and Response: The Texas Department of State Health Services (DSHS) is actively monitoring the outbreak They are collaborating with local health departments to investigate cases and implement control measures",
+            "• CDC Collaboration: CDC has deployed experts to Texas to assist local officials in responding to the outbreak. This partnership aims to enhance rapid response efforts to control the spread of measles.",
+            "• Community Engagement: Local leaders, including religious figures, are advocating for vaccination. For instance, Pastor John Garland of the San Antonio Mennonite Church has urged his community to vaccinate their children, emphasizing that vaccine hesitancy stems from misinformation rather than religious teachings"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "TX DSHS Vaccines, News Medical, X, FOX4News apnews.com texastribune.org aha.org expressnews.com Texas Department of State Health Services (3/11 Update);",
+            "New Mexico Department of Health (11), NMHealth, Texas Tribune, Measles cases are still rising in Texas. Here's what you should know about the contagious virus"
+          ]
+        },
+        {
+          "heading": "VACCINATION RATES",
+          "content": [
+            "In TX - Vaccination rates are notably low in the most affected areas. Gaines County, TX vaccination rates are significantly below the threshold required for herd immunity, contributing to the virus’s rapid spread. In the county, one in five students is not vaccinated for measles, mumps, or rubella (MMR).",
+            "• Of those wo have been infected:",
+            "• Unvaccinated: 80",
+            "• Unknown: 138",
+            "• Vaccinated with at least one dose: 5",
+            "• County, NM, reports that 94% of individuals aged 18 and under have received at least one dose of the measles-mumps-rubella (MMR) vaccine. This is slightly below the state's overall rate of 95% for the same age group"
+          ]
+        },
+        {
+          "heading": "VACCINES",
+          "content": [
+            "• TX and NM Texas are actively addressing measles outbreaks by promoting MMR vaccinations, particularly targeting unvaccinated populations in affected areas.",
+            "• Health Departments are running vaccination clinics to vaccinate those who have not received the required dosages to fight this outbreak.",
+            "• In TX, DSHS is collaborating with local health departments to conduct vaccination clinics, focusing on communities with low immunization rates.",
+            "Efforts include public awareness campaigns to counteract vaccine misinformation and encourage immunization.",
+            "• In NM, similar activities are taking place. NMDOH is holding a free vaccination clinic Since 2/1/2025, nearly 9,000 New Mexicans have received the MMR vaccine, a significant increase compared to the same period last year.",
+            "NM:",
+            "• Vaccination Clinics: The New Mexico Department of Health (NMDOH) has organized community vaccination clinics, particularly in affected areas like Lea County, to increase MMR vaccination coverage.",
+            "• Public Awareness Campaigns: Efforts are underway to educate the public about measles symptoms, transmission, and the importance of vaccination. The NMDOH has established a helpline staffed by nurses to provide guidance in English and Spanish related to measles and vaccination questions."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[COMMUNITY ACTIONS]\nCommunitiesin New Mexico and Texas are actively implementing various measures to combat the ongoing measles outbreak.\n• TX\n• Enhanced Surveillance and Response: The Texas Department of State Health Services (DSHS) is actively monitoring the outbreak They are collaborating with local health departments to investigate cases and implement control measures\n• CDC Collaboration: CDC has deployed experts to Texas to assist local officials in responding to the outbreak. This partnership aims to enhance rapid response efforts to control the spread of measles.\n• Community Engagement: Local leaders, including religious figures, are advocating for vaccination. For instance, Pastor John Garland of the San Antonio Mennonite Church has urged his community to vaccinate their children, emphasizing that vaccine hesitancy stems from misinformation rather than religious teachings\n[SOURCES]\nTX DSHS Vaccines, News Medical, X, FOX4News apnews.com texastribune.org aha.org expressnews.com Texas Department of State Health Services (3/11 Update);\nNew Mexico Department of Health (11), NMHealth, Texas Tribune, Measles cases are still rising in Texas. Here's what you should know about the contagious virus\n[VACCINATION RATES]\nIn TX - Vaccination rates are notably low in the most affected areas. Gaines County, TX vaccination rates are significantly below the threshold required for herd immunity, contributing to the virus’s rapid spread. In the county, one in five students is not vaccinated for measles, mumps, or rubella (MMR).\n• Of those wo have been infected:\n• Unvaccinated: 80\n• Unknown: 138\n• Vaccinated with at least one dose: 5\n• County, NM, reports that 94% of individuals aged 18 and under have received at least one dose of the measles-mumps-rubella (MMR) vaccine. This is slightly below the state's overall rate of 95% for the same age group\n[VACCINES]\n• TX and NM Texas are actively addressing measles outbreaks by promoting MMR vaccinations, particularly targeting unvaccinated populations in affected areas.\n• Health Departments are running vaccination clinics to vaccinate those who have not received the required dosages to fight this outbreak.\n• In TX, DSHS is collaborating with local health departments to conduct vaccination clinics, focusing on communities with low immunization rates.\nEfforts include public awareness campaigns to counteract vaccine misinformation and encourage immunization.\n• In NM, similar activities are taking place. NMDOH is holding a free vaccination clinic Since 2/1/2025, nearly 9,000 New Mexicans have received the MMR vaccine, a significant increase compared to the same period last year.\nNM:\n• Vaccination Clinics: The New Mexico Department of Health (NMDOH) has organized community vaccination clinics, particularly in affected areas like Lea County, to increase MMR vaccination coverage.\n• Public Awareness Campaigns: Efforts are underway to educate the public about measles symptoms, transmission, and the importance of vaccination. The NMDOH has established a helpline staffed by nurses to provide guidance in English and Spanish related to measles and vaccination questions.",
+      "full_slide_text": "CURRENT SITUATION\nCOMMUNITY ACTIONS:\nCommunitiesin New Mexico and Texas are actively implementing various measures to combat\nthe ongoing measles outbreak.\n• TX\no Enhanced Surveillance and Response: The Texas Department of State Health\nServices (DSHS) is actively monitoring the outbreak They are collaborating with\nlocal health departments to investigate cases and implement control measures\no CDC Collaboration: CDC has deployed experts to Texas to assist local officials in\nresponding to the outbreak. This partnership aims to enhance rapid response\nefforts to control the spread of measles. \no Community Engagement: Local leaders, including religious figures, are advocating\nfor vaccination. For instance, Pastor John Garland of the San Antonio Mennonite\nChurch has urged his community to vaccinate their children, emphasizing that\nvaccine hesitancy stems from misinformation rather than religious teachings\nSOURCES: TX DSHS Vaccines, News Medical, X, FOX4News apnews.com texastribune.org aha.org\nexpressnews.com Texas Department of State Health Services (3/11 Update);\nNew Mexico Department of Health (11), NMHealth, Texas Tribune,\nMeasles cases are still rising in Texas. Here's what you should know about the contagious virus\nVACCINATION RATES:\nIn TX - Vaccination rates are notably low in the most affected areas. Gaines County, TX\nvaccination rates are significantly below the threshold required for herd immunity,\ncontributing to the virus’s rapid spread. In the county, one in five students is not\nvaccinated for measles, mumps, or rubella (MMR).\n• Of those wo have been infected:\no Unvaccinated: 80\no Unknown: 138\no Vaccinated with at least one dose: 5\n• County, NM, reports that 94% of individuals aged 18 and under have received at\nleast one dose of the measles-mumps-rubella (MMR) vaccine. This is slightly\nbelow the state's overall rate of 95% for the same age group\nVACCINES:\n• TX and NM Texas are actively addressing measles outbreaks by promoting MMR\nvaccinations, particularly targeting unvaccinated populations in affected areas.\n• Health Departments are running vaccination clinics to vaccinate those who have\nnot received the required dosages to fight this outbreak.\no In TX, DSHS is collaborating with local health departments to conduct\nvaccination clinics, focusing on communities with low immunization rates.\nEfforts include public awareness campaigns to counteract vaccine\nmisinformation and encourage immunization.\no In NM, similar activities are taking place. NMDOH is holding a free\nvaccination clinic Since 2/1/2025, nearly 9,000 New Mexicans have\nreceived the MMR vaccine, a significant increase compared to the same\nperiod last year.\nNM:\n• Vaccination Clinics: The New Mexico Department of Health (NMDOH) has organized\ncommunity vaccination clinics, particularly in affected areas like Lea County, to increase\nMMR vaccination coverage. \n• Public Awareness Campaigns: Efforts are underway to educate the public about\nmeasles symptoms, transmission, and the importance of vaccination. The NMDOH has\nestablished a helpline staffed by nurses to provide guidance in English and Spanish\nrelated to measles and vaccination questions. \nSTATE VACCINATED WITH AT\nLEAST 1 DOSE\nNOT\nVACCINATED\nUNKOWN TOTAL CASES\nTX 5 80 138 223\nNM 1 27 5 33"
+    },
+    {
+      "slide_number": 6,
+      "slide_title": "BY THE NUMBERS",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "COUNTYMEASLES CASES",
+          "content": [
+            "% KINDERGARTENERS"
+          ]
+        },
+        {
+          "heading": "COUNTY WITH MMR VACCINATION RATES",
+          "content": [
+            "BELOW HERD IMMUNITY LEVELS (95%)",
+            "Dallam 5 90.96% 3",
+            "Dawson 10 (+1) 88.08% 4",
+            "Ector 2 91.28% 5",
+            "Gaines 156 (+19) 82.97% 3",
+            "Lubbock 3 92.25% 8",
+            "Lynn 2 92.16% 2",
+            "Martin 3 93.73 1",
+            "Terry 32 (+3) 95.52% 2",
+            "Yoakum 10 (+2) 92.50% 1"
+          ]
+        },
+        {
+          "heading": "NEW MEXICO",
+          "content": [
+            "Eddy 1 (+1) ?",
+            "Lea 32 (+2) 95% for those 18 years or younger 2023-2024 School Vaccination Coverage Levels by District/Private School and County - Kindergarten (XLS)",
+            "TX Measles Outbreak – 11 March 2025, NM Measles Outbreak – 11 March 2025"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[COUNTYMEASLES CASES]\n% KINDERGARTENERS\n[COUNTY WITH MMR VACCINATION RATES]\nBELOW HERD IMMUNITY LEVELS (95%)\nDallam 5 90.96% 3\nDawson 10 (+1) 88.08% 4\nEctor 2 91.28% 5\nGaines 156 (+19) 82.97% 3\nLubbock 3 92.25% 8\nLynn 2 92.16% 2\nMartin 3 93.73 1\nTerry 32 (+3) 95.52% 2\nYoakum 10 (+2) 92.50% 1\n[NEW MEXICO]\nEddy 1 (+1) ?\nLea 32 (+2) 95% for those 18 years or younger 2023-2024 School Vaccination Coverage Levels by District/Private School and County - Kindergarten (XLS)\nTX Measles Outbreak – 11 March 2025, NM Measles Outbreak – 11 March 2025",
+      "full_slide_text": "BY THE NUMBERS\nTEXAS\nCOUNTYMEASLES CASES\n% KINDERGARTENERS\nVACCINATED (2023-2024)\nNUMBER OF SCHOOL DISTRICTS IN EACH\nCOUNTY WITH MMR VACCINATION RATES\nBELOW HERD IMMUNITY LEVELS (95%)\nDallam 5 90.96% 3\nDawson 10 (+1) 88.08% 4\nEctor 2 91.28% 5\nGaines 156 (+19) 82.97% 3\nLubbock 3 92.25% 8\nLynn 2 92.16% 2\nMartin 3 93.73 1\nTerry 32 (+3) 95.52% 2\nYoakum 10 (+2) 92.50% 1\nNEW MEXICO\nEddy 1 (+1) ?\nLea 32 (+2) 95% for those 18 years or younger\n2023-2024 School Vaccination Coverage Levels by District/Private School and County - Kindergarten (XLS)\nTX Measles Outbreak – 11 March 2025, NM Measles Outbreak – 11 March 2025"
+    },
+    {
+      "slide_number": 7,
+      "slide_title": "WHO IS ATRISK: Measles can be serious in any age group; however, the following are at",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "WHO IS ATRISK",
+          "content": [
+            "Measles can be serious in any age group; however, the following are at increased risk of complications from measles:",
+            "• Infants and children younger than 5 years of age",
+            "• Undernourished children (particularly those with Vitamin A deficiency)",
+            "• Pregnant women",
+            "• People with weakened immune systems (HIV/AIDS, cancer, or undergoing chemotherapy)"
+          ]
+        },
+        {
+          "heading": "COMMON SERIOUS COMPLICATIONS OF MEASLES",
+          "content": [
+            "• Pneumonia (lung infection): most common cause of measles-related death in children and can occur in 1-6% of cases.",
+            "• Otitis media (ear infection): occurs in 7-9% of patients and can lead to hearing loss.",
+            "• Diarrhea: affects 8% of patients and can lead to severe dehydration.",
+            "• Encephalitis (inflammation of the brain): occurs in 1 per 1,000 cases and can result in permanent brain damage (intellectual disability, seizures, blindness, deafness).",
+            "• Pregnancy complications: increased risk of miscarriage, preterm birth, low birth weight, and maternal death.",
+            "• Acute respiratory distress syndrome (ARDS): life-threatening breathing problem requiring mechanical ventilation (breathing machine) and high risk of death.",
+            "• Sepsis (overwhelming infection): measles weakens the immune system, leading to secondary bacterial infection, which is a significant cause of death in measles patients"
+          ]
+        },
+        {
+          "heading": "LONG-TERM COMPLICATION",
+          "content": [
+            "Subacute sclerosing panencephalitis (SSPE) is a rare but progressive and fatal neurological disorder resulting from a measles virus infection earlier in life. Typically presents 5-10 years after the initial measles infection (even though the person seemed to have fully recovered from it). There is a higher risk of developing SSPE if one had measles before 2 years of age."
+          ]
+        },
+        {
+          "heading": "INCUBATION PERIOD",
+          "content": [
+            "10–14 days (up to 20 days) after contact with the virus, before symptoms start Symptoms resemble those of upper respiratory tract infection:",
+            "• High fever (may spike up to 105°F or 40.6 °C)",
+            "• 3 Cs of measles: cough, coryza (runny nose), conjunctivitis (red, watery eyes)",
+            "• Sore throat",
+            "• Koplik spots: small bluish-white spots may appear inside the mouth 1-2 days before onset of rash and persist for 1-2 days after rash appears. Highly specific sign of measles."
+          ]
+        },
+        {
+          "heading": "PRODROMAL PHASE",
+          "content": [
+            "First symptoms appear (lasts 2-4 days)"
+          ]
+        },
+        {
+          "heading": "RASH PHASE",
+          "content": [
+            "2-4 days after symptoms begin Measles rash (flat to raised red spots) appears 2-4 days after fever onset.",
+            "Begins on the face and head, then spreads to the trunk and extremities, and may become confluent. Fades in the order it appeared over 3-5 days.",
+            "• Fever may continue or worsen",
+            "• 3 Cs persist",
+            "• Other symptoms: headache, muscle aches, sensitivity to light, diarrhea A person with measles is contagious even in the absence of symptoms, which spans the latter part of the incubation period (4 days before the",
+            "• nset of rash, until 4 days after the rash appears).",
+            "RECOVERY PHASE (if uncomplicated): Full recovery within 7 days after onset of rash Rash fades, and patient gradually returns to normal health.",
+            "Source: CDC, NEJM, WHO"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[WHO IS ATRISK]\nMeasles can be serious in any age group; however, the following are at increased risk of complications from measles:\n• Infants and children younger than 5 years of age\n• Undernourished children (particularly those with Vitamin A deficiency)\n• Pregnant women\n• People with weakened immune systems (HIV/AIDS, cancer, or undergoing chemotherapy)\n[COMMON SERIOUS COMPLICATIONS OF MEASLES]\n• Pneumonia (lung infection): most common cause of measles-related death in children and can occur in 1-6% of cases.\n• Otitis media (ear infection): occurs in 7-9% of patients and can lead to hearing loss.\n• Diarrhea: affects 8% of patients and can lead to severe dehydration.\n• Encephalitis (inflammation of the brain): occurs in 1 per 1,000 cases and can result in permanent brain damage (intellectual disability, seizures, blindness, deafness).\n• Pregnancy complications: increased risk of miscarriage, preterm birth, low birth weight, and maternal death.\n• Acute respiratory distress syndrome (ARDS): life-threatening breathing problem requiring mechanical ventilation (breathing machine) and high risk of death.\n• Sepsis (overwhelming infection): measles weakens the immune system, leading to secondary bacterial infection, which is a significant cause of death in measles patients\n[LONG-TERM COMPLICATION]\nSubacute sclerosing panencephalitis (SSPE) is a rare but progressive and fatal neurological disorder resulting from a measles virus infection earlier in life. Typically presents 5-10 years after the initial measles infection (even though the person seemed to have fully recovered from it). There is a higher risk of developing SSPE if one had measles before 2 years of age.\n[INCUBATION PERIOD]\n10–14 days (up to 20 days) after contact with the virus, before symptoms start Symptoms resemble those of upper respiratory tract infection:\n• High fever (may spike up to 105°F or 40.6 °C)\n• 3 Cs of measles: cough, coryza (runny nose), conjunctivitis (red, watery eyes)\n• Sore throat\n• Koplik spots: small bluish-white spots may appear inside the mouth 1-2 days before onset of rash and persist for 1-2 days after rash appears. Highly specific sign of measles.\n[PRODROMAL PHASE]\nFirst symptoms appear (lasts 2-4 days)\n[RASH PHASE]\n2-4 days after symptoms begin Measles rash (flat to raised red spots) appears 2-4 days after fever onset.\nBegins on the face and head, then spreads to the trunk and extremities, and may become confluent. Fades in the order it appeared over 3-5 days.\n• Fever may continue or worsen\n• 3 Cs persist\n• Other symptoms: headache, muscle aches, sensitivity to light, diarrhea A person with measles is contagious even in the absence of symptoms, which spans the latter part of the incubation period (4 days before the\n• nset of rash, until 4 days after the rash appears).\nRECOVERY PHASE (if uncomplicated): Full recovery within 7 days after onset of rash Rash fades, and patient gradually returns to normal health.\nSource: CDC, NEJM, WHO",
+      "full_slide_text": "WHO IS ATRISK: Measles can be serious in any age group; however, the following are at\nincreased risk of complications from measles:\n• Infants and children younger than 5 years of age\n• Undernourished children (particularly those with Vitamin A deficiency)\n• Pregnant women\n• People with weakened immune systems (HIV/AIDS, cancer, or undergoing\nchemotherapy)\nCOMMON SERIOUS COMPLICATIONS OF MEASLES:\n• Pneumonia (lung infection): most common cause of measles-related death in children\nand can occur in 1-6% of cases.\n• Otitis media (ear infection): occurs in 7-9% of patients and can lead to hearing loss.\n• Diarrhea: affects 8% of patients and can lead to severe dehydration.\n• Encephalitis (inflammation of the brain): occurs in 1 per 1,000 cases and can result in\npermanent brain damage (intellectual disability, seizures, blindness, deafness).\n• Pregnancy complications: increased risk of miscarriage, preterm birth, low birth\nweight, and maternal death.\n• Acute respiratory distress syndrome (ARDS): life-threatening breathing problem\nrequiring mechanical ventilation (breathing machine) and high risk of death.\n• Sepsis (overwhelming infection): measles weakens the immune system, leading to\nsecondary bacterial infection, which is a significant cause of death in measles patients\nLONG-TERM COMPLICATION:\nSubacute sclerosing panencephalitis (SSPE) is a rare but progressive and fatal neurological\ndisorder resulting from a measles virus infection earlier in life. Typically presents 5-10 years\nafter the initial measles infection (even though the person seemed to have fully recovered\nfrom it). There is a higher risk of developing SSPE if one had measles before 2 years of age.\nSIGNS, SYMPTOMS, AND COMPLICATIONS\nINCUBATION PERIOD: 10–14 days (up to 20 days) after contact with\nthe virus, before symptoms start\nSymptoms resemble those of upper respiratory tract infection:\n• High fever (may spike up to 105°F or 40.6 °C)\n• 3 Cs of measles: cough, coryza (runny nose), conjunctivitis (red,\nwatery eyes)\n• Sore throat\n• Koplik spots: small bluish-white spots may appear inside the mouth\n1-2 days before onset of rash and persist for 1-2 days after rash\nappears. Highly specific sign of measles.\nPRODROMAL PHASE: First symptoms appear (lasts 2-4 days)\nRASH PHASE: 2-4 days after symptoms begin\nMeasles rash (flat to raised red spots) appears 2-4 days after fever onset.\nBegins on the face and head, then spreads to the trunk and extremities,\nand may become confluent. Fades in the order it appeared over 3-5 days.\n• Fever may continue or worsen\n• 3 Cs persist\n• Other symptoms: headache, muscle aches, sensitivity to light, diarrhea\nA person with measles is contagious even in the absence of symptoms,\nwhich spans the latter part of the incubation period (4 days before the\nonset of rash, until 4 days after the rash appears).\nRECOVERY PHASE (if uncomplicated): Full recovery within 7 days\nafter onset of rash\nRash fades, and patient gradually returns to normal health.\nSource: CDC, NEJM, WHO"
+    },
+    {
+      "slide_number": 8,
+      "slide_title": "THE MEASLES, MUMPS,RUBELLA (MMR) VACCINE",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "VACCINATION SCHEDULE",
+          "content": [
+            "• Emergency vaccination: Administer an early dose of measles, mumps, and rubella (MMR) vaccine between 6 - 11 months.",
+            "• Administer a second dose at 12 - 15 months",
+            "• Administer a third dose at 4 - 6 years."
+          ]
+        },
+        {
+          "heading": "CHILDREN 12 MONTHS OR OLDER",
+          "content": [
+            "• Routine vaccination: 2 dose series. The first dose is administered at age 12 through 15 months, and the second dose at age 4 - 6 years.",
+            "• Emergency vaccination: Administer 2 doses. The minimum interval between doses 1 and 2 is 4 weeks for MMR and 3 months for MMRV."
+          ]
+        },
+        {
+          "heading": "EXPOSED TO MEASLES",
+          "content": [
+            "• Catch-up vaccination: Administer one dose immediately and follow with a second dose at least 28 days after the first.",
+            "• Administer MMR vaccine within 72 hours of measles exposure OR",
+            "• Administer immunoglobulin (IG) within 6 days of measles exposure. The recommended dose for intramuscular immunoglobulin (IMIG) is 0.5mL/kg, regardless of the contact’s immune status.",
+            "• Don't administer MMR vaccine and IG simultaneously, as this invalidates the vaccine."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "CDC, CDC, CDC, WHO, UNICEF, CHOP, TIME"
+          ]
+        },
+        {
+          "heading": "VACCINE EFFICACY",
+          "content": [
+            "The MMR vaccine is 93% effective against measles infection after 1 dose and 97% effective against measles infection after 2 doses. Receiving two doses of the measles vaccine protects individuals for life."
+          ]
+        },
+        {
+          "heading": "VACCINE SAFETY",
+          "content": [
+            "• The most common side effects include mild rash, fever, and pain at the injection site. Serious reactions to the vaccine are rare.",
+            "• MMR is contraindicated for individuals who are severely immunocompromised or allergic to any of its ingredients. HIV-positive individuals can receive MMR but not MMRV."
+          ]
+        },
+        {
+          "heading": "VACCINE AVAILABILITY",
+          "content": [
+            "• The two MMR vaccines available in the U.S. are M-M-R II® and PRIORIX®.",
+            "• Measles, mumps, rubella, and varicella (MMRV) vaccine is also available and marketed as ProQuad®."
+          ]
+        },
+        {
+          "heading": "TRANSPORTATION AND STORAGE",
+          "content": [
+            "• All three measles-containing vaccines require refrigeration during transport and storage.",
+            "• Specific temperature ranges vary by vaccine type.",
+            "• All three must be protected from light, which inactivates the vaccine."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[VACCINATION SCHEDULE]\n• Emergency vaccination: Administer an early dose of measles, mumps, and rubella (MMR) vaccine between 6 - 11 months.\n• Administer a second dose at 12 - 15 months\n• Administer a third dose at 4 - 6 years.\n[CHILDREN 12 MONTHS OR OLDER]\n• Routine vaccination: 2 dose series. The first dose is administered at age 12 through 15 months, and the second dose at age 4 - 6 years.\n• Emergency vaccination: Administer 2 doses. The minimum interval between doses 1 and 2 is 4 weeks for MMR and 3 months for MMRV.\n[EXPOSED TO MEASLES]\n• Catch-up vaccination: Administer one dose immediately and follow with a second dose at least 28 days after the first.\n• Administer MMR vaccine within 72 hours of measles exposure OR\n• Administer immunoglobulin (IG) within 6 days of measles exposure. The recommended dose for intramuscular immunoglobulin (IMIG) is 0.5mL/kg, regardless of the contact’s immune status.\n• Don't administer MMR vaccine and IG simultaneously, as this invalidates the vaccine.\n[SOURCES]\nCDC, CDC, CDC, WHO, UNICEF, CHOP, TIME\n[VACCINE EFFICACY]\nThe MMR vaccine is 93% effective against measles infection after 1 dose and 97% effective against measles infection after 2 doses. Receiving two doses of the measles vaccine protects individuals for life.\n[VACCINE SAFETY]\n• The most common side effects include mild rash, fever, and pain at the injection site. Serious reactions to the vaccine are rare.\n• MMR is contraindicated for individuals who are severely immunocompromised or allergic to any of its ingredients. HIV-positive individuals can receive MMR but not MMRV.\n[VACCINE AVAILABILITY]\n• The two MMR vaccines available in the U.S. are M-M-R II® and PRIORIX®.\n• Measles, mumps, rubella, and varicella (MMRV) vaccine is also available and marketed as ProQuad®.\n[TRANSPORTATION AND STORAGE]\n• All three measles-containing vaccines require refrigeration during transport and storage.\n• Specific temperature ranges vary by vaccine type.\n• All three must be protected from light, which inactivates the vaccine.",
+      "full_slide_text": "THE MEASLES, MUMPS,RUBELLA (MMR) VACCINE\nINFANTS 6-11 MONTHS\nVACCINATION SCHEDULE\n• Emergency vaccination: Administer an early dose of measles, mumps,\nand rubella (MMR) vaccine between 6 - 11 months.\n• Administer a second dose at 12 - 15 months\n• Administer a third dose at 4 - 6 years.\nCHILDREN 12 MONTHS OR OLDER\n• Routine vaccination: 2 dose series. The first dose is administered at age 12\nthrough 15 months, and the second dose at age 4 - 6 years.\n• Emergency vaccination: Administer 2 doses. The minimum interval\nbetween doses 1 and 2 is 4 weeks for MMR and 3 months for MMRV.\nTEENS AND ADULTS WITH NO EVIDENCE OF IMMUNITY\nPOST-EXPOSURE PROPHYLAXIS FOR UNVACCINATED INDIVIDUALS\nEXPOSED TO MEASLES\n• Catch-up vaccination: Administer one dose immediately and follow\nwith a second dose at least 28 days after the first.\n• Administer MMR vaccine within 72 hours of measles exposure OR\n• Administer immunoglobulin (IG) within 6 days of measles exposure. The\nrecommended dose for intramuscular immunoglobulin (IMIG) is\n0.5mL/kg, regardless of the contact’s immune status.\n• Don't administer MMR vaccine and IG simultaneously, as this\ninvalidates the vaccine.\nSOURCES: CDC, CDC, CDC, WHO, UNICEF, CHOP, TIME\nVACCINE EFFICACY: The MMR vaccine is 93% effective against\nmeasles infection after 1 dose and 97% effective against measles\ninfection after 2 doses. Receiving two doses of the measles vaccine\nprotects individuals for life.\nVACCINE SAFETY:\n• The most common side effects include mild rash, fever, and pain\nat the injection site. Serious reactions to the vaccine are rare.\n• MMR is contraindicated for individuals who are severely\nimmunocompromised or allergic to any of its ingredients. HIV-\npositive individuals can receive MMR but not MMRV.\nVACCINE AVAILABILITY:\n• The two MMR vaccines available in the U.S. are M-M-R II® and\nPRIORIX®.\n• Measles, mumps, rubella, and varicella (MMRV) vaccine is also\navailable and marketed as ProQuad®.\nTRANSPORTATION AND STORAGE:\n• All three measles-containing vaccines require refrigeration\nduring transport and storage.\n• Specific temperature ranges vary by vaccine type.\n• All three must be protected from light, which inactivates the\nvaccine."
+    },
+    {
+      "slide_number": 9,
+      "slide_title": "General",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "General Population Outbreak Area",
+            "• Enhanced Surveillance",
+            "• Collect Data",
+            "• Assemble outbreak response committee • Determine coverage in affected and surrounding areas",
+            "• Inform public and health authorities Unexposed Unexposed Exposed S Offer PEP (Vaccine, IG)",
+            "Educate about the modes of transmission to minimize spread Exposed S Index Case Confirm, and genotype (lab)",
+            "Proper Case Management Vaccinate",
+            "• r Exclude from",
+            "• utbreak area"
+          ]
+        },
+        {
+          "heading": "ABBREVIATIONS",
+          "content": [
+            "I = Immune; S = Susceptible; IG = Immunoglobulin; PEP = Post-exposure prophylaxis Measles virus transmission and measles disease burden can be mitigated through vaccination of susceptible persons, administration of post-exposure prophylaxis (vaccine and immunoglobulin), and social distancing techniques (isolation, quarantine, and exclusion). In elimination settings, where general population immunity is",
+            "high, outbreak response is prioritized in areas with a high risk of transmission or among persons at risk of severe disease."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "Public Health Response During Measles Outbreaks"
+          ]
+        },
+        {
+          "heading": "PRIORITY OF NEEDS",
+          "content": [
+            "Unexposed"
+          ]
+        },
+        {
+          "heading": "CONTAINMENT & CASE MANAGEMENT",
+          "content": [
+            "• Identification & Isolation: Isolate confirmed and suspected measles cases in hospitals (airborne precaution rooms) and at home.",
+            "• Quarantine & Contact Tracing: Identify exposed individuals and advise quarantine for those at risk.",
+            "• Hospital Support: Ensure adequate beds, staff, and supplies to manage cases.",
+            "Strict isolation measures to prevent nosocomial transmission."
+          ]
+        },
+        {
+          "heading": "HEALTHCARE SYSTEM SUPPORT",
+          "content": [
+            "• PPE: Ensure that PPE is available for doctors and hospital staff who may be examining and caring for infected individuals.",
+            "• Medical Supplies: Ensure hospitals and clinics have adequate stock of measles-related treatments, IV fluids, and ventilators.",
+            "• Healthcare Worker Support: Deploy additional staff where hospitals are",
+            "• verwhelmed.",
+            "• Surge Capacity Planning: Prepare for an increase in hospital admissions and",
+            "• utpatient cases."
+          ]
+        },
+        {
+          "heading": "SURVEILLANCE & DATA MONITORING",
+          "content": [
+            "• Real-Time Case Tracking: Strengthen surveillance systems to monitor new cases.",
+            "• Testing & Lab Support: Expand laboratory capacity to quickly confirm cases and identify outbreak trends."
+          ]
+        },
+        {
+          "heading": "VACCINATION CAMPAIGN & PUBLIC HEALTH MESSAGING",
+          "content": [
+            "• Emergency Vaccination Drives: Immediate measles-mumps-rubella vaccinations, targeting unvaccinated children and high-risk groups.",
+            "• Community Outreach: Public education on vaccination to combat misinformation and vaccine hesitancy.",
+            "• Mobile Vaccination Clinics: Deploy clinics in low-coverage areas, schools, and workplaces.",
+            "• Additional Vaccine Doses: Either MMR II or PRIORIX for prophylactic use.",
+            "• Post-exposure Prophylaxis: Human immunoglobulin (IG) given within 6 days",
+            "• f exposure to measles in susceptible individuals.",
+            "• Vitamin A Supplementation: The American Academy of Pediatrics recommends high doses of Vitamin A to all children with severe measles to reduce risk of death and complications.",
+            "Quarantine (If outside PEP window)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "General Population Outbreak Area\n• Enhanced Surveillance\n• Collect Data\n• Assemble outbreak response committee • Determine coverage in affected and surrounding areas\n• Inform public and health authorities Unexposed Unexposed Exposed S Offer PEP (Vaccine, IG)\nEducate about the modes of transmission to minimize spread Exposed S Index Case Confirm, and genotype (lab)\nProper Case Management Vaccinate\n• r Exclude from\n• utbreak area\n[ABBREVIATIONS]\nI = Immune; S = Susceptible; IG = Immunoglobulin; PEP = Post-exposure prophylaxis Measles virus transmission and measles disease burden can be mitigated through vaccination of susceptible persons, administration of post-exposure prophylaxis (vaccine and immunoglobulin), and social distancing techniques (isolation, quarantine, and exclusion). In elimination settings, where general population immunity is\nhigh, outbreak response is prioritized in areas with a high risk of transmission or among persons at risk of severe disease.\n[SOURCES]\nPublic Health Response During Measles Outbreaks\n[PRIORITY OF NEEDS]\nUnexposed\n[CONTAINMENT & CASE MANAGEMENT]\n• Identification & Isolation: Isolate confirmed and suspected measles cases in hospitals (airborne precaution rooms) and at home.\n• Quarantine & Contact Tracing: Identify exposed individuals and advise quarantine for those at risk.\n• Hospital Support: Ensure adequate beds, staff, and supplies to manage cases.\nStrict isolation measures to prevent nosocomial transmission.\n[HEALTHCARE SYSTEM SUPPORT]\n• PPE: Ensure that PPE is available for doctors and hospital staff who may be examining and caring for infected individuals.\n• Medical Supplies: Ensure hospitals and clinics have adequate stock of measles-related treatments, IV fluids, and ventilators.\n• Healthcare Worker Support: Deploy additional staff where hospitals are\n• verwhelmed.\n• Surge Capacity Planning: Prepare for an increase in hospital admissions and\n• utpatient cases.\n[SURVEILLANCE & DATA MONITORING]\n• Real-Time Case Tracking: Strengthen surveillance systems to monitor new cases.\n• Testing & Lab Support: Expand laboratory capacity to quickly confirm cases and identify outbreak trends.\n[VACCINATION CAMPAIGN & PUBLIC HEALTH MESSAGING]\n• Emergency Vaccination Drives: Immediate measles-mumps-rubella vaccinations, targeting unvaccinated children and high-risk groups.\n• Community Outreach: Public education on vaccination to combat misinformation and vaccine hesitancy.\n• Mobile Vaccination Clinics: Deploy clinics in low-coverage areas, schools, and workplaces.\n• Additional Vaccine Doses: Either MMR II or PRIORIX for prophylactic use.\n• Post-exposure Prophylaxis: Human immunoglobulin (IG) given within 6 days\n• f exposure to measles in susceptible individuals.\n• Vitamin A Supplementation: The American Academy of Pediatrics recommends high doses of Vitamin A to all children with severe measles to reduce risk of death and complications.\nQuarantine (If outside PEP window)",
+      "full_slide_text": "General\nPopulation\nOutbreak\nArea\n- Enhanced Surveillance\n-Collect Data\n• Assemble outbreak response committee • Determine coverage in affected and surrounding areas\n• Inform public and health authorities\nUnexposed\nUnexposed\nExposed S\nOffer PEP\n(Vaccine, IG)\nEducate about the modes of\ntransmission to minimize spread\nExposed S\nIndex Case\nConfirm, and\ngenotype (lab)\nProper Case\nManagement\nVaccinate\nor\nExclude from\noutbreak area\nABBREVIATIONS: I = Immune; S = Susceptible; IG = Immunoglobulin; PEP = Post-exposure prophylaxis\nMeasles virus transmission and measles disease burden can be mitigated through vaccination of susceptible\npersons, administration of post-exposure prophylaxis (vaccine and immunoglobulin), and social distancing\ntechniques (isolation, quarantine, and exclusion). In elimination settings, where general population immunity is\nhigh, outbreak response is prioritized in areas with a high risk of transmission or among persons at risk of severe\ndisease.\nSOURCES: Public Health Response During Measles Outbreaks\nPRIORITY OF NEEDS\nUnexposed\nCONTAINMENT & CASE MANAGEMENT\n- Identification & Isolation: Isolate confirmed and suspected measles cases in\nhospitals (airborne precaution rooms) and at home.\n- Quarantine & Contact Tracing: Identify exposed individuals and advise\nquarantine for those at risk.\n- Hospital Support: Ensure adequate beds, staff, and supplies to manage cases.\nStrict isolation measures to prevent nosocomial transmission.\nHEALTHCARE SYSTEM SUPPORT\n- PPE: Ensure that PPE is available for doctors and hospital staff who may be\nexamining and caring for infected individuals.\n- Medical Supplies: Ensure hospitals and clinics have adequate stock of measles-\nrelated treatments, IV fluids, and ventilators.\n- Healthcare Worker Support: Deploy additional staff where hospitals are\noverwhelmed.\n- Surge Capacity Planning: Prepare for an increase in hospital admissions and\noutpatient cases.\nSURVEILLANCE & DATA MONITORING\n- Real-Time Case Tracking: Strengthen surveillance systems to monitor new\ncases.\n- Testing & Lab Support: Expand laboratory capacity to quickly confirm cases\nand identify outbreak trends.\nVACCINATION CAMPAIGN & PUBLIC HEALTH MESSAGING\n- Emergency Vaccination Drives: Immediate measles-mumps-rubella\nvaccinations, targeting unvaccinated children and high-risk groups.\n- Community Outreach: Public education on vaccination to combat\nmisinformation and vaccine hesitancy.\n- Mobile Vaccination Clinics: Deploy clinics in low-coverage areas, schools, and\nworkplaces.\n- Additional Vaccine Doses: Either MMR II or PRIORIX for prophylactic use.\n- Post-exposure Prophylaxis: Human immunoglobulin (IG) given within 6 days\nof exposure to measles in susceptible individuals.\n- Vitamin A Supplementation: The American Academy of Pediatrics\nrecommends high doses of Vitamin A to all children with severe measles to\nreduce risk of death and complications.\nQuarantine\n(If outside\nPEP window)"
+    },
+    {
+      "slide_number": 10,
+      "slide_title": "* NOTE: Theinformation on this page has been gathered by reviewing",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Oklahoma",
+        "Pennsylvania",
+        "New York",
+        "Kentucky",
+        "Florida",
+        "California",
+        "Washington",
+        "Maryland",
+        "Georgia"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "* NOTE: Theinformation on this page has been gathered by reviewing data from state health departments, news media sources, and CORI"
+          ]
+        },
+        {
+          "heading": "PENNSYLVANIA 1",
+          "content": [
+            "OKLAHOMA 2 **"
+          ]
+        },
+        {
+          "heading": "RHODE ISLAND 1",
+          "content": [
+            "TEXAS 223 +4 ***"
+          ]
+        },
+        {
+          "heading": "TOTAL 283",
+          "content": [
+            "*** TEXAS CASES NOT ASSOCIATED WITH OUTBREAK",
+            "• 2 cases - Adults, Harris County (travel-related)",
+            "• 1 case - Infant, Travis County (travel-related)",
+            "• 1 case - Adult, Rockwell County (travel-related)"
+          ]
+        },
+        {
+          "heading": "TEXAS CASES ASSOCIATED WITH THE OUTBREAK",
+          "content": [
+            "223",
+            "As of 3/11/2025, 2300 hrs, EST, there are approximate 283 measles case across 13",
+            "States and NYC.",
+            "CDC has reported four measles outbreaks:",
+            "West Texas involving 9 counties; New Mexico involving 2 counties; Bergen County, New Jersey; and metro Atlanta, Georgia.",
+            "US Measles: Current Situation Summary As of 3/11/2025",
+            "• Measles poses a moderate to high risk for universities after Spring Break due to its extreme contagiousness and travel-related cases. Students returning from",
+            "• utbreak areas (e.g., New Mexico and West Texas) could introduce the virus, especially if exposed during travel and still in the 7-21day incubation period.",
+            "• While Yale requires the MMR vaccination, gaps exist due to exemptions, waning immunity, or unvaccinated international students.",
+            "• With rapid campus spread possible, vaccination checks, symptom monitoring, early detection, and isolation are crucial to prevention.",
+            "** THE OK CASES ARE ASSOCIATED WITH THE TX/NM OUTBREAKS"
+          ]
+        }
+      ],
+      "narrative_text_clean": "* NOTE: Theinformation on this page has been gathered by reviewing data from state health departments, news media sources, and CORI\n[PENNSYLVANIA 1]\nOKLAHOMA 2 **\n[RHODE ISLAND 1]\nTEXAS 223 +4 ***\n[TOTAL 283]\n*** TEXAS CASES NOT ASSOCIATED WITH OUTBREAK\n• 2 cases - Adults, Harris County (travel-related)\n• 1 case - Infant, Travis County (travel-related)\n• 1 case - Adult, Rockwell County (travel-related)\n[TEXAS CASES ASSOCIATED WITH THE OUTBREAK]\n223\nAs of 3/11/2025, 2300 hrs, EST, there are approximate 283 measles case across 13\nStates and NYC.\nCDC has reported four measles outbreaks:\nWest Texas involving 9 counties; New Mexico involving 2 counties; Bergen County, New Jersey; and metro Atlanta, Georgia.\nUS Measles: Current Situation Summary As of 3/11/2025\n• Measles poses a moderate to high risk for universities after Spring Break due to its extreme contagiousness and travel-related cases. Students returning from\n• utbreak areas (e.g., New Mexico and West Texas) could introduce the virus, especially if exposed during travel and still in the 7-21day incubation period.\n• While Yale requires the MMR vaccination, gaps exist due to exemptions, waning immunity, or unvaccinated international students.\n• With rapid campus spread possible, vaccination checks, symptom monitoring, early detection, and isolation are crucial to prevention.\n** THE OK CASES ARE ASSOCIATED WITH THE TX/NM OUTBREAKS",
+      "full_slide_text": "283*\n* NOTE: Theinformation on this page has been gathered by reviewing\ndata from state health departments, news media sources, and CORI\nSTATE CASES\nALASKA 2\nCALIFORNIA 5\nFLORIDA 1\nGEORGIA 3\nKENTUCKY 1\nMARYLAND 1\nNEW MEXICO 33\nNEW YORK CITY 2\nNEW JERSEY 3\nPENNSYLVANIA 1\nOKLAHOMA 2 **\nRHODE ISLAND 1\nTEXAS 223 +4 ***\nWASHINGTON 1\nTOTAL 283\n*** TEXAS CASES NOT ASSOCIATED WITH OUTBREAK\n• 2 cases - Adults, Harris County (travel-related)\n• 1 case - Infant, Travis County (travel-related)\n• 1 case - Adult, Rockwell County (travel-related)\nTEXAS CASES ASSOCIATED WITH THE OUTBREAK: 223\nAs of 3/11/2025, 2300 hrs, EST, there are\napproximate 283 measles case across 13\nStates and NYC.\nCDC has reported four measles outbreaks:\nWest Texas involving 9 counties; New Mexico\ninvolving 2 counties; Bergen County, New\nJersey; and metro Atlanta, Georgia.\nUS Measles: Current Situation Summary\nAs of 3/11/2025\n• Measles poses a moderate to high risk for universities after Spring Break due to its extreme contagiousness and travel-related cases. Students returning from\noutbreak areas (e.g., New Mexico and West Texas) could introduce the virus, especially if exposed during travel and still in the 7-21day incubation period.\n• While Yale requires the MMR vaccination, gaps exist due to exemptions, waning immunity, or unvaccinated international students.\n• With rapid campus spread possible, vaccination checks, symptom monitoring, early detection, and isolation are crucial to prevention.\n** THE OK CASES ARE ASSOCIATED WITH THE TX/NM OUTBREAKS\nSMALL OUTBREAK (3-9)\nMEDIUM OUTBREAK( 10 - 49)\nLARGE OUTBREAK (50 OR MORE)"
+    },
+    {
+      "slide_number": 11,
+      "slide_title": "Contributors",
+      "slide_category": "contributors",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "CONTACTS AND CONTRIBUTORS",
+          "content": [
+            "TheVirtual Medical Operations Center Briefs (VMOC) were created as a service-learning project by faculty and graduate students at the Yale School of Public Health in response to the 2010 Haiti Earthquake. Each year, the VMOC Briefs are produced by students enrolled in EHS 581 - Public Health Emergencies: Disaster Planning and Response. These briefs compile diverse information sources - including status reports, maps, news articles, and web",
+            "content—into a single, easily digestible document that can be widely shared and used interactively.",
+            "Key features of this report include:",
+            "• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.",
+            "• Accessibility: Designed for easy reading, wide distribution, and interactive use.",
+            "• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.",
+            "The students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.",
+            "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health Yale MPH Student Contributors:",
+            "Vanessa Evardone Lucy Gilchrist Nayeli Gonzalez-Vazquez Monica Gomes Rachel Kane Nathan Lai Elly Maldur Shoa Moosavi Bryn Redal Christina Tong Editor's Notes #1 SINCE 1 JAN TEST RESULTS = 42,211(2006)"
+          ]
+        },
+        {
+          "heading": "TOTAL TEST RESULTS SICNE 1 AUG",
+          "content": [
+            "169,332"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CONTACTS AND CONTRIBUTORS]\nTheVirtual Medical Operations Center Briefs (VMOC) were created as a service-learning project by faculty and graduate students at the Yale School of Public Health in response to the 2010 Haiti Earthquake. Each year, the VMOC Briefs are produced by students enrolled in EHS 581 - Public Health Emergencies: Disaster Planning and Response. These briefs compile diverse information sources - including status reports, maps, news articles, and web\ncontent—into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health Yale MPH Student Contributors:\nVanessa Evardone Lucy Gilchrist Nayeli Gonzalez-Vazquez Monica Gomes Rachel Kane Nathan Lai Elly Maldur Shoa Moosavi Bryn Redal Christina Tong Editor's Notes #1 SINCE 1 JAN TEST RESULTS = 42,211(2006)\n[TOTAL TEST RESULTS SICNE 1 AUG]\n169,332",
+      "full_slide_text": "CONTACTS AND CONTRIBUTORS\nTheVirtual Medical Operations Center Briefs (VMOC) were created as a service-learning project by faculty and graduate students at the Yale School of\nPublic Health in response to the 2010 Haiti Earthquake. Each year, the VMOC Briefs are produced by students enrolled in EHS 581 - Public Health\nEmergencies: Disaster Planning and Response. These briefs compile diverse information sources - including status reports, maps, news articles, and web\ncontent—into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu\nLecturer, Department of Environmental Health Sciences, Yale School of Public Health\nYale MPH Student Contributors:\nVanessa Evardone\nLucy Gilchrist\nNayeli Gonzalez-Vazquez\nMonica Gomes\nRachel Kane\nNathan Lai\nElly Maldur\nShoa Moosavi\nBryn Redal\nChristina Tong\n\nEditor's Notes\n#1 SINCE 1 JAN TEST RESULTS = 42,211(2006)\nTOTAL TEST RESULTS SICNE 1 AUG: 169,332"
+    }
+  ]
+}

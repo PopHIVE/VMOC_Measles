@@ -1,0 +1,1891 @@
+"""
+02_extract_quantitative_tables.py
+
+Scrapes quantitative epidemiological data across all 77 archived Yale VMoC Measles
+Special Reports (March 4, 2025 – December 6, 2026) into structured, analysis-ready
+CSV tables organized by geography and time under `data/tables/`:
+
+  1. `americas_country_morbidity_by_report.csv` (Country-level cases, hospitalizations, deaths over time)
+  2. `us_state_cases_by_report.csv` (All US states + DC + NYC panel across all 77 reports)
+  3. `canada_province_cases_by_report.csv` (Canadian provinces & territories over time)
+  4. `mexico_state_cases_by_report.csv` (Mexican states confirmed & probable cases & deaths over time)
+  5. `subnational_county_department_cases_by_report.csv` (US counties & Latin American departments over time)
+  6. `utah_wastewater_surveillance_by_report.csv` (Utah LHD wastewater detections over time)
+  7. `demographics_and_vaccination_by_report.csv` (Age, MMR vaccination status, and kindergarten MMR coverage)
+  8. `master_geography_time_panel.csv` (Harmonized multi-level geography x time panel across region/country/admin1/admin2)
+"""
+
+import csv
+import glob
+import json
+import os
+import re
+from typing import Optional
+
+import fitz  # PyMuPDF
+
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW_DIR = os.path.join(REPO_ROOT, "raw")
+TR_DIR = os.path.join(RAW_DIR, "slideshare_transcripts")
+TABLES_DIR = os.path.join(REPO_ROOT, "data", "tables")
+
+# Canonical US jurisdictions (50 states + DC + NYC)
+US_JURISDICTIONS = {
+    "ALABAMA": ("Alabama", "AL", "01"),
+    "ALASKA": ("Alaska", "AK", "02"),
+    "ARIZONA": ("Arizona", "AZ", "04"),
+    "ARKANSAS": ("Arkansas", "AR", "05"),
+    "CALIFORNIA": ("California", "CA", "06"),
+    "COLORADO": ("Colorado", "CO", "08"),
+    "CONNECTICUT": ("Connecticut", "CT", "09"),
+    "DELAWARE": ("Delaware", "DE", "10"),
+    "DISTRICT OF COLUMBIA": ("District of Columbia", "DC", "11"),
+    "FLORIDA": ("Florida", "FL", "12"),
+    "GEORGIA": ("Georgia", "GA", "13"),
+    "HAWAII": ("Hawaii", "HI", "15"),
+    "IDAHO": ("Idaho", "ID", "16"),
+    "ILLINOIS": ("Illinois", "IL", "17"),
+    "INDIANA": ("Indiana", "IN", "18"),
+    "IOWA": ("Iowa", "IA", "19"),
+    "KANSAS": ("Kansas", "KS", "20"),
+    "KENTUCKY": ("Kentucky", "KY", "21"),
+    "LOUISIANA": ("Louisiana", "LA", "22"),
+    "MAINE": ("Maine", "ME", "23"),
+    "MARYLAND": ("Maryland", "MD", "24"),
+    "MASSACHUSETTS": ("Massachusetts", "MA", "25"),
+    "MICHIGAN": ("Michigan", "MI", "26"),
+    "MINNESOTA": ("Minnesota", "MN", "27"),
+    "MISSISSIPPI": ("Mississippi", "MS", "28"),
+    "MISSOURI": ("Missouri", "MO", "29"),
+    "MONTANA": ("Montana", "MT", "30"),
+    "NEBRASKA": ("Nebraska", "NE", "31"),
+    "NEVADA": ("Nevada", "NV", "32"),
+    "NEW HAMPSHIRE": ("New Hampshire", "NH", "33"),
+    "NEW JERSEY": ("New Jersey", "NJ", "34"),
+    "NEW MEXICO": ("New Mexico", "NM", "35"),
+    "NEW YORK": ("New York", "NY", "36"),
+    "NEW YORK STATE": ("New York", "NY", "36"),
+    "NEW YORK CITY": ("New York City", "NYC", "3651000"),
+    "NORTH CAROLINA": ("North Carolina", "NC", "37"),
+    "NORTH DAKOTA": ("North Dakota", "ND", "38"),
+    "OHIO": ("Ohio", "OH", "39"),
+    "OKLAHOMA": ("Oklahoma", "OK", "40"),
+    "OREGON": ("Oregon", "OR", "41"),
+    "PENNSYLVANIA": ("Pennsylvania", "PA", "42"),
+    "RHODE ISLAND": ("Rhode Island", "RI", "44"),
+    "SOUTH CAROLINA": ("South Carolina", "SC", "45"),
+    "SOUTH DAKOTA": ("South Dakota", "SD", "46"),
+    "SOUTH SAKOTA": ("South Dakota", "SD", "46"),  # slide typo normalized
+    "TENNESSEE": ("Tennessee", "TN", "47"),
+    "TEXAS": ("Texas", "TX", "48"),
+    "UTAH": ("Utah", "UT", "49"),
+    "VERMONT": ("Vermont", "VT", "50"),
+    "VIRGINIA": ("Virginia", "VA", "51"),
+    "WASHINGTON": ("Washington", "WA", "53"),
+    "WEST VIRGINIA": ("West Virginia", "WV", "54"),
+    "WISCONSIN": ("Wisconsin", "WI", "55"),
+    "WYOMING": ("Wyoming", "WY", "56"),
+}
+
+US_ABBR_MAP = {
+    "TX": ("Texas", "TX", "48"),
+    "NM": ("New Mexico", "NM", "35"),
+    "OK": ("Oklahoma", "OK", "40"),
+    "KS": ("Kansas", "KS", "20"),
+}
+
+AMERICAS_COUNTRIES = {
+    "US": ("United States", "USA", "North America"),
+    "UNITED STATES": ("United States", "USA", "North America"),
+    "USA": ("United States", "USA", "North America"),
+    "CANADA": ("Canada", "CAN", "North America"),
+    "MEXICO": ("Mexico", "MEX", "North America"),
+    "BELIZE": ("Belize", "BLZ", "Central America"),
+    "COSTA RICA": ("Costa Rica", "CRI", "Central America"),
+    "EL SALVADOR": ("El Salvador", "SLV", "Central America"),
+    "GUATEMALA": ("Guatemala", "GTM", "Central America"),
+    "HONDURAS": ("Honduras", "HND", "Central America"),
+    "NICARAGUA": ("Nicaragua", "NIC", "Central America"),
+    "PANAMA": ("Panama", "PAN", "Central America"),
+    "ARGENTINA": ("Argentina", "ARG", "South America"),
+    "BOLIVIA": ("Bolivia", "BOL", "South America"),
+    "BRAZIL": ("Brazil", "BRA", "South America"),
+    "CHILE": ("Chile", "CHL", "South America"),
+    "COLOMBIA": ("Colombia", "COL", "South America"),
+    "ECUADOR": ("Ecuador", "ECU", "South America"),
+    "PARAGUAY": ("Paraguay", "PRY", "South America"),
+    "PERU": ("Peru", "PER", "South America"),
+    "URUGUAY": ("Uruguay", "URY", "South America"),
+    "VENEZUELA": ("Venezuela", "VEN", "South America"),
+    "BONAIRE": ("Bonaire", "BES", "Caribbean"),
+    "CARIBBEAN": ("Caribbean (unspecified PAHO)", "CARIB", "Caribbean"),
+    "THE CARIBBEAN": ("Caribbean (unspecified PAHO)", "CARIB", "Caribbean"),
+    "THE CARRIBEAN": ("Caribbean (unspecified PAHO)", "CARIB", "Caribbean"),
+    "CARRIBEAN": ("Caribbean (unspecified PAHO)", "CARIB", "Caribbean"),
+}
+
+CANADA_PROVINCES = {
+    "ALBERTA": ("Alberta", "AB"),
+    "BRITISH COLUMBIA": ("British Columbia", "BC"),
+    "BRITISH COLOMBIA": ("British Columbia", "BC"),
+    "MANITOBA": ("Manitoba", "MB"),
+    "NEW BRUNSWICK": ("New Brunswick", "NB"),
+    "NEWFOUNDLAND AND LABRADOR": ("Newfoundland and Labrador", "NL"),
+    "NORTHWEST TERRITORIES": ("Northwest Territories", "NT"),
+    "NOVA SCOTIA": ("Nova Scotia", "NS"),
+    "NUNAVUT": ("Nunavut", "NU"),
+    "ONTARIO": ("Ontario", "ON"),
+    "PRINCE EDWARD ISLAND": ("Prince Edward Island", "PE"),
+    "PRINCE EDWARDS ISLAND": ("Prince Edward Island", "PE"),
+    "QUEBEC": ("Quebec", "QC"),
+    "QUÉBEC": ("Quebec", "QC"),
+    "SASKATCHEWAN": ("Saskatchewan", "SK"),
+    "SKATCHEWAN": ("Saskatchewan", "SK"),
+    "SKATCHEWANAS": ("Saskatchewan", "SK"),
+    "YUKON": ("Yukon", "YT"),
+}
+
+MEXICO_STATES = {
+    "AGUASCALIENTES": "Aguascalientes",
+    "BAJA": "Baja California",
+    "BAJA CALIFORNIA": "Baja California",
+    "BAJA SUR": "Baja California Sur",
+    "BAJA CALIFORNIA SUR": "Baja California Sur",
+    "CAMPECHE": "Campeche",
+    "CHIAPAS": "Chiapas",
+    "CHIHUAHUA": "Chihuahua",
+    "CIUDAD DE MEXICO": "Ciudad de México",
+    "CIUDAD DE MÉXICO": "Ciudad de México",
+    "MEXICO CITY": "Ciudad de México",
+    "MÉXICO CITY": "Ciudad de México",
+    "COAHUILA": "Coahuila",
+    "COLIMA": "Colima",
+    "DURANGO": "Durango",
+    "GUANAJUATO": "Guanajuato",
+    "GUERRERO": "Guerrero",
+    "HIDALGO": "Hidalgo",
+    "JALISCO": "Jalisco",
+    "MEXICO": "Estado de México",
+    "MÉXICO": "Estado de México",
+    "MEXICO STATE": "Estado de México",
+    "MÉXICO STATE": "Estado de México",
+    "ESTADO DE MEXICO": "Estado de México",
+    "ESTADO DE MÉXICO": "Estado de México",
+    "MICHOACAN": "Michoacán",
+    "MICHOACÁN": "Michoacán",
+    "MORELOS": "Morelos",
+    "NAYARIT": "Nayarit",
+    "NUEVO LEON": "Nuevo León",
+    "NUEVO LEÓN": "Nuevo León",
+    "OAXACA": "Oaxaca",
+    "PUEBLA": "Puebla",
+    "QUERETARO": "Querétaro",
+    "QUERÉTARO": "Querétaro",
+    "QUINTANA ROO": "Quintana Roo",
+    "SAN LUIS POTOSI": "San Luis Potosí",
+    "SAN LUIS POTOSÍ": "San Luis Potosí",
+    "SINALOA": "Sinaloa",
+    "SONORA": "Sonora",
+    "TABASCO": "Tabasco",
+    "TAMAULIPAS": "Tamaulipas",
+    "TLAXCALA": "Tlaxcala",
+    "VERACRUZ": "Veracruz",
+    "YUCATAN": "Yucatán",
+    "YUCATÁN": "Yucatán",
+    "ZACATECAS": "Zacatecas",
+}
+
+BOLIVIA_DEPTS = {
+    "SANTA CRUZ": "Santa Cruz",
+    "LA PAZ": "La Paz",
+    "COCHABAMBA": "Cochabamba",
+    "POTOSI": "Potosí",
+    "POTOSÍ": "Potosí",
+    "BENI": "Beni",
+    "ORURO": "Oruro",
+    "CHUQUISACA": "Chuquisaca",
+    "TARIJA": "Tarija",
+    "PANDO": "Pando",
+}
+
+PERU_DEPTS = {
+    "PUNO": "Puno",
+    "AREQUIPA": "Arequipa",
+    "LORETO": "Loreto",
+    "MADRE DE DIOS": "Madre de Dios",
+    "CUSCO": "Cusco",
+    "AMAZONAS": "Amazonas",
+    "CALLAO": "Callao",
+    "UCAYALI": "Ucayali",
+    "JUNIN": "Junín",
+    "JUNÍN": "Junín",
+    "LIMA": "Lima",
+    "LAMBAYEQUE": "Lambayeque",
+    "TACNA": "Tacna",
+    "AYACUCHO": "Ayacucho",
+    "AYACUCHOC": "Ayacucho",
+    "HUANUCO": "Huánuco",
+    "HUÁNUCO": "Huánuco",
+    "CAJAMARCA": "Cajamarca",
+    "MOQUEGUA": "Moquegua",
+    "APURIMAC": "Apurímac",
+    "APURÍMAC": "Apurímac",
+}
+
+GUATEMALA_DEPTS = {
+    "GUATEMALA": "Guatemala",
+    "SOLOLA": "Sololá",
+    "SOLOLÁ": "Sololá",
+    "SOLOLAS": "Sololá",
+    "QUICHE": "Quiché",
+    "QUICHÉ": "Quiché",
+    "TOTONICAPAN": "Totonicapán",
+    "TOTONICAPÁN": "Totonicapán",
+    "QUETZALTENANGO": "Quetzaltenango",
+    "CHIMALTENANGO": "Chimaltenango",
+    "HUEHUETENANGO": "Huehuetenango",
+    "IZABAL": "Izabal",
+    "RETALHULEU": "Retalhuleu",
+    "ESCUINTLA": "Escuintla",
+    "SACATEPEQUEZ": "Sacatepéquez",
+    "SACATEPÉQUEZ": "Sacatepéquez",
+    "ALTA VERAPAZ": "Alta Verapaz",
+    "BAJA VERAPAZ": "Baja Verapaz",
+    "JALAPA": "Jalapa",
+    "EL PROGRESO": "El Progreso",
+    "SAN MARCOS": "San Marcos",
+    "SUCHITEPEQUEZ": "Suchitepéquez",
+    "SUCHITEPÉQUEZ": "Suchitepéquez",
+    "PETEN": "Petén",
+    "PETÉN": "Petén",
+    "JUTIAPA": "Jutiapa",
+    "SANTA ROSA": "Santa Rosa",
+    "CHIQUIMULA": "Chiquimula",
+    "ZACAPA": "Zacapa",
+}
+
+
+def split_slides(text: str, n_slides: int) -> list[tuple[int, str]]:
+    m1 = re.search(r"(?:^|\n)1\.\n", text)
+    if not m1:
+        return [(1, text)]
+    pos1_body = m1.end()
+    markers = [(1, m1.start(), pos1_body)]
+    last_k = 1
+    for m in re.finditer(r"\n\n(\d{1,2})\.\n", text[pos1_body:]):
+        k = int(m.group(1))
+        if last_k < k <= n_slides:
+            markers.append((k, pos1_body + m.start(), pos1_body + m.end()))
+            last_k = k
+    by_k = {}
+    for idx, (k, s_start, s_body) in enumerate(markers):
+        next_start = markers[idx + 1][1] if idx + 1 < len(markers) else len(text)
+        by_k[k] = text[s_body:next_start].strip()
+    return [(k, by_k.get(k, "")) for k in range(1, n_slides + 1)]
+
+
+def parse_int_token(s: str) -> Optional[int]:
+    s = s.strip().replace(",", "").replace("*", "").replace("+", "")
+    if s in ("-", "—", "N/A", ""):
+        return None
+    # Handle typos like "12.846" when 3 digits follow dot
+    if re.match(r"^\d{1,3}\.\d{3}$", s):
+        s = s.replace(".", "")
+    if re.match(r"^\d+$", s):
+        return int(s)
+    return None
+
+
+def extract_nums_and_deltas(rest: str) -> tuple[list[Optional[int]], list[Optional[int]]]:
+    """
+    Parse a sequence of numeric tokens with optional parenthesized deltas, e.g.:
+      "1,933 (+48) 0 2,288 3 4221" -> nums=[1933, 0, 2288, 3, 4221], deltas=[48, None, None, None, None]
+      "32, 575" -> normalize comma-space inside thousand separators first!
+      "2.027" -> normalize dot thousand separator!
+    """
+    s = re.sub(r"(\d),\s+(\d{3}\b)", r"\1,\2", rest)
+    s = re.sub(r"\b(\d{1,3})\.(\d{3})\b", r"\1,\2", s)
+    # Normalize "595(+36)" -> "595 (+36)"
+    s = re.sub(r"(\d)\(", r"\1 (", s)
+    # Remove trailing asterisks/pluses attached to numbers like "5,148*+"
+    s = re.sub(r"(\d)[*+]+", r"\1", s)
+
+    tokens = re.findall(r"\([+\-]?\d[\d,]*\)|-|\b\d[\d,]*\b", s)
+    nums = []
+    deltas = []
+    for tok in tokens:
+        if tok.startswith("(") and tok.endswith(")"):
+            dval = int(tok[1:-1].replace(",", "").replace("+", ""))
+            if deltas:
+                deltas[-1] = dval
+        elif tok == "-":
+            nums.append(None)
+            deltas.append(None)
+        else:
+            nums.append(parse_int_token(tok))
+            deltas.append(None)
+    return nums, deltas
+
+
+def extract_as_of_date(txt: str, default_date: str) -> str:
+    m = re.search(
+        r"(?:AS OF|Data as of|DATA CURRENT:?|through)\s*(?:\d{3,4}\s*(?:hours|hrs\.?)\s*(?:EDT|EST)?\s*(?:on|,)?\s*)?([A-Za-z]+\s+\d{1,2},?\s+202[56]|\d{1,2}\s+[A-Za-z]+\.?\s+202[56]|\d{1,2}/\d{1,2}/202[56])",
+        txt,
+        re.I,
+    )
+    if m:
+        return m.group(1).strip()
+    return default_date
+
+
+# ==============================================================================
+# 1. AMERICAS COUNTRY MORBIDITY & MORTALITY PARSER
+# ==============================================================================
+def parse_americas_morbidity_slide(report_id: str, rdate: str, slide_num: int, txt: str) -> list[dict]:
+    if "MORBIDITY AND MORTALITY" not in txt.upper() or "COUNTRY" not in txt.upper():
+        return []
+    # Skip global epidemiology slide (Kyrgyzstan / Romania)
+    if "KYRGYZSTAN" in txt.upper() and "NORTH AMERICA" not in txt.upper():
+        return []
+
+    idx = txt.upper().find("MORBIDITY AND MORTALITY")
+    sub = txt[idx:]
+    lines = [ln.strip() for ln in sub.splitlines() if ln.strip()]
+
+    # Detect schema from header block (first 14 lines)
+    hdr_block = " ".join(lines[:14]).upper()
+    has_2026_2025 = ("2026" in hdr_block and "2025" in hdr_block)
+    has_hosp = ("HOSPITALIZATION" in hdr_block)
+
+    rows = []
+    seen_countries = set()
+    as_of = extract_as_of_date(txt, rdate)
+
+    # Pre-join multiline country entries where parenthetical note wraps onto next line,
+    # e.g., "BELIZE (JULY 2025- OUTBREAK\nOVER)\n34 0"
+    merged_lines = []
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+        if "(" in ln and ")" not in ln and i + 1 < len(lines):
+            ln = ln + " " + lines[i + 1]
+            i += 1
+            if not re.search(r"\d", ln.split(")")[-1]) and i + 1 < len(lines) and re.match(r"^[\d,\s(+\-)]+$", lines[i + 1]):
+                ln = ln + " " + lines[i + 1]
+                i += 1
+        merged_lines.append(ln)
+        i += 1
+
+    for ln in merged_lines[1:]:
+        uln = ln.upper()
+        if uln.startswith("PORTALS, BLOGS") or uln.startswith("YALE SCHOOL") or uln.startswith("OUTLOOK:") or uln.startswith("LINKS"):
+            break
+        if re.match(r"^TOTALS?\s+[\d,]", uln):
+            break
+        if "ACTIVE OUTBREAK" in uln or uln in ("NORTH AMERICA", "CENTRAL AMERICA", "SOUTH AMERICA", "THE CARIBBEAN"):
+            continue
+
+        # Strip parenthetical text notes attached to country name like "BELIZE (NO UPDATE) 34 0"
+        ln_clean = re.sub(r"\([A-Za-z][^)]*\)", " ", ln)
+        # Strip footnote markers (* or + attached to letters/words, NOT inside (+123) deltas!)
+        ln_clean = re.sub(r"(?<!\()\*+|\+(?!\d)", " ", ln_clean)
+        ln_clean = re.sub(r"\s+", " ", ln_clean).strip()
+
+        matched_country = None
+        rest = ""
+        for cname in sorted(AMERICAS_COUNTRIES.keys(), key=len, reverse=True):
+            if ln_clean.upper().startswith(cname + " "):
+                matched_country = AMERICAS_COUNTRIES[cname]
+                rest = ln_clean[len(cname):].strip()
+                break
+        if not matched_country or not re.search(r"\d", rest):
+            continue
+        # Reject prose footnote sentences (e.g. "Canada lost its measles elimination status on 10 November 2025...")
+        if re.search(r"[A-Za-z]{3,}", rest):
+            continue
+        if matched_country[1] in seen_countries:
+            continue
+        seen_countries.add(matched_country[1])
+
+        nums, deltas = extract_nums_and_deltas(rest)
+        if not nums:
+            continue
+
+        std_country, iso3, subregion = matched_country
+        rec = {
+            "report_date": rdate,
+            "data_as_of": as_of,
+            "report_id": report_id,
+            "subregion": subregion,
+            "country": std_country,
+            "iso3": iso3,
+            "cases_2025": None,
+            "deaths_2025": None,
+            "cases_2026": None,
+            "deaths_2026": None,
+            "cases_cumulative": None,
+            "hospitalizations_cumulative": None,
+            "deaths_cumulative": None,
+            "new_cases_reported": None,
+            "new_deaths_reported": None,
+            "source_slide": slide_num,
+        }
+
+        if has_2026_2025 and len(nums) >= 5:
+            rec["cases_2026"] = nums[0]
+            rec["deaths_2026"] = nums[1]
+            rec["cases_2025"] = nums[2]
+            rec["deaths_2025"] = nums[3]
+            rec["cases_cumulative"] = nums[4]
+            if rec["deaths_2026"] is not None and rec["deaths_2025"] is not None:
+                rec["deaths_cumulative"] = rec["deaths_2026"] + rec["deaths_2025"]
+            rec["new_cases_reported"] = deltas[0]
+            rec["new_deaths_reported"] = deltas[1]
+        elif has_hosp and len(nums) >= 3:
+            rec["cases_2025"] = nums[0]
+            rec["cases_cumulative"] = nums[0]
+            rec["hospitalizations_cumulative"] = nums[1]
+            rec["deaths_2025"] = nums[2]
+            rec["deaths_cumulative"] = nums[2]
+            rec["new_cases_reported"] = deltas[0]
+        else:
+            # COUNTRY | CONFIRMED CASES | DEATHS (2025 or early Jan 2026 cumulative)
+            cval = nums[0]
+            dval = nums[1] if len(nums) >= 2 else 0
+            if rdate < "2026-01-01":
+                rec["cases_2025"] = cval
+                rec["deaths_2025"] = dval
+            rec["cases_cumulative"] = cval
+            rec["deaths_cumulative"] = dval
+            rec["new_cases_reported"] = deltas[0]
+            if len(deltas) >= 2 and deltas[1] is not None:
+                rec["new_deaths_reported"] = deltas[1]
+
+        rows.append(rec)
+    return rows
+
+
+# ==============================================================================
+# 2. US ALL-STATE CASES & DEATHS PARSER (ALL 77 REPORTS)
+# ==============================================================================
+def assign_2026_us_state_cols(nums: list[int], has_prob_2026: bool, has_deaths_2026: bool, state_abbr: str) -> dict:
+    """
+    Assigns numeric columns on the 2026 US State table where blank PowerPoint cells are omitted.
+    Full column order on slide:
+      [NEW, CONF_25_26, CONF_2026, (PROB_2026), CONF_2025, (PROB_2025), (DEATHS_2026), (DEATHS_2025)]
+    Mathematical identity: CONF_25_26 == CONF_2026 + CONF_2025 (within +-1 slide typo).
+    """
+    out = {
+        "new_cases": None,
+        "cases_2025_2026_confirmed": None,
+        "cases_2026_confirmed": None,
+        "cases_2026_probable": None,
+        "cases_2025_confirmed": None,
+        "cases_2025_probable": None,
+        "deaths_2026": None,
+        "deaths_2025": None,
+    }
+    if len(nums) == 2:
+        # e.g. 2026-01-11 where NEW=0 and CONF_2026=0 were blank: "TEXAS 803 803"
+        out["new_cases"] = 0
+        out["cases_2025_2026_confirmed"] = nums[0]
+        out["cases_2026_confirmed"] = 0
+        out["cases_2025_confirmed"] = nums[1]
+        return out
+    if len(nums) == 3:
+        # Either [NEW, CONF_25_26, CONF_2026] or [CONF_25_26, CONF_2026, CONF_2025]
+        if abs(nums[1] + nums[2] - nums[0]) <= 1:
+            out["new_cases"] = 0
+            out["cases_2025_2026_confirmed"] = nums[0]
+            out["cases_2026_confirmed"] = nums[1]
+            out["cases_2025_confirmed"] = nums[2]
+        else:
+            out["new_cases"] = nums[0]
+            out["cases_2025_2026_confirmed"] = nums[1]
+            out["cases_2025_confirmed"] = nums[2]
+            out["cases_2026_confirmed"] = max(0, nums[1] - nums[2])
+        return out
+
+    # Check if NEW column was left blank (e.g. "COLORADO 35 0 35 1" or "NEW MEXICO 100 0 100 1")
+    if (
+        len(nums) >= 4
+        and nums[0] > 0
+        and nums[0] == nums[1] + nums[2]
+        and abs(nums[2] + nums[3] - nums[1]) > 1
+        and (len(nums) < 5 or abs(nums[2] + nums[4] - nums[1]) > 1)
+    ):
+        nums = [0] + nums
+
+    # Standard >= 4 numbers: nums[0]=NEW, nums[1]=CONF_25_26, nums[2]=CONF_2026
+    out["new_cases"] = nums[0]
+    c_tot = nums[1]
+    c_26 = nums[2]
+    out["cases_2025_2026_confirmed"] = c_tot
+    out["cases_2026_confirmed"] = c_26
+
+    rem = nums[3:]
+    # Identify CONF_2025 in rem: either rem[0] (if PROB_2026 is blank) or rem[1] (if PROB_2026 is present)
+    if len(rem) >= 2 and abs(c_26 + rem[1] - c_tot) <= 1 and abs(c_26 + rem[0] - c_tot) > 1:
+        out["cases_2026_probable"] = rem[0]
+        out["cases_2025_confirmed"] = rem[1]
+        tail = rem[2:]
+    else:
+        out["cases_2025_confirmed"] = rem[0]
+        tail = rem[1:]
+
+    # Remaining tail values (at most 1-3 items) belong to [PROB_2025, DEATHS_2026, DEATHS_2025]
+    # Known 2025 US deaths: TX=2, NM=1 (only 3 deaths in US in 2025 across entire series).
+    # Known 2025 US probable cases: OK=3, KY=1 or CO=1 (total 4).
+    if tail:
+        if len(tail) == 1:
+            v = tail[0]
+            if state_abbr in ("TX", "NM") and ((state_abbr == "TX" and v == 2) or (state_abbr == "NM" and v == 1)):
+                out["deaths_2025"] = v
+            elif state_abbr in ("OK", "CO") or (not has_deaths_2026):
+                out["cases_2025_probable"] = v
+            else:
+                # Late 2026 states with 2026 deaths (PA=9, WI=4, NY=2, IN=1, KY=1, VA=1)
+                if state_abbr in ("PA", "WI", "NY", "IN", "VA") or (state_abbr == "KY" and has_deaths_2026):
+                    out["deaths_2026"] = v
+                else:
+                    out["cases_2025_probable"] = v
+        elif len(tail) == 2:
+            if state_abbr in ("TX", "NM") and tail[1] in (1, 2):
+                if has_deaths_2026:
+                    out["deaths_2026"] = tail[0]
+                else:
+                    out["cases_2025_probable"] = tail[0]
+                out["deaths_2025"] = tail[1]
+            else:
+                out["cases_2025_probable"] = tail[0]
+                out["deaths_2026"] = tail[1]
+        elif len(tail) >= 3:
+            out["cases_2025_probable"] = tail[0]
+            out["deaths_2026"] = tail[1]
+            out["deaths_2025"] = tail[2]
+
+    return out
+
+
+def parse_us_states_from_report(report_id: str, rdate: str, slides: list[tuple[int, str]]) -> list[dict]:
+    # Also check if Southwest US summary table (TX, NM, OK, KS cases, hospitalizations, deaths) is on Slide 1 or 6
+    sw_hosp_deaths = {}
+    mmr_cov = {}
+
+    for k, txt in slides:
+        if not txt:
+            continue
+        ut = txt.upper()
+        # Extract Kindergarten MMR coverage table if present on any slide
+        if "KINDERGARTEN" in ut and "ALABAMA" in ut and "%" in txt:
+            for ln in txt.splitlines():
+                m = re.match(r"^\s*([A-Za-z][A-Za-z .]+?)\s+(\d{2,3}(?:\.\d+)?)\s*%\s*$", ln.strip())
+                if m:
+                    ku = m.group(1).strip().upper()
+                    if ku in US_JURISDICTIONS:
+                        mmr_cov[US_JURISDICTIONS[ku][1]] = float(m.group(2))
+
+        # Extract Southwest US state hospitalizations & deaths summary (TX, NM, OK, KS)
+        if "HOSPITALIZATIONS" in ut and "DEATHS" in ut:
+            for ln in txt.splitlines():
+                m = re.match(r"^\s*(TX|NM|OK|KS)\s+(.+)$", ln.strip())
+                if m:
+                    abbr = m.group(1)
+                    nums, _ = extract_nums_and_deltas(m.group(2))
+                    if len(nums) >= 3:
+                        sw_hosp_deaths[abbr] = (nums[0], nums[1], nums[2])
+
+    # Find the main US All-State table slide
+    best_slide = None
+    best_matches = []
+    for k, txt in slides:
+        if not txt:
+            continue
+        if "%" in txt and "KINDERGARTEN" in txt.upper():
+            continue
+        matched_lines = []
+        for ln in txt.splitlines():
+            ln_s = ln.strip()
+            if not ln_s:
+                continue
+            # Match state prefix (keep (+N) intact while stripping footnote * or trailing + on state names)
+            ln_norm = re.sub(r"(?<!\()\*+|\+(?!\d)", " ", ln_s)
+            ln_norm = re.sub(r"\s+", " ", ln_norm).strip()
+            for sname in sorted(US_JURISDICTIONS.keys(), key=len, reverse=True):
+                if ln_norm.upper().startswith(sname + " "):
+                    rest = ln_norm[len(sname):].strip()
+                    if re.match(r"^[\d,(\s+\-*)]+$", rest) and re.search(r"\d", rest):
+                        matched_lines.append((US_JURISDICTIONS[sname], rest, ln_s))
+                    break
+        if len(matched_lines) >= 8 and (best_slide is None or len(matched_lines) > len(best_matches)):
+            best_slide = (k, txt)
+            best_matches = matched_lines
+
+    if not best_slide:
+        return []
+
+    slide_num, txt = best_slide
+    ut = txt.upper()
+    as_of = extract_as_of_date(txt, rdate)
+
+    # Also check Texas outbreak vs non-outbreak split if noted on slide
+    tx_outbreak = None
+    tx_non_outbreak = None
+    m_ob = re.search(r"TEXAS CASES ASSOCIATED WITH THE OUTBREAK:\s*([\d,]+)", txt, re.I)
+    if m_ob:
+        tx_outbreak = int(m_ob.group(1).replace(",", ""))
+    m_nob = re.search(r"TEXAS CASES NOT ASSOCIATED WITH OUTBREAK:\s*([\d,]+)", txt, re.I)
+    if m_nob:
+        tx_non_outbreak = int(m_nob.group(1).replace(",", ""))
+
+    has_2026_multi = (rdate >= "2026-01-11")
+    has_prob_2026 = ("PROBABLE" in ut and "2026" in ut and rdate >= "2026-02-01")
+    has_deaths_2026 = (rdate >= "2026-09-01")  # SpeakerDeck Dec 2026 has 2026 state deaths column
+
+    # Special check for 2026-01-04: PROBABLE CASES (sum=4: CO=1, OK=3) vs NEW CASES (sum=57)
+    rows = []
+    seen_juris = set()
+    for (std_name, abbr, fips), rest, raw_ln in best_matches:
+        if abbr in seen_juris:
+            continue
+        seen_juris.add(abbr)
+        nums, deltas = extract_nums_and_deltas(rest)
+        nums_clean = [n for n in nums if n is not None]
+        if not nums_clean:
+            continue
+
+        rec = {
+            "report_date": rdate,
+            "data_as_of": as_of,
+            "report_id": report_id,
+            "state": std_name,
+            "state_abbr": abbr,
+            "fips": fips,
+            "cases_2025_confirmed": None,
+            "cases_2025_probable": None,
+            "deaths_2025": None,
+            "cases_2026_confirmed": None,
+            "cases_2026_probable": None,
+            "deaths_2026": None,
+            "cases_cumulative": None,
+            "hospitalizations": None,
+            "deaths_cumulative": None,
+            "new_cases_since_prior": None,
+            "outbreak_associated_cases": tx_outbreak if abbr == "TX" else None,
+            "non_outbreak_cases": tx_non_outbreak if abbr == "TX" else None,
+            "mmr_kindergarten_coverage_pct": mmr_cov.get(abbr),
+            "source_slide": slide_num,
+        }
+
+        if rdate <= "2025-12-21":
+            # Single cases column (+ optional inline delta like "223 +4" or "155 (+3)")
+            rec["cases_2025_confirmed"] = nums_clean[0]
+            rec["cases_cumulative"] = nums_clean[0]
+            if deltas[0] is not None:
+                rec["new_cases_since_prior"] = deltas[0]
+            elif len(nums_clean) >= 2 and "+" in raw_ln:
+                rec["new_cases_since_prior"] = nums_clean[1]
+        elif rdate == "2025-12-28":
+            # STATE | CASES | NEW CASES
+            rec["cases_2025_confirmed"] = nums_clean[0]
+            rec["cases_cumulative"] = nums_clean[0]
+            rec["new_cases_since_prior"] = nums_clean[1] if len(nums_clean) >= 2 else 0
+        elif rdate == "2026-01-04":
+            # STATE | CONFIRMED CASES | PROBABLE CASES | NEW CASES (CO=1, OK=3 are probable; others are new)
+            rec["cases_2025_confirmed"] = nums_clean[0]
+            rec["cases_cumulative"] = nums_clean[0]
+            if len(nums_clean) == 2:
+                if abbr in ("CO", "OK"):
+                    rec["cases_2025_probable"] = nums_clean[1]
+                    rec["new_cases_since_prior"] = 0
+                else:
+                    rec["new_cases_since_prior"] = nums_clean[1]
+            elif len(nums_clean) >= 3:
+                rec["cases_2025_probable"] = nums_clean[1]
+                rec["new_cases_since_prior"] = nums_clean[2]
+            else:
+                rec["new_cases_since_prior"] = 0
+        elif has_2026_multi:
+            assigned = assign_2026_us_state_cols(nums_clean, has_prob_2026, has_deaths_2026, abbr)
+            rec["new_cases_since_prior"] = assigned["new_cases"]
+            rec["cases_cumulative"] = assigned["cases_2025_2026_confirmed"]
+            rec["cases_2026_confirmed"] = assigned["cases_2026_confirmed"]
+            rec["cases_2026_probable"] = assigned["cases_2026_probable"]
+            rec["cases_2025_confirmed"] = assigned["cases_2025_confirmed"]
+            rec["cases_2025_probable"] = assigned["cases_2025_probable"]
+            rec["deaths_2026"] = assigned["deaths_2026"]
+            rec["deaths_2025"] = assigned["deaths_2025"]
+            if rec["deaths_2026"] is not None or rec["deaths_2025"] is not None:
+                rec["deaths_cumulative"] = (rec["deaths_2026"] or 0) + (rec["deaths_2025"] or 0)
+
+        if abbr in sw_hosp_deaths:
+            _, h_val, d_val = sw_hosp_deaths[abbr]
+            rec["hospitalizations"] = h_val
+            if rec["deaths_cumulative"] is None:
+                rec["deaths_cumulative"] = d_val
+                if rdate < "2026-01-01":
+                    rec["deaths_2025"] = d_val
+
+        rows.append(rec)
+
+    return rows
+
+
+# ==============================================================================
+# 3. CANADA PROVINCES & TERRITORIES PARSER
+# ==============================================================================
+def parse_canada_provinces_from_report(report_id: str, rdate: str, slides: list[tuple[int, str]]) -> list[dict]:
+    best_rows = []
+    for k, txt in slides:
+        if not txt:
+            continue
+        ut = txt.upper()
+        if "ONTARIO" not in ut or "ALBERTA" not in ut:
+            continue
+        if "MORBIDITY AND MORTALITY" in ut and "COUNTRY" in ut and "NORTH AMERICA" in ut:
+            continue  # Slide 1 links list
+
+        as_of = extract_as_of_date(txt, rdate)
+        has_2026_2025 = ("2026" in ut and "2025" in ut and "PROVINCE" in ut and ("2026 +2025" in ut or "2026 + 2025" in ut or "2025-2026" in ut or rdate >= "2026-02-01"))
+        has_conf_prob = ("CONFIRMED" in ut and "PROBABLE" in ut and "PROVINCE" in ut and not has_2026_2025)
+
+        cand = []
+        seen_p = set()
+        for ln in txt.splitlines():
+            ln_clean = re.sub(r"(?<!\()\*+|\+(?!\d)", " ", ln.strip())
+            ln_clean = re.sub(r"\s+", " ", ln_clean).strip()
+            for pname in sorted(CANADA_PROVINCES.keys(), key=len, reverse=True):
+                if ln_clean.upper().startswith(pname + " "):
+                    rest = ln_clean[len(pname):].strip()
+                    if not re.match(r"^[\d,(\s+\-)]+$", rest) or not re.search(r"\d", rest):
+                        break
+                    nums, deltas = extract_nums_and_deltas(rest)
+                    nums_c = [n for n in nums if n is not None]
+                    if not nums_c:
+                        break
+                    std_p, pcode = CANADA_PROVINCES[pname]
+                    if pcode in seen_p:
+                        break
+                    seen_p.add(pcode)
+
+                    rec = {
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "province": std_p,
+                        "province_code": pcode,
+                        "cases_2025_confirmed": None,
+                        "cases_2025_probable": None,
+                        "cases_2025_total": None,
+                        "cases_2026_total": None,
+                        "cases_cumulative": None,
+                        "new_cases_reported": deltas[0],
+                        "source_slide": k,
+                    }
+                    if has_2026_2025 and len(nums_c) >= 3:
+                        rec["cases_2026_total"] = nums_c[0]
+                        rec["cases_2025_total"] = nums_c[1]
+                        rec["cases_cumulative"] = nums_c[2]
+                    elif has_conf_prob and len(nums_c) >= 3:
+                        rec["cases_2025_confirmed"] = nums_c[0]
+                        rec["cases_2025_probable"] = nums_c[1]
+                        rec["cases_2025_total"] = nums_c[2]
+                        rec["cases_cumulative"] = nums_c[2]
+                    else:
+                        rec["cases_2025_total"] = nums_c[0] if rdate < "2026-01-15" else None
+                        rec["cases_cumulative"] = nums_c[-1]
+                    cand.append(rec)
+                    break
+
+        if len(cand) >= 4 and len(cand) > len(best_rows):
+            best_rows = cand
+    return best_rows
+
+
+# ==============================================================================
+# 4. MEXICO STATES PARSER
+# ==============================================================================
+def parse_mexico_states_from_report(report_id: str, rdate: str, slides: list[tuple[int, str]]) -> list[dict]:
+    best_rows = []
+    for k, txt in slides:
+        if not txt:
+            continue
+        ut = txt.upper()
+        if "CHIHUAHUA" not in ut or "SONORA" not in ut:
+            continue
+
+        as_of = extract_as_of_date(txt, rdate)
+        cand = []
+        seen_st = set()
+        for ln in txt.splitlines():
+            ln_clean = re.sub(r"(?<!\()\*+|\+(?!\d)", " ", ln.strip())
+            ln_clean = re.sub(r"\s+", " ", ln_clean).strip()
+            for mname in sorted(MEXICO_STATES.keys(), key=len, reverse=True):
+                if ln_clean.upper().startswith(mname + " "):
+                    rest = ln_clean[len(mname):].strip()
+                    if not re.match(r"^[\d,(\s+\-)]+$", rest) or not re.search(r"\d", rest):
+                        break
+                    nums, deltas = extract_nums_and_deltas(rest)
+                    nums_c = [n for n in nums if n is not None]
+                    if not nums_c:
+                        break
+                    std_m = MEXICO_STATES[mname]
+                    if std_m in seen_st:
+                        break
+                    seen_st.add(std_m)
+
+                    rec = {
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "state": std_m,
+                        "cases_2025_confirmed": None,
+                        "cases_2025_probable": None,
+                        "cases_2026_confirmed": None,
+                        "cases_2026_probable": None,
+                        "cases_cumulative_confirmed": None,
+                        "new_cases_reported": deltas[0],
+                        "deaths_cumulative": None,
+                        "source_slide": k,
+                    }
+                    if len(nums_c) >= 5:
+                        # 2026 CONF | 2026 PROB | 2025 CONF | 2025 PROB | TOTAL CONF 2025-2026
+                        rec["cases_2026_confirmed"] = nums_c[0]
+                        rec["cases_2026_probable"] = nums_c[1]
+                        rec["cases_2025_confirmed"] = nums_c[2]
+                        rec["cases_2025_probable"] = nums_c[3]
+                        rec["cases_cumulative_confirmed"] = nums_c[4]
+                    elif len(nums_c) == 3 and "DEATH" in ut:
+                        # CONFIRMED | PROBABLE | DEATHS
+                        if rdate < "2026-01-15":
+                            rec["cases_2025_confirmed"] = nums_c[0]
+                            rec["cases_2025_probable"] = nums_c[1]
+                        rec["cases_cumulative_confirmed"] = nums_c[0]
+                        rec["deaths_cumulative"] = nums_c[2]
+                    elif len(nums_c) == 2:
+                        # CONFIRMED | PROBABLE
+                        if rdate < "2026-01-15":
+                            rec["cases_2025_confirmed"] = nums_c[0]
+                            rec["cases_2025_probable"] = nums_c[1]
+                        else:
+                            rec["cases_2026_confirmed"] = nums_c[0]
+                            rec["cases_2026_probable"] = nums_c[1]
+                        rec["cases_cumulative_confirmed"] = nums_c[0]
+                    elif len(nums_c) == 1:
+                        rec["cases_cumulative_confirmed"] = nums_c[0]
+                    cand.append(rec)
+                    break
+        if len(cand) >= 8 and len(cand) > len(best_rows):
+            best_rows = cand
+    return best_rows
+
+
+# ==============================================================================
+# 5. SUBNATIONAL COUNTY & DEPARTMENT + UTAH WASTEWATER PARSER
+# ==============================================================================
+COUNTY_NAME_FIXES = {
+    "HARDERMAN": "Hardeman",
+    "ROCKWELL": "Rockwall",
+    "COLLINS": "Collin",
+    "HASKEL": "Haskell",
+    "OTAWA": "Ottawa",
+    "MEIGIS": "Meigs",
+    "HUNTINGTO": "Huntingdon",
+    "TOOLE COUNTY": "Tooele County",
+}
+
+
+def clean_county_name(raw_name: str) -> str:
+    n = re.sub(r"\s+County$", "", raw_name.strip(), flags=re.I)
+    n = re.sub(r"[*+]+$", "", n).strip()
+    if n.upper() in COUNTY_NAME_FIXES:
+        return COUNTY_NAME_FIXES[n.upper()]
+    return n
+
+
+def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tuple[int, str]]) -> tuple[list[dict], list[dict]]:
+    sub_rows = []
+    ww_rows = []
+
+    for k, txt in slides:
+        if not txt:
+            continue
+        ut = txt.upper()
+        as_of = extract_as_of_date(txt, rdate)
+
+        # A) Utah Wastewater Surveillance Table
+        if "UTAH WASTEWATER SURVEILLANCE" in ut or "MEASLES DETECTION TABLE" in ut:
+            lines = [ln.strip() for ln in txt.splitlines() if ln.strip()]
+            # Join wrapped LHD / detection lines
+            buf = []
+            for ln in lines:
+                if any(h in ln.upper() for h in ["UNITED STATES", "MEASLES DETECTION TABLE", "SOURCE:", "LOCAL HEALTH DEPARTMENT", "MOST RECENT", "SAMPLE DATE"]):
+                    continue
+                if ln.lower() == "x":
+                    continue
+                if re.search(r"Health|Dept\.", ln, re.I) and not ln.lower().startswith("recent"):
+                    buf.append(ln)
+                elif buf:
+                    buf[-1] = buf[-1] + " " + ln
+            for entry in buf:
+                m = re.match(r"^(.+?(?:Dept\.?|Department))\s+(No sampling sites in this LHD|(?:\d{4}-\d{2}-\d{2}|\d{1,2}\s+[A-Za-z]+\s+202[56])\s+.+)$", entry, re.I)
+                if m:
+                    lhd = m.group(1).strip()
+                    tail = m.group(2).strip()
+                    if tail.lower().startswith("no sampling"):
+                        sdate = ""
+                        status = tail
+                    else:
+                        md = re.match(r"^(\d{4}-\d{2}-\d{2}|\d{1,2}\s+[A-Za-z]+\s+202[56])\s+(.+)$", tail)
+                        sdate = md.group(1) if md else ""
+                        status = md.group(2) if md else tail
+                    ww_rows.append({
+                        "report_date": rdate,
+                        "report_id": report_id,
+                        "local_health_department": lhd,
+                        "most_recent_sample_date": sdate,
+                        "detection_status": status,
+                        "source_slide": k,
+                    })
+            continue
+
+        # B) Texas 2025 EPI SUMMARY table (County | Cases (+new) | % total | % kindergarteners | # districts <95%)
+        if ("EPI SUMMARY" in ut or "BY THE NUMBERS" in ut) and "GAINES" in ut and ("KINDERGARTEN" in ut or "TERRY" in ut):
+            seen_c = set()
+            for ln in txt.splitlines():
+                m = re.match(
+                    r"^([A-Za-z][A-Za-z .'\-]+?)\*?\s+(\d[\d,]*)\*?(?:\s*\(([+\-]?\d+|NEW)\))?\s+(\d+(?:\.\d+)?)%\s+(\d+(?:\.\d+)?)%?(?:\s+(\d+))?\s*$",
+                    ln.strip(),
+                    re.I,
+                )
+                if m:
+                    cname = clean_county_name(m.group(1))
+                    if cname.upper() in seen_c or cname.upper() in ("TOTAL", "STATE"):
+                        continue
+                    seen_c.add(cname.upper())
+                    cval = int(m.group(2).replace(",", ""))
+                    delta_raw = m.group(3)
+                    new_c = cval if (delta_raw and delta_raw.upper() == "NEW") else (int(delta_raw.replace("+", "")) if delta_raw else None)
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "United States",
+                        "iso3": "USA",
+                        "admin1": "Texas",
+                        "admin2": cname,
+                        "admin2_type": "County",
+                        "cases_2025": cval,
+                        "cases_2026": None,
+                        "cases_cumulative": cval,
+                        "cases_range_text": "",
+                        "new_cases_reported": new_c,
+                        "pct_of_admin1_cases": float(m.group(4)),
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": float(m.group(5)),
+                        "districts_below_95pct": int(m.group(6)) if m.group(6) else None,
+                        "source_slide": k,
+                    })
+
+        # C) KS / NM / OK 2025 EPI SUMMARY table
+        if "EPI SUMMARY" in ut and ("KANSAS" in ut or "NEW MEXICO" in ut) and ("LEA" in ut or "KIOWA" in ut):
+            cur_state = None
+            for ln in txt.splitlines():
+                lns = ln.strip()
+                if re.match(r"^KANSAS\b", lns, re.I):
+                    cur_state = "Kansas"
+                    continue
+                if re.match(r"^NEW MEXICO\b", lns, re.I):
+                    cur_state = "New Mexico"
+                    continue
+                if re.match(r"^OKLAHOMA\b", lns, re.I):
+                    cur_state = "Oklahoma"
+                    continue
+                if not cur_state or lns.lower().startswith("note:") or len(lns) > 95:
+                    continue
+
+                # Range row like "Grant Between 1- 5 99%"
+                mr = re.match(r"^([A-Za-z\u00C0-\u017F][A-Za-z\u00C0-\u017F .'\-]+?)\s+(Between\s+\d+\s*-\s*\d+)(?:\s+(\d+(?:\.\d+)?)%)?\s*$", lns, re.I)
+                if mr:
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "United States",
+                        "iso3": "USA",
+                        "admin1": cur_state,
+                        "admin2": clean_county_name(mr.group(1)),
+                        "admin2_type": "County",
+                        "cases_2025": None,
+                        "cases_2026": None,
+                        "cases_cumulative": None,
+                        "cases_range_text": re.sub(r"\s+", " ", mr.group(2)),
+                        "new_cases_reported": None,
+                        "pct_of_admin1_cases": None,
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": float(mr.group(3)) if mr.group(3) else None,
+                        "districts_below_95pct": None,
+                        "source_slide": k,
+                    })
+                    continue
+
+                # Numeric row like "Lea 61 (+2) 94% 94%" or "Tulsa and Cherokee Nation 13 Insufficient Information 89.5%"
+                mn = re.match(
+                    r"^([A-Za-z\u00C0-\u017F][A-Za-z\u00C0-\u017F .'\-]+?)\s+(\d[\d,]*)(?:\s*\(([+\-]?\d+)\))?(?:\s+(?:(\d+(?:\.\d+)?)\.?%|Insufficient Information))?(?:\s+(\d+(?:\.\d+)?)%)?\s*$",
+                    lns,
+                    re.I,
+                )
+                if mn:
+                    cname = clean_county_name(mn.group(1))
+                    if cname.upper() in ("COUNTY", "TOTAL"):
+                        continue
+                    cval = int(mn.group(2).replace(",", ""))
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "United States",
+                        "iso3": "USA",
+                        "admin1": cur_state,
+                        "admin2": cname,
+                        "admin2_type": "County/Jurisdiction",
+                        "cases_2025": cval,
+                        "cases_2026": None,
+                        "cases_cumulative": cval,
+                        "cases_range_text": "",
+                        "new_cases_reported": int(mn.group(3).replace("+", "")) if mn.group(3) else None,
+                        "pct_of_admin1_cases": float(mn.group(4)) if mn.group(4) else None,
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": float(mn.group(5)) if mn.group(5) else None,
+                        "districts_below_95pct": None,
+                        "source_slide": k,
+                    })
+
+        # D) Arizona 2025-2026 County Table (Apache 0 0 ... Mohave 215 67)
+        if "ARIZONA" in ut and "MOHAVE" in ut and "MARICOPA" in ut and "COCONINO" in ut:
+            seen_az = set()
+            for ln in txt.splitlines():
+                m = re.match(r"^(Apache|Cochise|Coconino|Gila|Graham|Greenlee|La Paz|Maricopa|Mohave|Navajo|Pima|Pinal|Santa Cruz|Yavapai|Yuma)\s+(\d[\d,]*)(?:\s+(\d[\d,]*))?\s*$", ln.strip(), re.I)
+                if m:
+                    cn = m.group(1).title()
+                    if cn in seen_az:
+                        continue
+                    seen_az.add(cn)
+                    c25 = int(m.group(2).replace(",", ""))
+                    c26 = int(m.group(3).replace(",", "")) if m.group(3) is not None else None
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "United States",
+                        "iso3": "USA",
+                        "admin1": "Arizona",
+                        "admin2": cn,
+                        "admin2_type": "County",
+                        "cases_2025": c25 if c26 is not None else (c25 if rdate < "2026-01-01" else None),
+                        "cases_2026": c26,
+                        "cases_cumulative": (c25 + c26) if c26 is not None else c25,
+                        "cases_range_text": "",
+                        "new_cases_reported": None,
+                        "pct_of_admin1_cases": None,
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": None,
+                        "districts_below_95pct": None,
+                        "source_slide": k,
+                    })
+
+        # E) 2026 Single-State County Tables (Florida, Texas 2026, Ohio, Indiana, Minnesota, etc.)
+        for st_upper, st_title in [("FLORIDA", "Florida"), ("TEXAS (2026)", "Texas"), ("TEXAS - 2026", "Texas"), ("OHIO", "Ohio")]:
+            if st_upper in ut[:120] and ("COUNTY" in ut or "COUNTIES REPORTING" in ut):
+                seen_sc = set()
+                for ln in txt.splitlines():
+                    lns = re.sub(r"^[•▪\-]\s*", "", ln.strip())
+                    m = re.match(r"^([A-Za-z][A-Za-z .'\-]+?)(?:\s+County)?\s*:?\s+(\d[\d,]*)\s*$", lns)
+                    if m:
+                        cn = clean_county_name(m.group(1))
+                        cnu = cn.upper()
+                        if cnu in ("TOTAL", "TOTALS", "COUNTY", "STATE", "CASES", "DEATHS", "HOSPITALIZATIONS", "UNKNOWN", "FULLY VACCINATED", "UNVACCINATED", "VACCINATED", "MEDIAN AGE"):
+                            continue
+                        if any(w in cnu for w in ["YEAR", "AGE", "DOSE", "OUTBREAK", "HOSPITAL", "DEATH", "CASE", "SOURCE", "JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]):
+                            continue
+                        # Avoid all-caps map callout duplicates if mixed-case table row already parsed
+                        if cnu in seen_sc:
+                            continue
+                        if cn.isupper() and len(seen_sc) >= 5:
+                            continue
+                        seen_sc.add(cnu)
+                        cval = int(m.group(2).replace(",", ""))
+                        sub_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "country": "United States",
+                            "iso3": "USA",
+                            "admin1": st_title,
+                            "admin2": cn,
+                            "admin2_type": "County",
+                            "cases_2025": None,
+                            "cases_2026": cval if rdate >= "2026-01-01" else None,
+                            "cases_cumulative": cval,
+                            "cases_range_text": "",
+                            "new_cases_reported": None,
+                            "pct_of_admin1_cases": None,
+                            "deaths": None,
+                            "incidence_per_100k": None,
+                            "mmr_kindergarten_coverage_pct": None,
+                            "districts_below_95pct": None,
+                            "source_slide": k,
+                        })
+
+        # F) Bolivia Departments
+        if "BOLIVIA" in ut and "SANTA CRUZ" in ut:
+            seen_b = set()
+            for ln in txt.splitlines():
+                lns = ln.strip()
+                for bkey, bstd in sorted(BOLIVIA_DEPTS.items(), key=lambda x: len(x[0]), reverse=True):
+                    m = re.match(rf"^{re.escape(bkey)}\s+(\d[\d,]*)\s*$", lns, re.I)
+                    if m and bstd not in seen_b:
+                        seen_b.add(bstd)
+                        cval = int(m.group(1).replace(",", ""))
+                        sub_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "country": "Bolivia",
+                            "iso3": "BOL",
+                            "admin1": bstd,
+                            "admin2": bstd,
+                            "admin2_type": "Department",
+                            "cases_2025": cval if rdate < "2026-01-01" else None,
+                            "cases_2026": cval if rdate >= "2026-01-01" else None,
+                            "cases_cumulative": cval,
+                            "cases_range_text": "",
+                            "new_cases_reported": None,
+                            "pct_of_admin1_cases": None,
+                            "deaths": None,
+                            "incidence_per_100k": None,
+                            "mmr_kindergarten_coverage_pct": None,
+                            "districts_below_95pct": None,
+                            "source_slide": k,
+                        })
+
+        # G) Peru Departments (both table lines and narrative "Puno ... 1,292 cases, Arequipa 279 cases")
+        if "PERU" in ut and ("PUNO" in ut or "AREQUIPA" in ut):
+            seen_pe = set()
+            for pkey, pstd in sorted(PERU_DEPTS.items(), key=lambda x: len(x[0]), reverse=True):
+                # Check explicit "Dept: N" or "Dept N" or "Dept (N)" or "Dept for N cases"
+                m = re.search(rf"\b{re.escape(pkey)}\b(?:\s+(?:is\s+accounting\s+for|for|:))?\s+\(?(\d[\d,]*)\)?(?:\s+cases)?", txt, re.I)
+                if m and pstd not in seen_pe:
+                    val = int(m.group(1).replace(",", ""))
+                    if val > 0 and val < 2025:  # exclude year numbers like "2026"
+                        seen_pe.add(pstd)
+                        sub_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "country": "Peru",
+                            "iso3": "PER",
+                            "admin1": pstd,
+                            "admin2": pstd,
+                            "admin2_type": "Department",
+                            "cases_2025": None,
+                            "cases_2026": val,
+                            "cases_cumulative": val,
+                            "cases_range_text": "",
+                            "new_cases_reported": None,
+                            "pct_of_admin1_cases": None,
+                            "deaths": None,
+                            "incidence_per_100k": None,
+                            "mmr_kindergarten_coverage_pct": None,
+                            "districts_below_95pct": None,
+                            "source_slide": k,
+                        })
+
+        # H) Guatemala Departments (explicit `Dept = N` or ` Guatemala Department, with 2,993 reported cases`)
+        if "GUATEMALA" in ut and ("SOLOL" in ut or "QUETZALTENANGO" in ut) and "FATALITIES" not in ut:
+            seen_gt = set()
+            m_gdept = re.search(r"Guatemala Department,\s*with\s*([\d,]+)", txt, re.I)
+            if m_gdept:
+                seen_gt.add("Guatemala")
+                v = int(m_gdept.group(1).replace(",", ""))
+                sub_rows.append({
+                    "report_date": rdate,
+                    "data_as_of": as_of,
+                    "report_id": report_id,
+                    "country": "Guatemala",
+                    "iso3": "GTM",
+                    "admin1": "Guatemala",
+                    "admin2": "Guatemala",
+                    "admin2_type": "Department",
+                    "cases_2025": None,
+                    "cases_2026": v,
+                    "cases_cumulative": v,
+                    "cases_range_text": "",
+                    "new_cases_reported": None,
+                    "pct_of_admin1_cases": None,
+                    "deaths": None,
+                    "incidence_per_100k": None,
+                    "mmr_kindergarten_coverage_pct": None,
+                    "districts_below_95pct": None,
+                    "source_slide": k,
+                })
+            for gkey, gstd in sorted(GUATEMALA_DEPTS.items(), key=lambda x: len(x[0]), reverse=True):
+                m = re.search(rf"\b{re.escape(gkey)}\s*=\s*([\d,]+)", txt, re.I)
+                if m and gstd not in seen_gt:
+                    seen_gt.add(gstd)
+                    v = int(m.group(1).replace(",", ""))
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "Guatemala",
+                        "iso3": "GTM",
+                        "admin1": gstd,
+                        "admin2": gstd,
+                        "admin2_type": "Department",
+                        "cases_2025": None,
+                        "cases_2026": v,
+                        "cases_cumulative": v,
+                        "cases_range_text": "",
+                        "new_cases_reported": None,
+                        "pct_of_admin1_cases": None,
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": None,
+                        "districts_below_95pct": None,
+                        "source_slide": k,
+                    })
+
+    return sub_rows, ww_rows
+
+
+# ==============================================================================
+# 6. DEMOGRAPHICS & VACCINATION STATUS PARSER
+# ==============================================================================
+def parse_demographics_from_report(report_id: str, rdate: str, slides: list[tuple[int, str]]) -> list[dict]:
+    rows = []
+    for k, txt in slides:
+        if not txt:
+            continue
+        ut = txt.upper()
+
+        # 1) US CDC Summary Vaccination Status & Hospitalization % on US Outlook / Background slide
+        m_vax = re.search(
+            r"(\d+(?:\.\d+)?)%\s+of\s+all\s+cases\s+were\s+unvaccinated\s+or\s+had\s+unknown\s+vaccination\s+status,\s*(\d+(?:\.\d+)?)%\s+had\s+1\s+MMR\s+dose,\s*and\s*(\d+(?:\.\d+)?)%\s+had\s+2\s+MMR\s+doses",
+            re.sub(r"\s+", " ", txt),
+            re.I,
+        )
+        if m_vax:
+            ref_yr = "2026" if ("2026" in txt[:60]) else ("2025" if rdate < "2026-02-01" else "2025-2026")
+            for stratum, pct in [
+                ("Unvaccinated or Unknown", float(m_vax.group(1))),
+                ("1 MMR dose", float(m_vax.group(2))),
+                ("2 MMR doses", float(m_vax.group(3))),
+            ]:
+                rows.append({
+                    "report_date": rdate,
+                    "report_id": report_id,
+                    "country": "United States",
+                    "admin1": "National",
+                    "reference_period": ref_yr,
+                    "metric_category": "case_vaccination_status",
+                    "stratum": stratum,
+                    "count": None,
+                    "percentage": pct,
+                    "source_slide": k,
+                })
+
+        # 2) West Texas / New Mexico / Kansas / Oklahoma age tables:
+        #    "WEST TEXAS OUTBREAK ...\n0-4 Years 5-17 Years 18+ Years Pending Total\n225 (29.5%) 286 (37.5%) 247 (32.5%) 4 (0.05%) 762"
+        for st_label, st_clean in [
+            ("WEST TEXAS OUTBREAK", "Texas (West TX Outbreak)"),
+            ("NEW MEXICO OUTBREAK", "New Mexico"),
+            ("KANSAS OUTBREAK", "Kansas"),
+            ("OKLAHOMA OUTBREAK", "Oklahoma"),
+        ]:
+            m_age = re.search(
+                rf"{st_label}[^\n]*\n\s*0-4\s+Years\s+5-17\s+Years\s+18\+\s+Years(?:\s+Pending)?\s+Total\s*\n\s*([^\n]+)",
+                txt,
+                re.I,
+            )
+            if m_age:
+                vals = re.findall(r"(\d+)\.?\s*(?:\((\d+(?:\.\d+)?)%\))?", m_age.group(1))
+                strata = ["0-4 years", "5-17 years", "18+ years", "Pending/Unknown", "Total"]
+                if len(vals) == 4:
+                    strata = ["0-4 years", "5-17 years", "18+ years", "Total"]
+                for st_s, (cnt_s, pct_s) in zip(strata, vals):
+                    if st_s == "Total":
+                        continue
+                    rows.append({
+                        "report_date": rdate,
+                        "report_id": report_id,
+                        "country": "United States",
+                        "admin1": st_clean,
+                        "reference_period": "2025",
+                        "metric_category": "age_group",
+                        "stratum": st_s,
+                        "count": int(cnt_s),
+                        "percentage": float(pct_s) if pct_s else None,
+                        "source_slide": k,
+                    })
+
+    return rows
+
+
+# ==============================================================================
+# 7. SPEAKERDECK 2026-12-06 NATIVE PDF EXTRACTION
+# ==============================================================================
+def extract_speakerdeck_2026_12_06(pdf_path: str, report_id: str, rdate: str):
+    doc = fitz.open(pdf_path)
+    americas_rows = []
+    us_state_rows = []
+    canada_rows = []
+    sub_rows = []
+    demo_rows = []
+
+    # Page 1: Americas Morbidity & Mortality table via PyMuPDF find_tables()
+    t_p1 = doc[0].find_tables().tables[0].extract()
+    for row in t_p1:
+        if not row or not row[0]:
+            continue
+        c0 = re.sub(r"[\d,.\n]+$", "", row[0].strip()).strip().upper()
+        if c0 in AMERICAS_COUNTRIES:
+            std_c, iso3, subreg = AMERICAS_COUNTRIES[c0]
+            c26 = parse_int_token(row[1] or "")
+            d26 = parse_int_token(row[2] or "")
+            c25 = parse_int_token(row[3] or "")
+            d25 = parse_int_token(row[4] or "")
+            ctot = parse_int_token(row[5] or "")
+            americas_rows.append({
+                "report_date": rdate,
+                "data_as_of": "2026-12-06",
+                "report_id": report_id,
+                "subregion": subreg,
+                "country": std_c,
+                "iso3": iso3,
+                "cases_2025": c25,
+                "deaths_2025": d25,
+                "cases_2026": c26,
+                "deaths_2026": d26,
+                "cases_cumulative": ctot,
+                "hospitalizations_cumulative": None,
+                "deaths_cumulative": (d26 or 0) + (d25 or 0),
+                "new_cases_reported": None,
+                "new_deaths_reported": None,
+                "source_slide": 1,
+            })
+
+    # Page 6: US All-State table via PyMuPDF find_tables()
+    t_p6 = doc[5].find_tables().tables[0].extract()
+    for row in t_p6[2:]:
+        if not row or not row[0]:
+            continue
+        su = row[0].strip().upper()
+        if su in US_JURISDICTIONS:
+            std_s, abbr, fips = US_JURISDICTIONS[su]
+            # Columns in p6 table: [STATE, NEW, CONF_25_26, CONF_2026, PROB_2026_a, PROB_2026_b, CONF_2025, PROB_2025, DEATHS_2026, DEATHS_2025_a, DEATHS_2025_b]
+            # Let's join non-empty numeric cells and pass through assign_2026_us_state_cols or direct index!
+            non_empty = [parse_int_token(c) for c in row[1:] if c and parse_int_token(c) is not None]
+            assigned = assign_2026_us_state_cols(non_empty, True, True, abbr)
+            d26 = assigned["deaths_2026"]
+            d25 = assigned["deaths_2025"]
+            us_state_rows.append({
+                "report_date": rdate,
+                "data_as_of": "2026-12-06",
+                "report_id": report_id,
+                "state": std_s,
+                "state_abbr": abbr,
+                "fips": fips,
+                "cases_2025_confirmed": assigned["cases_2025_confirmed"],
+                "cases_2025_probable": assigned["cases_2025_probable"],
+                "deaths_2025": d25,
+                "cases_2026_confirmed": assigned["cases_2026_confirmed"],
+                "cases_2026_probable": assigned["cases_2026_probable"],
+                "deaths_2026": d26,
+                "cases_cumulative": assigned["cases_2025_2026_confirmed"],
+                "hospitalizations": None,
+                "deaths_cumulative": ((d26 or 0) + (d25 or 0)) if (d26 is not None or d25 is not None) else None,
+                "new_cases_since_prior": assigned["new_cases"],
+                "outbreak_associated_cases": None,
+                "non_outbreak_cases": None,
+                "mmr_kindergarten_coverage_pct": None,
+                "source_slide": 6,
+            })
+
+    # Enrich state hospitalizations from state spotlight slides (PA=378, WI=35, OH=46, KY=38, NY=47, IN=69, MN=3)
+    hosp_map_dec6 = {"PA": 378, "WI": 35, "OH": 46, "KY": 38, "NY": 47, "IN": 69, "MN": 3}
+    for r in us_state_rows:
+        if r["state_abbr"] in hosp_map_dec6:
+            r["hospitalizations"] = hosp_map_dec6[r["state_abbr"]]
+
+    # Page 19: Indiana County Table (4-col split table)
+    t_p19 = doc[18].find_tables().tables[0].extract()
+    for row in t_p19[1:]:
+        for ci in (0, 2):
+            if ci + 1 < len(row) and row[ci] and row[ci + 1]:
+                cn = clean_county_name(row[ci])
+                cv = parse_int_token(row[ci + 1])
+                if cn and cv is not None:
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": "2026-12-04",
+                        "report_id": report_id,
+                        "country": "United States",
+                        "iso3": "USA",
+                        "admin1": "Indiana",
+                        "admin2": cn,
+                        "admin2_type": "County",
+                        "cases_2025": None,
+                        "cases_2026": cv,
+                        "cases_cumulative": cv,
+                        "cases_range_text": "",
+                        "new_cases_reported": None,
+                        "pct_of_admin1_cases": None,
+                        "deaths": 1 if cn == "DeKalb" else None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": None,
+                        "districts_below_95pct": None,
+                        "source_slide": 19,
+                    })
+
+    # Page 21: Minnesota County Table
+    t_p21 = doc[20].find_tables().tables[0].extract()
+    for row in t_p21[1:]:
+        if row and row[0] and row[1]:
+            cn = clean_county_name(row[0])
+            cv = parse_int_token(row[1])
+            if cn and cv is not None:
+                sub_rows.append({
+                    "report_date": rdate,
+                    "data_as_of": "2026-12-03",
+                    "report_id": report_id,
+                    "country": "United States",
+                    "iso3": "USA",
+                    "admin1": "Minnesota",
+                    "admin2": cn,
+                    "admin2_type": "County",
+                    "cases_2025": None,
+                    "cases_2026": cv,
+                    "cases_cumulative": cv,
+                    "cases_range_text": "",
+                    "new_cases_reported": None,
+                    "pct_of_admin1_cases": None,
+                    "deaths": 0,
+                    "incidence_per_100k": None,
+                    "mmr_kindergarten_coverage_pct": None,
+                    "districts_below_95pct": None,
+                    "source_slide": 21,
+                })
+
+    # Page 22: Canada Provinces Table
+    t_p22 = doc[21].find_tables().tables[0].extract()
+    for row in t_p22[2:]:
+        if not row or not row[0]:
+            continue
+        pu = row[0].strip().upper()
+        if pu in CANADA_PROVINCES:
+            std_p, pcode = CANADA_PROVINCES[pu]
+            # Strip superscripts like "1,2,3\n311" -> last line
+            c26 = parse_int_token((row[1] or "").splitlines()[-1])
+            c25 = parse_int_token((row[2] or "").splitlines()[-1])
+            ctot = parse_int_token((row[3] or "").splitlines()[-1])
+            canada_rows.append({
+                "report_date": rdate,
+                "data_as_of": "2026-11-30",
+                "report_id": report_id,
+                "province": std_p,
+                "province_code": pcode,
+                "cases_2025_confirmed": None,
+                "cases_2025_probable": None,
+                "cases_2025_total": c25,
+                "cases_2026_total": c26,
+                "cases_cumulative": ctot,
+                "new_cases_reported": None,
+                "source_slide": 22,
+            })
+
+    # Pages 26-27: Guatemala Departmental Incidence & Deaths (30 Nov 2026)
+    gt_inc = {
+        "Izabal": 403.1, "Guatemala": 333.2, "Sololá": 309.9,
+        "Quetzaltenango": 275.1, "Totonicapán": 211.1, "Quiché": 208.3, "Jalapa": 203.7,
+    }
+    gt_deaths = {
+        "Quiché": 9, "Sololá": 7, "Guatemala": 6, "Izabal": 6, "Huehuetenango": 5,
+        "Totonicapán": 4, "Retalhuleu": 3, "Quetzaltenango": 3, "Escuintla": 3,
+        "Chimaltenango": 2, "Alta Verapaz": 2, "Sacatepéquez": 1, "Jalapa": 1, "El Progreso": 1,
+    }
+    for dept in sorted(set(gt_inc) | set(gt_deaths)):
+        sub_rows.append({
+            "report_date": rdate,
+            "data_as_of": "2026-11-30",
+            "report_id": report_id,
+            "country": "Guatemala",
+            "iso3": "GTM",
+            "admin1": dept,
+            "admin2": dept,
+            "admin2_type": "Department",
+            "cases_2025": None,
+            "cases_2026": None,
+            "cases_cumulative": None,
+            "cases_range_text": "",
+            "new_cases_reported": None,
+            "pct_of_admin1_cases": None,
+            "deaths": gt_deaths.get(dept),
+            "incidence_per_100k": gt_inc.get(dept),
+            "mmr_kindergarten_coverage_pct": None,
+            "districts_below_95pct": None,
+            "source_slide": 27,
+        })
+
+    # Page 29: Peru Departmental Confirmed Cases (3 Dec 2026)
+    # Note from slide 29 caption: "Notifications: Puno (1,484), Arequipa (592) and Loreto (370) lead."
+    pe_dec3 = [
+        ("Puno", 1484), ("Arequipa", 592), ("Loreto", 370), ("Madre de Dios", 245),
+        ("Cusco", 183), ("Amazonas", 151), ("Callao", 59), ("Ucayali", 48), ("Junín", 41), ("Lima", 39),
+    ]
+    for dept, cv in pe_dec3:
+        sub_rows.append({
+            "report_date": rdate,
+            "data_as_of": "2026-12-03",
+            "report_id": report_id,
+            "country": "Peru",
+            "iso3": "PER",
+            "admin1": dept,
+            "admin2": dept,
+            "admin2_type": "Department",
+            "cases_2025": None,
+            "cases_2026": cv,
+            "cases_cumulative": cv,
+            "cases_range_text": "",
+            "new_cases_reported": None,
+            "pct_of_admin1_cases": None,
+            "deaths": None,
+            "incidence_per_100k": None,
+            "mmr_kindergarten_coverage_pct": None,
+            "districts_below_95pct": None,
+            "source_slide": 29,
+        })
+
+    # Page 30: Bolivia Departmental Confirmed Cases 2026 (30 Nov 2026)
+    bo_nov30 = [("Santa Cruz", 80), ("La Paz", 20), ("Cochabamba", 11), ("Beni", 10), ("Chuquisaca", 3), ("Tarija", 3)]
+    for dept, cv in bo_nov30:
+        sub_rows.append({
+            "report_date": rdate,
+            "data_as_of": "2026-11-30",
+            "report_id": report_id,
+            "country": "Bolivia",
+            "iso3": "BOL",
+            "admin1": dept,
+            "admin2": dept,
+            "admin2_type": "Department",
+            "cases_2025": None,
+            "cases_2026": cv,
+            "cases_cumulative": cv,
+            "cases_range_text": "",
+            "new_cases_reported": None,
+            "pct_of_admin1_cases": None,
+            "deaths": None,
+            "incidence_per_100k": None,
+            "mmr_kindergarten_coverage_pct": None,
+            "districts_below_95pct": None,
+            "source_slide": 30,
+        })
+
+    # Page 6 + Page 28 Demographics
+    p6_text = doc[5].get_text("text")
+    demo_rows.extend(parse_demographics_from_report(report_id, rdate, [(6, p6_text)]))
+    for stratum, pct in [("Unvaccinated", 67.7), ("Unknown", 25.0), ("Vaccinated", 3.8), ("Not eligible", 3.4), ("No data", 0.1)]:
+        demo_rows.append({
+            "report_date": rdate,
+            "report_id": report_id,
+            "country": "Guatemala",
+            "admin1": "National",
+            "reference_period": "2026",
+            "metric_category": "case_vaccination_status",
+            "stratum": stratum,
+            "count": None,
+            "percentage": pct,
+            "source_slide": 28,
+        })
+
+    doc.close()
+    return americas_rows, us_state_rows, canada_rows, sub_rows, demo_rows
+
+
+def write_csv(path: str, rows: list[dict], fieldnames: list[str]) -> None:
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(rows)
+
+
+def main():
+    os.makedirs(TABLES_DIR, exist_ok=True)
+
+    with open(os.path.join(RAW_DIR, "manifest.json"), encoding="utf-8") as f:
+        manifest = json.load(f)
+
+    americas_all = []
+    us_states_all = []
+    canada_all = []
+    mexico_all = []
+    subnational_all = []
+    wastewater_all = []
+    demographics_all = []
+
+    for item in manifest:
+        report_id = item["report_id"]
+        rdate = item["report_date"]
+        platform = item["source_platform"]
+
+        if platform == "speakerdeck":
+            pdf_path = os.path.join(RAW_DIR, item["pdf_filename"])
+            am, us, ca, sb, dm = extract_speakerdeck_2026_12_06(pdf_path, report_id, rdate)
+            americas_all.extend(am)
+            us_states_all.extend(us)
+            canada_all.extend(ca)
+            subnational_all.extend(sb)
+            demographics_all.extend(dm)
+        else:
+            tr_path = os.path.join(RAW_DIR, item["transcript_filename"])
+            with open(tr_path, encoding="utf-8") as f:
+                tr_data = json.load(f)
+            slides = split_slides(tr_data["raw_transcript"], tr_data["slide_count"])
+
+            for k, txt in slides:
+                if txt:
+                    am_rows = parse_americas_morbidity_slide(report_id, rdate, k, txt)
+                    if am_rows:
+                        americas_all.extend(am_rows)
+                        break  # one country summary table per report
+
+            us_states_all.extend(parse_us_states_from_report(report_id, rdate, slides))
+            canada_all.extend(parse_canada_provinces_from_report(report_id, rdate, slides))
+            mexico_all.extend(parse_mexico_states_from_report(report_id, rdate, slides))
+            sb_rows, ww_rows = parse_subnational_and_wastewater(report_id, rdate, slides)
+            subnational_all.extend(sb_rows)
+            wastewater_all.extend(ww_rows)
+            demographics_all.extend(parse_demographics_from_report(report_id, rdate, slides))
+
+    # Sort all tables chronologically by report_date, then geography
+    americas_all.sort(key=lambda r: (r["report_date"], r["subregion"], r["country"]))
+    us_states_all.sort(key=lambda r: (r["report_date"], r["state"]))
+    canada_all.sort(key=lambda r: (r["report_date"], r["province"]))
+    mexico_all.sort(key=lambda r: (r["report_date"], r["state"]))
+    subnational_all.sort(key=lambda r: (r["report_date"], r["country"], r["admin1"], r["admin2"]))
+    wastewater_all.sort(key=lambda r: (r["report_date"], r["local_health_department"]))
+    demographics_all.sort(key=lambda r: (r["report_date"], r["country"], r["admin1"], r["metric_category"], r["stratum"]))
+
+    # Write domain tables
+    write_csv(
+        os.path.join(TABLES_DIR, "americas_country_morbidity_by_report.csv"),
+        americas_all,
+        [
+            "report_date", "data_as_of", "report_id", "subregion", "country", "iso3",
+            "cases_2025", "deaths_2025", "cases_2026", "deaths_2026",
+            "cases_cumulative", "hospitalizations_cumulative", "deaths_cumulative",
+            "new_cases_reported", "new_deaths_reported", "source_slide",
+        ],
+    )
+    write_csv(
+        os.path.join(TABLES_DIR, "us_state_cases_by_report.csv"),
+        us_states_all,
+        [
+            "report_date", "data_as_of", "report_id", "state", "state_abbr", "fips",
+            "cases_2025_confirmed", "cases_2025_probable", "deaths_2025",
+            "cases_2026_confirmed", "cases_2026_probable", "deaths_2026",
+            "cases_cumulative", "hospitalizations", "deaths_cumulative",
+            "new_cases_since_prior", "outbreak_associated_cases", "non_outbreak_cases",
+            "mmr_kindergarten_coverage_pct", "source_slide",
+        ],
+    )
+    write_csv(
+        os.path.join(TABLES_DIR, "canada_province_cases_by_report.csv"),
+        canada_all,
+        [
+            "report_date", "data_as_of", "report_id", "province", "province_code",
+            "cases_2025_confirmed", "cases_2025_probable", "cases_2025_total",
+            "cases_2026_total", "cases_cumulative", "new_cases_reported", "source_slide",
+        ],
+    )
+    write_csv(
+        os.path.join(TABLES_DIR, "mexico_state_cases_by_report.csv"),
+        mexico_all,
+        [
+            "report_date", "data_as_of", "report_id", "state",
+            "cases_2025_confirmed", "cases_2025_probable",
+            "cases_2026_confirmed", "cases_2026_probable",
+            "cases_cumulative_confirmed", "new_cases_reported", "deaths_cumulative", "source_slide",
+        ],
+    )
+    write_csv(
+        os.path.join(TABLES_DIR, "subnational_county_department_cases_by_report.csv"),
+        subnational_all,
+        [
+            "report_date", "data_as_of", "report_id", "country", "iso3",
+            "admin1", "admin2", "admin2_type",
+            "cases_2025", "cases_2026", "cases_cumulative", "cases_range_text",
+            "new_cases_reported", "pct_of_admin1_cases", "deaths",
+            "incidence_per_100k", "mmr_kindergarten_coverage_pct", "districts_below_95pct", "source_slide",
+        ],
+    )
+    write_csv(
+        os.path.join(TABLES_DIR, "utah_wastewater_surveillance_by_report.csv"),
+        wastewater_all,
+        [
+            "report_date", "report_id", "local_health_department",
+            "most_recent_sample_date", "detection_status", "source_slide",
+        ],
+    )
+    write_csv(
+        os.path.join(TABLES_DIR, "demographics_and_vaccination_by_report.csv"),
+        demographics_all,
+        [
+            "report_date", "report_id", "country", "admin1", "reference_period",
+            "metric_category", "stratum", "count", "percentage", "source_slide",
+        ],
+    )
+
+    # Build Master Harmonized Geography x Time Panel
+    master = []
+    for r in americas_all:
+        master.append({
+            "report_date": r["report_date"],
+            "data_as_of": r["data_as_of"],
+            "admin_level": "country",
+            "country": r["country"],
+            "iso3": r["iso3"],
+            "admin1": "",
+            "admin2": "",
+            "cases_2025": r["cases_2025"],
+            "cases_2026": r["cases_2026"],
+            "cases_cumulative": r["cases_cumulative"],
+            "new_cases": r["new_cases_reported"],
+            "hospitalizations": r["hospitalizations_cumulative"],
+            "deaths_2025": r["deaths_2025"],
+            "deaths_2026": r["deaths_2026"],
+            "deaths_cumulative": r["deaths_cumulative"],
+            "incidence_per_100k": None,
+            "mmr_coverage_pct": None,
+            "report_id": r["report_id"],
+            "source_slide": r["source_slide"],
+        })
+    for r in us_states_all:
+        master.append({
+            "report_date": r["report_date"],
+            "data_as_of": r["data_as_of"],
+            "admin_level": "admin1",
+            "country": "United States",
+            "iso3": "USA",
+            "admin1": r["state"],
+            "admin2": "",
+            "cases_2025": r["cases_2025_confirmed"],
+            "cases_2026": r["cases_2026_confirmed"],
+            "cases_cumulative": r["cases_cumulative"],
+            "new_cases": r["new_cases_since_prior"],
+            "hospitalizations": r["hospitalizations"],
+            "deaths_2025": r["deaths_2025"],
+            "deaths_2026": r["deaths_2026"],
+            "deaths_cumulative": r["deaths_cumulative"],
+            "incidence_per_100k": None,
+            "mmr_coverage_pct": r["mmr_kindergarten_coverage_pct"],
+            "report_id": r["report_id"],
+            "source_slide": r["source_slide"],
+        })
+    for r in canada_all:
+        master.append({
+            "report_date": r["report_date"],
+            "data_as_of": r["data_as_of"],
+            "admin_level": "admin1",
+            "country": "Canada",
+            "iso3": "CAN",
+            "admin1": r["province"],
+            "admin2": "",
+            "cases_2025": r["cases_2025_total"],
+            "cases_2026": r["cases_2026_total"],
+            "cases_cumulative": r["cases_cumulative"],
+            "new_cases": r["new_cases_reported"],
+            "hospitalizations": None,
+            "deaths_2025": None,
+            "deaths_2026": None,
+            "deaths_cumulative": None,
+            "incidence_per_100k": None,
+            "mmr_coverage_pct": None,
+            "report_id": r["report_id"],
+            "source_slide": r["source_slide"],
+        })
+    for r in mexico_all:
+        master.append({
+            "report_date": r["report_date"],
+            "data_as_of": r["data_as_of"],
+            "admin_level": "admin1",
+            "country": "Mexico",
+            "iso3": "MEX",
+            "admin1": r["state"],
+            "admin2": "",
+            "cases_2025": r["cases_2025_confirmed"],
+            "cases_2026": r["cases_2026_confirmed"],
+            "cases_cumulative": r["cases_cumulative_confirmed"],
+            "new_cases": r["new_cases_reported"],
+            "hospitalizations": None,
+            "deaths_2025": None,
+            "deaths_2026": None,
+            "deaths_cumulative": r["deaths_cumulative"],
+            "incidence_per_100k": None,
+            "mmr_coverage_pct": None,
+            "report_id": r["report_id"],
+            "source_slide": r["source_slide"],
+        })
+    for r in subnational_all:
+        lvl = "admin1" if r["country"] in ("Bolivia", "Peru", "Guatemala") else "admin2"
+        master.append({
+            "report_date": r["report_date"],
+            "data_as_of": r["data_as_of"],
+            "admin_level": lvl,
+            "country": r["country"],
+            "iso3": r["iso3"],
+            "admin1": r["admin1"],
+            "admin2": "" if lvl == "admin1" else r["admin2"],
+            "cases_2025": r["cases_2025"],
+            "cases_2026": r["cases_2026"],
+            "cases_cumulative": r["cases_cumulative"],
+            "new_cases": r["new_cases_reported"],
+            "hospitalizations": None,
+            "deaths_2025": None,
+            "deaths_2026": None,
+            "deaths_cumulative": r["deaths"],
+            "incidence_per_100k": r["incidence_per_100k"],
+            "mmr_coverage_pct": r["mmr_kindergarten_coverage_pct"],
+            "report_id": r["report_id"],
+            "source_slide": r["source_slide"],
+        })
+
+    master.sort(key=lambda r: (r["report_date"], r["admin_level"], r["country"], r["admin1"], r["admin2"]))
+    write_csv(
+        os.path.join(TABLES_DIR, "master_geography_time_panel.csv"),
+        master,
+        [
+            "report_date", "data_as_of", "admin_level", "country", "iso3", "admin1", "admin2",
+            "cases_2025", "cases_2026", "cases_cumulative", "new_cases",
+            "hospitalizations", "deaths_2025", "deaths_2026", "deaths_cumulative",
+            "incidence_per_100k", "mmr_coverage_pct", "report_id", "source_slide",
+        ],
+    )
+
+    print("Quantitative table extraction summary:")
+    print(f"  americas_country_morbidity_by_report.csv        : {len(americas_all):6,d} rows ({len({r['report_date'] for r in americas_all})} report dates)")
+    print(f"  us_state_cases_by_report.csv                    : {len(us_states_all):6,d} rows ({len({r['report_date'] for r in us_states_all})} report dates)")
+    print(f"  canada_province_cases_by_report.csv             : {len(canada_all):6,d} rows ({len({r['report_date'] for r in canada_all})} report dates)")
+    print(f"  mexico_state_cases_by_report.csv                : {len(mexico_all):6,d} rows ({len({r['report_date'] for r in mexico_all})} report dates)")
+    print(f"  subnational_county_department_cases_by_report.csv: {len(subnational_all):6,d} rows ({len({r['report_date'] for r in subnational_all})} report dates)")
+    print(f"  utah_wastewater_surveillance_by_report.csv      : {len(wastewater_all):6,d} rows ({len({r['report_date'] for r in wastewater_all})} report dates)")
+    print(f"  demographics_and_vaccination_by_report.csv      : {len(demographics_all):6,d} rows ({len({r['report_date'] for r in demographics_all})} report dates)")
+    print(f"  master_geography_time_panel.csv                 : {len(master):6,d} rows ({len({r['report_date'] for r in master})} report dates)")
+
+
+if __name__ == "__main__":
+    main()

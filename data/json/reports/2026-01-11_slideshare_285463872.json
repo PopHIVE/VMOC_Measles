@@ -1,0 +1,905 @@
+{
+  "report_id": "2026-01-11_slideshare_285463872",
+  "report_date": "2026-01-11",
+  "published_utc": "2026-01-22 19:01:00 UTC",
+  "source_platform": "slideshare",
+  "source_id": "285463872",
+  "title": "YSPH VMOC Special Report - Measles in the Americas 1-11-2026.",
+  "description": "",
+  "source_url": "https://www.slideshare.net/slideshow/ysph-vmoc-special-report-measles-in-the-americas-1-11-2026/285463872",
+  "archived_pdf": "raw/2026-01-11_slideshare_285463872_vmoc-measles-americas.pdf",
+  "slide_count": 12,
+  "emergency_type": "LARGE MULTINATIONAL MEASLES OUTBREAK",
+  "risk_assessment": {
+    "localized_spread": "HIGH",
+    "unvaccinated_populations_in_outbreak_areas": "HIGH",
+    "children": "HIGH",
+    "sustained_transmission": "HIGH"
+  },
+  "geographies_mentioned": [
+    "United States",
+    "Canada",
+    "Mexico",
+    "Guatemala",
+    "Bolivia",
+    "Peru",
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Belize",
+    "Costa Rica",
+    "Colombia",
+    "Uruguay",
+    "Caribbean",
+    "Texas",
+    "New Mexico",
+    "Kansas",
+    "Oklahoma",
+    "Arizona",
+    "Utah",
+    "South Carolina",
+    "Pennsylvania",
+    "Wisconsin",
+    "Ohio",
+    "New York",
+    "Indiana",
+    "Kentucky",
+    "Minnesota",
+    "Virginia",
+    "Florida",
+    "California",
+    "Washington",
+    "Oregon",
+    "Michigan",
+    "Montana",
+    "North Dakota",
+    "Colorado",
+    "North Carolina",
+    "Iowa",
+    "Maryland",
+    "Georgia",
+    "Illinois",
+    "Missouri",
+    "Tennessee",
+    "Idaho",
+    "Ontario",
+    "Alberta",
+    "Manitoba",
+    "British Columbia",
+    "Quebec",
+    "Saskatchewan",
+    "Nova Scotia",
+    "New Brunswick",
+    "Chihuahua",
+    "Jalisco",
+    "Sonora",
+    "Chiapas",
+    "Michoacán",
+    "Guerrero",
+    "Durango",
+    "Sinaloa"
+  ],
+  "contributors": {
+    "slide_number": 12,
+    "emails": [
+      "Joanne.McGovern@yale.edu"
+    ],
+    "credits_lines": [
+      "Key features of this report include:",
+      "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu",
+      "Shoa Moosavi (Editor)",
+      "OverviewRelated"
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_title": "YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT",
+      "slide_category": "cover_and_summary",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "Colombia",
+        "Uruguay",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "PORTALS, BLOGS, ANDRESOURCES",
+          "content": [
+            "• CIDRAP",
+            "• CORI",
+            "• FORCE OF INFECTION",
+            "• IVAC",
+            "• KAISER HEALTH NEWS",
+            "• MEDPAGE TODAY",
+            "• NY STATE GLOBAL HEALTH UPDATE",
+            "• THE PANDEMIC CENTER TRACKING REPORT",
+            "• YOUR LOCAL EPIDEMIOLOGIST YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT"
+          ]
+        },
+        {
+          "heading": "MEASLES – THE AMERICAS 2025 - 2026",
+          "content": [
+            "1/11/2026",
+            "2300 HRS EDT"
+          ]
+        },
+        {
+          "heading": "MEASLES TESTING LABORATORIES",
+          "content": [
+            "• CDC MEASLES VIRUS LABORATORY"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR THE PUBLIC",
+          "content": [
+            "• CDC – MEASLES",
+            "• MEASLES CASES AND OUTBREAKS",
+            "• NYSDOH: YOU CAN PREVENT MEASLES",
+            "• CDC VIDEO: GET VACCINATED AND PREV"
+          ]
+        },
+        {
+          "heading": "ENT MEASLES",
+          "content": [
+            "• CDC VACCINE SHOT FOR MEASLES",
+            "• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR EMS PROVIDERS",
+          "content": [
+            "• GUIDANCE FOR SUSPECTED MEASLES PATIENT",
+            "• NYSDOH POLICY STATEMENT"
+          ]
+        },
+        {
+          "heading": "RISK ASSESSMENT IN OUTBREAK AREAS",
+          "content": [
+            "Risk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained transmission"
+          ]
+        },
+        {
+          "heading": "TEXAS LINKS",
+          "content": [
+            "• TEXAS DEPARTMENT OF STATE HEALTH SERVICES"
+          ]
+        },
+        {
+          "heading": "NEW MEXICO LINKS",
+          "content": [
+            "• NEW MEXICO DEPARTMENT OF HEALTH"
+          ]
+        },
+        {
+          "heading": "OKLAHOMA LINKS",
+          "content": [
+            "• OKLAHOMA STATE DEPARTMENT OF HEALTH"
+          ]
+        },
+        {
+          "heading": "KANSAS",
+          "content": [
+            "• KANSAS DEPARTMENT OF HEALTH AND ENVIRONMENT"
+          ]
+        },
+        {
+          "heading": "CANADA",
+          "content": [
+            "• MEASLES AND RUBELLA WEEKLY MONITORING REPORT",
+            "• ALBERTA DASHBOARD",
+            "• BRITISH COLOMBIA",
+            "• MANITOBA HEALTH",
+            "• NEW BRUNSWICK",
+            "• NOVA SCOTIA",
+            "• PUBLIC HEALTH ONTARIO",
+            "• PRINCE EDWARDS ISLAND",
+            "• QUEBEC",
+            "• SASKATCHEWAN MORBIDITY AND MORTALITY`"
+          ]
+        },
+        {
+          "heading": "NORTH AMERICA – 3 ACTIVE OUTBREAKS",
+          "content": [
+            "Includes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Outbreak cases in Ontario are reported for the period October 28, 2024–December 22, 2025, and non-outbreak cases were reported for the period January 1–December 22, 2025, and are included in these numbers.",
+            "The Ontario Outbreak was officially declared over as of 6 October 2025.",
+            "Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024"
+          ]
+        },
+        {
+          "heading": "SOUTH AMERICA – 2 ACTIVE OUTBREAKS",
+          "content": [
+            "BOLIVIA 577(+36)"
+          ]
+        },
+        {
+          "heading": "MEXICO",
+          "content": [
+            "INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2025"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[PORTALS, BLOGS, ANDRESOURCES]\n• CIDRAP\n• CORI\n• FORCE OF INFECTION\n• IVAC\n• KAISER HEALTH NEWS\n• MEDPAGE TODAY\n• NY STATE GLOBAL HEALTH UPDATE\n• THE PANDEMIC CENTER TRACKING REPORT\n• YOUR LOCAL EPIDEMIOLOGIST YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\n[MEASLES – THE AMERICAS 2025 - 2026]\n1/11/2026\n2300 HRS EDT\n[MEASLES TESTING LABORATORIES]\n• CDC MEASLES VIRUS LABORATORY\n[RESOURCES FOR THE PUBLIC]\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREV\n[ENT MEASLES]\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS\n[RESOURCES FOR EMS PROVIDERS]\n• GUIDANCE FOR SUSPECTED MEASLES PATIENT\n• NYSDOH POLICY STATEMENT\n[RISK ASSESSMENT IN OUTBREAK AREAS]\nRisk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained transmission\n[TEXAS LINKS]\n• TEXAS DEPARTMENT OF STATE HEALTH SERVICES\n[NEW MEXICO LINKS]\n• NEW MEXICO DEPARTMENT OF HEALTH\n[OKLAHOMA LINKS]\n• OKLAHOMA STATE DEPARTMENT OF HEALTH\n[KANSAS]\n• KANSAS DEPARTMENT OF HEALTH AND ENVIRONMENT\n[CANADA]\n• MEASLES AND RUBELLA WEEKLY MONITORING REPORT\n• ALBERTA DASHBOARD\n• BRITISH COLOMBIA\n• MANITOBA HEALTH\n• NEW BRUNSWICK\n• NOVA SCOTIA\n• PUBLIC HEALTH ONTARIO\n• PRINCE EDWARDS ISLAND\n• QUEBEC\n• SASKATCHEWAN MORBIDITY AND MORTALITY`\n[NORTH AMERICA – 3 ACTIVE OUTBREAKS]\nIncludes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Outbreak cases in Ontario are reported for the period October 28, 2024–December 22, 2025, and non-outbreak cases were reported for the period January 1–December 22, 2025, and are included in these numbers.\nThe Ontario Outbreak was officially declared over as of 6 October 2025.\nCanada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024\n[SOUTH AMERICA – 2 ACTIVE OUTBREAKS]\nBOLIVIA 577(+36)\n[MEXICO]\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2025",
+      "full_slide_text": "PORTALS, BLOGS, ANDRESOURCES\n• CIDRAP\n• CORI\n• FORCE OF INFECTION\n• IVAC\n• KAISER HEALTH NEWS\n• MEDPAGE TODAY\n• NY STATE GLOBAL HEALTH UPDATE\n• THE PANDEMIC CENTER TRACKING REP\nORT\n• YOUR LOCAL EPIDEMIOLOGIST\nYALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\nMEASLES – THE AMERICAS 2025 - 2026\n1/11/2026\n2300 HRS EDT\nMEASLES TESTING LABORATORIES\n• CDC MEASLES VIRUS LABORATORY\nRESOURCES FOR THE PUBLIC\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREV\nENT MEASLES\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPART\nMENTS\nRESOURCES FOR EMS PROVIDERS\n• GUIDANCE FOR SUSPECTED MEASLES PA\nTIENT\n• NYSDOH POLICY STATEMENT\nRISK ASSESSMENT IN OUTBREAK AREAS\nRisk for Localized\nSpread\nRisk to unvaccinated\npopulations in and around\nthe outbreak areas\nRisk to Children\nPotential for\nsustained\ntransmission\nHIGH HIGH HIGH HIGH\nLINKS\nBACKGROUND\nMEXICO\nUNITED STATES\nCANADA\nUNITED STATES\nCDC\nTEXAS LINKS\n• TEXAS DEPARTMENT OF STATE HEALTH SERVICES\nNEW MEXICO LINKS\n• NEW MEXICO DEPARTMENT OF HEALTH\nOKLAHOMA LINKS\n• OKLAHOMA STATE DEPARTMENT OF HEALTH\nKANSAS\n• KANSAS DEPARTMENT OF HEALTH AND ENVIRONMENT\nARIZONA\nARIZONA DEPARTMENT OF HEALTH SERVICES\nUTAH\nUTAH DEPARTMENT OF HEALTH AND HUMAN SERVICES\nWHO\nIMMUNIZATION DATA\nPAHO\nPAHO MEASLES\nCANADA\n• MEASLES AND RUBELLA WEEKLY MONITORING REP\nORT\n• ALBERTA DASHBOARD\n• BRITISH COLOMBIA\n• MANITOBA HEALTH\n• NEW BRUNSWICK\n• NOVA SCOTIA\n• PUBLIC HEALTH ONTARIO\n• PRINCE EDWARDS ISLAND\n• QUEBEC\n• SASKATCHEWAN\nMORBIDITY AND MORTALITY`\nCOUNTRY CONFIRMED CASES DEATHS\nNORTH AMERICA – 3 ACTIVE OUTBREAKS\nUS 2,247 (+170) 3\nCANADA 5,475 (+32) 2\nIncludes the probable cases reported by Canada under the clinically confirmed column,\ndue to alignment with PAHO’s case definition\nOutbreak cases in Ontario are reported for the period October 28, 2024–December 22,\n2025, and non-outbreak cases were reported for the period January 1–December 22,\n2025, and are included in these numbers.\nThe Ontario Outbreak was officially declared over as of 6 October 2025.\nCanada lost its measles elimination status on 10 November 2025 due to the ongoing\nmeasles outbreak that began in October 2024\nMEXICO 6,421 (+155) 24\nCENTRAL AMERICA – NO ACTIVE OUTBREAKS\nBELIZE 44 0\nCOSTA RICA 1 0\nGUATEMALA 1 0\nSOUTH AMERICA – 2 ACTIVE OUTBREAKS\nBOLIVIA 577(+36)\nARGENTINA 37 (+1) 0\nBRAZIL 38 (+1) 0\nPARAGUAY 49 0\nPERU 5 0\nURUGUAY 12 0\nTHE CARRIBEAN\nTHE CARRIBEAN 44 0\nTOTAL 14,952 29\nBOLIVIA\nESTAMOS SALUD\nPARAGUAY\nSALUS PUBLICA\nMEXICO\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO, 2025\nMEDICHIHUAHUA\nARIZONA AND UTAH\nALBERTA\nMEXICO - DEATHS\nSOUTH CAROLINA\n1,2,3,4\n1.\n2.\n3.\n4"
+    },
+    {
+      "slide_number": 2,
+      "slide_title": "BACKGROUND",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "Uruguay",
+        "Caribbean"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "MEXICO",
+          "content": [
+            ">4000"
+          ]
+        },
+        {
+          "heading": "UNITED STATES",
+          "content": [
+            "Between epidemiological weeks (EW) 1 and 53 of 2025, and EW 1 of 2026, a total of 14,952 measles cases were confirmed in the Region of the Americas, including 29 deaths. Cases were reported across 12 countries and the Caribbean: Argentina (n = 37), Belize (n = 44), the Plurinational State of Bolivia (n = 577), Brazil (n = 38), Canada (n = 5,475, including 2 deaths), Costa Rica (n = 1), Guatemala (n = 1), Mexico (n = 6,421, including 24 deaths), Paraguay (n = 49), Peru (n = 5), the United States of America (n = 2,247,",
+            "including 3 deaths), Uruguay (n = 12), and the Caribbean (n = 44). Final 2025 case totals are expected no later than January 21, 2026."
+          ]
+        },
+        {
+          "heading": "EPIDEMIOLOGICAL CONTEXT",
+          "content": [
+            "The distribution of confirmed measles cases by epidemiological week shows a gradual increase beginning in EW 3 of 2025, driven primarily by sustained outbreaks in vaccine-resistant and under-immunized communities across multiple countries. After a temporary decline, case counts rose again—most notably in the United States and Mexico—indicating continued transmission within active",
+            "• utbreak settings. The onset of the respiratory virus season, combined with increased travel and social mixing during holiday gatherings, has further amplified measles transmission."
+          ]
+        },
+        {
+          "heading": "REGIONAL ELIMINATION STATUS",
+          "content": [
+            "On November 10, 2025, the Pan American Health Organization announced that the Region of the Americas had lost its status as free of endemic measles transmission, following a formal review by the Regional Monitoring and Re-Verification Commission. Canada was formally notified of its loss of elimination status on November 10, 2025. The United States is projected to face a similar designation in January 2026 if uninterrupted transmission for one year and epidemiological linkage",
+            "between outbreaks are confirmed. Mexico may face the same determination in February 2026."
+          ]
+        },
+        {
+          "heading": "OPERATIONAL IMPLICATIONS",
+          "content": [
+            "• High risk of continued regional and cross-border transmission",
+            "• Increased exposure risk for infants, immunocompromised individuals, and undervaccinated communities",
+            "• Growing strain on surveillance and contact-tracing systems amid concurrent respiratory virus activity",
+            "• Potential policy impacts, including travel advisories, school exclusions, and emergency immunization measures"
+          ]
+        },
+        {
+          "heading": "OUTLOOK",
+          "content": [
+            "Without aggressive containment measures, measles transmission is expected to continue well into 2026, further eroding elimination benchmarks in the Americas. Sustained interruption of transmission will require rapid vaccination scale-up, operational surge capacity, and a renewed commitment to restoring population immunity."
+          ]
+        },
+        {
+          "heading": "TYPE OF PUBLIC HEALTH EMERGENCY",
+          "content": [
+            "LARGE MULTINATIONAL MEASLES OUTBREAK"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MEXICO]\n>4000\n[UNITED STATES]\nBetween epidemiological weeks (EW) 1 and 53 of 2025, and EW 1 of 2026, a total of 14,952 measles cases were confirmed in the Region of the Americas, including 29 deaths. Cases were reported across 12 countries and the Caribbean: Argentina (n = 37), Belize (n = 44), the Plurinational State of Bolivia (n = 577), Brazil (n = 38), Canada (n = 5,475, including 2 deaths), Costa Rica (n = 1), Guatemala (n = 1), Mexico (n = 6,421, including 24 deaths), Paraguay (n = 49), Peru (n = 5), the United States of America (n = 2,247,\nincluding 3 deaths), Uruguay (n = 12), and the Caribbean (n = 44). Final 2025 case totals are expected no later than January 21, 2026.\n[EPIDEMIOLOGICAL CONTEXT]\nThe distribution of confirmed measles cases by epidemiological week shows a gradual increase beginning in EW 3 of 2025, driven primarily by sustained outbreaks in vaccine-resistant and under-immunized communities across multiple countries. After a temporary decline, case counts rose again—most notably in the United States and Mexico—indicating continued transmission within active\n• utbreak settings. The onset of the respiratory virus season, combined with increased travel and social mixing during holiday gatherings, has further amplified measles transmission.\n[REGIONAL ELIMINATION STATUS]\nOn November 10, 2025, the Pan American Health Organization announced that the Region of the Americas had lost its status as free of endemic measles transmission, following a formal review by the Regional Monitoring and Re-Verification Commission. Canada was formally notified of its loss of elimination status on November 10, 2025. The United States is projected to face a similar designation in January 2026 if uninterrupted transmission for one year and epidemiological linkage\nbetween outbreaks are confirmed. Mexico may face the same determination in February 2026.\n[OPERATIONAL IMPLICATIONS]\n• High risk of continued regional and cross-border transmission\n• Increased exposure risk for infants, immunocompromised individuals, and undervaccinated communities\n• Growing strain on surveillance and contact-tracing systems amid concurrent respiratory virus activity\n• Potential policy impacts, including travel advisories, school exclusions, and emergency immunization measures\n[OUTLOOK]\nWithout aggressive containment measures, measles transmission is expected to continue well into 2026, further eroding elimination benchmarks in the Americas. Sustained interruption of transmission will require rapid vaccination scale-up, operational surge capacity, and a renewed commitment to restoring population immunity.\n[TYPE OF PUBLIC HEALTH EMERGENCY]\nLARGE MULTINATIONAL MEASLES OUTBREAK",
+      "full_slide_text": "5,475\n6,421\n44 44\n577\n37\nBACKGROUND\n1\n38\n49\n5\nCANADA\nUS\nMEXICO\n>4000\n1000-3999\nUNITED STATES\n100- 999\n20 - 100\n1 - 19\n12\n2,076\nBetween epidemiological weeks (EW) 1 and 53 of 2025, and EW 1 of 2026, a total of 14,952 measles cases were confirmed in the\nRegion of the Americas, including 29 deaths. Cases were reported across 12 countries and the Caribbean: Argentina (n = 37), Belize\n(n = 44), the Plurinational State of Bolivia (n = 577), Brazil (n = 38), Canada (n = 5,475, including 2 deaths), Costa Rica (n = 1),\nGuatemala (n = 1), Mexico (n = 6,421, including 24 deaths), Paraguay (n = 49), Peru (n = 5), the United States of America (n = 2,247,\nincluding 3 deaths), Uruguay (n = 12), and the Caribbean (n = 44). Final 2025 case totals are expected no later than January 21, 2026.\nEPIDEMIOLOGICAL CONTEXT\nThe distribution of confirmed measles cases by epidemiological week shows a gradual increase beginning in EW 3 of 2025, driven\nprimarily by sustained outbreaks in vaccine-resistant and under-immunized communities across multiple countries. After a temporary\ndecline, case counts rose again—most notably in the United States and Mexico—indicating continued transmission within active\noutbreak settings. The onset of the respiratory virus season, combined with increased travel and social mixing during holiday\ngatherings, has further amplified measles transmission.\nREGIONAL ELIMINATION STATUS: On November 10, 2025, the Pan American Health Organization announced that the Region of the\nAmericas had lost its status as free of endemic measles transmission, following a formal review by the Regional Monitoring and Re-\nVerification Commission. Canada was formally notified of its loss of elimination status on November 10, 2025. The United States is\nprojected to face a similar designation in January 2026 if uninterrupted transmission for one year and epidemiological linkage\nbetween outbreaks are confirmed. Mexico may face the same determination in February 2026.\nOPERATIONAL IMPLICATIONS\n• High risk of continued regional and cross-border transmission\n• Increased exposure risk for infants, immunocompromised individuals, and undervaccinated communities\n• Growing strain on surveillance and contact-tracing systems amid concurrent respiratory virus activity\n• Potential policy impacts, including travel advisories, school exclusions, and emergency immunization measures\nOUTLOOK: Without aggressive containment measures, measles transmission is expected to continue well into 2026, further eroding\nelimination benchmarks in the Americas. Sustained interruption of transmission will require rapid vaccination scale-up, operational\nsurge capacity, and a renewed commitment to restoring population immunity.\nTYPE OF PUBLIC HEALTH EMERGENCY: LARGE MULTINATIONAL MEASLES OUTBREAK\n1"
+    },
+    {
+      "slide_number": 3,
+      "slide_title": "UNITED STATES",
+      "slide_category": "news_and_jurisdiction_updates",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Ohio",
+        "Virginia",
+        "California",
+        "Oregon",
+        "North Carolina",
+        "Idaho"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CALIFORNIA",
+          "content": [
+            "BayArea public health officials confirmed this week that an unvaccinated adult in San Mateo County has tested positive for measles, marking what appears to be California's first confirmed case of the disease in 2026. The individual had recently traveled outside the United States, a common source of measles infections in the U.S"
+          ]
+        },
+        {
+          "heading": "IDAHO",
+          "content": [
+            "A child in Madison County contracted measles after traveling out of state to an area with an active outbreak, eastern Idaho health officials said Tuesday."
+          ]
+        },
+        {
+          "heading": "NEBRASKA",
+          "content": [
+            "Two more measles cases have been confirmed, but Nebraska officials said all four cases are from the same household. On Dec. 30, the Nebraska Department of Health and Human Services reported a confirmed case of measles involving an unvaccinated child from Platte County with an out-of-state travel history in Arizona.",
+            "The next day, officials reported another confirmed case involving an unvaccinated household member. On Monday, the Nebraska Department of Health and Human Services said two additional cases were confirmed, and all four \"are limited to a single household, with two cases currently active. No community spread has been identified."
+          ]
+        },
+        {
+          "heading": "OHIO",
+          "content": [
+            "The Ohio Department of Health announced Jan. 8 that there is a measles",
+            "• utbreak in Cuyahoga County. The outbreak includes three children from the same household. One of the three cases had an illness onset date at the end of 2025, and the other two cases had onset dates in 2026. The children had traveled to South Carolina over the holidays."
+          ]
+        },
+        {
+          "heading": "OREGON",
+          "content": [
+            "Oregon health officials are investigating two cases of measles in Linn County and are warning people who may have been exposed to the virus to contact their health care provider. The two people affected developed symptoms on Jan. 5, the Oregon Health Authority said in a release Saturday. Others may have been exposed in the community."
+          ]
+        },
+        {
+          "heading": "NORTH CAROLINA",
+          "content": [
+            "A new measles case has been reported in Rutherford County, North Carolina, bringing the state's total to five since late December, according to the North Carolina Department of Health and Human Services (NCDHHS). These cases are linked to the ongoing outbreak in Spartanburg County, South Carolina"
+          ]
+        },
+        {
+          "heading": "SOUTH CAROLINA",
+          "content": [
+            "South Carolina's measles outbreak has escalated into one of the worst in the U.S., with state health officials reporting 124 new cases last week. The",
+            "• utbreak, centered in Spartanburg County, grew to 310 cases over the holidays and has now spread to North Carolina and Ohio among families who traveled to the",
+            "• utbreak area in the state’s northwestern region. State health officials acknowledged that the spike in cases was expected following holiday travel and family gatherings during the school break. A growing number of public exposures and low vaccination rates in the area are driving the surge, they said. As of Friday, 200 people were in quarantine and 9 in isolation, according to state health department data."
+          ]
+        },
+        {
+          "heading": "UTAH",
+          "content": [
+            "Summit County health officials announced Saturday that they have confirmed the first measles case in the county amid the ongoing national outbreak. The patient, an elementary school student, may have exposed other children to the virus while attending South Summit Elementary School in Kamas on Jan. 5, according to a news release from the Summit County Health Department."
+          ]
+        },
+        {
+          "heading": "VIRGINIA",
+          "content": [
+            "The Virginia Department of Health (VDH) has reported the state’s second measles case of 2026. The patient is a preschool-age child in the Northern Region who recently traveled internationally. VDH will not release additional information about the patient to protect the patient’s privacy."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CALIFORNIA]\nBayArea public health officials confirmed this week that an unvaccinated adult in San Mateo County has tested positive for measles, marking what appears to be California's first confirmed case of the disease in 2026. The individual had recently traveled outside the United States, a common source of measles infections in the U.S\n[IDAHO]\nA child in Madison County contracted measles after traveling out of state to an area with an active outbreak, eastern Idaho health officials said Tuesday.\n[NEBRASKA]\nTwo more measles cases have been confirmed, but Nebraska officials said all four cases are from the same household. On Dec. 30, the Nebraska Department of Health and Human Services reported a confirmed case of measles involving an unvaccinated child from Platte County with an out-of-state travel history in Arizona.\nThe next day, officials reported another confirmed case involving an unvaccinated household member. On Monday, the Nebraska Department of Health and Human Services said two additional cases were confirmed, and all four \"are limited to a single household, with two cases currently active. No community spread has been identified.\n[OHIO]\nThe Ohio Department of Health announced Jan. 8 that there is a measles\n• utbreak in Cuyahoga County. The outbreak includes three children from the same household. One of the three cases had an illness onset date at the end of 2025, and the other two cases had onset dates in 2026. The children had traveled to South Carolina over the holidays.\n[OREGON]\nOregon health officials are investigating two cases of measles in Linn County and are warning people who may have been exposed to the virus to contact their health care provider. The two people affected developed symptoms on Jan. 5, the Oregon Health Authority said in a release Saturday. Others may have been exposed in the community.\n[NORTH CAROLINA]\nA new measles case has been reported in Rutherford County, North Carolina, bringing the state's total to five since late December, according to the North Carolina Department of Health and Human Services (NCDHHS). These cases are linked to the ongoing outbreak in Spartanburg County, South Carolina\n[SOUTH CAROLINA]\nSouth Carolina's measles outbreak has escalated into one of the worst in the U.S., with state health officials reporting 124 new cases last week. The\n• utbreak, centered in Spartanburg County, grew to 310 cases over the holidays and has now spread to North Carolina and Ohio among families who traveled to the\n• utbreak area in the state’s northwestern region. State health officials acknowledged that the spike in cases was expected following holiday travel and family gatherings during the school break. A growing number of public exposures and low vaccination rates in the area are driving the surge, they said. As of Friday, 200 people were in quarantine and 9 in isolation, according to state health department data.\n[UTAH]\nSummit County health officials announced Saturday that they have confirmed the first measles case in the county amid the ongoing national outbreak. The patient, an elementary school student, may have exposed other children to the virus while attending South Summit Elementary School in Kamas on Jan. 5, according to a news release from the Summit County Health Department.\n[VIRGINIA]\nThe Virginia Department of Health (VDH) has reported the state’s second measles case of 2026. The patient is a preschool-age child in the Northern Region who recently traveled internationally. VDH will not release additional information about the patient to protect the patient’s privacy.",
+      "full_slide_text": "UNITED STATES\nCALIFORNIA: BayArea public health officials confirmed this week that an\nunvaccinated adult in San Mateo County has tested positive for measles, marking\nwhat appears to be California's first confirmed case of the disease in 2026. The\nindividual had recently traveled outside the United States, a common source of\nmeasles infections in the U.S\nIDAHO: A child in Madison County contracted measles after traveling out of state to\nan area with an active outbreak, eastern Idaho health officials said Tuesday.\nNEBRASKA: Two more measles cases have been confirmed, but Nebraska officials said\nall four cases are from the same household. On Dec. 30, the Nebraska Department of\nHealth and Human Services reported a confirmed case of measles involving an\nunvaccinated child from Platte County with an out-of-state travel history in Arizona.\nThe next day, officials reported another confirmed case involving an unvaccinated\nhousehold member. On Monday, the Nebraska Department of Health and Human\nServices said two additional cases were confirmed, and all four \"are limited to a single\nhousehold, with two cases currently active. No community spread has been identified.\nOHIO: The Ohio Department of Health announced Jan. 8 that there is a measles\noutbreak in Cuyahoga County. The outbreak includes three children from the same\nhousehold. One of the three cases had an illness onset date at the end of 2025, and\nthe other two cases had onset dates in 2026. The children had traveled to South\nCarolina over the holidays.\nOREGON: Oregon health officials are investigating two cases of measles in Linn County\nand are warning people who may have been exposed to the virus to contact their\nhealth care provider. The two people affected developed symptoms on Jan. 5, the\nOregon Health Authority said in a release Saturday. Others may have been exposed in\nthe community.\nNORTH CAROLINA: A new measles case has been reported in Rutherford County,\nNorth Carolina, bringing the state's total to five since late December, according to the\nNorth Carolina Department of Health and Human Services (NCDHHS). These cases\nare linked to the ongoing outbreak in Spartanburg County, South Carolina\nSOUTH CAROLINA: South Carolina's measles outbreak has escalated into one of the\nworst in the U.S., with state health officials reporting 124 new cases last week. The\noutbreak, centered in Spartanburg County, grew to 310 cases over the holidays and\nhas now spread to North Carolina and Ohio among families who traveled to the\noutbreak area in the state’s northwestern region. State health officials acknowledged\nthat the spike in cases was expected following holiday travel and family gatherings\nduring the school break. A growing number of public exposures and low vaccination\nrates in the area are driving the surge, they said. As of Friday, 200 people were in\nquarantine and 9 in isolation, according to state health department data.\nUTAH: Summit County health officials announced Saturday that they have confirmed\nthe first measles case in the county amid the ongoing national outbreak. The patient,\nan elementary school student, may have exposed other children to the virus while\nattending South Summit Elementary School in Kamas on Jan. 5, according to a news\nrelease from the Summit County Health Department.\nVIRGINIA: The Virginia Department of Health (VDH) has reported the state’s second\nmeasles case of 2026. The patient is a preschool-age child in the Northern Region\nwho recently traveled internationally. VDH will not release additional information\nabout the patient to protect the patient’s privacy."
+    },
+    {
+      "slide_number": 4,
+      "slide_title": "US Measles Outlook & State Summary",
+      "slide_category": "us_national_outlook",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Pennsylvania",
+        "Wisconsin",
+        "Ohio",
+        "New York",
+        "Indiana",
+        "Kentucky",
+        "Minnesota",
+        "Virginia",
+        "Florida",
+        "California",
+        "Washington",
+        "Oregon",
+        "Michigan",
+        "Montana",
+        "North Dakota",
+        "Colorado",
+        "North Carolina",
+        "Iowa",
+        "Maryland",
+        "Georgia",
+        "Illinois",
+        "Missouri",
+        "Tennessee",
+        "Idaho"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "NOTE",
+          "content": [
+            "The datapresented on this page are preliminary. Information has been compiled from state and local health departments, news media reports, the CDC, and the Center for Outbreak Response Innovation (CORI). The numbers include confirmed and probable cases.",
+            "An outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked."
+          ]
+        },
+        {
+          "heading": "MEASLES CASES – AS OF 11 JANUARY 2026",
+          "content": [
+            "In 2025, 88% of all confirmed cases in the US are associated with outbreaks.",
+            "11% required hospitalization.",
+            "93% of all cases occur in unvaccinated individuals. 3% have received 1 MMR dose, and 4% have received 2 doses.",
+            "11% have required hospitalization.",
+            "STATE NEW CASES 2025+2026"
+          ]
+        },
+        {
+          "heading": "PROBABLE",
+          "content": [
+            "2026 CASES 104 CONFIRMED CASES 2025 CASES 2143 CONFIRMED + 4 PROBABLE 2025 - 2026 CASES 2247 CONFIRMED CASES + 4 PROBABALE"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[NOTE]\nThe datapresented on this page are preliminary. Information has been compiled from state and local health departments, news media reports, the CDC, and the Center for Outbreak Response Innovation (CORI). The numbers include confirmed and probable cases.\nAn outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked.\n[MEASLES CASES – AS OF 11 JANUARY 2026]\nIn 2025, 88% of all confirmed cases in the US are associated with outbreaks.\n11% required hospitalization.\n93% of all cases occur in unvaccinated individuals. 3% have received 1 MMR dose, and 4% have received 2 doses.\n11% have required hospitalization.\nSTATE NEW CASES 2025+2026\n[PROBABLE]\n2026 CASES 104 CONFIRMED CASES 2025 CASES 2143 CONFIRMED + 4 PROBABLE 2025 - 2026 CASES 2247 CONFIRMED CASES + 4 PROBABALE",
+      "full_slide_text": "OUTBREAKS\nNOTE: The datapresented on this page are preliminary. Information\nhas been compiled from state and local health departments, news\nmedia reports, the CDC, and the\nCenter for Outbreak Response Innovation (CORI). The numbers\ninclude confirmed and probable cases.\nAn outbreak of measles is defined as three or more\nlaboratory-confirmed cases that are temporally\nrelated and epidemiologically or virologically linked.\nSMALL OUTBREAK (3-9)\nMEDIUM OUTBREAK (10 - 49)\nLARGE OUTBREAK (50 OR MORE)\nMEASLES CASES – AS OF 11 JANUARY 2026\nIn 2025, 88% of all confirmed cases in the\nUS are associated with outbreaks.\n11% required hospitalization.\n93% of all cases occur in unvaccinated\nindividuals. 3% have received 1 MMR\ndose, and 4% have received 2 doses.\n11% have required hospitalization.\nNM\nTX\nKS\nUT\nAZ SC\nSTATE NEW CASES 2025+2026\nCONFIRMED\n2026\nCONFIRMED\n2025\nPROBABLE\n2025\nSOUTH CAROLINA 125 313 89 224\nUTAH 20 176 1 175\nARIZONA 8 214 214\nNEBRASKA 2 5 2 3\nOHIO 3 47 2 45\nOREGON 2 3 2 1\nCALIFORNIA 1 26 1 25\nNORTH CAROLINA 5 6 4 2\nVIRGINIA 2 7 2 5\nIDAHO 2 15 1 14\nALABAMA 1 1\nALASKA 4 4\nARKANSAS 8 8\nCOLORADO 35 35 1\nCONNECTICUT 1 1\nFLORIDA 7 7\nGEORGIA 10 10\nHAWAII 2 2\nILLINOIS 14 14\nINDIANA 11 11\nIOWA 9 9\nKANSAS 91 91\nKENTUCKY 14 14\nLOUISIANA 3 3\nMARYLAND 3 3\nMICHIGAN 30 30\nMINNESOTA 26 26\nMISSOURI 7 7\nMONTANA 36 36\nNEVADA 2 2\nNEW JERSEY 11 11\nNEW MEXICO 100 100\nNEW YORK 48 48\nNORTH DAKOTA 36 36\nOKLAHOMA 17 17 3\nPENNSYLVANIA 16 16\nRHODE ISLAND 1 1\nSOUTH DAKOTA 16 16\nTENNESSEE 8 8\nTEXAS 803 803\nVERMONT 2 2\nWASHINGTON 12 12\nWISCONSIN 36 36\nWYOMING 15 15\nTOTALS 170 2247 104 2143 4\n2026 CASES\n104 CONFIRMED CASES\n2025 CASES\n2143 CONFIRMED + 4 PROBABLE\n2025 - 2026 CASES\n2247 CONFIRMED CASES + 4 PROBABALE"
+    },
+    {
+      "slide_number": 5,
+      "slide_title": "LOCATION: Upstate SouthCarolina (Spartanburg County + Greenville County",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "South Carolina"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "LOCATION",
+          "content": [
+            "Upstate SouthCarolina (Spartanburg County + Greenville County exposure sites)"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "< 5: 69",
+            "5-17: 206",
+            "18+: 29",
+            "Minor under age 18 (age undisclosed): 6"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "256 unvaccinated 2 partially vaccinated 2 vaccinated 50 unknown"
+          ]
+        },
+        {
+          "heading": "CASES",
+          "content": [
+            "310 (+124) HOSPITALIZATIONS: 3 DEATHS: 0",
+            "South Carolina Epidemiological Week"
+          ]
+        },
+        {
+          "heading": "COMMUNITY TRANSMISSION",
+          "content": [
+            "Ongoing.",
+            "• There are currently 200 people in quarantine and two in isolation. The latest end of quarantine for these is January 29.",
+            "• An increasing number of public exposure sites are being identified, with likely hundreds more people exposed who are not aware they should be in quarantine if they are not immune to measles."
+          ]
+        },
+        {
+          "heading": "SITUATION",
+          "content": [
+            "The South Carolina Department of Public Health (DPH) reports 125 new measles cases since Tuesday, 6 January bringing the total in South Carolina related to the Upstate outbreak to 310 and the total for the entire state to 313. The outbreak remains centered around Spartanburg County, with most cases located there."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[LOCATION]\nUpstate SouthCarolina (Spartanburg County + Greenville County exposure sites)\n[AGES]\n< 5: 69\n5-17: 206\n18+: 29\nMinor under age 18 (age undisclosed): 6\n[VACCINATION STATUS]\n256 unvaccinated 2 partially vaccinated 2 vaccinated 50 unknown\n[CASES]\n310 (+124) HOSPITALIZATIONS: 3 DEATHS: 0\nSouth Carolina Epidemiological Week\n[COMMUNITY TRANSMISSION]\nOngoing.\n• There are currently 200 people in quarantine and two in isolation. The latest end of quarantine for these is January 29.\n• An increasing number of public exposure sites are being identified, with likely hundreds more people exposed who are not aware they should be in quarantine if they are not immune to measles.\n[SITUATION]\nThe South Carolina Department of Public Health (DPH) reports 125 new measles cases since Tuesday, 6 January bringing the total in South Carolina related to the Upstate outbreak to 310 and the total for the entire state to 313. The outbreak remains centered around Spartanburg County, with most cases located there.",
+      "full_slide_text": "LOCATION: Upstate SouthCarolina (Spartanburg County + Greenville County\nexposure sites)\nAGES: < 5: 69\n5-17: 206\n18+: 29\nMinor under age 18 (age undisclosed): 6\nVACCINATION STATUS: 256 unvaccinated\n2 partially vaccinated\n2 vaccinated\n50 unknown\nUNITED STATES – SOUTH CAROLINA OUTBREAK (2025-2026)\nSOUTH CAROLINA\nCASES: 310 (+124) HOSPITALIZATIONS: 3 DEATHS: 0\n28 29 30 31 28 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53\n0\n10\n20\n30\n40\n50\n60\n70\n80\n90\n100\nSouth Carolina\nEpidemiological Week\nEPI CURVE FOR MEASLES CASES IN SOUTH CAROLINA, 2025\nCOMMUNITY TRANSMISSION: Ongoing.\n• There are currently 200 people in quarantine and two in isolation. The latest end of quarantine for these is January 29.\n• An increasing number of public exposure sites are being identified, with likely hundreds more people exposed who are not aware they should be in quarantine if they are\nnot immune to measles.\nSOUTH CAROLINA\nSITUATION: The South Carolina Department of Public Health (DPH) reports 125 new measles cases since Tuesday, 6 January bringing the total in South Carolina\nrelated to the Upstate outbreak to 310 and the total for the entire state to 313. The outbreak remains centered around Spartanburg County, with most cases\nlocated there."
+    },
+    {
+      "slide_number": 6,
+      "slide_title": "UNITED STATES –ARIZONA AND UTAH OUTBREAK (2025-2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Arizona",
+        "Utah",
+        "Colorado"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCE",
+          "content": [
+            "Utah Department of Health and Human Services, Arizona Department of Health Services",
+            "• A measles outbreak in northern Arizona is connected to cases across the state line in Utah.",
+            "• The outbreak is centered in communities with low vaccination rates, with most cases occurring in unvaccinated school-age children.",
+            "• Health officials from both states are working together to contain the outbreak.",
+            "• This outbreak is currently the most significant active outbreak in the US, and it continues to grow.",
+            "As of 1/6/2026, at least 389 people have been infected, most linked to two small towns - Colorado City, Arizona, and Hildale, Utah, where residents often move between the two communities. In Mohave County, Arizona, officials have reported 208 confirmed measles cases. Pima and Coconino County have each reported a case. 4 earlier cases were reported in n Navajo County. There have been 9 hospitalizations. There were This brings the state’s total for 2025 to 206 cases. In Utah, the Utah Department of Public Health",
+            "reported 177 confirmed cases; 129 of those cases are along the border with Arizona. Summit, Utah, reports its first case. Seventeen cases in Utah have required hospitalization.",
+            "Wastewater dashboard",
+            "• Utah The Utah Department",
+            "• f Health and Human Services is now testing wastewater for measles.",
+            "Recent tests show the virus is present in wastewater in several health districts, which means it's more widespread in the state than previously known. 20212223242526272829303132333435363738394041424344454647484950515253",
+            "Arizona Utah Epidemiological Week"
+          ]
+        },
+        {
+          "heading": "MEASLESCASES",
+          "content": [
+            "EPI CURVE FOR MEASLES CASES IN ARIZONA AND UTAH, 2025",
+            "MMWR year 2025, MMWR week 1 started on 12/29/2024. For MMWR year 2026, MMWR week 1 starts on 1/4/2026."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCE]\nUtah Department of Health and Human Services, Arizona Department of Health Services\n• A measles outbreak in northern Arizona is connected to cases across the state line in Utah.\n• The outbreak is centered in communities with low vaccination rates, with most cases occurring in unvaccinated school-age children.\n• Health officials from both states are working together to contain the outbreak.\n• This outbreak is currently the most significant active outbreak in the US, and it continues to grow.\nAs of 1/6/2026, at least 389 people have been infected, most linked to two small towns - Colorado City, Arizona, and Hildale, Utah, where residents often move between the two communities. In Mohave County, Arizona, officials have reported 208 confirmed measles cases. Pima and Coconino County have each reported a case. 4 earlier cases were reported in n Navajo County. There have been 9 hospitalizations. There were This brings the state’s total for 2025 to 206 cases. In Utah, the Utah Department of Public Health\nreported 177 confirmed cases; 129 of those cases are along the border with Arizona. Summit, Utah, reports its first case. Seventeen cases in Utah have required hospitalization.\nWastewater dashboard\n• Utah The Utah Department\n• f Health and Human Services is now testing wastewater for measles.\nRecent tests show the virus is present in wastewater in several health districts, which means it's more widespread in the state than previously known. 20212223242526272829303132333435363738394041424344454647484950515253\nArizona Utah Epidemiological Week\n[MEASLESCASES]\nEPI CURVE FOR MEASLES CASES IN ARIZONA AND UTAH, 2025\nMMWR year 2025, MMWR week 1 started on 12/29/2024. For MMWR year 2026, MMWR week 1 starts on 1/4/2026.",
+      "full_slide_text": "UNITED STATES –ARIZONA AND UTAH OUTBREAK (2025-2026)\nSOURCE: Utah Department of Health and Human Services, Arizona Department of Health Services\n• A measles outbreak in northern Arizona is connected to cases across the state line in Utah.\n• The outbreak is centered in communities with low vaccination rates, with most cases occurring in unvaccinated school-age children.\n• Health officials from both states are working together to contain the outbreak.\n• This outbreak is currently the most significant active outbreak in the US, and it continues to grow.\nAs of 1/6/2026, at least 389 people have been infected, most linked to two small towns - Colorado City, Arizona, and Hildale, Utah, where residents often move between the\ntwo communities. In Mohave County, Arizona, officials have reported 208 confirmed measles cases. Pima and Coconino County have each reported a case. 4 earlier cases were\nreported in n Navajo County. There have been 9 hospitalizations. There were This brings the state’s total for 2025 to 206 cases. In Utah, the Utah Department of Public Health\nreported 177 confirmed cases; 129 of those cases are along the border with Arizona. Summit, Utah, reports its first case. Seventeen cases in Utah have required\nhospitalization.\nWastewater dashboard\n- Utah\nThe Utah Department\nof Health and Human\nServices is now testing\nwastewater for measles.\nRecent tests show the\nvirus is present in\nwastewater in several\nhealth districts, which\nmeans it's more\nwidespread in the state\nthan previously known. 20212223242526272829303132333435363738394041424344454647484950515253\n0\n5\n10\n15\n20\n25\n30\n35\n40\nArizona\nUtah\nEpidemiological Week\nMEASLES\nCASES\nEPI CURVE FOR MEASLES CASES IN ARIZONA AND UTAH, 2025\nMMWR year 2025, MMWR week 1 started on 12/29/2024. For MMWR year 2026, MMWR week 1 starts on 1/4/2026."
+    },
+    {
+      "slide_number": 7,
+      "slide_title": "UTAH",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Arizona",
+        "Utah",
+        "Colorado"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CASES",
+          "content": [
+            "177 (21)HOSPITALIZATIONS: 17 (9.6%) DEATHS: 0"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "• <18:109(60%)",
+            "• 18+: 68 (40%)"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "• Unvaccinated: 162 (90%)",
+            "• Vaccinated: 12 (6%)",
+            "• Unknown:2 (4%)"
+          ]
+        },
+        {
+          "heading": "OUTBREAK OVERVIEW",
+          "content": [
+            "After sporadic cases in late May and June, the outbreak in Utah accelerated following a large gathering in mid-August. In early September, subsequent exposure events included a healthcare facility, a fast-food restaurant, and schools. Most cases are in school-aged children; however, in recent weeks, there has been an increase in adult cases. The outbreak has now reached Salt Lake County, Central Utah, Utah County, and Wasatch County."
+          ]
+        },
+        {
+          "heading": "RESPONSE",
+          "content": [
+            "The outbreak response is ongoing, including contact tracing, risk communication, vaccinations, and wastewater surveillance. After wastewater samples in Provo (where Brigham Young University is located) tested positive for measles in July, the Utah Department of Health and Human Services expanded testing from 2 to 35 sites statewide.",
+            "Southwestern Utah Health District: 129 cases Southeastern Utah Public Health District: 3 cases Utah County: 19 cases Navajo County, AZ:",
+            "4 cases Mohave County, AZ:",
+            "208 cases Salt Lake County: 5 cases Central Utah Health District: 5 cases Davis County: 2 cases Summit County: 1 case"
+          ]
+        },
+        {
+          "heading": "CASES",
+          "content": [
+            "214 (+12) HOSPITALIZATIONS: 9 (4.2%) DEATHS: 0"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "• <18: 142 (66%)",
+            "• 18+: 72 (34%)"
+          ]
+        },
+        {
+          "heading": "VACCINATION STATUS",
+          "content": [
+            "97% of the cases are unvaccinated"
+          ]
+        },
+        {
+          "heading": "OUTBREAK TIMELINE",
+          "content": [
+            "The current outbreak in Mohave County began in early August in Colorado City.",
+            "Contact with communities across the border in Utah fueled the spread, as Utah public health officials confirmed the two outbreaks are related. Community transmission is occurring."
+          ]
+        },
+        {
+          "heading": "RESPONSE",
+          "content": [
+            "Local and state health departments are working to conduct contact tracing, isolate cases, set up vaccination clinics, and raise awareness among local schools and businesses."
+          ]
+        },
+        {
+          "heading": "FACTORS DRIVING THE OUTBREAK",
+          "content": [
+            "• Low vaccination rates: Kindergarten vaccination rates are low in affected areas. For example, MMR vaccination rates for the two elementary schools in Colorado City were 7% and 40%.",
+            "• Anti-vaccination sentiment: Rates of vaccine exemptions for schoolchildren rose in recent years, with the majority of exemptions in AZ being personal (85%) and religious (12.5%).",
+            "• Close-knit religious communities: Colorado City, AZ, and Hildale, UT, are home to a religious sect with historically low vaccination rates. In an encouraging sign, Hildale’s mayor has reported a ”sharp rise” in vaccinations, following a long history of mistrust and misinformation in this community.",
+            "• Large gatherings: The initial stages of the outbreak in Utah were fueled by a large high school cycling event.",
+            "• Travel: Smaller outbreaks began after exposure during international travel.",
+            "Bear River Health District: 4 cases"
+          ]
+        },
+        {
+          "heading": "ARIZONA",
+          "content": [
+            "Wasatch County: 9 cases Coconino County, AZ:",
+            "1 case Pima County, AZ:",
+            "1 case"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CASES]\n177 (21)HOSPITALIZATIONS: 17 (9.6%) DEATHS: 0\n[AGES]\n• <18:109(60%)\n• 18+: 68 (40%)\n[VACCINATION STATUS]\n• Unvaccinated: 162 (90%)\n• Vaccinated: 12 (6%)\n• Unknown:2 (4%)\n[OUTBREAK OVERVIEW]\nAfter sporadic cases in late May and June, the outbreak in Utah accelerated following a large gathering in mid-August. In early September, subsequent exposure events included a healthcare facility, a fast-food restaurant, and schools. Most cases are in school-aged children; however, in recent weeks, there has been an increase in adult cases. The outbreak has now reached Salt Lake County, Central Utah, Utah County, and Wasatch County.\n[RESPONSE]\nThe outbreak response is ongoing, including contact tracing, risk communication, vaccinations, and wastewater surveillance. After wastewater samples in Provo (where Brigham Young University is located) tested positive for measles in July, the Utah Department of Health and Human Services expanded testing from 2 to 35 sites statewide.\nSouthwestern Utah Health District: 129 cases Southeastern Utah Public Health District: 3 cases Utah County: 19 cases Navajo County, AZ:\n4 cases Mohave County, AZ:\n208 cases Salt Lake County: 5 cases Central Utah Health District: 5 cases Davis County: 2 cases Summit County: 1 case\n[CASES]\n214 (+12) HOSPITALIZATIONS: 9 (4.2%) DEATHS: 0\n[AGES]\n• <18: 142 (66%)\n• 18+: 72 (34%)\n[VACCINATION STATUS]\n97% of the cases are unvaccinated\n[OUTBREAK TIMELINE]\nThe current outbreak in Mohave County began in early August in Colorado City.\nContact with communities across the border in Utah fueled the spread, as Utah public health officials confirmed the two outbreaks are related. Community transmission is occurring.\n[RESPONSE]\nLocal and state health departments are working to conduct contact tracing, isolate cases, set up vaccination clinics, and raise awareness among local schools and businesses.\n[FACTORS DRIVING THE OUTBREAK]\n• Low vaccination rates: Kindergarten vaccination rates are low in affected areas. For example, MMR vaccination rates for the two elementary schools in Colorado City were 7% and 40%.\n• Anti-vaccination sentiment: Rates of vaccine exemptions for schoolchildren rose in recent years, with the majority of exemptions in AZ being personal (85%) and religious (12.5%).\n• Close-knit religious communities: Colorado City, AZ, and Hildale, UT, are home to a religious sect with historically low vaccination rates. In an encouraging sign, Hildale’s mayor has reported a ”sharp rise” in vaccinations, following a long history of mistrust and misinformation in this community.\n• Large gatherings: The initial stages of the outbreak in Utah were fueled by a large high school cycling event.\n• Travel: Smaller outbreaks began after exposure during international travel.\nBear River Health District: 4 cases\n[ARIZONA]\nWasatch County: 9 cases Coconino County, AZ:\n1 case Pima County, AZ:\n1 case",
+      "full_slide_text": "UTAH\nCASES: 177 (21)HOSPITALIZATIONS: 17 (9.6%) DEATHS: 0\nAGES:\n• <18:109(60%)\n• 18+: 68 (40%)\nVACCINATION STATUS:\n• Unvaccinated: 162 (90%)\n• Vaccinated: 12 (6%)\n• Unknown:2 (4%)\nOUTBREAK OVERVIEW: After sporadic cases in late May and June, the outbreak in Utah accelerated\nfollowing a large gathering in mid-August. In early September, subsequent exposure events included a\nhealthcare facility, a fast-food restaurant, and schools. Most cases are in school-aged children; however, in\nrecent weeks, there has been an increase in adult cases. The outbreak has now reached Salt Lake County,\nCentral Utah, Utah County, and Wasatch County.\nRESPONSE: The outbreak response is ongoing, including contact tracing, risk communication, vaccinations,\nand wastewater surveillance. After wastewater samples in Provo (where Brigham Young University is\nlocated) tested positive for measles in July, the Utah Department of Health and Human Services expanded\ntesting from 2 to 35 sites statewide.\nSouthwestern Utah\nHealth District: 129\ncases\nSoutheastern Utah\nPublic Health\nDistrict: 3 cases\nUtah County: 19 cases\nNavajo County, AZ:\n4 cases\nMohave County, AZ:\n208 cases\nSalt Lake County: 5 cases\nCentral Utah Health\nDistrict: 5 cases\nDavis County: 2 cases\nSummit County: 1 case\nUNITED STATES – ARIZONA AND UTAH OUTBREAK\nARIZONA\nCASES: 214 (+12) HOSPITALIZATIONS: 9 (4.2%) DEATHS: 0\nAGES:\n• <18: 142 (66%)\n• 18+: 72 (34%)\nVACCINATION STATUS: 97% of the cases are unvaccinated\nOUTBREAK TIMELINE: The current outbreak in Mohave County began in early August in Colorado City.\nContact with communities across the border in Utah fueled the spread, as Utah public health officials\nconfirmed the two outbreaks are related. Community transmission is occurring.\nRESPONSE: Local and state health departments are working to conduct contact tracing, isolate cases, set up\nvaccination clinics, and raise awareness among local schools and businesses.\nFACTORS DRIVING THE OUTBREAK:\n• Low vaccination rates: Kindergarten vaccination rates are low in affected areas. For example,\nMMR vaccination rates for the two elementary schools in Colorado City were 7% and 40%.\n• Anti-vaccination sentiment: Rates of vaccine exemptions for schoolchildren rose in recent\nyears, with the majority of exemptions in AZ being personal (85%) and religious (12.5%).\n• Close-knit religious communities: Colorado City, AZ, and Hildale, UT, are home to a religious\nsect with historically low vaccination rates. In an encouraging sign, Hildale’s mayor has\nreported a ”sharp rise” in vaccinations, following a long history of mistrust and\nmisinformation in this community.\n• Large gatherings: The initial stages of the outbreak in Utah were fueled by a large high school\ncycling event.\n• Travel: Smaller outbreaks began after exposure during international travel.\nBear River Health\nDistrict: 4 cases\nUTAH\nARIZONA\nWasatch County: 9 cases\nCoconino County, AZ:\n1 case\nPima County, AZ:\n1 case"
+    },
+    {
+      "slide_number": 8,
+      "slide_title": "CANADA – CURRENTSITUATION (2025 – 2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCES",
+          "content": [
+            "MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA"
+          ]
+        },
+        {
+          "heading": "BRUNSWICK",
+          "content": [
+            "As of 1/11/2026",
+            "1. Outbreak cases in Ontario are reported for the period October 28, 2024–December 22, 2025, and non-",
+            "• utbreak cases were reported for the period January 1, 2025 – January 6, 2026.",
+            "2. Outbreak-associated cases = 2, 376 (2,061 confirmed, 315 probable)",
+            "3. Non-outbreak cases for 1/6/2026 are 56 confirmed - travel related (25), non-outbreak epi linked (17), non-outbreak with unknown sources of exposure (13).",
+            "A multijurisdictional measles outbreak in Canada continues.",
+            "Recently, Quebec has reported a new outbreak. The last outbreak occurred from December 2024 to April 19, 2025. As of 4 p.m. on January 6, 2026, 9 confirmed measles cases have been reported in connection with the current outbreak. The regions currently affected are: Lanaudière, Laurentides, Laval, and Montréal.",
+            "5,475 Cases (5,106 confirmed and 369 probable)",
+            "2 Deaths"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCES]\nMANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA\n[BRUNSWICK]\nAs of 1/11/2026\n1. Outbreak cases in Ontario are reported for the period October 28, 2024–December 22, 2025, and non-\n• utbreak cases were reported for the period January 1, 2025 – January 6, 2026.\n2. Outbreak-associated cases = 2, 376 (2,061 confirmed, 315 probable)\n3. Non-outbreak cases for 1/6/2026 are 56 confirmed - travel related (25), non-outbreak epi linked (17), non-outbreak with unknown sources of exposure (13).\nA multijurisdictional measles outbreak in Canada continues.\nRecently, Quebec has reported a new outbreak. The last outbreak occurred from December 2024 to April 19, 2025. As of 4 p.m. on January 6, 2026, 9 confirmed measles cases have been reported in connection with the current outbreak. The regions currently affected are: Lanaudière, Laurentides, Laval, and Montréal.\n5,475 Cases (5,106 confirmed and 369 probable)\n2 Deaths",
+      "full_slide_text": "CANADA – CURRENTSITUATION (2025 – 2026)\nMEASLES 2025 -2026\nPROVINCE\nCONFIRMED\nCASES\nPROBABLE\nCASES TOTALS\nONTARIO 2,117 (+1) 315 2432 (+1)\nALBERTA 2,014 (+7) 0 2,014 (+7)\nMANITOBA 322 (+12) 29 351 (+12)\nBRITISH COLUMBIA 400 (+11) 25 425 (+11)\nSASKATCHEWAN 126 0 126\nQUEBEC 45(+1) 0 45 (+1)\nPRINCE EDWARD ISLAND 3 0 3\nNOVA SCOTIA 62 0 62\nNORTHWEST TERRITORIES 1 0 1\nNEW BRUNSWICK 16 0 16\nTOTAL 5,106 369 5,475\nSOURCES: MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA\n425\n1\n2,014 126\n339\n2,431 44\n62\n3\nNORTHWEST TERRITORIES\nBRITISH\nCOLUMBIA ALBERTA NOVA SCOTIA\nPRINCE EDWARD ISLAND\nQUEBEC\nONTARIO\nMANITOBA\nSASKATCHEWAN\n16\nNEW\nBRUNSWICK\nAs of 1/11/2026\n1. Outbreak cases in Ontario are reported for the period October 28, 2024–December 22, 2025, and non-\noutbreak cases were reported for the period January 1, 2025 – January 6, 2026.\n2. Outbreak-associated cases = 2, 376 (2,061 confirmed, 315 probable)\n3. Non-outbreak cases for 1/6/2026 are 56 confirmed - travel related (25), non-outbreak epi linked (17),\nnon-outbreak with unknown sources of exposure (13).\nA multijurisdictional measles outbreak in Canada continues.\nRecently, Quebec has reported a new outbreak. The last outbreak occurred from December 2024 to April 19, 2025. As of 4 p.m. on January 6, 2026, 9 confirmed measles\ncases have been reported in connection with the current outbreak. The regions currently affected are: Lanaudière, Laurentides, Laval, and Montréal.\n5,475 Cases (5,106 confirmed and 369 probable)\n2 Deaths\n1,2,3"
+    },
+    {
+      "slide_number": 9,
+      "slide_title": "OUTBREAK – ALBERTA",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Alberta"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CASES HOSPITALIZATIONS DEATHS",
+          "content": [
+            "ALBERTA 2,014 (+7) 164 (+3) (15 ICU)",
+            "(0 Currently Hospitalized) 1",
+            "Multi-Jurisdictional Outbreak",
+            "• Measles transmission is currently occurring in Alberta, affecting individuals of all ages – including infants, children, and adults. Most reported cases have been in children under 5 years old and those aged 5 to 17 who are not immunized.",
+            "• Cases have been reported in all zones of the province, with the highest numbers in the north, south, and central zones. Due to the number of people in these areas who may not be immune to measles, some cases are likely going undetected or unreported.",
+            "• Alberta Health Services shares known public exposure locations for the Edmonton, Calgary, Central, and parts",
+            "• f the North Zone. A standing exposure advisory has been issued for the South Zone and areas of the North Zone. Site-specific exposure advisories will no longer be issued in these locations.",
+            "• Alberta reported its first death of an infant from measles in October."
+          ]
+        },
+        {
+          "heading": "IMMUNIZATION STATUS COUNT",
+          "content": [
+            "Unimmunized 1,804",
+            "1 dose 53",
+            "2 or more doses 78",
+            "Unknown 79"
+          ]
+        },
+        {
+          "heading": "AGE RANGE NUMBERS",
+          "content": [
+            "<5 years 582",
+            "5 to 17 years 891",
+            "18 to 54 years 532",
+            "55 years and older 9",
+            "NUMBER OF MEASLES CASES BY WEEK OF RASH ONSET, 1/1/2025 – 12/13/2025"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CASES HOSPITALIZATIONS DEATHS]\nALBERTA 2,014 (+7) 164 (+3) (15 ICU)\n(0 Currently Hospitalized) 1\nMulti-Jurisdictional Outbreak\n• Measles transmission is currently occurring in Alberta, affecting individuals of all ages – including infants, children, and adults. Most reported cases have been in children under 5 years old and those aged 5 to 17 who are not immunized.\n• Cases have been reported in all zones of the province, with the highest numbers in the north, south, and central zones. Due to the number of people in these areas who may not be immune to measles, some cases are likely going undetected or unreported.\n• Alberta Health Services shares known public exposure locations for the Edmonton, Calgary, Central, and parts\n• f the North Zone. A standing exposure advisory has been issued for the South Zone and areas of the North Zone. Site-specific exposure advisories will no longer be issued in these locations.\n• Alberta reported its first death of an infant from measles in October.\n[IMMUNIZATION STATUS COUNT]\nUnimmunized 1,804\n1 dose 53\n2 or more doses 78\nUnknown 79\n[AGE RANGE NUMBERS]\n<5 years 582\n5 to 17 years 891\n18 to 54 years 532\n55 years and older 9\nNUMBER OF MEASLES CASES BY WEEK OF RASH ONSET, 1/1/2025 – 12/13/2025",
+      "full_slide_text": "OUTBREAK – ALBERTA\nMORBIDITYAND MORTALITY\nPROVINCE\nCASES HOSPITALIZATIONS DEATHS\nALBERTA 2,014 (+7) 164 (+3) (15 ICU)\n(0 Currently Hospitalized) 1\nMulti-Jurisdictional Outbreak\n• Measles transmission is currently occurring in Alberta, affecting individuals of all ages – including infants,\nchildren, and adults. Most reported cases have been in children under 5 years old and those aged 5 to 17 who\nare not immunized.\n• Cases have been reported in all zones of the province, with the highest numbers in the north, south, and\ncentral zones. Due to the number of people in these areas who may not be immune to measles, some cases\nare likely going undetected or unreported.\n• Alberta Health Services shares known public exposure locations for the Edmonton, Calgary, Central, and parts\nof the North Zone. A standing exposure advisory has been issued for the South Zone and areas of the\nNorth Zone. Site-specific exposure advisories will no longer be issued in these locations.\n• Alberta reported its first death of an infant from measles in October.\nIMMUNIZATION STATUS COUNT\nUnimmunized 1,804\n1 dose 53\n2 or more doses 78\nUnknown 79\nAGE RANGE NUMBERS\n<5 years 582\n5 to 17 years 891\n18 to 54 years 532\n55 years and older 9\nNUMBER OF MEASLES CASES BY WEEK OF RASH ONSET, 1/1/2025 – 12/13/2025\nALBERTA DASHBOARD\nCA MEASLES AND RUBELLA WEEKLY\nCASES"
+    },
+    {
+      "slide_number": 10,
+      "slide_title": "Colima",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "California",
+        "Chihuahua",
+        "Jalisco",
+        "Sonora",
+        "Chiapas",
+        "Michoacán",
+        "Guerrero",
+        "Durango",
+        "Sinaloa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "Colima"
+          ]
+        },
+        {
+          "heading": "MEXICO - CURRENTSITUATION (2025 – 2026)",
+          "content": [
+            "Data as of 1/7/2026"
+          ]
+        },
+        {
+          "heading": "CONFIRMED PROBABLE",
+          "content": [
+            "4490 Tamaulipas Sonora Chihuahua Yucatan Campeche Zacatecas Oaxaca Sinaloa Durango 7 Querétaro Coahuila Tabasco Guerrero Michoacán San Luis Potosi Baja"
+          ]
+        },
+        {
+          "heading": "SOURCE",
+          "content": [
+            "DAILY REPORT Quintana Roo Chiapas Nuevo León 6,421 CONFIRMED CASES, 24 DEATHS State of México Jalisco Aguascalientes México City Hildalgo Morelos Guanajuato Baja South Nayarit"
+          ]
+        },
+        {
+          "heading": "GUERRERO 1",
+          "content": [
+            "MICHOACÁN 3"
+          ]
+        },
+        {
+          "heading": "COAHUILA 2",
+          "content": [
+            "MÉXICO CITY 21"
+          ]
+        },
+        {
+          "heading": "MEXICO 3",
+          "content": [
+            "QUERÉTARO 3"
+          ]
+        },
+        {
+          "heading": "AGUASCALIENTES 0",
+          "content": [
+            "NUEVO LEÓN 1"
+          ]
+        }
+      ],
+      "narrative_text_clean": "Colima\n[MEXICO - CURRENTSITUATION (2025 – 2026)]\nData as of 1/7/2026\n[CONFIRMED PROBABLE]\n4490 Tamaulipas Sonora Chihuahua Yucatan Campeche Zacatecas Oaxaca Sinaloa Durango 7 Querétaro Coahuila Tabasco Guerrero Michoacán San Luis Potosi Baja\n[SOURCE]\nDAILY REPORT Quintana Roo Chiapas Nuevo León 6,421 CONFIRMED CASES, 24 DEATHS State of México Jalisco Aguascalientes México City Hildalgo Morelos Guanajuato Baja South Nayarit\n[GUERRERO 1]\nMICHOACÁN 3\n[COAHUILA 2]\nMÉXICO CITY 21\n[MEXICO 3]\nQUERÉTARO 3\n[AGUASCALIENTES 0]\nNUEVO LEÓN 1",
+      "full_slide_text": "662\nColima\n40\nMEXICO - CURRENTSITUATION (2025 – 2026)\nData as of 1/7/2026\n2025\nSTATE\nCASES\nCONFIRMED PROBABLE\n4490 Tamaulipas\nSonora\nChihuahua\nYucatan\nCampeche\nZacatecas\nOaxaca\n1\n2\n2\n1\n6\n25\n14\n12\n113\n22\n95\nSinaloa\nDurango 7 Querétaro\nCoahuila\n55\n45\n4\nTabasco\n243\nGuerrero\n242\nMichoacán\nSan Luis Potosi\n8\n17\nBaja\nSOURCE: DAILY REPORT\n2\nQuintana Roo\n4\n6\n242\nChiapas\n2\nNuevo León\n6,421 CONFIRMED CASES, 24 DEATHS\n1\n2\nState of México\nJalisco\n2\nAguascalientes\n32\nMéxico City\n44\nHildalgo\nMorelos\nGuanajuato\nBaja South\nNayarit\nTOTAL\nCONFIRMED\nCASES 2025-\n2026\nCHIHUAHUA 4,490 6,239\nJALISCO 650 1,846\nGUERRERO 243 429\nMICHOACÁN 242 617\nCHIAPAS 242 557\nSONORA 113 333\nSINALOA 90 226\nCOAHUILA 55 305\nMÉXICO CITY 44 979\nDURANGO 40 295\nCOLIMA 32 88\nMORELOS 25 254\nZACATECAS 22 163\nBAJA CALIFORNIA 17 257\nCAMPECHE 14 99\nTAMAULIPAS 12 130\nMEXICO 12 614\nQUERÉTARO 12 164\nBAJA CALIFORNIA SUR 8 68\nSAN LUIS POTOSI 7 147\nOAXACA 6 91\nNARAYIT 6 100\nTABASCO 4 91\nGUANAJUATO 4 543\nQUINTANA ROO 2 76\nAGUASCALIENTES 2 150\nNUEVO LEÓN 2 297\nYUCATAN 2 67\nHILDALGO 1 118\nTOTALS 6,399 15,343\n2026\nSTATE\nCASES\nCONFIRMED PROBABLE\nCHIHUAHUA 1\nJALISCO 12 123\nGUERRERO 1\nMICHOACÁN 3\nCHIAPAS 71\nSONORA 0\nSINALOA 5 7\nCOAHUILA 2\nMÉXICO CITY 21\nDURANGO 5 1\nCOLIMA 2\nMORELOS 0\nZACATECAS 2\nBAJA CALIFORNIA 18\nCAMPECHE 0\nTAMAULIPAS 1\nMEXICO 3\nQUERÉTARO 3\nBAJA CALIFORNIA SUR 0\nSAN LUIS POTOSI 1\nOAXACA 3\nNARAYIT 1\nTABASCO 3\nGUANAJUATO 2\nQUINTANA ROO 1\nAGUASCALIENTES 0\nNUEVO LEÓN 1\nYUCATAN 2\nHILDALGO 1\n22 274\n4,490\n662\n243\n242\n242\n113\n95\n55\n44\n45\n32\n25\n22\n17\n14\n12\n12\n12\n8\n7\n6\n6\n4\n4\n2\n2\n2\n2\n1\n6421\n2025-2026"
+    },
+    {
+      "slide_number": 11,
+      "slide_title": "STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Chihuahua",
+        "Jalisco",
+        "Sonora",
+        "Guerrero",
+        "Durango"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH",
+          "content": [
+            "Chihuahua Ascensión 31 years Male Type 2 Diabetes, Hypertension 4/3/2025",
+            "Ojinaga 7 years Male Lymphoblastic Leukemia 5/2/2025",
+            "Namiquipa 11 months Male Malnutrition 5/6/2025",
+            "Ojinaga 2 years Female None 5/17/2025",
+            "Buena Aventura 5 years 5 months Male Severe Malnutrition, Anemia 6/15/2025",
+            "Meoqui 27 years Female None 6/16/2025",
+            "Cuauhtémoc 27 years Male None 5/29/2025",
+            "Cuauhtémoc 4 years 4 months Female Moderate Malnutrition 6/6/2025",
+            "Ojinaga 2 years Male Intestinal Parasitic Infection 6/27/2025",
+            "Chihuahua 48 years Female None 7/13/2025",
+            "Bocoyna 46 years Male None 7/21/2025",
+            "Carichí 6 years 1 month Female None 7/21/2025",
+            "Creel 54 years Male None 7/6/2025",
+            "Camargo 15 years 4 months Male None 8/13/2025",
+            "Camargo 19 years 9 months Female None 8/25/2025",
+            "Chihuahua 1 year 2 months Male Malnutrition 8/27/2025",
+            "Cuauhtémoc 1 year 4 months Male None 8/29/2025",
+            "Camargo 11 months Female Malnutrition 9/6/2025",
+            "Delicias 3 years 9 months Male Malnutrition 9/8/2025",
+            "Cuauhtémoc 4 years 5 months Female Malnutrition 9/9/2025",
+            "Ascensión 11 months Female Malnutrition 9/23/2025",
+            "Sonora Cajeme 1 year 8 months Female Malnutrition 05/08/2025",
+            "Durango Hidalgo de Parral 19 years Female Malnutrition 09/24/2025",
+            "Jalisco Arandas (Family from Guerrero)",
+            "11 month Female Malnutrition 11/10/2025",
+            "Chihuahua Durango Sonora Jalisco 1"
+          ]
+        },
+        {
+          "heading": "DEATHS",
+          "content": [
+            "24"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH]\nChihuahua Ascensión 31 years Male Type 2 Diabetes, Hypertension 4/3/2025\nOjinaga 7 years Male Lymphoblastic Leukemia 5/2/2025\nNamiquipa 11 months Male Malnutrition 5/6/2025\nOjinaga 2 years Female None 5/17/2025\nBuena Aventura 5 years 5 months Male Severe Malnutrition, Anemia 6/15/2025\nMeoqui 27 years Female None 6/16/2025\nCuauhtémoc 27 years Male None 5/29/2025\nCuauhtémoc 4 years 4 months Female Moderate Malnutrition 6/6/2025\nOjinaga 2 years Male Intestinal Parasitic Infection 6/27/2025\nChihuahua 48 years Female None 7/13/2025\nBocoyna 46 years Male None 7/21/2025\nCarichí 6 years 1 month Female None 7/21/2025\nCreel 54 years Male None 7/6/2025\nCamargo 15 years 4 months Male None 8/13/2025\nCamargo 19 years 9 months Female None 8/25/2025\nChihuahua 1 year 2 months Male Malnutrition 8/27/2025\nCuauhtémoc 1 year 4 months Male None 8/29/2025\nCamargo 11 months Female Malnutrition 9/6/2025\nDelicias 3 years 9 months Male Malnutrition 9/8/2025\nCuauhtémoc 4 years 5 months Female Malnutrition 9/9/2025\nAscensión 11 months Female Malnutrition 9/23/2025\nSonora Cajeme 1 year 8 months Female Malnutrition 05/08/2025\nDurango Hidalgo de Parral 19 years Female Malnutrition 09/24/2025\nJalisco Arandas (Family from Guerrero)\n11 month Female Malnutrition 11/10/2025\nChihuahua Durango Sonora Jalisco 1\n[DEATHS]\n24",
+      "full_slide_text": "STATE MUNICIPALITY AGESEX COMORBIDITIES DATE OF DEATH\nChihuahua\nAscensión 31 years Male\nType 2 Diabetes,\nHypertension\n4/3/2025\nOjinaga 7 years Male Lymphoblastic Leukemia 5/2/2025\nNamiquipa 11 months Male Malnutrition 5/6/2025\nOjinaga 2 years Female None 5/17/2025\nBuena Aventura 5 years 5 months Male Severe Malnutrition, Anemia 6/15/2025\nMeoqui 27 years Female None 6/16/2025\nCuauhtémoc 27 years Male None 5/29/2025\nCuauhtémoc 4 years 4 months Female Moderate Malnutrition 6/6/2025\nOjinaga 2 years Male Intestinal Parasitic Infection 6/27/2025\nChihuahua 48 years Female None 7/13/2025\nBocoyna 46 years Male None 7/21/2025\nCarichí 6 years 1 month Female None 7/21/2025\nCreel 54 years Male None 7/6/2025\nCamargo 15 years 4 months Male None 8/13/2025\nCamargo 19 years 9 months Female None 8/25/2025\nChihuahua 1 year 2 months Male Malnutrition 8/27/2025\nCuauhtémoc 1 year 4 months Male None 8/29/2025\nCamargo 11 months Female Malnutrition 9/6/2025\nDelicias 3 years 9 months Male Malnutrition 9/8/2025\nCuauhtémoc 4 years 5 months Female Malnutrition 9/9/2025\nAscensión 11 months Female Malnutrition 9/23/2025\nSonora Cajeme 1 year 8 months Female Malnutrition 05/08/2025\nDurango Hidalgo de Parral 19 years Female Malnutrition 09/24/2025\nJalisco Arandas (Family from\nGuerrero)\n11 month Female Malnutrition 11/10/2025\nChihuahua\nDurango\nSonora\n21\n1\n1\n21\nJalisco 1\nDEATHS: 24"
+    },
+    {
+      "slide_number": 12,
+      "slide_title": "Contributors",
+      "slide_category": "contributors",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "CONTRIBUTORS",
+          "content": [
+            "The Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate students in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:",
+            "Disaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news articles, and web content— into a single, easily digestible document that can be widely shared and used interactively.",
+            "Key features of this report include:",
+            "• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.",
+            "• Accessibility: Designed for easy reading, wide distribution, and interactive use.",
+            "• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.",
+            "The students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.",
+            "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health This is an educational product. CC - attribution – noncommercial – share alike.",
+            "Shoa Moosavi (Editor)",
+            "OverviewRelated"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CONTRIBUTORS]\nThe Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate students in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:\nDisaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news articles, and web content— into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health This is an educational product. CC - attribution – noncommercial – share alike.\nShoa Moosavi (Editor)\nOverviewRelated",
+      "full_slide_text": "CONTRIBUTORS\nThe Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate\nstudents in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:\nDisaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news\narticles, and web content— into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu\nLecturer, Department of Environmental Health Sciences, Yale School of Public Health\nThis is an educational product. CC - attribution – noncommercial – share alike.\nShoa Moosavi (Editor)\n\nOverviewRelated"
+    }
+  ]
+}

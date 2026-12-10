@@ -1,0 +1,1188 @@
+{
+  "report_id": "2025-05-25_slideshare_279684933",
+  "report_date": "2025-05-25",
+  "published_utc": "2025-05-26 06:05:18 UTC",
+  "source_platform": "slideshare",
+  "source_id": "279684933",
+  "title": "YSPH VMOC Special Report - Measles Outbreak  Southwest US 5-25-2025.pptx",
+  "description": "",
+  "source_url": "https://www.slideshare.net/slideshow/ysph-vmoc-special-report-measles-outbreak-southwest-us-5-25-2025-pptx/279684933",
+  "archived_pdf": "raw/2025-05-25_slideshare_279684933_vmoc-measles-southwest-us.pdf",
+  "slide_count": 17,
+  "emergency_type": "LARGE REGIONAL MEASLES OUTBREAK MEASLES CASES IN 2025 - CDC",
+  "risk_assessment": {
+    "localized_spread": "HIGH",
+    "unvaccinated_populations_in_outbreak_areas": "HIGH",
+    "children": "HIGH",
+    "sustained_transmission": "HIGH"
+  },
+  "geographies_mentioned": [
+    "United States",
+    "Canada",
+    "Mexico",
+    "Texas",
+    "New Mexico",
+    "Kansas",
+    "Oklahoma",
+    "Pennsylvania",
+    "Ohio",
+    "New York",
+    "Indiana",
+    "Kentucky",
+    "Minnesota",
+    "Virginia",
+    "Florida",
+    "California",
+    "Washington",
+    "Michigan",
+    "Montana",
+    "North Dakota",
+    "Colorado",
+    "Iowa",
+    "Maryland",
+    "Georgia",
+    "Illinois",
+    "Missouri",
+    "Tennessee",
+    "Ontario",
+    "Alberta",
+    "Manitoba",
+    "British Columbia",
+    "Quebec",
+    "Saskatchewan",
+    "Nova Scotia",
+    "New Brunswick",
+    "Chihuahua",
+    "Sonora",
+    "Michoacán",
+    "Guerrero",
+    "Durango",
+    "Sinaloa"
+  ],
+  "contributors": {
+    "slide_number": 17,
+    "emails": [
+      "Joanne.McGovern@yale.edu"
+    ],
+    "credits_lines": [
+      "Key features of this report include:",
+      "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu",
+      "Pargoal Arab",
+      "Alyssa Chetrick",
+      "Dr. Vanessa Evardone,",
+      "MD",
+      "Dr. Jay Cliffe, MD",
+      "Liv Delgado",
+      "Lucy Gilchrist",
+      "Monica Gomes",
+      "Anne Habeck",
+      "Nayeli Gonzalez-Vazquez",
+      "Tianmei Han",
+      "Shoa Moosavi (Editor)",
+      "Alexandra Nechaev",
+      "Dr. Barbara Odac, MD",
+      "Megan Pillar",
+      "Kiswa Rahman",
+      "Nathan Lai",
+      "Rachel Kane",
+      "Kei Kohmoto",
+      "Elly Maldur",
+      "Phoebe Merrick",
+      "Bryn Redal",
+      "Sara Rodrigue",
+      "Katelyn Rudisill",
+      "Christina Tong",
+      "Sebastian Salzar",
+      "Emily Locke (Teaching Fellow EHS 581)",
+      "Ling Xiao",
+      "Eliot",
+      "Zhang"
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_title": "YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT",
+      "slide_category": "cover_and_summary",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "*This includes ElPaso’s numbers that were posted after TX posted on Friday"
+          ]
+        },
+        {
+          "heading": "TEXAS LINKS",
+          "content": [
+            "• TEXAS DEPARTMENT OF STATE HEALT"
+          ]
+        },
+        {
+          "heading": "H SERVICES",
+          "content": [
+            "FACEBOOK | X",
+            "• HEALTH ALERTS",
+            "• THE SOUTH PLAINS PUBLIC HEALTH DI"
+          ]
+        },
+        {
+          "heading": "NEW MEXICO LINKS",
+          "content": [
+            "• NEW MEXICO DEPARTMENT OF HEALTH"
+          ]
+        },
+        {
+          "heading": "PORTALS, BLOGS, AND RESOURCES",
+          "content": [
+            "• CIDRAP",
+            "• CORI",
+            "• FORCE OF INFECTION",
+            "• KAISER HEALTH NEWS",
+            "• MEDPAGE TODAY",
+            "• NY STATE GLOBAL HEALTH UPDATE",
+            "• THE PANDEMIC CENTER TRACKING REPORT",
+            "• YOUR LOCAL EPIDEMIOLOGIST YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT MEASLES OUTBREAK - SOUTHWEST U.S. - 2025",
+            "5/25/2025",
+            "2200 HRS EDT"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR HEALTHCARE PROVIDERS",
+          "content": [
+            "• CDC – MEASLES FOR THE HEALTHCARE PROFESSIONALS",
+            "• CDC VIDEO: MEASLES CLINICAL FEATURES AND DIAGNOSIS",
+            "• CDC CLINICAL IMAGES OF MEASLES",
+            "• CDC LABORATORY TESTING FOR MEASLES",
+            "• CDC ROUTINE VACCINATION RECOMMENDATIONS",
+            "• CDC ISOLATION RECOMMENDATIONS",
+            "• CDC: MEASLES CONTROL IN HEALTHCARE SETTINGS",
+            "• CDC ALERT SIGN INFOGRAPHIC",
+            "• CDC POSTER FOR OFFICE DISPLAY",
+            "• NY HEALTH; RECOGNIZING MEASLES FACT SHEET",
+            "• NY HEALTH: DEALING WITH VACCINE HESITANCY",
+            "• MEASLES POST-EXPOSURE PROPHYLAXIS",
+            "• MEASLES REVIEW FOR PROVIDERS"
+          ]
+        },
+        {
+          "heading": "MEASLES TESTING LABORATORIES",
+          "content": [
+            "• CDC MEASLES VIRUS LABORATORY"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR THE PUBLIC",
+          "content": [
+            "• CDC – MEASLES",
+            "• MEASLES CASES AND OUTBREAKS",
+            "• NYSDOH: YOU CAN PREVENT MEASLES",
+            "• CDC VIDEO: GET VACCINATED AND PREVEN"
+          ]
+        },
+        {
+          "heading": "T MEASLES",
+          "content": [
+            "• CDC VACCINE SHOT FOR MEASLES",
+            "• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS"
+          ]
+        },
+        {
+          "heading": "RESOURCES FOR EMS PROVIDERS",
+          "content": [
+            "• GUIDANCE FOR SUSPECTED MEASLES PATIE",
+            "• NYSDOH POLICY STATEMENT"
+          ]
+        },
+        {
+          "heading": "RISK ASSESSMENT IN OUTBREAK AREAS",
+          "content": [
+            "Risk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained transmission"
+          ]
+        },
+        {
+          "heading": "TOTAL",
+          "content": [
+            "880"
+          ]
+        },
+        {
+          "heading": "CASES HOSPITALIZATIONS DEATHS",
+          "content": [
+            "TX 729*",
+            "Created with mapchart.net MEXICO"
+          ]
+        }
+      ],
+      "narrative_text_clean": "*This includes ElPaso’s numbers that were posted after TX posted on Friday\n[TEXAS LINKS]\n• TEXAS DEPARTMENT OF STATE HEALT\n[H SERVICES]\nFACEBOOK | X\n• HEALTH ALERTS\n• THE SOUTH PLAINS PUBLIC HEALTH DI\n[NEW MEXICO LINKS]\n• NEW MEXICO DEPARTMENT OF HEALTH\n[PORTALS, BLOGS, AND RESOURCES]\n• CIDRAP\n• CORI\n• FORCE OF INFECTION\n• KAISER HEALTH NEWS\n• MEDPAGE TODAY\n• NY STATE GLOBAL HEALTH UPDATE\n• THE PANDEMIC CENTER TRACKING REPORT\n• YOUR LOCAL EPIDEMIOLOGIST YALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT MEASLES OUTBREAK - SOUTHWEST U.S. - 2025\n5/25/2025\n2200 HRS EDT\n[RESOURCES FOR HEALTHCARE PROVIDERS]\n• CDC – MEASLES FOR THE HEALTHCARE PROFESSIONALS\n• CDC VIDEO: MEASLES CLINICAL FEATURES AND DIAGNOSIS\n• CDC CLINICAL IMAGES OF MEASLES\n• CDC LABORATORY TESTING FOR MEASLES\n• CDC ROUTINE VACCINATION RECOMMENDATIONS\n• CDC ISOLATION RECOMMENDATIONS\n• CDC: MEASLES CONTROL IN HEALTHCARE SETTINGS\n• CDC ALERT SIGN INFOGRAPHIC\n• CDC POSTER FOR OFFICE DISPLAY\n• NY HEALTH; RECOGNIZING MEASLES FACT SHEET\n• NY HEALTH: DEALING WITH VACCINE HESITANCY\n• MEASLES POST-EXPOSURE PROPHYLAXIS\n• MEASLES REVIEW FOR PROVIDERS\n[MEASLES TESTING LABORATORIES]\n• CDC MEASLES VIRUS LABORATORY\n[RESOURCES FOR THE PUBLIC]\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREVEN\n[T MEASLES]\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPARTMENTS\n[RESOURCES FOR EMS PROVIDERS]\n• GUIDANCE FOR SUSPECTED MEASLES PATIE\n• NYSDOH POLICY STATEMENT\n[RISK ASSESSMENT IN OUTBREAK AREAS]\nRisk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained transmission\n[TOTAL]\n880\n[CASES HOSPITALIZATIONS DEATHS]\nTX 729*\nCreated with mapchart.net MEXICO",
+      "full_slide_text": "*This includes ElPaso’s numbers that were posted after TX posted on Friday\nTEXAS LINKS\n• TEXAS DEPARTMENT OF STATE HEALT\nH SERVICES\nFACEBOOK | X\n• HEALTH ALERTS\n• THE SOUTH PLAINS PUBLIC HEALTH DI\nSTRICT\nNEW MEXICO LINKS\n• NEW MEXICO DEPARTMENT OF HEALTH\nOKLAHOMA LINKS\nOKLAHOMA STATE DEPARTMENT OF HEALTH\nKANSAS\nKANSAS DEPARTMENT OF HEALTH AND ENVIRONM\nENT\nPORTALS, BLOGS, AND RESOURCES\n• CIDRAP\n• CORI\n• FORCE OF INFECTION\n• KAISER HEALTH NEWS\n• MEDPAGE TODAY\n• NY STATE GLOBAL HEALTH UPDATE\n• THE PANDEMIC CENTER TRACKING R\nEPORT\n• YOUR LOCAL EPIDEMIOLOGIST\nYALE SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\nMEASLES OUTBREAK - SOUTHWEST U.S. - 2025\n5/25/2025\n2200 HRS EDT\nRESOURCES FOR HEALTHCARE PROVIDERS\n• CDC – MEASLES FOR THE HEALTHCARE PROFESSIONALS\n• CDC VIDEO: MEASLES CLINICAL FEATURES AND DIAGNOSI\nS\n• CDC CLINICAL IMAGES OF MEASLES\n• CDC LABORATORY TESTING FOR MEASLES\n• CDC ROUTINE VACCINATION RECOMMENDATIONS\n• CDC ISOLATION RECOMMENDATIONS\n• CDC: MEASLES CONTROL IN HEALTHCARE SETTINGS\n• CDC ALERT SIGN INFOGRAPHIC\n• CDC POSTER FOR OFFICE DISPLAY\n• NY HEALTH; RECOGNIZING MEASLES FACT SHEET\n• NY HEALTH: DEALING WITH VACCINE HESITANCY\n• MEASLES POST-EXPOSURE PROPHYLAXIS\n• MEASLES REVIEW FOR PROVIDERS\nMEASLES TESTING LABORATORIES\n• CDC MEASLES VIRUS LABORATORY\nRESOURCES FOR THE PUBLIC\n• CDC – MEASLES\n• MEASLES CASES AND OUTBREAKS\n• NYSDOH: YOU CAN PREVENT MEASLES\n• CDC VIDEO: GET VACCINATED AND PREVEN\nT MEASLES\n• CDC VACCINE SHOT FOR MEASLES\n• DIRECTORY FOR LOCAL HEALTH DEPARTME\nNTS\nRESOURCES FOR EMS PROVIDERS\n• GUIDANCE FOR SUSPECTED MEASLES PATIE\nNT\n• NYSDOH POLICY STATEMENT\nRISK ASSESSMENT IN OUTBREAK AREAS\nRisk for Localized\nSpread\nRisk to unvaccinated\npopulations in and around\nthe outbreak areas\nRisk to Children\nPotential for\nsustained\ntransmission\nHIGH HIGH HGH HIGH\nLINKS\nTOTAL: 880\nBACKGROUND\nTIMELINE\nEPI SUMMARY\nCONTRIBUTORS\nCURRENT SITUATION\nUS OUTLOOK\nEPI CURVE / CASES OVER TIME\nMORBIDITY AND MORTALITY\nSTATE\nCASES HOSPITALIZATIONS DEATHS\nTX 729*\n(+5)\n94 (+2) 2\nNM 78 (+4) 7 1\nOK 17 0 0\nKS 56 2 0\nTOTAL 880 (+9) 103 3\nNM\nTX\nOK\nKS\nCreated with mapchart.net MEXICO\nCANADA\nEL PASO"
+    },
+    {
+      "slide_number": 2,
+      "slide_title": "BACKGROUND",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Pennsylvania",
+        "Ohio",
+        "New York",
+        "Indiana",
+        "Kentucky",
+        "Minnesota",
+        "Virginia",
+        "Florida",
+        "California",
+        "Washington",
+        "Michigan",
+        "Montana",
+        "North Dakota",
+        "Colorado",
+        "Maryland",
+        "Georgia",
+        "Illinois",
+        "Missouri",
+        "Tennessee",
+        "Chihuahua"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "OVERVIEW",
+          "content": [
+            "A measles outbreakoriginating in West Texas has spread in the US to New Mexico, Oklahoma, and Kansas, resulting in 103 hospitalizations and 3 confirmed deaths — including two previously healthy children in Texas and one adult in New Mexico. These are the first U.S. measles deaths since 2015, and the first pediatric deaths since 2003. Genetic and epidemiological evidence suggest that this outbreak has also",
+            "contributed to the current outbreak in Chihuahua, Mexico, indicating clear cross-border transmission."
+          ]
+        },
+        {
+          "heading": "THE VIRUS",
+          "content": [
+            "Measles is a highly contagious viral disease transmitted primarily through respiratory droplets from coughing or sneezing. Symptoms include high fever, cough, runny nose, conjunctivitis, and a distinctive red, blotchy rash. The virus can remain airborne or infectious on surfaces for up to two hours, contributing to its rapid spread."
+          ]
+        },
+        {
+          "heading": "VACCINATION & GLOBAL TRENDS",
+          "content": [
+            "Despite being preventable through the MMR (measles, mumps, and rubella) vaccine, outbreaks continue to occur in under-vaccinated communities, leading to severe health outcomes and increased transmission risk (CDC). Over the past 20 years, vaccination rates have been declining globally, leading to a rise in certain regions, including the United States, Canada, Mexico, South America, and parts of Europe. In 2025, North",
+            "and South America reported 11 times more cases than during the same period in 2024. In Europe, measles rates are at their highest point in 25 years.",
+            "If current vaccination trends persist, the risk of measles becoming endemic once more, with recurrent",
+            "• utbreaks, is inevitable."
+          ]
+        },
+        {
+          "heading": "CONCERNS",
+          "content": [
+            "With spring and summer travel kicking off—peaking between Memorial Day and Labor Day— we can expect domestic and international movement to fuel additional measles importations and spread in the United States. Measles is not inherently seasonal, but transmission often surges during periods of high travel, such as summer vacations, when unvaccinated or under-immunized individuals mix in crowded settings"
+          ]
+        },
+        {
+          "heading": "TYPE OF PUBLIC HEALTH EMERGENCY",
+          "content": [
+            "LARGE REGIONAL MEASLES OUTBREAK MEASLES CASES IN 2025 - CDC Age Under 5 years: 311 (30%)",
+            "5-19 years: 389 (37%)",
+            "20+ years: 336 (32%)",
+            "Age unknown: 10 (1%)",
+            "Vaccination Status Unvaccinated or Unknown: 96%",
+            "One MMR dose: 1%",
+            "Two MMR doses: 2%",
+            "Percent Hospitalized: 13%",
+            "Percent by Age Group:",
+            "Under 5 years: 22% (69 of 311)",
+            "5-19 years: 8% (32 of 389)",
+            "20+ years: 7% (25 of 336)",
+            "Age unknown: 10% (1 of 10)",
+            "Deaths: 3",
+            "There have been 3 confirmed deaths from measles."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "CENTER FOR OUTBREAK RESPONSE (CORI), CDC, TX MEASLES OUTBREAK, NM MEASLES OUTBREAK, OSDH, KDHE, MEASLES COULD BECOME ENDEMIC IN US IF SURGE CONTINUES, EXPERT WARNS As of May 22, 2025, a total of 1,046 confirmed* measles cases were reported by 31 jurisdictions: Alaska, Arkansas, California, Colorado, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri,",
+            "Montana, New Jersey, New Mexico, New York City, New York State, North Dakota, Ohio, Oklahoma, Pennsylvania, Rhode Island, Tennessee, Texas, Vermont, Virginia, and Washington.",
+            "1046 (+22) CONFIRMED MEASLES CASES (AS OF 5/22/25)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[OVERVIEW]\nA measles outbreakoriginating in West Texas has spread in the US to New Mexico, Oklahoma, and Kansas, resulting in 103 hospitalizations and 3 confirmed deaths — including two previously healthy children in Texas and one adult in New Mexico. These are the first U.S. measles deaths since 2015, and the first pediatric deaths since 2003. Genetic and epidemiological evidence suggest that this outbreak has also\ncontributed to the current outbreak in Chihuahua, Mexico, indicating clear cross-border transmission.\n[THE VIRUS]\nMeasles is a highly contagious viral disease transmitted primarily through respiratory droplets from coughing or sneezing. Symptoms include high fever, cough, runny nose, conjunctivitis, and a distinctive red, blotchy rash. The virus can remain airborne or infectious on surfaces for up to two hours, contributing to its rapid spread.\n[VACCINATION & GLOBAL TRENDS]\nDespite being preventable through the MMR (measles, mumps, and rubella) vaccine, outbreaks continue to occur in under-vaccinated communities, leading to severe health outcomes and increased transmission risk (CDC). Over the past 20 years, vaccination rates have been declining globally, leading to a rise in certain regions, including the United States, Canada, Mexico, South America, and parts of Europe. In 2025, North\nand South America reported 11 times more cases than during the same period in 2024. In Europe, measles rates are at their highest point in 25 years.\nIf current vaccination trends persist, the risk of measles becoming endemic once more, with recurrent\n• utbreaks, is inevitable.\n[CONCERNS]\nWith spring and summer travel kicking off—peaking between Memorial Day and Labor Day— we can expect domestic and international movement to fuel additional measles importations and spread in the United States. Measles is not inherently seasonal, but transmission often surges during periods of high travel, such as summer vacations, when unvaccinated or under-immunized individuals mix in crowded settings\n[TYPE OF PUBLIC HEALTH EMERGENCY]\nLARGE REGIONAL MEASLES OUTBREAK MEASLES CASES IN 2025 - CDC Age Under 5 years: 311 (30%)\n5-19 years: 389 (37%)\n20+ years: 336 (32%)\nAge unknown: 10 (1%)\nVaccination Status Unvaccinated or Unknown: 96%\nOne MMR dose: 1%\nTwo MMR doses: 2%\nPercent Hospitalized: 13%\nPercent by Age Group:\nUnder 5 years: 22% (69 of 311)\n5-19 years: 8% (32 of 389)\n20+ years: 7% (25 of 336)\nAge unknown: 10% (1 of 10)\nDeaths: 3\nThere have been 3 confirmed deaths from measles.\n[SOURCES]\nCENTER FOR OUTBREAK RESPONSE (CORI), CDC, TX MEASLES OUTBREAK, NM MEASLES OUTBREAK, OSDH, KDHE, MEASLES COULD BECOME ENDEMIC IN US IF SURGE CONTINUES, EXPERT WARNS As of May 22, 2025, a total of 1,046 confirmed* measles cases were reported by 31 jurisdictions: Alaska, Arkansas, California, Colorado, Florida, Georgia, Hawaii, Illinois, Indiana, Kansas, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri,\nMontana, New Jersey, New Mexico, New York City, New York State, North Dakota, Ohio, Oklahoma, Pennsylvania, Rhode Island, Tennessee, Texas, Vermont, Virginia, and Washington.\n1046 (+22) CONFIRMED MEASLES CASES (AS OF 5/22/25)",
+      "full_slide_text": "BACKGROUND\nOVERVIEW:\nA measles outbreakoriginating in West Texas has spread in the US to New Mexico, Oklahoma, and Kansas,\nresulting in 103 hospitalizations and 3 confirmed deaths — including two previously healthy children in\nTexas and one adult in New Mexico. These are the first U.S. measles deaths since 2015, and the first\npediatric deaths since 2003. Genetic and epidemiological evidence suggest that this outbreak has also\ncontributed to the current outbreak in Chihuahua, Mexico, indicating clear cross-border transmission.\nTHE VIRUS:\nMeasles is a highly contagious viral disease transmitted primarily through respiratory droplets from\ncoughing or sneezing. Symptoms include high fever, cough, runny nose, conjunctivitis, and a distinctive\nred, blotchy rash. The virus can remain airborne or infectious on surfaces for up to two hours,\ncontributing to its rapid spread.\nVACCINATION & GLOBAL TRENDS\nDespite being preventable through the MMR (measles, mumps, and rubella) vaccine, outbreaks continue\nto occur in under-vaccinated communities, leading to severe health outcomes and increased transmission\nrisk (CDC). Over the past 20 years, vaccination rates have been declining globally, leading to a rise in certain\nregions, including the United States, Canada, Mexico, South America, and parts of Europe. In 2025, North\nand South America reported 11 times more cases than during the same period in 2024. In Europe, measles\nrates are at their highest point in 25 years.\nIf current vaccination trends persist, the risk of measles becoming endemic once more, with recurrent\noutbreaks, is inevitable.\nCONCERNS: With spring and summer travel kicking off—peaking between Memorial Day and Labor Day—\nwe can expect domestic and international movement to fuel additional measles importations and spread in\nthe United States. Measles is not inherently seasonal, but transmission often surges during periods of high\ntravel, such as summer vacations, when unvaccinated or under-immunized individuals mix in crowded\nsettings\nTYPE OF PUBLIC HEALTH EMERGENCY: LARGE REGIONAL MEASLES OUTBREAK MEASLES CASES IN 2025 - CDC\nAge\nUnder 5 years: 311 (30%)\n5-19 years: 389 (37%)\n20+ years: 336 (32%)\nAge unknown: 10 (1%)\nVaccination Status\nUnvaccinated or Unknown: 96%\nOne MMR dose: 1%\nTwo MMR doses: 2%\nPercent Hospitalized: 13%\nPercent by Age Group:\nUnder 5 years: 22% (69 of 311)\n5-19 years: 8% (32 of 389)\n20+ years: 7% (25 of 336)\nAge unknown: 10% (1 of 10)\nDeaths: 3\nThere have been 3 confirmed deaths\nfrom measles.\nSOURCES: CENTER FOR OUTBREAK RESPONSE (CORI), CDC, TX MEASLES OUTBREAK, NM MEASLES OUTBREAK, OSDH, KDHE,\nMEASLES COULD BECOME ENDEMIC IN US IF SURGE CONTINUES, EXPERT WARNS\nAs of May 22, 2025, a total of 1,046 confirmed* measles cases were reported by 31\njurisdictions: Alaska, Arkansas, California, Colorado, Florida, Georgia, Hawaii, Illinois,\nIndiana, Kansas, Kentucky, Louisiana, Maryland, Michigan, Minnesota, Missouri,\nMontana, New Jersey, New Mexico, New York City, New York State, North Dakota,\nOhio, Oklahoma, Pennsylvania, Rhode Island, Tennessee, Texas, Vermont, Virginia,\nand Washington.\n1046 (+22) CONFIRMED MEASLES CASES (AS OF 5/22/25)"
+    },
+    {
+      "slide_number": 3,
+      "slide_title": "TIMELINE (JANUARY –MAY 2025)",
+      "slide_category": "timeline",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Texas"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCES",
+          "content": [
+            "TEXAS DSHS, NMDOH, OSDH, KDHE"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCES]\nTEXAS DSHS, NMDOH, OSDH, KDHE",
+      "full_slide_text": "TIMELINE (JANUARY –MAY 2025)\nSOURCES: TEXAS DSHS, NMDOH, OSDH, KDHE"
+    },
+    {
+      "slide_number": 4,
+      "slide_title": "CURRENT SITUATION",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Ontario",
+        "Alberta",
+        "Chihuahua"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCES",
+          "content": [
+            "TEXASDSHS, NMDOH, OSDH, KDHE, MEDICHIHUAHUA As of May 25, 2025, the Southwestern outbreak has 880 cases, including confirmed and pending cases across Texas, New Mexico, Oklahoma, and Kansas. Experts warn this is likely a severe undercount. The situation remains fluid, though we are starting to see a significant reduction in new cases in Texas. Experts project the outbreak could last up to a year."
+          ]
+        },
+        {
+          "heading": "CURRENT CASE COUNT",
+          "content": [
+            "880",
+            "• Texas: 729 (+5) (56% of cases are in Gaines County)",
+            "• New Mexico: 78 (+4) (83% of cases are from Lea County)",
+            "• Oklahoma: 17",
+            "• Kansas: 56 (38.89% of the cases are from Gray County)"
+          ]
+        },
+        {
+          "heading": "HOSPITALIZATIONS",
+          "content": [
+            "103",
+            "• Texas: 94 - This accounts for 13% of all cases in the State.",
+            "• New Mexico: 7 – This accounts for 9.47% of all cases in New Mexico.",
+            "• Kansas: 2 - This accounts for 3.7% of all cases in Kansas."
+          ]
+        },
+        {
+          "heading": "DEATHS",
+          "content": [
+            "3",
+            "• Texas: 2 – This is 0.28% of all cases",
+            "• New Mexico: 1 – This is 1.35% of all cases"
+          ]
+        },
+        {
+          "heading": "US NATIONAL CASE COUNT",
+          "content": [
+            "1,076 (confirmed and suspected)"
+          ]
+        },
+        {
+          "heading": "INTERNATIONAL SPREAD",
+          "content": [
+            "• Mexico: 1,753 (+198) 4 fatalities",
+            "• Chihuahua, Mexico: 1,657 (+167) cases, 3 fatalities, 9 hospitalizations",
+            "• Canada: 2518 (+239) (Includes Ontario’s outbreak, which began November 2024)",
+            "• Ontario, Canada: 1,795 (+173) 129 (+10) hospitalizations",
+            "• Alberta, Canada: 560 (+55)"
+          ]
+        },
+        {
+          "heading": "TEXAS",
+          "content": [
+            "• The outbreak appears to be slowing down in most areas. As of 5/250/2025, DSHA estimates that fewer than 10 confirmed cases—approximately 1.0%—remain actively infectious, based on rash onset dates within the past week. However, this figure may underestimate the actual number due to delays in reporting.",
+            "• Trajectory: A classic epidemic curve with an early, sharp rise, indicating a large susceptible population (Gaines County) and intense transmission in urban areas, such as Lubbock and El Paso.",
+            "• The outbreak has been exacerbated by declining vaccination rates, particularly in communities with high nonmedical exemption rates. Gaines County, for instance, has one of the highest exemption rates in the state, with nearly 1 in 5 incoming kindergartners in the 2023–2024 class not receiving the MMR vaccine.",
+            "• Since April 4, 2025, El Paso has reported 57 confirmed cases, with five hospitalizations. 2/3 of the cases are among people over the age of 18. This has become a challenge since many healthcare providers who serve adults do not have the measles-mumps-rubella vaccine on hand, unlike pediatricians.",
+            "• DSHS has identified “designated outbreak counties” with ongoing measles transmission: Cochran, Dawson, Gaines, Lamar, Lubbock, Terry, and Yoakum."
+          ]
+        },
+        {
+          "heading": "NEW MEXICO",
+          "content": [
+            "After an initial spike, New Mexico maintained moderate transmission for six weeks before interventions, or the natural depletion of susceptible contacts, drove case counts steadily downward. The small late March and mid-May bumps underscore the importance of sustained control measures until transmission is fully interrupted. Measles is now present in six counties in New Mexico. This week, we are seeing cases rise in",
+            "Sandoval County."
+          ]
+        },
+        {
+          "heading": "OKLAHOMA",
+          "content": [
+            "Oklahoma experienced a brief, small-scale outbreak, peaking in late March. It then rapidly declined to sporadic, isolated cases by early May."
+          ]
+        },
+        {
+          "heading": "KANSAS",
+          "content": [
+            "• Since the solitary index case was detected in Stevens County, the outbreak in southwestern Kansas has maintained a steady upward climb. By April 23, KDHE had logged 37 cases; over the next two weeks, that tally rose by 11 more (a 24% increase) to 48 confirmed cases as of 5/14/2025 and is now at 56. This translates to an average of roughly 0.8 new cases per day over the most recent fortnight, with no apparent plateau emerging.",
+            "• Transmission remains firmly entrenched across the eight affected counties—Finney, Ford, Grant, Gray, Haskell, Kiowa, Morton, and Stevens—and continues to disproportionately affect those under 18 years of age."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCES]\nTEXASDSHS, NMDOH, OSDH, KDHE, MEDICHIHUAHUA As of May 25, 2025, the Southwestern outbreak has 880 cases, including confirmed and pending cases across Texas, New Mexico, Oklahoma, and Kansas. Experts warn this is likely a severe undercount. The situation remains fluid, though we are starting to see a significant reduction in new cases in Texas. Experts project the outbreak could last up to a year.\n[CURRENT CASE COUNT]\n880\n• Texas: 729 (+5) (56% of cases are in Gaines County)\n• New Mexico: 78 (+4) (83% of cases are from Lea County)\n• Oklahoma: 17\n• Kansas: 56 (38.89% of the cases are from Gray County)\n[HOSPITALIZATIONS]\n103\n• Texas: 94 - This accounts for 13% of all cases in the State.\n• New Mexico: 7 – This accounts for 9.47% of all cases in New Mexico.\n• Kansas: 2 - This accounts for 3.7% of all cases in Kansas.\n[DEATHS]\n3\n• Texas: 2 – This is 0.28% of all cases\n• New Mexico: 1 – This is 1.35% of all cases\n[US NATIONAL CASE COUNT]\n1,076 (confirmed and suspected)\n[INTERNATIONAL SPREAD]\n• Mexico: 1,753 (+198) 4 fatalities\n• Chihuahua, Mexico: 1,657 (+167) cases, 3 fatalities, 9 hospitalizations\n• Canada: 2518 (+239) (Includes Ontario’s outbreak, which began November 2024)\n• Ontario, Canada: 1,795 (+173) 129 (+10) hospitalizations\n• Alberta, Canada: 560 (+55)\n[TEXAS]\n• The outbreak appears to be slowing down in most areas. As of 5/250/2025, DSHA estimates that fewer than 10 confirmed cases—approximately 1.0%—remain actively infectious, based on rash onset dates within the past week. However, this figure may underestimate the actual number due to delays in reporting.\n• Trajectory: A classic epidemic curve with an early, sharp rise, indicating a large susceptible population (Gaines County) and intense transmission in urban areas, such as Lubbock and El Paso.\n• The outbreak has been exacerbated by declining vaccination rates, particularly in communities with high nonmedical exemption rates. Gaines County, for instance, has one of the highest exemption rates in the state, with nearly 1 in 5 incoming kindergartners in the 2023–2024 class not receiving the MMR vaccine.\n• Since April 4, 2025, El Paso has reported 57 confirmed cases, with five hospitalizations. 2/3 of the cases are among people over the age of 18. This has become a challenge since many healthcare providers who serve adults do not have the measles-mumps-rubella vaccine on hand, unlike pediatricians.\n• DSHS has identified “designated outbreak counties” with ongoing measles transmission: Cochran, Dawson, Gaines, Lamar, Lubbock, Terry, and Yoakum.\n[NEW MEXICO]\nAfter an initial spike, New Mexico maintained moderate transmission for six weeks before interventions, or the natural depletion of susceptible contacts, drove case counts steadily downward. The small late March and mid-May bumps underscore the importance of sustained control measures until transmission is fully interrupted. Measles is now present in six counties in New Mexico. This week, we are seeing cases rise in\nSandoval County.\n[OKLAHOMA]\nOklahoma experienced a brief, small-scale outbreak, peaking in late March. It then rapidly declined to sporadic, isolated cases by early May.\n[KANSAS]\n• Since the solitary index case was detected in Stevens County, the outbreak in southwestern Kansas has maintained a steady upward climb. By April 23, KDHE had logged 37 cases; over the next two weeks, that tally rose by 11 more (a 24% increase) to 48 confirmed cases as of 5/14/2025 and is now at 56. This translates to an average of roughly 0.8 new cases per day over the most recent fortnight, with no apparent plateau emerging.\n• Transmission remains firmly entrenched across the eight affected counties—Finney, Ford, Grant, Gray, Haskell, Kiowa, Morton, and Stevens—and continues to disproportionately affect those under 18 years of age.",
+      "full_slide_text": "CURRENT SITUATION\nSOURCES: TEXASDSHS, NMDOH, OSDH, KDHE, MEDICHIHUAHUA\nAs of May 25, 2025, the Southwestern outbreak has 880 cases, including\nconfirmed and pending cases across Texas, New Mexico, Oklahoma, and\nKansas. Experts warn this is likely a severe undercount. The situation\nremains fluid, though we are starting to see a significant reduction in new\ncases in Texas. Experts project the outbreak could last up to a year.\nCURRENT CASE COUNT: 880\n• Texas: 729 (+5) (56% of cases are in Gaines County)\n• New Mexico: 78 (+4) (83% of cases are from Lea County)\n• Oklahoma: 17\n• Kansas: 56 (38.89% of the cases are from Gray County)\nHOSPITALIZATIONS: 103\n• Texas: 94 - This accounts for 13% of all cases in the State.\n• New Mexico: 7 – This accounts for 9.47% of all cases in New Mexico.\n• Kansas: 2 - This accounts for 3.7% of all cases in Kansas.\nDEATHS: 3\n• Texas: 2 – This is 0.28% of all cases\n• New Mexico: 1 – This is 1.35% of all cases\nUS NATIONAL CASE COUNT: 1,076 (confirmed and suspected)\nINTERNATIONAL SPREAD\n• Mexico: 1,753 (+198) 4 fatalities\n‒ Chihuahua, Mexico: 1,657 (+167) cases, 3 fatalities, 9\nhospitalizations\n• Canada: 2518 (+239) (Includes Ontario’s outbreak, which began\nNovember 2024)\n‒ Ontario, Canada: 1,795 (+173) 129 (+10) hospitalizations\n‒ Alberta, Canada: 560 (+55)\nTEXAS:\n• The outbreak appears to be slowing down in most areas. As of 5/250/2025, DSHA estimates that fewer than 10\nconfirmed cases—approximately 1.0%—remain actively infectious, based on rash onset dates within the past\nweek. However, this figure may underestimate the actual number due to delays in reporting.\n• Trajectory: A classic epidemic curve with an early, sharp rise, indicating a large susceptible population (Gaines\nCounty) and intense transmission in urban areas, such as Lubbock and El Paso.\n• The outbreak has been exacerbated by declining vaccination rates, particularly in communities with high\nnonmedical exemption rates. Gaines County, for instance, has one of the highest exemption rates in the state,\nwith nearly 1 in 5 incoming kindergartners in the 2023–2024 class not receiving the MMR vaccine.\n• Since April 4, 2025, El Paso has reported 57 confirmed cases, with five hospitalizations. 2/3 of the cases are\namong people over the age of 18. This has become a challenge since many healthcare providers who serve\nadults do not have the measles-mumps-rubella vaccine on hand, unlike pediatricians.\n• DSHS has identified “designated outbreak counties” with ongoing measles transmission: Cochran, Dawson,\nGaines, Lamar, Lubbock, Terry, and Yoakum.\nNEW MEXICO: After an initial spike, New Mexico maintained moderate transmission for six weeks before\ninterventions, or the natural depletion of susceptible contacts, drove case counts steadily downward. The small\nlate March and mid-May bumps underscore the importance of sustained control measures until transmission is\nfully interrupted. Measles is now present in six counties in New Mexico. This week, we are seeing cases rise in\nSandoval County.\nOKLAHOMA: Oklahoma experienced a brief, small-scale outbreak, peaking in late March. It then rapidly\ndeclined to sporadic, isolated cases by early May.\nKANSAS:\n• Since the solitary index case was detected in Stevens County, the outbreak in southwestern Kansas has\nmaintained a steady upward climb. By April 23, KDHE had logged 37 cases; over the next two weeks, that tally\nrose by 11 more (a 24% increase) to 48 confirmed cases as of 5/14/2025 and is now at 56. This translates to an\naverage of roughly 0.8 new cases per day over the most recent fortnight, with no apparent plateau emerging.\n• Transmission remains firmly entrenched across the eight affected counties—Finney, Ford, Grant, Gray, Haskell,\nKiowa, Morton, and Stevens—and continues to disproportionately affect those under 18 years of age."
+    },
+    {
+      "slide_number": 5,
+      "slide_title": "CURRENT SITUATION",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Ontario",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Chihuahua",
+        "Durango"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "SOURCES",
+          "content": [
+            "TX MEASLES OUTBREAK, NM MEASLES OUTBREAK, OSDH, KDHE, WHO, MMWR 4/24/205, WHO - MEASLES – REGION OF THE AMERICAS 4/28/2025, MEASLES IN ONTARIO 4/24/2025"
+          ]
+        },
+        {
+          "heading": "WEST TEXAS OUTBREAK",
+          "content": [
+            "0-4 Years 5-17 Years 18+ Years Pending Total"
+          ]
+        },
+        {
+          "heading": "NEW MEXICO OUTBREAK",
+          "content": [
+            "0-4 Years 5-17 Years 18+ Years Pending Total"
+          ]
+        },
+        {
+          "heading": "KANSAS OUTBREAK",
+          "content": [
+            "0-4 Years 5-17 Years 18+ Years Pending Total"
+          ]
+        },
+        {
+          "heading": "OKLAHOMA OUTBREAK",
+          "content": [
+            "0-4 Years 5-17 Years 18+ Years Pending Total 14 Cases Confirmed, 3 Probable – no ages provided 3 17",
+            "The detection of measles virus lineage MVs/Ontario.CAN/47.24 across Canada, the United States, and Mexico supports the hypothesis of a travel-associated importation event—likely originating in Canada or involving individuals with recent international travel—in late 2024 or early 2025.",
+            "Initially identified in Ontario, this lineage has since been documented in multiple provinces on Canada; US states, including Texas, New Mexico, Oklahoma, and Kansas; and northern Mexico, particularly Chihuahua and Durango.",
+            "Its wide geographic spread and consistent genetic profile highlight the persistence of cross-border transmission, especially in regions with low vaccination coverage. Many of the reported cases Genotype D8 Lineage: MVs/Ontario.CAN/47.24 — Cross-Border Circulation Summary (2024–2025)"
+          ]
+        },
+        {
+          "heading": "CANADA",
+          "content": [
+            "Genotype D8, specifically lineage MVs/Ontario.CAN/47.24, was first detected in Ontario in late 2024. By early 2025, the lineage had been identified in 57 confirmed cases, primarily in Ontario, with additional cases reported in Quebec, Manitoba, and British Columbia. Most cases occurred among unvaccinated individuals. (Source: PAHO)"
+          ]
+        },
+        {
+          "heading": "UNITED STATES",
+          "content": [
+            "Although specific lineages are not always reported, genotype D8 has been the predominant strain in recent outbreaks across Texas, New Mexico, Oklahoma, and Kansas. Genetic sequencing has linked the virus circulating in the U.S.",
+            "to the same D8 lineage found in Canada and Mexico, suggesting cross-border transmission. However, the precise source of initial introduction remains undetermined. (Source: WHO)"
+          ]
+        },
+        {
+          "heading": "MEXICO",
+          "content": [
+            "In February 2025, a case of measles in Chihuahua was confirmed to be of genotype D8, lineage MVs/Ontario.CAN/47.24. Contact tracing and enhanced surveillance efforts identified 17 additional related cases, confirming local transmission of this lineage. (Source: El Diario de Chihuahua, PAHO) have occurred in communities with high rates of nonmedical exemptions or limited access to immunization, where population immunity is insufficient to prevent",
+            "sustained outbreaks.",
+            "The emergence of MVs/Ontario.CAN/47.24 in both rural and urban settings underscores gaps in regional surveillance systems and the urgent need for improved coordination across borders in outbreak investigation, case detection, and immunization efforts. Its continued spread serves as a critical reminder of measles’ high transmissibility and the threat posed by even a single imported case in under-immunized populations."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[SOURCES]\nTX MEASLES OUTBREAK, NM MEASLES OUTBREAK, OSDH, KDHE, WHO, MMWR 4/24/205, WHO - MEASLES – REGION OF THE AMERICAS 4/28/2025, MEASLES IN ONTARIO 4/24/2025\n[WEST TEXAS OUTBREAK]\n0-4 Years 5-17 Years 18+ Years Pending Total\n[NEW MEXICO OUTBREAK]\n0-4 Years 5-17 Years 18+ Years Pending Total\n[KANSAS OUTBREAK]\n0-4 Years 5-17 Years 18+ Years Pending Total\n[OKLAHOMA OUTBREAK]\n0-4 Years 5-17 Years 18+ Years Pending Total 14 Cases Confirmed, 3 Probable – no ages provided 3 17\nThe detection of measles virus lineage MVs/Ontario.CAN/47.24 across Canada, the United States, and Mexico supports the hypothesis of a travel-associated importation event—likely originating in Canada or involving individuals with recent international travel—in late 2024 or early 2025.\nInitially identified in Ontario, this lineage has since been documented in multiple provinces on Canada; US states, including Texas, New Mexico, Oklahoma, and Kansas; and northern Mexico, particularly Chihuahua and Durango.\nIts wide geographic spread and consistent genetic profile highlight the persistence of cross-border transmission, especially in regions with low vaccination coverage. Many of the reported cases Genotype D8 Lineage: MVs/Ontario.CAN/47.24 — Cross-Border Circulation Summary (2024–2025)\n[CANADA]\nGenotype D8, specifically lineage MVs/Ontario.CAN/47.24, was first detected in Ontario in late 2024. By early 2025, the lineage had been identified in 57 confirmed cases, primarily in Ontario, with additional cases reported in Quebec, Manitoba, and British Columbia. Most cases occurred among unvaccinated individuals. (Source: PAHO)\n[UNITED STATES]\nAlthough specific lineages are not always reported, genotype D8 has been the predominant strain in recent outbreaks across Texas, New Mexico, Oklahoma, and Kansas. Genetic sequencing has linked the virus circulating in the U.S.\nto the same D8 lineage found in Canada and Mexico, suggesting cross-border transmission. However, the precise source of initial introduction remains undetermined. (Source: WHO)\n[MEXICO]\nIn February 2025, a case of measles in Chihuahua was confirmed to be of genotype D8, lineage MVs/Ontario.CAN/47.24. Contact tracing and enhanced surveillance efforts identified 17 additional related cases, confirming local transmission of this lineage. (Source: El Diario de Chihuahua, PAHO) have occurred in communities with high rates of nonmedical exemptions or limited access to immunization, where population immunity is insufficient to prevent\nsustained outbreaks.\nThe emergence of MVs/Ontario.CAN/47.24 in both rural and urban settings underscores gaps in regional surveillance systems and the urgent need for improved coordination across borders in outbreak investigation, case detection, and immunization efforts. Its continued spread serves as a critical reminder of measles’ high transmissibility and the threat posed by even a single imported case in under-immunized populations.",
+      "full_slide_text": "CURRENT SITUATION\nAGES OFCASES:\nSOURCES: TX MEASLES OUTBREAK, NM MEASLES OUTBREAK, OSDH, KDHE, WHO, MMWR 4/24/205, WHO - MEASLES – REGION OF THE AMERICAS 4/28/2025, MEASLES IN ONTARIO 4/24/2025\nWEST TEXAS OUTBREAK\n0-4 Years 5-17 Years 18+ Years Pending Total\n214 (29.5%) 273 (+1) (37.57%) 238 (+3) (32.46%) 4 (0.55%) 729\nNEW MEXICO OUTBREAK\n0-4 Years 5-17 Years 18+ Years Pending Total\n22 (+1) (26.8%) 20 (28.2%) 36 (+3) (45.1%) 0 78\nKANSAS OUTBREAK\n0-4 Years 5-17 Years 18+ Years Pending Total\n18 (33.3%) 26 (+1) (46.3%) 12 (+1) (2.14%) 0 56\nOKLAHOMA OUTBREAK\n0-4 Years 5-17 Years 18+ Years Pending Total\n14 Cases Confirmed, 3 Probable – no ages provided 3 17\nThe detection of measles virus lineage MVs/Ontario.CAN/47.24 across Canada, the United States,\nand Mexico supports the hypothesis of a travel-associated importation event—likely originating in\nCanada or involving individuals with recent international travel—in late 2024 or early 2025.\nInitially identified in Ontario, this lineage has since been documented in multiple provinces on\nCanada; US states, including Texas, New Mexico, Oklahoma, and Kansas; and northern Mexico,\nparticularly Chihuahua and Durango.\nIts wide geographic spread and consistent genetic profile highlight the persistence of cross-border\ntransmission, especially in regions with low vaccination coverage. Many of the reported cases\nGenotype D8 Lineage: MVs/Ontario.CAN/47.24 — Cross-Border Circulation Summary\n(2024–2025)\nCANADA: Genotype D8, specifically lineage MVs/Ontario.CAN/47.24, was first\ndetected in Ontario in late 2024. By early 2025, the lineage had been identified in 57\nconfirmed cases, primarily in Ontario, with additional cases reported in Quebec,\nManitoba, and British Columbia. Most cases occurred among unvaccinated\nindividuals. (Source: PAHO)\nUNITED STATES: Although specific lineages are not always reported, genotype D8 has\nbeen the predominant strain in recent outbreaks across Texas, New Mexico,\nOklahoma, and Kansas. Genetic sequencing has linked the virus circulating in the U.S.\nto the same D8 lineage found in Canada and Mexico, suggesting cross-border\ntransmission. However, the precise source of initial introduction remains\nundetermined. (Source: WHO)\nMEXICO: In February 2025, a case of measles in Chihuahua was confirmed to be of\ngenotype D8, lineage MVs/Ontario.CAN/47.24. Contact tracing and enhanced\nsurveillance efforts identified 17 additional related cases, confirming local\ntransmission of this lineage. (Source: El Diario de Chihuahua, PAHO)\nhave occurred in communities with high rates of nonmedical exemptions or limited\naccess to immunization, where population immunity is insufficient to prevent\nsustained outbreaks.\nThe emergence of MVs/Ontario.CAN/47.24 in both rural and urban settings underscores\ngaps in regional surveillance systems and the urgent need for improved coordination\nacross borders in outbreak investigation, case detection, and immunization efforts. Its\ncontinued spread serves as a critical reminder of measles’ high transmissibility and the\nthreat posed by even a single imported case in under-immunized populations."
+    },
+    {
+      "slide_number": 6,
+      "slide_title": "CURRENT SITUATION: ELPASO",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Chihuahua"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CURRENT SITUATION",
+          "content": [
+            "ELPASO",
+            "• With a population of approximately 679,000, El Paso recorded its first five confirmed measles cases on April 4, 2025. By May 25, 2025, the City of El Paso Department of Public Health had reported 57 confirmed cases in the region: 38 among adults (≥ 18 years) and 15 among young children (< 4 years).",
+            "• As of May 2025, El Paso County’s two dose measles vaccination coverage is 96%. However, ‑ this figure masks under immunized pockets—roughly 4% of the population, or about ‑",
+            "27,000 individuals, remain unvaccinated and at risk.",
+            "• High volume daily travel across the Paso del Norte border with Ciudad Juárez and along ‑",
+            "Interstates 10 and 20—which link El Paso and Gaines County to major urban centers like San Antonio, Houston, and Dallas—has facilitated transmission. Contact tracing and genomic sequencing linked the Chihuahua outbreak (first detected late February 2025) to Gaines County and confirmed genotype D8 on both sides of the U.S.–Mexico border.",
+            "• Language barriers, pervasive misinformation, and fears of deportation among undocumented residents hamper public health outreach efforts. At the same time, early transmission events traced to malls, retail stores, and restaurants underscore the vulnerability of crowded urban venues."
+          ]
+        },
+        {
+          "heading": "UNKNOWN 22",
+          "content": [
+            "1 DOSE 6",
+            "2 DOSES 7"
+          ]
+        },
+        {
+          "heading": "KEY CONCERNS",
+          "content": [
+            "1. POCKETS OF SUSCEPTIBILITY IN SCHOOLS AND DAYCARES: Even with high overall coverage, small clusters",
+            "• f unvaccinated or under vaccinated children, particularly in certain schools and childcare settings, can ‑ sustain transmission.",
+            "2. PUBLIC HEALTH RESOURCE STRAIN: To keep pace with demand, the El Paso Department of Public Health has expanded clinic hours—including Saturday pop-ups—and is maintaining an online dashboard of exposure sites, rather than issuing frequent news releases. Continued vaccination drives and contact tracing efforts are taxing staffing and logistics.",
+            "‑",
+            "3. BINATIONAL COORDINATION CHALLENGES: High daily movement across the U.S.–Mexico border complicates contact tracing and synchronized vaccination campaigns. Aligning outreach, culturally appropriate messaging, and immunization activities on both sides remains critical to preventing ‑ further spread"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CURRENT SITUATION]\nELPASO\n• With a population of approximately 679,000, El Paso recorded its first five confirmed measles cases on April 4, 2025. By May 25, 2025, the City of El Paso Department of Public Health had reported 57 confirmed cases in the region: 38 among adults (≥ 18 years) and 15 among young children (< 4 years).\n• As of May 2025, El Paso County’s two dose measles vaccination coverage is 96%. However, ‑ this figure masks under immunized pockets—roughly 4% of the population, or about ‑\n27,000 individuals, remain unvaccinated and at risk.\n• High volume daily travel across the Paso del Norte border with Ciudad Juárez and along ‑\nInterstates 10 and 20—which link El Paso and Gaines County to major urban centers like San Antonio, Houston, and Dallas—has facilitated transmission. Contact tracing and genomic sequencing linked the Chihuahua outbreak (first detected late February 2025) to Gaines County and confirmed genotype D8 on both sides of the U.S.–Mexico border.\n• Language barriers, pervasive misinformation, and fears of deportation among undocumented residents hamper public health outreach efforts. At the same time, early transmission events traced to malls, retail stores, and restaurants underscore the vulnerability of crowded urban venues.\n[UNKNOWN 22]\n1 DOSE 6\n2 DOSES 7\n[KEY CONCERNS]\n1. POCKETS OF SUSCEPTIBILITY IN SCHOOLS AND DAYCARES: Even with high overall coverage, small clusters\n• f unvaccinated or under vaccinated children, particularly in certain schools and childcare settings, can ‑ sustain transmission.\n2. PUBLIC HEALTH RESOURCE STRAIN: To keep pace with demand, the El Paso Department of Public Health has expanded clinic hours—including Saturday pop-ups—and is maintaining an online dashboard of exposure sites, rather than issuing frequent news releases. Continued vaccination drives and contact tracing efforts are taxing staffing and logistics.\n‑\n3. BINATIONAL COORDINATION CHALLENGES: High daily movement across the U.S.–Mexico border complicates contact tracing and synchronized vaccination campaigns. Aligning outreach, culturally appropriate messaging, and immunization activities on both sides remains critical to preventing ‑ further spread",
+      "full_slide_text": "CURRENT SITUATION: ELPASO\n• With a population of approximately 679,000, El Paso recorded its first five confirmed\nmeasles cases on April 4, 2025. By May 25, 2025, the City of El Paso Department of Public\nHealth had reported 57 confirmed cases in the region: 38 among adults (≥ 18 years) and 15\namong young children (< 4 years).\n• As of May 2025, El Paso County’s two dose measles vaccination coverage is 96%. However,\n‑\nthis figure masks under immunized pockets—roughly 4% of the population, or about\n‑\n27,000 individuals, remain unvaccinated and at risk.\n• High volume daily travel across the Paso del Norte border with Ciudad Juárez and along\n‑\nInterstates 10 and 20—which link El Paso and Gaines County to major urban centers like\nSan Antonio, Houston, and Dallas—has facilitated transmission. Contact tracing and\ngenomic sequencing linked the Chihuahua outbreak (first detected late February 2025) to\nGaines County and confirmed genotype D8 on both sides of the U.S.–Mexico border.\n• Language barriers, pervasive misinformation, and fears of deportation among\nundocumented residents hamper public health outreach efforts. At the same time, early\ntransmission events traced to malls, retail stores, and restaurants underscore the\nvulnerability of crowded urban venues.\nCONFIRMED CASES BY AGE\nAGE CASES HOSPITALIZATIONS DEATHS\n0-4 15 2 0\n5-17 4 0 0\n18+ 38 3 0\nTOTAL 57 5 0\nVACCINATION STATUS\nSTATUS NUMBER\nUNVACCIANTED 22\nUNKNOWN 22\n1 DOSE 6\n2 DOSES 7\nTOTAL 57\nCASES BY GENDER\nGENDER CASES\nMALE 27\nFEMALE 30\nTOTAL 57\nKEY CONCERNS\n1. POCKETS OF SUSCEPTIBILITY IN SCHOOLS AND DAYCARES: Even with high overall coverage, small clusters\nof unvaccinated or under vaccinated children, particularly in certain schools and childcare settings, can\n‑\nsustain transmission.\n2. PUBLIC HEALTH RESOURCE STRAIN: To keep pace with demand, the El Paso Department of Public Health\nhas expanded clinic hours—including Saturday pop-ups—and is maintaining an online dashboard of\nexposure sites, rather than issuing frequent news releases. Continued vaccination drives and\ncontact tracing efforts are taxing staffing and logistics.\n‑\n3. BINATIONAL COORDINATION CHALLENGES: High daily movement across the U.S.–Mexico border\ncomplicates contact tracing and synchronized vaccination campaigns. Aligning outreach,\nculturally appropriate messaging, and immunization activities on both sides remains critical to preventing\n‑\nfurther spread"
+    },
+    {
+      "slide_number": 7,
+      "slide_title": "CURRENT SITUATION: VACCINATIONSTATUS",
+      "slide_category": "background_and_context",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Texas"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CURRENT SITUATION",
+          "content": [
+            "VACCINATIONSTATUS"
+          ]
+        },
+        {
+          "heading": "UNKNOWNTOTALCASES",
+          "content": [
+            "TX 18 19 692* 729*"
+          ]
+        },
+        {
+          "heading": "NOTE",
+          "content": [
+            "The TX unvaccinated/unknown category includes individuals with no documented doses of measles vaccine administered more than 14 days prior to symptom onset.",
+            "Numbers adjusted based on additional information from El Paso after TX DSHS update."
+          ]
+        },
+        {
+          "heading": "VERIFYTOTALCASES",
+          "content": [
+            "Among the affected counties in Texas, 19 out of 33 have a vaccination rate below 95%, the recommended rate for herd immunity (SOURCE: Annual Report on Immunization Status and CORI).",
+            "MMR Vaccination Coverage by County (Dotted Red Line at 95% Threshold)"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "TEXAS DSHS, NMDOH, OSDH, KDHE,"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CURRENT SITUATION]\nVACCINATIONSTATUS\n[UNKNOWNTOTALCASES]\nTX 18 19 692* 729*\n[NOTE]\nThe TX unvaccinated/unknown category includes individuals with no documented doses of measles vaccine administered more than 14 days prior to symptom onset.\nNumbers adjusted based on additional information from El Paso after TX DSHS update.\n[VERIFYTOTALCASES]\nAmong the affected counties in Texas, 19 out of 33 have a vaccination rate below 95%, the recommended rate for herd immunity (SOURCE: Annual Report on Immunization Status and CORI).\nMMR Vaccination Coverage by County (Dotted Red Line at 95% Threshold)\n[SOURCES]\nTEXAS DSHS, NMDOH, OSDH, KDHE,",
+      "full_slide_text": "CURRENT SITUATION: VACCINATIONSTATUS\nSTATE VACCINATED\nWITH 1 DOSE\nVACCINATED\nWITH 2 DOSES\nUNVACCINATED/\nUNKNOWN\nTOTAL\nCASES\nTX 18 19 692* 729*\nNOTE: The TX unvaccinated/unknown category includes individuals with no documented doses of\nmeasles vaccine administered more than 14 days prior to symptom onset.\nNumbers adjusted based on additional information from El Paso after TX DSHS update.\nSTATE\nVACCINATED WITH AT\nLEAST ONE DOSE\nNOT\nVACCINATED UNKNOWN TOTAL CASES\nNM 12 51 15 78\nSTATE\nVACCINATED WITH\nONE DOSE\nVACCINATED WITH\nTWO DOSES\nUNVACCINATED/\nUNKNOWN TOTAL CASES\nOK 0 1 16 17\nSTATE\nAGE\nAPPROPRIATELY\nVACCINATED\nNOT AGE\nAPPROPRIATELY\nVACCINED\nNOT\nVACCINATED\nPENDING\nVERIFICATION/\nUNABLE TO\nVERIFY\nTOTAL\nCASES\nKS 5 1 47 3 56\nAmong the affected counties in Texas, 19 out of 33 have a vaccination rate below 95%, the\nrecommended rate for herd immunity (SOURCE: Annual Report on Immunization Status and CORI).\nMMR Vaccination Coverage by County\n(Dotted Red Line at 95% Threshold)\nSOURCES: TEXAS DSHS, NMDOH, OSDH, KDHE,"
+    },
+    {
+      "slide_number": 8,
+      "slide_title": "Grey = morecases",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "Grey = morecases can be reported (within the window",
+            "• f exposure)"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "TX DSHS, NMDOH, OSDH, KDHE, CENTER FOR OUTBREAK RESPONSE (CORI)"
+          ]
+        },
+        {
+          "heading": "SOUTHWEST MEASLES OUTBREAK – EPI CURVE (WEEK ENDING 05/24/2025)",
+          "content": [
+            "Cases are stable or slowly rising.",
+            "• TX: A total of 729 cases across 34 counties.",
+            "• NM: A total of 784 cases across 6 counties.",
+            "• OK: A total of 17 cases have been reported.",
+            "• KS: A total of 56 cases across 8 counties The number of new cases per week is declining in Texas and Oklahoma, while cases in New Mexico remain sporadic, and Kansas is experiencing a rise.",
+            "• TX: Reported first case the week of 1/25/25.",
+            "• NM: Reported first cases the week of 2/8/25.",
+            "• OK: Reported first cases the week of 3/15/25.",
+            "• KS: Reported first cases the week of 3/15/25."
+          ]
+        }
+      ],
+      "narrative_text_clean": "Grey = morecases can be reported (within the window\n• f exposure)\n[SOURCES]\nTX DSHS, NMDOH, OSDH, KDHE, CENTER FOR OUTBREAK RESPONSE (CORI)\n[SOUTHWEST MEASLES OUTBREAK – EPI CURVE (WEEK ENDING 05/24/2025)]\nCases are stable or slowly rising.\n• TX: A total of 729 cases across 34 counties.\n• NM: A total of 784 cases across 6 counties.\n• OK: A total of 17 cases have been reported.\n• KS: A total of 56 cases across 8 counties The number of new cases per week is declining in Texas and Oklahoma, while cases in New Mexico remain sporadic, and Kansas is experiencing a rise.\n• TX: Reported first case the week of 1/25/25.\n• NM: Reported first cases the week of 2/8/25.\n• OK: Reported first cases the week of 3/15/25.\n• KS: Reported first cases the week of 3/15/25.",
+      "full_slide_text": "Grey = morecases\ncan be reported\n(within the window\nof exposure)\nEPI CURVE AND CASES OVER TIME\nSOURCES: TX DSHS, NMDOH, OSDH, KDHE, CENTER FOR OUTBREAK RESPONSE (CORI)\nCUMULATIVE CASES OVER TIME – WEEK ENDING - 5/24/2025)\nSOUTHWEST MEASLES OUTBREAK – EPI CURVE (WEEK ENDING 05/24/2025)\nCases are stable or slowly rising.\n• TX: A total of 729 cases across 34 counties.\n• NM: A total of 784 cases across 6 counties.\n• OK: A total of 17 cases have been reported.\n• KS: A total of 56 cases across 8 counties\nThe number of new cases per week is declining in Texas and Oklahoma, while\ncases in New Mexico remain sporadic, and Kansas is experiencing a rise.\n• TX: Reported first case the week of 1/25/25.\n• NM: Reported first cases the week of 2/8/25.\n• OK: Reported first cases the week of 3/15/25.\n• KS: Reported first cases the week of 3/15/25."
+    },
+    {
+      "slide_number": 9,
+      "slide_title": "EPI SUMMARY -TEXAS",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Texas"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "EPI SUMMARY -TEXAS",
+          "content": [
+            "(n= 729) AS OF 5/25/2025"
+          ]
+        },
+        {
+          "heading": "MEASLES CASES",
+          "content": [
+            "(NUMBER OF NEW"
+          ]
+        },
+        {
+          "heading": "CASES)",
+          "content": [
+            "% of"
+          ]
+        },
+        {
+          "heading": "TOTALCASES",
+          "content": [
+            "% KINDERGARTENERS"
+          ]
+        },
+        {
+          "heading": "VACCINATED",
+          "content": [
+            "# OF SCHOOL DISTRICTS IN EACH"
+          ]
+        },
+        {
+          "heading": "COUNTY WITH MMR RATES",
+          "content": [
+            "BELOW 95%",
+            "Hockley 6 0.84% 94.40% 3",
+            "Lamar 20 (+1) 2.67% 96.84% 0",
+            "Lamb 1 0.14% 97.37% 1",
+            "Lubbock 53 7.16% 92.25% 8",
+            "Lynn 2 0.28% 92.16% 2",
+            "Martin 3 0.42% 96.59% 1",
+            "Midland 5 (+2) 0.42% 94.77% 4",
+            "Parmer 5 0.70% 95.04% 1",
+            "Potter 1 0.28% 96.32% 3",
+            "Randall 1 0.14% 93.95% 1",
+            "Reeves 1 0.14% 94.92% 1",
+            "Rockwell 1 0.14% 91.47 2",
+            "Terry 60 8.43% 95.52% 2",
+            "Upshur 5 0.70% 93.3 2",
+            "Yoakum 20 2.81% 92.50% 1"
+          ]
+        },
+        {
+          "heading": "MEASLES CASES",
+          "content": [
+            "(NUMBER OF"
+          ]
+        },
+        {
+          "heading": "NEW CASES)",
+          "content": [
+            "% of"
+          ]
+        },
+        {
+          "heading": "TOTALCASES",
+          "content": [
+            "% KINDERGARTENERS"
+          ]
+        },
+        {
+          "heading": "VACCINATED",
+          "content": [
+            "# OF SCHOOL DISTRICTS IN EACH"
+          ]
+        },
+        {
+          "heading": "COUNTY WITH MMR",
+          "content": [
+            "BELOW 95%",
+            "Andrews 3 0.42% 97.70% 0",
+            "Atascosa 1 0.14 98.51 0",
+            "Bailey 2 0.28% 98.94% 0",
+            "Borden 1 0.14% 94.44% 1",
+            "Brewster 1 (new) 0.14 94.74% 1",
+            "Brown 1 0.14% 93.64% 5",
+            "Carson 1 0.14% 91.67% 3",
+            "Cochran 14 1.97% 95.20% 1",
+            "Collins 1 0.14% 93.31% 16",
+            "Dallam 7 0.98% 95.30% 2",
+            "Dawson 26 3.65% 88.10% 4",
+            "Eastland 2 0.28% 95.63 2",
+            "Ector 11 1.54% 91.30% 5",
+            "El Paso 57 7.44% 96.37% 8",
+            "Erath 1 0.14% 93.94% 5",
+            "Gaines 407 (+2) 56.49% 82.00% 3",
+            "Garza 2 0.28% 97.10% 0",
+            "Hale 5 0.84% 98.30% 2",
+            "Harderman 1 0.14% 94.40% 3"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "Measles Outbreak – May 23, 2025 | Texas DSHS 2023-2024 School Vaccination Coverage Levels by District/Private School and County - Kindergarten (XLS)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[EPI SUMMARY -TEXAS]\n(n= 729) AS OF 5/25/2025\n[MEASLES CASES]\n(NUMBER OF NEW\n[CASES)]\n% of\n[TOTALCASES]\n% KINDERGARTENERS\n[VACCINATED]\n# OF SCHOOL DISTRICTS IN EACH\n[COUNTY WITH MMR RATES]\nBELOW 95%\nHockley 6 0.84% 94.40% 3\nLamar 20 (+1) 2.67% 96.84% 0\nLamb 1 0.14% 97.37% 1\nLubbock 53 7.16% 92.25% 8\nLynn 2 0.28% 92.16% 2\nMartin 3 0.42% 96.59% 1\nMidland 5 (+2) 0.42% 94.77% 4\nParmer 5 0.70% 95.04% 1\nPotter 1 0.28% 96.32% 3\nRandall 1 0.14% 93.95% 1\nReeves 1 0.14% 94.92% 1\nRockwell 1 0.14% 91.47 2\nTerry 60 8.43% 95.52% 2\nUpshur 5 0.70% 93.3 2\nYoakum 20 2.81% 92.50% 1\n[MEASLES CASES]\n(NUMBER OF\n[NEW CASES)]\n% of\n[TOTALCASES]\n% KINDERGARTENERS\n[VACCINATED]\n# OF SCHOOL DISTRICTS IN EACH\n[COUNTY WITH MMR]\nBELOW 95%\nAndrews 3 0.42% 97.70% 0\nAtascosa 1 0.14 98.51 0\nBailey 2 0.28% 98.94% 0\nBorden 1 0.14% 94.44% 1\nBrewster 1 (new) 0.14 94.74% 1\nBrown 1 0.14% 93.64% 5\nCarson 1 0.14% 91.67% 3\nCochran 14 1.97% 95.20% 1\nCollins 1 0.14% 93.31% 16\nDallam 7 0.98% 95.30% 2\nDawson 26 3.65% 88.10% 4\nEastland 2 0.28% 95.63 2\nEctor 11 1.54% 91.30% 5\nEl Paso 57 7.44% 96.37% 8\nErath 1 0.14% 93.94% 5\nGaines 407 (+2) 56.49% 82.00% 3\nGarza 2 0.28% 97.10% 0\nHale 5 0.84% 98.30% 2\nHarderman 1 0.14% 94.40% 3\n[SOURCES]\nMeasles Outbreak – May 23, 2025 | Texas DSHS 2023-2024 School Vaccination Coverage Levels by District/Private School and County - Kindergarten (XLS)",
+      "full_slide_text": "EPI SUMMARY -TEXAS\n(n= 729) AS OF 5/25/2025\nCOUNTY\nMEASLES CASES\n(NUMBER OF NEW\nCASES)\n% of\nTOTAL\nCASES\n% KINDERGARTENERS\nVACCINATED\n(2023-2024)\n# OF SCHOOL DISTRICTS IN EACH\nCOUNTY WITH MMR RATES\nBELOW 95%\nHockley 6 0.84% 94.40% 3\nLamar 20 (+1) 2.67% 96.84% 0\nLamb 1 0.14% 97.37% 1\nLubbock 53 7.16% 92.25% 8\nLynn 2 0.28% 92.16% 2\nMartin 3 0.42% 96.59% 1\nMidland 5 (+2) 0.42% 94.77% 4\nParmer 5 0.70% 95.04% 1\nPotter 1 0.28% 96.32% 3\nRandall 1 0.14% 93.95% 1\nReeves 1 0.14% 94.92% 1\nRockwell 1 0.14% 91.47 2\nTerry 60 8.43% 95.52% 2\nUpshur 5 0.70% 93.3 2\nYoakum 20 2.81% 92.50% 1\nCOUNTY\nMEASLES CASES\n(NUMBER OF\nNEW CASES)\n% of\nTOTAL\nCASES\n% KINDERGARTENERS\nVACCINATED\n(2023-2024)\n# OF SCHOOL DISTRICTS IN EACH\nCOUNTY WITH MMR\nBELOW 95%\nAndrews 3 0.42% 97.70% 0\nAtascosa 1 0.14 98.51 0\nBailey 2 0.28% 98.94% 0\nBorden 1 0.14% 94.44% 1\nBrewster 1 (new) 0.14 94.74% 1\nBrown 1 0.14% 93.64% 5\nCarson 1 0.14% 91.67% 3\nCochran 14 1.97% 95.20% 1\nCollins 1 0.14% 93.31% 16\nDallam 7 0.98% 95.30% 2\nDawson 26 3.65% 88.10% 4\nEastland 2 0.28% 95.63 2\nEctor 11 1.54% 91.30% 5\nEl Paso 57 7.44% 96.37% 8\nErath 1 0.14% 93.94% 5\nGaines 407 (+2) 56.49% 82.00% 3\nGarza 2 0.28% 97.10% 0\nHale 5 0.84% 98.30% 2\nHarderman 1 0.14% 94.40% 3\nSOURCES: Measles Outbreak – May 23, 2025 | Texas DSHS\n2023-2024 School Vaccination Coverage Levels by District/Private School and County - Kindergarten (XLS)"
+    },
+    {
+      "slide_number": 10,
+      "slide_title": "EPI SUMMARY (KS,NM, OK)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "EPI SUMMARY (KS,NM, OK)",
+          "content": [
+            "COUNTY MEASLES CASES (NUMBER OF NEW CASES) % of TOTAL CASES % KINDERGARTENERS VACCINATED (2023-2024)",
+            "KANSAS (n=56 ) AS OF 5/25/2025",
+            "Finney Between 1- 5 98%",
+            "Ford Between 1- 5 87%",
+            "Grant Between 1- 5 99%",
+            "Gray 21 38.89% 66%",
+            "Haskell 10 (+2) 14.81% 58%",
+            "Kiowa 6 11.11% 92%",
+            "Morton Between 1- 5 82%",
+            "Stevens 7 12.96% 83%",
+            "Kansas has reported 2 additional cases NOT associated with the outbreak, in Reno and Sedgwick Counties.",
+            "NEW MEXICO (n=78) AS OF 5/25/2025",
+            "Chaves 1 1.28% 98%",
+            "Curry 1 1.28% 95%",
+            "Doña Ana 2 2.35% 95%",
+            "Eddy 3 4.05% 93%",
+            "Lea 65 83.33% 94%",
+            "Sandoval 6 7.69 94",
+            "Note: Those 18 years or younger have a 95% vaccination rate. 63% of adults have received one shot of MMR, and only 55% have received both shots, according to local health officials, though they noted that there may be vaccinated adults whose records have not been added to the system. Adults make up more than half of reported cases in New Mexico.",
+            "OKLAHOMA (n=17) AS OF 5/25/2025",
+            "Tulsa and Cherokee Nation 17 Insufficient Information 89.5%"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "NMDOH, OSDH, KDHE,"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[EPI SUMMARY (KS,NM, OK)]\nCOUNTY MEASLES CASES (NUMBER OF NEW CASES) % of TOTAL CASES % KINDERGARTENERS VACCINATED (2023-2024)\nKANSAS (n=56 ) AS OF 5/25/2025\nFinney Between 1- 5 98%\nFord Between 1- 5 87%\nGrant Between 1- 5 99%\nGray 21 38.89% 66%\nHaskell 10 (+2) 14.81% 58%\nKiowa 6 11.11% 92%\nMorton Between 1- 5 82%\nStevens 7 12.96% 83%\nKansas has reported 2 additional cases NOT associated with the outbreak, in Reno and Sedgwick Counties.\nNEW MEXICO (n=78) AS OF 5/25/2025\nChaves 1 1.28% 98%\nCurry 1 1.28% 95%\nDoña Ana 2 2.35% 95%\nEddy 3 4.05% 93%\nLea 65 83.33% 94%\nSandoval 6 7.69 94\nNote: Those 18 years or younger have a 95% vaccination rate. 63% of adults have received one shot of MMR, and only 55% have received both shots, according to local health officials, though they noted that there may be vaccinated adults whose records have not been added to the system. Adults make up more than half of reported cases in New Mexico.\nOKLAHOMA (n=17) AS OF 5/25/2025\nTulsa and Cherokee Nation 17 Insufficient Information 89.5%\n[SOURCES]\nNMDOH, OSDH, KDHE,",
+      "full_slide_text": "EPI SUMMARY (KS,NM, OK)\nCOUNTY MEASLES CASES (NUMBER OF NEW CASES) % of TOTAL CASES % KINDERGARTENERS VACCINATED (2023-2024)\nKANSAS (n=56 ) AS OF 5/25/2025\nFinney Between 1- 5 98%\nFord Between 1- 5 87%\nGrant Between 1- 5 99%\nGray 21 38.89% 66%\nHaskell 10 (+2) 14.81% 58%\nKiowa 6 11.11% 92%\nMorton Between 1- 5 82%\nStevens 7 12.96% 83%\nKansas has reported 2 additional cases NOT associated with the outbreak, in Reno and Sedgwick Counties.\nNEW MEXICO (n=78) AS OF 5/25/2025\nChaves 1 1.28% 98%\nCurry 1 1.28% 95%\nDoña Ana 2 2.35% 95%\nEddy 3 4.05% 93%\nLea 65 83.33% 94%\nSandoval 6 7.69 94\nNote: Those 18 years or younger have a 95% vaccination rate. 63% of adults have received one shot of MMR, and only 55% have received both shots, according to local health officials, though they noted that there may\nbe vaccinated adults whose records have not been added to the system. Adults make up more than half of reported cases in New Mexico.\nOKLAHOMA (n=17) AS OF 5/25/2025\nTulsa and Cherokee Nation 17 Insufficient Information 89.5%\nSOURCES: NMDOH, OSDH, KDHE,"
+    },
+    {
+      "slide_number": 11,
+      "slide_title": "US Measles Outlook & State Summary",
+      "slide_category": "us_national_outlook",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Pennsylvania",
+        "Ohio",
+        "New York",
+        "Indiana",
+        "Kentucky",
+        "Minnesota",
+        "Virginia",
+        "Florida",
+        "California",
+        "Washington",
+        "Michigan",
+        "Montana",
+        "North Dakota",
+        "Colorado",
+        "Iowa",
+        "Maryland",
+        "Georgia",
+        "Illinois",
+        "Missouri",
+        "Tennessee",
+        "Ontario"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "US Measles Outlook"
+          ]
+        },
+        {
+          "heading": "OUTBREAKS",
+          "content": [
+            "The increase in measles cases can be attributed to falling vaccination rates and increased importation of travel-related cases, which occur when unvaccinated people acquire measles abroad and bring it back to the U.S."
+          ]
+        },
+        {
+          "heading": "STATE CASES",
+          "content": [
+            "TEXAS ** 751"
+          ]
+        },
+        {
+          "heading": "TOTAL 1076",
+          "content": [
+            "As of 1600 hours on May 25, 2025, EDT, there are approximately 1.076 measles cases (including confirmed and suspected cases) across 31 states.",
+            "This year, there have been 13 measles outbreaks:",
+            "1. Texas, involving 34 counties 2. New Mexico, 6 counties 3. Oklahoma, and the Cherokee Nation in Oklahoma 4. 8 counties in Kansas 5. Ashtabula and Knox Counties, Ohio 6. Erie County, Pennsylvania 7. Allen County, Indiana 8. Bergen County, New Jersey 9. metro Atlanta, Georgia 10. Gallatin County, Montana 11. Montcalm County, Michigan (linked to Ontario Outbreak)",
+            "12. Upper Cumberland region – Tennessee 13. Williams County – North Dakota ** TEXAS CASES NOT ASSOCIATED WITH OUTBREAK: 22",
+            "• 1 case – Brazoria County",
+            "• 2 case – Collin County",
+            "• 2 case - Denton",
+            "• 1 case – Adult, Fort Bend (travel-related)",
+            "• 4 cases – Harris County",
+            "• 1 case - Harrison County.",
+            "• 1 case - Hays County",
+            "• 1 case - McLennan County",
+            "• 2 case – Randall County",
+            "• 1 case – Adults, Rockwall County (travel-related)",
+            "• 1 Case – Scurry County",
+            "• 1 case – Shackelford",
+            "• 2 cases - Tarrant",
+            "• 2 case – Travis County"
+          ]
+        },
+        {
+          "heading": "TEXAS CASES ASSOCIATED WITH THE OUTBREAK",
+          "content": [
+            "729",
+            "* NOTE: The information on this page has been gathered by reviewing data from state and local health departments, news media sources, and the Center for Outbreak Response Innovation (CORI)",
+            "An outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked."
+          ]
+        }
+      ],
+      "narrative_text_clean": "US Measles Outlook\n[OUTBREAKS]\nThe increase in measles cases can be attributed to falling vaccination rates and increased importation of travel-related cases, which occur when unvaccinated people acquire measles abroad and bring it back to the U.S.\n[STATE CASES]\nTEXAS ** 751\n[TOTAL 1076]\nAs of 1600 hours on May 25, 2025, EDT, there are approximately 1.076 measles cases (including confirmed and suspected cases) across 31 states.\nThis year, there have been 13 measles outbreaks:\n1. Texas, involving 34 counties 2. New Mexico, 6 counties 3. Oklahoma, and the Cherokee Nation in Oklahoma 4. 8 counties in Kansas 5. Ashtabula and Knox Counties, Ohio 6. Erie County, Pennsylvania 7. Allen County, Indiana 8. Bergen County, New Jersey 9. metro Atlanta, Georgia 10. Gallatin County, Montana 11. Montcalm County, Michigan (linked to Ontario Outbreak)\n12. Upper Cumberland region – Tennessee 13. Williams County – North Dakota ** TEXAS CASES NOT ASSOCIATED WITH OUTBREAK: 22\n• 1 case – Brazoria County\n• 2 case – Collin County\n• 2 case - Denton\n• 1 case – Adult, Fort Bend (travel-related)\n• 4 cases – Harris County\n• 1 case - Harrison County.\n• 1 case - Hays County\n• 1 case - McLennan County\n• 2 case – Randall County\n• 1 case – Adults, Rockwall County (travel-related)\n• 1 Case – Scurry County\n• 1 case – Shackelford\n• 2 cases - Tarrant\n• 2 case – Travis County\n[TEXAS CASES ASSOCIATED WITH THE OUTBREAK]\n729\n* NOTE: The information on this page has been gathered by reviewing data from state and local health departments, news media sources, and the Center for Outbreak Response Innovation (CORI)\nAn outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked.",
+      "full_slide_text": "US Measles Outlook\nUSOUTLOOK\nOUTBREAKS\nThe increase in measles cases can be attributed to falling vaccination rates\nand increased importation of travel-related cases, which occur when\nunvaccinated people acquire measles abroad and bring it back to the U.S.\nSTATE CASES\nTEXAS ** 751\nNEW MEXICO 78\nKANSAS 59\nOHIO 34\nNORTH DAKOTA 21\nOKLAHOMA 17\nPENNSYLVANIA 13\nCALIFORNIA 11\nMICHIGAN 9\nMONTANA 9\nILLINOIS 8\nINDIANA 8\nNEW YORK 7\nARKANSAS 6\nTENNESSEE 6\nWASHINGTON 6\nCOLORADO 5\nGEORGIA 4\nMARYLAND 3\nNEW JERSEY 3\nALASKA 2\nFLORIDA 2\nHAWAII 2\nLOUISIANA 2\nMINNESOTA 2\nMISSOURI 2\nVIRGINIA 2\nIOWA 1\nKENTUCKY 1\nRHODE ISLAND 1\nVERMONT 1\nTOTAL 1076\nAs of 1600 hours on May 25, 2025, EDT, there are approximately\n1.076 measles cases (including confirmed and suspected cases) across\n31 states.\nThis year, there have been 13 measles outbreaks:\n1. Texas, involving 34 counties\n2. New Mexico, 6 counties\n3. Oklahoma, and the Cherokee Nation in Oklahoma\n4. 8 counties in Kansas\n5. Ashtabula and Knox Counties, Ohio\n6. Erie County, Pennsylvania\n7. Allen County, Indiana\n8. Bergen County, New Jersey\n9. metro Atlanta, Georgia\n10. Gallatin County, Montana\n11. Montcalm County, Michigan (linked to Ontario Outbreak)\n12. Upper Cumberland region – Tennessee\n13. Williams County – North Dakota\n** TEXAS CASES NOT ASSOCIATED WITH OUTBREAK: 22\n• 1 case – Brazoria County\n• 2 case – Collin County\n• 2 case - Denton\n• 1 case – Adult, Fort Bend (travel-related)\n• 4 cases – Harris County\n• 1 case - Harrison County.\n• 1 case - Hays County\n• 1 case - McLennan County\n• 2 case – Randall County\n• 1 case – Adults, Rockwall County (travel-related)\n• 1 Case – Scurry County\n• 1 case – Shackelford\n• 2 cases - Tarrant\n• 2 case – Travis County\nTEXAS CASES ASSOCIATED WITH THE OUTBREAK: 729\n1,076*\n* NOTE: The information on this page has been gathered by reviewing data\nfrom state and local health departments, news media sources, and the\nCenter for Outbreak Response Innovation (CORI)\nAn outbreak of measles is defined as three or more laboratory-\nconfirmed cases that are temporally related and epidemiologically or\nvirologically linked.\nSMALL OUTBREAK (3-9)\nMEDIUM OUTBREAK (10 - 49)\nLARGE OUTBREAK (50 OR MORE)\nTX"
+    },
+    {
+      "slide_number": 12,
+      "slide_title": "US OUTLOOK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Kansas",
+        "Indiana",
+        "Virginia",
+        "Montana",
+        "North Dakota",
+        "Iowa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "US OUTLOOK",
+          "content": [
+            "NORTH DAKOTA:North Dakota Health and Human Services (HHS) reports two measles cases were confirmed in Grand Forks County, making it the third county in the state impacted by measles. These are the first cases reported in Grand Forks County. The cases in Grand Forks County are linked to international travel. Confirmed measles cases in the state have increased to 21 since May 2. This includes two additional cases in Williams County,",
+            "four in Cass County and two in Grand Forks County. To date, one person has been hospitalized. All reported cases have involved unvaccinated individuals. The new cases in Williams and Cass counties were linked to contact with known measles cases. (5/23/2025)"
+          ]
+        },
+        {
+          "heading": "IOWA",
+          "content": [
+            "An unvaccinated adult in central Iowa has tested positive for measles, marking the first confirmed case of the highly contagious respiratory virus in the state since 2019, the state Department of Health and Human Services said in a release Friday, May 23. Iowa HHS wrote that the person's case tested positive through the State Hygienic Laboratory. (5/23/2025)"
+          ]
+        },
+        {
+          "heading": "VIRGINIA",
+          "content": [
+            "The Virginia Department of Health (VDH) confirms the state’s second measles case of 2025. The patient is a teenager aged 13 to 17 in the state’s northwest region who recently traveled internationally. (5/24/2025)",
+            "INDIANA – The state’s measles outbreak was declared over this week.",
+            "(5/24/2025)"
+          ]
+        },
+        {
+          "heading": "KANSAS",
+          "content": [
+            "Health officials have confirmed a case of measles in a Pawnee County resident, the Kansas Department of Health and Environment announced Saturday.",
+            "The KDHE and the Pawnee County Health Department are now working to notify individuals who may have been exposed. It’s unknown if the case is connected to a wider measles outbreak impacting southwest Kansas, the department said.",
+            "(5/24/2025)"
+          ]
+        },
+        {
+          "heading": "ALASKA",
+          "content": [
+            "An unvaccinated Anchorage youth tested positive for measles on May 21, according to the Anchorage Health Department. The minor wasn’t attending school but spent time in several public areas while likely contagious, according to the health department, which is now asking people to check if they might have been exposed.",
+            "(5/24/2025)"
+          ]
+        },
+        {
+          "heading": "MONTANA",
+          "content": [
+            "Flathead County health officials on Wednesday said they had confirmed a case of measles in a local adult who had recently traveled out of state. The announcement brings Montana’s total number of identified measles cases this year up to nine, with the rest in Gallatin County. (5/22/2025)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[US OUTLOOK]\nNORTH DAKOTA:North Dakota Health and Human Services (HHS) reports two measles cases were confirmed in Grand Forks County, making it the third county in the state impacted by measles. These are the first cases reported in Grand Forks County. The cases in Grand Forks County are linked to international travel. Confirmed measles cases in the state have increased to 21 since May 2. This includes two additional cases in Williams County,\nfour in Cass County and two in Grand Forks County. To date, one person has been hospitalized. All reported cases have involved unvaccinated individuals. The new cases in Williams and Cass counties were linked to contact with known measles cases. (5/23/2025)\n[IOWA]\nAn unvaccinated adult in central Iowa has tested positive for measles, marking the first confirmed case of the highly contagious respiratory virus in the state since 2019, the state Department of Health and Human Services said in a release Friday, May 23. Iowa HHS wrote that the person's case tested positive through the State Hygienic Laboratory. (5/23/2025)\n[VIRGINIA]\nThe Virginia Department of Health (VDH) confirms the state’s second measles case of 2025. The patient is a teenager aged 13 to 17 in the state’s northwest region who recently traveled internationally. (5/24/2025)\nINDIANA – The state’s measles outbreak was declared over this week.\n(5/24/2025)\n[KANSAS]\nHealth officials have confirmed a case of measles in a Pawnee County resident, the Kansas Department of Health and Environment announced Saturday.\nThe KDHE and the Pawnee County Health Department are now working to notify individuals who may have been exposed. It’s unknown if the case is connected to a wider measles outbreak impacting southwest Kansas, the department said.\n(5/24/2025)\n[ALASKA]\nAn unvaccinated Anchorage youth tested positive for measles on May 21, according to the Anchorage Health Department. The minor wasn’t attending school but spent time in several public areas while likely contagious, according to the health department, which is now asking people to check if they might have been exposed.\n(5/24/2025)\n[MONTANA]\nFlathead County health officials on Wednesday said they had confirmed a case of measles in a local adult who had recently traveled out of state. The announcement brings Montana’s total number of identified measles cases this year up to nine, with the rest in Gallatin County. (5/22/2025)",
+      "full_slide_text": "US OUTLOOK\nNORTH DAKOTA:North Dakota Health and Human Services (HHS) reports\ntwo measles cases were confirmed in Grand Forks County, making it the\nthird county in the state impacted by measles. These are the first cases\nreported in Grand Forks County. The cases in Grand Forks County are linked\nto international travel. Confirmed measles cases in the state have increased\nto 21 since May 2. This includes two additional cases in Williams County,\nfour in Cass County and two in Grand Forks County. To date, one person has\nbeen hospitalized. All reported cases have involved unvaccinated\nindividuals. The new cases in Williams and Cass counties were linked to\ncontact with known measles cases. (5/23/2025)\nIOWA: An unvaccinated adult in central Iowa has tested positive for measles,\nmarking the first confirmed case of the highly contagious respiratory virus in the\nstate since 2019, the state Department of Health and Human Services said in a\nrelease Friday, May 23. Iowa HHS wrote that the person's case tested positive\nthrough the State Hygienic Laboratory. (5/23/2025)\nVIRGINIA: The Virginia Department of Health (VDH) confirms the state’s second\nmeasles case of 2025. The patient is a teenager aged 13 to 17 in the state’s\nnorthwest region who recently traveled internationally. (5/24/2025)\nINDIANA – The state’s measles outbreak was declared over this week.\n(5/24/2025)\nKANSAS: Health officials have confirmed a case of measles in a Pawnee County\nresident, the Kansas Department of Health and Environment announced Saturday.\nThe KDHE and the Pawnee County Health Department are now working to notify\nindividuals who may have been exposed. It’s unknown if the case is connected to a\nwider measles outbreak impacting southwest Kansas, the department said.\n(5/24/2025)\nALASKA: An unvaccinated Anchorage youth tested positive for measles on May 21,\naccording to the Anchorage Health Department. The minor wasn’t attending school\nbut spent time in several public areas while likely contagious, according to the health\ndepartment, which is now asking people to check if they might have been exposed.\n(5/24/2025)\nMONTANA: Flathead County health officials on Wednesday said they had confirmed\na case of measles in a local adult who had recently traveled out of state. The\nannouncement brings Montana’s total number of identified measles cases this year\nup to nine, with the rest in Gallatin County. (5/22/2025)"
+    },
+    {
+      "slide_number": 13,
+      "slide_title": "OVERVIEW",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "Chihuahua",
+        "Sonora",
+        "Michoacán",
+        "Guerrero",
+        "Durango",
+        "Sinaloa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "OVERVIEW",
+          "content": [
+            "Mexico is currentlyfacing its largest measles outbreak in decades, centered in the Mennonite community of Cuauhtémoc, Chihuahua. Genetic and epidemiological investigations have linked the outbreak to an unvaccinated child who traveled from Seminole, Texas, to visit relatives in late January 2025, seeding sustained local transmission."
+          ]
+        },
+        {
+          "heading": "SOURCE",
+          "content": [
+            "MEDICHIHUAHUA, DAILY INFIRMATION - MEASLES 23 MAY 2025",
+            "*Data as of 5/25//2025"
+          ]
+        },
+        {
+          "heading": "GUERRERO 5",
+          "content": [
+            "MICHOACÁN 3"
+          ]
+        },
+        {
+          "heading": "OAXACA 4",
+          "content": [
+            "QUERÉTARO 1"
+          ]
+        },
+        {
+          "heading": "TOTAL 1,753",
+          "content": [
+            "1626 Tamaulipas Sonora Chihuahua Yucatan Campeche Zacatecas Oaxaca Sinaloa Durang",
+            "• ",
+            "Guanajuato Querétaro Coahuila Tabasco CONFIRMED MEASLES CASES BY SEX, AGE GROUP, AND INCIDENCE RATE Guerrero Michoacá n San Luis Potosi male female Ages"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[OVERVIEW]\nMexico is currentlyfacing its largest measles outbreak in decades, centered in the Mennonite community of Cuauhtémoc, Chihuahua. Genetic and epidemiological investigations have linked the outbreak to an unvaccinated child who traveled from Seminole, Texas, to visit relatives in late January 2025, seeding sustained local transmission.\n[SOURCE]\nMEDICHIHUAHUA, DAILY INFIRMATION - MEASLES 23 MAY 2025\n*Data as of 5/25//2025\n[GUERRERO 5]\nMICHOACÁN 3\n[OAXACA 4]\nQUERÉTARO 1\n[TOTAL 1,753]\n1626 Tamaulipas Sonora Chihuahua Yucatan Campeche Zacatecas Oaxaca Sinaloa Durang\n• \nGuanajuato Querétaro Coahuila Tabasco CONFIRMED MEASLES CASES BY SEX, AGE GROUP, AND INCIDENCE RATE Guerrero Michoacá n San Luis Potosi male female Ages",
+      "full_slide_text": "OVERVIEW\n40\nMexico is currentlyfacing its largest measles outbreak in decades, centered in the\nMennonite community of Cuauhtémoc, Chihuahua. Genetic and epidemiological\ninvestigations have linked the outbreak to an unvaccinated child who traveled\nfrom Seminole, Texas, to visit relatives in late January 2025, seeding sustained\nlocal transmission.\nMEXICO OUTLOOK\nSOURCE: MEDICHIHUAHUA, DAILY INFIRMATION - MEASLES 23 MAY 2025\n*Data as of 5/25//2025\nCONFIRMED MEASLES\nSTATE CASES\nCAMPECHE 6\nCHIHUAHUA 1657\nCOAHUILA 8\nDURANGO 7\nGUANAJUATO 2\nGUERRERO 5\nMICHOACÁN 3\nOAXACA 4\nQUERÉTARO 1\nSAN LUIS POTOSI 1\nSINALOA 1\nSONORA 37\nTABASCO 1\nTAMAULIPAS 4\nYUCATAN 1\nZACATECAS 14\nTOTAL 1,753\n1626 Tamaulipas\nSonora\nChihuahua\nYucatan\nCampeche\nZacatecas\nOaxaca\n1\n1\n4\n6\n4\n37\n14\n1\nSinaloa\nDurang\no\n1\nGuanajuato\nQuerétaro\nCoahuila\n8\n7\n1\nTabasco\nCONFIRMED MEASLES CASES BY SEX, AGE GROUP, AND INCIDENCE RATE\n5\nGuerrero\n3\nMichoacá\nn\n2\nSan Luis Potosi\nmale female\nAges"
+    },
+    {
+      "slide_number": 14,
+      "slide_title": "MEXICO OUTLOOK: CHIHUAHUA",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Chihuahua",
+        "Sonora"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "MEXICO OUTLOOK",
+          "content": [
+            "CHIHUAHUA"
+          ]
+        },
+        {
+          "heading": "SOURCEOF GRAPHIC",
+          "content": [
+            "MediChihuahua Recuperated Cases Hospitalizations Deaths 25 May 2025"
+          ]
+        },
+        {
+          "heading": "DEATHS",
+          "content": [
+            "• 2 children, aged 11 months and seven years, died of complications from measles this month. Both children had underlying medical problems,",
+            "• A 31-year-old unvaccinated man died in April.",
+            "• A one-year-old girl lost her life to measles in neighboring Sonora. She and her family came from Chihuahua."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MEXICO OUTLOOK]\nCHIHUAHUA\n[SOURCEOF GRAPHIC]\nMediChihuahua Recuperated Cases Hospitalizations Deaths 25 May 2025\n[DEATHS]\n• 2 children, aged 11 months and seven years, died of complications from measles this month. Both children had underlying medical problems,\n• A 31-year-old unvaccinated man died in April.\n• A one-year-old girl lost her life to measles in neighboring Sonora. She and her family came from Chihuahua.",
+      "full_slide_text": "MEXICO OUTLOOK: CHIHUAHUA\nSOURCEOF GRAPHIC: MediChihuahua\nRecuperated\nCases\nHospitalizations Deaths\n25 May 2025\nDEATHS:\n• 2 children, aged 11 months\nand seven years, died of\ncomplications from\nmeasles this month. Both\nchildren had underlying\nmedical problems,\n• A 31-year-old unvaccinated\nman died in April.\n• A one-year-old girl lost her\nlife to measles in\nneighboring Sonora. She\nand her family came from\nChihuahua."
+    },
+    {
+      "slide_number": 15,
+      "slide_title": "CANADA OUTLOOK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CANADA OUTBREAK",
+          "content": [
+            "• An ongoing outbreak of measles in Ontario has been traced back to a large gathering in New Brunswick last fall that was attended by guests from Mennonite communities. On October 18, 2024, exposure to a travel-related case in New Brunswick led to measles cases in Ontario. The Ontario outbreak continues to escalate, with the highest reported numbers in North America.",
+            "• Alberta has seen a very large number of cases since Easter.",
+            "• Manitoba numbers continue to climb.",
+            "• We are starting to see numbers increase in Saskatchewan.",
+            "• Quebec declared its outbreak on 4/22/2025 after no new cases in 32 days."
+          ]
+        },
+        {
+          "heading": "PROVINCE CASES",
+          "content": [
+            "ONTARIO 1,795 (+173)",
+            "ALBERTA 560 (+55)"
+          ]
+        },
+        {
+          "heading": "MANITOBA 64",
+          "content": [
+            "BRITISH COLUMBIA 10 (+1)",
+            "SASKATCHEWAN 45 (+8)"
+          ]
+        },
+        {
+          "heading": "PRINCE EDWARD ISLAND 2",
+          "content": [
+            "NOVA SCOTIA 1 (+1)",
+            "NORTHWEST TERRITORIES 1 (+1)",
+            "TOTAL 2,518 (+239)",
+            "Brief Timeline of Outbreak As of 5/25/2025",
+            "May 20th Ontario reports 1,795 measles cases associated with this outbreak, which",
+            "• ccurred in 18 public health units since October 18,"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CANADA OUTBREAK]\n• An ongoing outbreak of measles in Ontario has been traced back to a large gathering in New Brunswick last fall that was attended by guests from Mennonite communities. On October 18, 2024, exposure to a travel-related case in New Brunswick led to measles cases in Ontario. The Ontario outbreak continues to escalate, with the highest reported numbers in North America.\n• Alberta has seen a very large number of cases since Easter.\n• Manitoba numbers continue to climb.\n• We are starting to see numbers increase in Saskatchewan.\n• Quebec declared its outbreak on 4/22/2025 after no new cases in 32 days.\n[PROVINCE CASES]\nONTARIO 1,795 (+173)\nALBERTA 560 (+55)\n[MANITOBA 64]\nBRITISH COLUMBIA 10 (+1)\nSASKATCHEWAN 45 (+8)\n[PRINCE EDWARD ISLAND 2]\nNOVA SCOTIA 1 (+1)\nNORTHWEST TERRITORIES 1 (+1)\nTOTAL 2,518 (+239)\nBrief Timeline of Outbreak As of 5/25/2025\nMay 20th Ontario reports 1,795 measles cases associated with this outbreak, which\n• ccurred in 18 public health units since October 18,\n[SOURCES]\nMANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC",
+      "full_slide_text": "CANADA OUTLOOK\nCANADA OUTBREAK:\n•An ongoing outbreak of measles in Ontario has been traced back to a large\ngathering in New Brunswick last fall that was attended by guests from\nMennonite communities. On October 18, 2024, exposure to a travel-related case\nin New Brunswick led to measles cases in Ontario. The Ontario outbreak\ncontinues to escalate, with the highest reported numbers in North America.\n• Alberta has seen a very large number of cases since Easter.\n• Manitoba numbers continue to climb.\n• We are starting to see numbers increase in Saskatchewan.\n• Quebec declared its outbreak on 4/22/2025 after no new cases in 32 days.\nMEASLES 2025\nPROVINCE CASES\nONTARIO 1,795 (+173)\nALBERTA 560 (+55)\nMANITOBA 64\nBRITISH COLUMBIA 10 (+1)\nSASKATCHEWAN 45 (+8)\nQUEBEC 40\nPRINCE EDWARD ISLAND 2\nNOVA SCOTIA 1 (+1)\nNORTHWEST TERRITORIES 1 (+1)\nTOTAL 2,518 (+239)\nBrief Timeline of Outbreak\nAs of 5/25/2025\nMay\n20th\n2025\nOntario reports 1,795\nmeasles cases associated\nwith this outbreak, which\noccurred in 18 public health\nunits since October 18,\n2024.\nSOURCES: MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC\n10\n1\n560\n45\n64\n1795\n40\n1\n1\nNORTHWEST TERRITORIES\nBRITISH\nCOLUMBIA ALBERTA\nNOVA\nSCOTIA\nPRINCE EDWARD\nISLAND\nQUEBEC\nONTARIO\nMANITOB\nA\nSASKATCHEWAN"
+    },
+    {
+      "slide_number": 16,
+      "slide_title": "CANADA OUTLOOK: ONTARIO",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Ontario"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CANADA OUTLOOK",
+          "content": [
+            "ONTARIO SOURCES:PUBLIC HEALTH ONTARIO"
+          ]
+        },
+        {
+          "heading": "ONTARIO",
+          "content": [
+            "• Among all outbreak cases, the majority were in infants, children and adolescents (75.9%, n=1,363),",
+            "• while 23.6% (n=424) were in adults, and 0.4% (n=8) had unknown age",
+            "• 2.1% (n=38) of outbreak cases were pregnant.",
+            "• 98.4% (n=1,767) of outbreak cases were born in or after 1970.",
+            "• Among infant, child and adolescent outbreak cases, 96.0% (n=1,309) were unimmunized, while",
+            "• among adults, 66.3% (n=281) were unimmunized",
+            "• Overall, 7.2% (n=129) of outbreak cases have required hospitalization, and 0.6% (n=10) were admitted to the ICU.",
+            "• Of those hospitalized, 93.8% (n=121) were unimmunized, including 92 children.",
+            "NUMBER OF MEASLES CASES BY WEEK OF RASH ONSET, 10/28/2024 – 05/20/25"
+          ]
+        },
+        {
+          "heading": "OCTOBER 28, 2024 – MAY 20, 2025",
+          "content": [
+            "• The grey shaded area in the figure represents a case reporting lag; case counts during these weeks should be considered tentative.",
+            "• Rash onset date was not yet available for 31 cases at the time of analysis; as a result, episode date was used as a proxy instead.",
+            "• The incubation period for measles (i.e., period from exposure to prodromal symptoms) averages 10 to 12 days; the time from exposure to rash onset ranges from 7 to 21 days (average 14 days).3,4 Cases are considered to be infectious"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CANADA OUTLOOK]\nONTARIO SOURCES:PUBLIC HEALTH ONTARIO\n[ONTARIO]\n• Among all outbreak cases, the majority were in infants, children and adolescents (75.9%, n=1,363),\n• while 23.6% (n=424) were in adults, and 0.4% (n=8) had unknown age\n• 2.1% (n=38) of outbreak cases were pregnant.\n• 98.4% (n=1,767) of outbreak cases were born in or after 1970.\n• Among infant, child and adolescent outbreak cases, 96.0% (n=1,309) were unimmunized, while\n• among adults, 66.3% (n=281) were unimmunized\n• Overall, 7.2% (n=129) of outbreak cases have required hospitalization, and 0.6% (n=10) were admitted to the ICU.\n• Of those hospitalized, 93.8% (n=121) were unimmunized, including 92 children.\nNUMBER OF MEASLES CASES BY WEEK OF RASH ONSET, 10/28/2024 – 05/20/25\n[OCTOBER 28, 2024 – MAY 20, 2025]\n• The grey shaded area in the figure represents a case reporting lag; case counts during these weeks should be considered tentative.\n• Rash onset date was not yet available for 31 cases at the time of analysis; as a result, episode date was used as a proxy instead.\n• The incubation period for measles (i.e., period from exposure to prodromal symptoms) averages 10 to 12 days; the time from exposure to rash onset ranges from 7 to 21 days (average 14 days).3,4 Cases are considered to be infectious",
+      "full_slide_text": "CANADA OUTLOOK: ONTARIO\nSOURCES:PUBLIC HEALTH ONTARIO\nMORBIDITY AND MORTALITY\nPROVINCE\nCASES HOSPITALIZATIONS DEATHS\nONTARIO 1,795 (+173) 129 (+10) 0\nONTARIO:\n• Among all outbreak cases, the majority were in infants, children and adolescents (75.9%, n=1,363),\n• while 23.6% (n=424) were in adults, and 0.4% (n=8) had unknown age\n• 2.1% (n=38) of outbreak cases were pregnant.\n• 98.4% (n=1,767) of outbreak cases were born in or after 1970.\n• Among infant, child and adolescent outbreak cases, 96.0% (n=1,309) were unimmunized, while\n• among adults, 66.3% (n=281) were unimmunized\n• Overall, 7.2% (n=129) of outbreak cases have required hospitalization, and 0.6% (n=10) were admitted to the ICU.\n• Of those hospitalized, 93.8% (n=121) were unimmunized, including 92 children.\nNUMBER OF MEASLES CASES BY WEEK OF RASH ONSET, 10/28/2024 – 05/20/25\nIMMUNIZATION STATUS OF MEASLES OUTBREAK CASES BY AGE GROUP:\nOCTOBER 28, 2024 – MAY 20, 2025\n• The grey shaded area in the figure represents a case reporting lag; case counts during these weeks should be\nconsidered tentative.\n• Rash onset date was not yet available for 31 cases at the time of analysis; as a result, episode date was used as a proxy\ninstead.\n• The incubation period for measles (i.e., period from exposure to prodromal symptoms) averages 10 to 12 days; the\ntime from exposure to rash onset ranges from 7 to 21 days (average 14 days).3,4 Cases are considered to be infectious"
+    },
+    {
+      "slide_number": 17,
+      "slide_title": "Contributors",
+      "slide_category": "contributors",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "CONTRIBUTORS",
+          "content": [
+            "The Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate students in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:",
+            "Disaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news articles, and web content— into a single, easily digestible document that can be widely shared and used interactively.",
+            "Key features of this report include:",
+            "• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.",
+            "• Accessibility: Designed for easy reading, wide distribution, and interactive use.",
+            "• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.",
+            "The students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.",
+            "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health Yale MPH Student Contributors: Members of EHS 581 - Public Health Emergencies: Disaster Planning and Response (Spring 2025)",
+            "Pargoal Arab Alyssa Chetrick Dr. Vanessa Evardone, Dr. Jay Cliffe, MD Liv Delgado Lucy Gilchrist Monica Gomes Anne Habeck Nayeli Gonzalez-Vazquez Tianmei Han Shoa Moosavi (Editor)",
+            "Alexandra Nechaev Dr. Barbara Odac, MD Megan Pillar Kiswa Rahman Nathan Lai Rachel Kane Kei Kohmoto Elly Maldur Phoebe Merrick This is an educational product.",
+            "Bryn Redal Sara Rodrigue Katelyn Rudisill Christina Tong Sebastian Salzar Emily Locke (Teaching Fellow EHS 581)",
+            "Ling Xiao Eliot Zhang CC - attribution – noncommercial – share alike."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CONTRIBUTORS]\nThe Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate students in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:\nDisaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news articles, and web content— into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health Yale MPH Student Contributors: Members of EHS 581 - Public Health Emergencies: Disaster Planning and Response (Spring 2025)\nPargoal Arab Alyssa Chetrick Dr. Vanessa Evardone, Dr. Jay Cliffe, MD Liv Delgado Lucy Gilchrist Monica Gomes Anne Habeck Nayeli Gonzalez-Vazquez Tianmei Han Shoa Moosavi (Editor)\nAlexandra Nechaev Dr. Barbara Odac, MD Megan Pillar Kiswa Rahman Nathan Lai Rachel Kane Kei Kohmoto Elly Maldur Phoebe Merrick This is an educational product.\nBryn Redal Sara Rodrigue Katelyn Rudisill Christina Tong Sebastian Salzar Emily Locke (Teaching Fellow EHS 581)\nLing Xiao Eliot Zhang CC - attribution – noncommercial – share alike.",
+      "full_slide_text": "CONTRIBUTORS\nThe Virtual MedicalOperations Center Briefs (VMOC) were created as a service-learning project by the Yale School of Public Health faculty and graduate\nstudents in response to the 2010 Haiti Earthquake. Each year, students enrolled in Environmental Health Science Course 581—Public Health Emergencies:\nDisaster Planning and Response produce the VMOC Briefs. These briefs compile diverse information sources—including status reports, maps, curated news\narticles, and web content— into a single, easily digestible document that can be widely shared and used interactively.\nKey features of this report include:\n• Comprehensive Overview: Provides situation updates, maps, relevant news, and web resources.\n• Accessibility: Designed for easy reading, wide distribution, and interactive use.\n• Collaboration: The “unlocked\" format enables seamless sharing, copying, and adaptation by other responders.\nThe students learn by doing, quickly discovering how and where to find critical information and presenting it in an easily understood manner.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu\nLecturer, Department of Environmental Health Sciences, Yale School of Public Health\nYale MPH Student Contributors: Members of EHS 581 - Public Health Emergencies: Disaster Planning and Response (Spring 2025)\nPargoal Arab\nAlyssa Chetrick\nDr. Vanessa Evardone,\nMD\nDr. Jay Cliffe, MD\nLiv Delgado\nLucy Gilchrist\nMonica Gomes\nAnne Habeck\nNayeli Gonzalez-Vazquez\nTianmei Han\nShoa Moosavi (Editor)\nAlexandra Nechaev\nDr. Barbara Odac, MD\nMegan Pillar\nKiswa Rahman\nNathan Lai\nRachel Kane\nKei Kohmoto\nElly Maldur\nPhoebe Merrick\nThis is an educational product.\nBryn Redal\nSara Rodrigue\nKatelyn Rudisill\nChristina Tong\nSebastian Salzar\nEmily Locke (Teaching Fellow EHS 581)\nLing Xiao\nEliot\nZhang\nCC - attribution – noncommercial – share alike."
+    }
+  ]
+}
