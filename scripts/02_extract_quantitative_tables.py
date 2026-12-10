@@ -334,7 +334,7 @@ def extract_nums_and_deltas(rest: str) -> tuple[list[Optional[int]], list[Option
 
 def extract_as_of_date(txt: str, default_date: str) -> str:
     m = re.search(
-        r"(?:AS OF|Data as of|DATA CURRENT:?|through)\s*(?:\d{3,4}\s*(?:hours|hrs\.?)\s*(?:EDT|EST)?\s*(?:on|,)?\s*)?([A-Za-z]+\s+\d{1,2},?\s+202[56]|\d{1,2}\s+[A-Za-z]+\.?\s+202[56]|\d{1,2}/\d{1,2}/202[56])",
+        r"(?:AS OF|Data as of|DATA CURRENT:?|through)\s*(?:\d{3,4}\s*(?:hours|hrs\.?)\s*(?:EDT|EST)?\s*(?:on|,)?\s*)?([A-Za-z]+\s+\d{1,2},?\s+202\d|\d{1,2}\s+[A-Za-z]+\.?\s+202\d|\d{1,2}/\d{1,2}/202\d)",
         txt,
         re.I,
     )
@@ -2032,15 +2032,19 @@ def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
                             })
                 continue
 
-            # 5c) US State 2-column (or 4-column split) County Tables (e.g., Indiana, Minnesota)
-            if ncols in (2, 4) and "COUNTY" in (tbl[0][0] or "").upper():
+            # 5c) US State 2-column (or multi-column split) County Tables (e.g., Indiana, Minnesota)
+            county_hdr_cols = [
+                ci for ci, cval in enumerate(tbl[0])
+                if "COUNTY" in (cval or "").upper() and ci + 1 < len(tbl[0])
+            ]
+            if county_hdr_cols:
                 st_admin1 = None
                 for s_up, (s_std, _, _) in sorted(US_JURISDICTIONS.items(), key=lambda x: len(x[0]), reverse=True):
-                    if s_up in ut[:120]:
+                    if s_up in ut[:140]:
                         st_admin1 = s_std
                         break
                 if st_admin1:
-                    col_pairs = [(0, 1), (2, 3)] if ncols == 4 else [(0, 1)]
+                    col_pairs = [(ci, ci + 1) for ci in county_hdr_cols]
                     for row in tbl[1:]:
                         for c_idx, v_idx in col_pairs:
                             if v_idx < len(row) and row[c_idx] and row[v_idx]:
@@ -2177,39 +2181,69 @@ def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
                         existing["incidence_per_100k"] = round(num_v, 2)
 
         # Fallback 5f: Peru departmental incidence / cases
-        if "PERU" in ut and "LATEST DEPARTMENT INCIDENCE" in ut and not any(r["iso3"] == "PER" for r in sub_rows):
-            seen_pe = set()
-            m_puno = re.search(r"(\d[\d,]*)\s*/\s*[\d.]+\s*\n\s*Puno Confirmed Cases", txt, re.I)
-            puno_cases = int(m_puno.group(1).replace(",", "")) if m_puno else None
-            for i in range(len(lines) - 1):
-                pu = lines[i].upper()
-                if pu in PERU_DEPTS and re.match(r"^\d+(?:\.\d+)?$", lines[i + 1]):
-                    pstd = PERU_DEPTS[pu]
-                    if pstd not in seen_pe:
-                        seen_pe.add(pstd)
-                        inc_v = round(float(lines[i + 1]), 2)
-                        c_v = puno_cases if pstd == "Puno" else None
-                        sub_rows.append({
-                            "report_date": rdate,
-                            "data_as_of": as_of,
-                            "report_id": report_id,
-                            "country": "Peru",
-                            "iso3": "PER",
-                            "admin1": pstd,
-                            "admin2": pstd,
-                            "admin2_type": "Department",
-                            "cases_2025": None,
-                            "cases_2026": c_v,
-                            "cases_cumulative": c_v,
-                            "cases_range_text": "",
-                            "new_cases_reported": None,
-                            "pct_of_admin1_cases": None,
-                            "deaths": None,
-                            "incidence_per_100k": inc_v,
-                            "mmr_kindergarten_coverage_pct": None,
-                            "districts_below_95pct": None,
-                            "source_slide": k,
-                        })
+        if ("PERU" in ut or "PERÚ" in ut) and not any(r["iso3"] == "PER" for r in sub_rows):
+            if "LATEST DEPARTMENT INCIDENCE" in ut:
+                seen_pe = set()
+                m_puno = re.search(r"(\d[\d,]*)\s*/\s*[\d.]+\s*\n\s*Puno Confirmed Cases", txt, re.I)
+                puno_cases = int(m_puno.group(1).replace(",", "")) if m_puno else None
+                for i in range(len(lines) - 1):
+                    pu = lines[i].upper()
+                    if pu in PERU_DEPTS and re.match(r"^\d+(?:\.\d+)?$", lines[i + 1]):
+                        pstd = PERU_DEPTS[pu]
+                        if pstd not in seen_pe:
+                            seen_pe.add(pstd)
+                            inc_v = round(float(lines[i + 1]), 2)
+                            c_v = puno_cases if pstd == "Puno" else None
+                            sub_rows.append({
+                                "report_date": rdate,
+                                "data_as_of": as_of,
+                                "report_id": report_id,
+                                "country": "Peru",
+                                "iso3": "PER",
+                                "admin1": pstd,
+                                "admin2": pstd,
+                                "admin2_type": "Department",
+                                "cases_2025": None,
+                                "cases_2026": c_v,
+                                "cases_cumulative": c_v,
+                                "cases_range_text": "",
+                                "new_cases_reported": None,
+                                "pct_of_admin1_cases": None,
+                                "deaths": None,
+                                "incidence_per_100k": inc_v,
+                                "mmr_kindergarten_coverage_pct": None,
+                                "districts_below_95pct": None,
+                                "source_slide": k,
+                            })
+            elif "PUNO" in ut and "AREQUIPA" in ut:
+                seen_pe = set()
+                for pkey, pstd in sorted(PERU_DEPTS.items(), key=lambda x: len(x[0]), reverse=True):
+                    mp = re.search(rf"\b{re.escape(pkey)}\s*\((\d[\d,]*)\)", txt, re.I)
+                    if mp and pstd not in seen_pe:
+                        cv = int(mp.group(1).replace(",", ""))
+                        if 0 < cv < 50000:
+                            seen_pe.add(pstd)
+                            sub_rows.append({
+                                "report_date": rdate,
+                                "data_as_of": as_of,
+                                "report_id": report_id,
+                                "country": "Peru",
+                                "iso3": "PER",
+                                "admin1": pstd,
+                                "admin2": pstd,
+                                "admin2_type": "Department",
+                                "cases_2025": None,
+                                "cases_2026": cv,
+                                "cases_cumulative": cv,
+                                "cases_range_text": "",
+                                "new_cases_reported": None,
+                                "pct_of_admin1_cases": None,
+                                "deaths": None,
+                                "incidence_per_100k": None,
+                                "mmr_kindergarten_coverage_pct": None,
+                                "districts_below_95pct": None,
+                                "source_slide": k,
+                            })
 
     # Attach spotlight hospitalizations to US state rows
     for r in us_state_rows:

@@ -51,3 +51,4 @@ All tables are UTF-8 CSV files keyed by `report_date` (`YYYY-MM-DD`), `report_id
 3. `scripts/03_extract_unstructured_json.py` — Parses non-structured narrative text into `data/json/`.
 4. `scripts/04_validate_archive_and_data.py` — Runs slide-count checks, SHA-256 verification, arithmetic reconciliations, and JSON schema assertions.
 5. `scripts/05_compare_with_pophive.py` — Benchmarks VMoC quantitative tables against PopHIVE CDC and JHU Measles Tracker series.
+6. `scripts/06_sync_speakerdeck_weekly.py` — Incremental SpeakerDeck monitor (scheduled at 5:00 AM ET via `.github/workflows/sync_speakerdeck_reports.yml`) that downloads newly published reports and appends extracted rows/slides to `raw/`, `data/tables/`, and `data/json/`.

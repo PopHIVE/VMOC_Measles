@@ -55,7 +55,7 @@ def main():
         manifest = json.load(f)
 
     n_expected = len(manifest)
-    assert n_expected == 90, f"Expected 90 manifest items, found {n_expected}"
+    assert n_expected >= 90, f"Expected at least 90 manifest items, found {n_expected}"
     total_slides = 0
     for m in manifest:
         file_p = os.path.join(RAW_DIR, m["pdf_filename"])

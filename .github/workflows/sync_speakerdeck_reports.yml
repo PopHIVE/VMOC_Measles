@@ -1,0 +1,76 @@
+name: Sync SpeakerDeck VMoC Measles Reports
+
+on:
+  schedule:
+    # Run daily at 5:00 AM Eastern Time (America/New_York):
+    # - 09:00 UTC = 5:00 AM EDT (March - November)
+    # - 10:00 UTC = 5:00 AM EST (November - March)
+    # The script's `--check-et-hour 5` guard ensures only the active 5:00 AM ET slot executes.
+    - cron: "0 9 * * *"
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Check SpeakerDeck without downloading or committing files"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-speakerdeck-vmoc-measles
+  cancel-in-progress: false
+
+jobs:
+  sync-and-extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pymupdf requests
+
+      - name: Check SpeakerDeck and extract new reports
+        id: sync
+        run: |
+          ARGS=()
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ARGS+=(--check-et-hour 5)
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python scripts/06_sync_speakerdeck_weekly.py "${ARGS[@]}"
+
+      - name: Validate archive, tables, and JSON outputs
+        if: steps.sync.outputs.new_count != '0' && inputs.dry_run != true
+        run: |
+          python scripts/04_validate_archive_and_data.py
+
+      - name: Commit and push newly ingested report(s)
+        if: steps.sync.outputs.new_count != '0' && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw/ data/tables/ data/json/
+          if git diff --cached --quiet; then
+            echo "No staged changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): ingest new VMoC SpeakerDeck report (${{ steps.sync.outputs.new_reports }})"
+          git pull --rebase origin main
+          git push origin HEAD:main
