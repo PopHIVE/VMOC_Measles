@@ -1,0 +1,82 @@
+iso3,country,admin_level,admin1,upstream_source_agency,official_dashboard_url,native_decks_with_embedded_link
+ARG,Argentina,country,,Ministerio de Salud de la Nación Argentina / PAHO,https://www.argentina.gob.ar/salud/sarampion,14
+BES,Bonaire,country,,RIVM / Caribbean Netherlands Public Health / PAHO,https://www.paho.org/en/topics/measles,14
+BLZ,Belize,country,,Ministry of Health and Wellness of Belize / PAHO,https://www.pressoffice.gov.bz/wp-content/uploads/2025/08/July-21-PR130-25-MoHW-Announces-Containment-of-Recent-Measles-Outbreak.pdf,14
+BOL,Bolivia,country,,Ministerio de Salud y Deportes de Bolivia / PAHO Measles Dashboard,https://www.minsalud.gob.bo/,15
+BRA,Brazil,country,,Ministério da Saúde do Brasil / PAHO,https://agenciabrasil.ebc.com.br/saude/noticia/2025-10/brasil-registra-34-casos-de-sarampo-ministerio-da-saude-emite-alerta,14
+CAN,Canada,country,,Public Health Agency of Canada (PHAC) — Measles and Rubella Weekly Monitoring Report,https://health-infobase.canada.ca/measles-rubella/,28
+CAN,Canada,admin1,Alberta,Alberta Health / Government of Alberta Measles Dashboard,https://www.alberta.ca/measles,28
+CAN,Canada,admin1,British Columbia,BC Centre for Disease Control (BCCDC),https://www.bccdc.ca/health-info/diseases-conditions/measles,28
+CAN,Canada,admin1,Manitoba,"Manitoba Health, Seniors and Long-Term Care",https://www.gov.mb.ca/health/publichealth/diseases/measles.html,28
+CAN,Canada,admin1,New Brunswick,Government of New Brunswick Public Health,https://www.gnb.ca/en/topic/laws-safety/health-environment-advisories/current-outbreaks.html,14
+CAN,Canada,admin1,Northwest Territories,Northwest Territories Health and Social Services,https://www.hss.gov.nt.ca/en/services/measles,14
+CAN,Canada,admin1,Nova Scotia,Nova Scotia Health Public Health,https://www.nshealth.ca/public-health/infectious-diseases/measles,28
+CAN,Canada,admin1,Ontario,Public Health Ontario (PHO),https://www.publichealthontario.ca/-/media/Documents/M/24/measles-ontario-epi-summary.pdf?rev=4a12b7e5656f446183ebc28c6a1c54c8&sc_lang=en&hash=F6B7451D53B1027FE47A0A142E4EEBA2,42
+CAN,Canada,admin1,Prince Edward Island,Government of Prince Edward Island Health and Wellness,https://www.princeedwardisland.ca/en/news/measles-cases-on-pei,14
+CAN,Canada,admin1,Quebec,Ministère de la Santé et des Services sociaux du Québec (MSSS),https://www.quebec.ca/en/health/health-issues/a-z/measles/measles-outbreak,28
+CAN,Canada,admin1,Saskatchewan,Government of Saskatchewan Ministry of Health,https://www.saskatchewan.ca/residents/health/diseases-and-conditions/measles,28
+CARIB,Caribbean (unspecified PAHO),country,,Pan American Health Organization (PAHO) / CARPHA Measles Surveillance,https://www.paho.org/en/topics/measles,14
+CHL,Chile,country,,Ministerio de Salud de Chile (MINSAL) / PAHO,https://www.paho.org/en/topics/measles,14
+COL,Colombia,country,,Instituto Nacional de Salud de Colombia (INS) / PAHO,https://www.paho.org/en/topics/measles,14
+CRI,Costa Rica,country,,Ministerio de Salud de Costa Rica / PAHO,https://www.paho.org/en/topics/measles,14
+ECU,Ecuador,country,,Ministerio de Salud Pública del Ecuador / PAHO,https://www.paho.org/en/topics/measles,14
+GTM,Guatemala,country,,Ministerio de Salud Pública y Asistencia Social de Guatemala (MSPAS) / PAHO,https://saludjuntos.gt/situacion-actual/,27
+HND,Honduras,country,,Secretaría de Salud de Honduras / PAHO,https://www.paho.org/en/topics/measles,14
+MEX,Mexico,country,,Secretaría de Salud / Dirección General de Epidemiología (SSA/DGE México — Informe Diario del Brote de Sarampión),https://www.gob.mx/salud/documentos/informe-diario-del-brote-de-sarampion-en-mexico-2026,36
+NIC,Nicaragua,country,,Ministerio de Salud de Nicaragua / PAHO,https://www.paho.org/en/topics/measles,14
+PAN,Panama,country,,Ministerio de Salud de Panamá / PAHO,https://www.paho.org/en/topics/measles,14
+PER,Peru,country,,"Ministerio de Salud del Perú / Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (MINSA / CDC Perú)",https://app7.dge.gob.pe/maps3/shiny_SYR_web/,24
+PRY,Paraguay,country,,Ministerio de Salud Pública y Bienestar Social del Paraguay / PAHO,https://www.mspbs.gov.py/portal/34088/sarampion-riesgo-de-dispersion-sigue-latente-debido-a-poblaciones-no-vacunadas.html,14
+SLV,El Salvador,country,,Ministerio de Salud de El Salvador / PAHO,https://www.paho.org/en/topics/measles,14
+URY,Uruguay,country,,Ministerio de Salud Pública del Uruguay / PAHO,https://www.gub.uy/ministerio-salud-publica/comunicacion/publicaciones/reporte-nacional-sarampion-diciembre-2025-enero-febrero-marzo-2026,14
+USA,United States,country,,US Centers for Disease Control and Prevention (CDC) / State Health Departments / JHU IVAC US Measles Tracker,https://www.cdc.gov/measles/data-research/index.html#cdc_data_surveillance_section_10-measles-cases-in-2025,14
+USA,United States,admin1,Alabama,Alabama Department of Public Health (ADPH),https://www.alabamapublichealth.gov/blog/2025/08/nr-25.html,14
+USA,United States,admin1,Alaska,Alaska Department of Health,https://bbahc.org/index.asp?SEC=8A76256B-9F25-49CE-9907-4F2256459D71&DE=D5F67A87-7811-4E5A-AFB6-B842E843FD6B,14
+USA,United States,admin1,Arizona,Arizona Department of Health Services (AZDHS),https://www.azdhs.gov/preparedness/epidemiology-disease-control/measles/index.php,25
+USA,United States,admin1,Arkansas,Arkansas Department of Health (ADH),https://healthy.arkansas.gov/programs-services/diseases-conditions/communicable-diseases/measles-rubeola/arkansas-measles-exposure-locations/,14
+USA,United States,admin1,California,California Department of Public Health (CDPH),https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/measles.aspx,14
+USA,United States,admin1,Colorado,Colorado Department of Public Health and Environment (CDPHE),https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information,14
+USA,United States,admin1,Connecticut,Connecticut Department of Public Health (CT DPH),https://portal.ct.gov/dph/individuals-and-families/immunizations/measles?language=en_US,14
+USA,United States,admin1,Delaware,Delaware Division of Public Health,https://publichealthalerts.delaware.gov/measles/,14
+USA,United States,admin1,Florida,Florida Department of Health (FLHealthCHARTS / Merlin),https://www.flhealthcharts.gov/ChartsReports/rdPage.aspx?rdReport=FrequencyMerlin.Frequency&FirstTime=True,14
+USA,United States,admin1,Georgia,Georgia Department of Public Health (GDPH),https://dph.georgia.gov/epidemiology/acute-disease-epidemiology/vaccine-preventable-diseases/measles,14
+USA,United States,admin1,Hawaii,Hawaii State Department of Health,https://health.hawaii.gov/docd/disease_listing/measles/,14
+USA,United States,admin1,Idaho,Idaho Department of Health and Welfare,https://public.tableau.com/app/profile/idaho.division.of.public.health/viz/TrackingIdahoMeasles/StatewideSummary?publish=yes,14
+USA,United States,admin1,Illinois,Illinois Department of Public Health (IDPH),https://dph.illinois.gov/topics-services/diseases-and-conditions/measles.html,14
+USA,United States,admin1,Indiana,Indiana Department of Health (IDOH),https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/,14
+USA,United States,admin1,Iowa,Iowa Department of Health and Human Services (Iowa HHS),https://hhs.iowa.gov/center-acute-disease-epidemiology/disease-information,14
+USA,United States,admin1,Kansas,Kansas Department of Health and Environment (KDHE),https://www.kdhe.ks.gov/2314/Measles-Data,11
+USA,United States,admin1,Kentucky,Kentucky Department for Public Health (KDPH),https://dashboard.chfs.ky.gov/views/MeaslesDashboard/MeaslesDashboard?%3Aembed=y&%3AisGuestRedirectFromVizportal=y,14
+USA,United States,admin1,Louisiana,Louisiana Department of Health (LDH),https://ldh.la.gov/page/measles,0
+USA,United States,admin1,Maine,Maine Center for Disease Control and Prevention,https://www.maine.gov/dhhs/mecdc/diseases-conditions/infectious-diseases/rash-illness/measles,14
+USA,United States,admin1,Maryland,Maryland Department of Health (MDH),https://health.maryland.gov/phpa/OIDEOR/IMMUN/Pages/Measles.aspx,14
+USA,United States,admin1,Massachusetts,Massachusetts Department of Public Health (MDPH),https://www.mass.gov/news/state-public-health-officials-announce-first-two-confirmed-measles-cases-in-massachusetts-this-year,14
+USA,United States,admin1,Michigan,Michigan Department of Health and Human Services (MDHHS),https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/measlesupdates,14
+USA,United States,admin1,Minnesota,Minnesota Department of Health (MDH),https://www.health.state.mn.us/diseases/measles/stats.html,14
+USA,United States,admin1,Missouri,Missouri Department of Health and Senior Services (DHSS),https://health.mo.gov/living/healthcondiseases/communicable/measles/,14
+USA,United States,admin1,Montana,Montana Department of Public Health and Human Services (DPHHS),https://dphhs.mt.gov/InteractiveDashboards/Health/MeaslesCases,14
+USA,United States,admin1,Nebraska,Nebraska Department of Health and Human Services (DHHS),https://dhhs.ne.gov/Pages/Measles.aspx,14
+USA,United States,admin1,Nevada,Nevada Department of Health and Human Services,https://nvose.org/data-statistics/,14
+USA,United States,admin1,New Jersey,New Jersey Department of Health (NJDOH),https://www.nj.gov/health/measles/,7
+USA,United States,admin1,New Mexico,New Mexico Department of Health (NMDOH),https://www.nmhealth.org/about/erd/ideb/mog/,14
+USA,United States,admin1,New York,New York State Department of Health (NYSDOH),https://www.health.ny.gov/diseases/communicable/measles/data.htm,11
+USA,United States,admin1,New York City,New York City Department of Health and Mental Hygiene (NYC DOHMH),https://www.nyc.gov/site/doh/health/health-topics/measles.page,11
+USA,United States,admin1,North Carolina,North Carolina Department of Health and Human Services (NCDHHS),https://www.dph.ncdhhs.gov/programs/epidemiology/communicable-disease/infectious-respiratory-diseases/measles-rubeola/measles-cases-and-outbreaks-north-carolina,14
+USA,United States,admin1,North Dakota,North Dakota Health and Human Services (NDHHS),https://www.hhs.nd.gov/immunizations/measles,14
+USA,United States,admin1,Ohio,Ohio Department of Health (ODH),https://data.ohio.gov/wps/portal/gov/data/view/summary-of-infectious-diseases-in-ohio?visualize=true,14
+USA,United States,admin1,Oregon,Oregon Health Authority (OHA),https://www.oregon.gov/oha/PH/DISEASESCONDITIONS/DISEASESAZ/Pages/measles.aspx?utm_medium=email&utm_source=govdelivery,14
+USA,United States,admin1,Pennsylvania,Pennsylvania Department of Health (PA DOH),https://www.pa.gov/agencies/health/diseases-conditions/infectious-disease/measles,14
+USA,United States,admin1,Rhode Island,Rhode Island Department of Health (RIDOH),https://www.ri.gov/press/view/48669,14
+USA,United States,admin1,South Carolina,South Carolina Department of Public Health (SCDPH),https://dph.sc.gov/diseases-conditions/infectious-diseases/measles-rubeola/2025-measles-outbreak,14
+USA,United States,admin1,South Dakota,South Dakota Department of Health (SD DOH),https://doh.sd.gov/diseases/measles/,14
+USA,United States,admin1,Tennessee,Tennessee Department of Health (TDH),https://www.tn.gov/health/rpd/measles.html,14
+USA,United States,admin1,Texas,Texas Department of State Health Services (TX DSHS),https://www.dshs.texas.gov/vaccine-preventable-diseases/vaccine-preventable-disease-conditions/measles-rubeola/measles-rubeola/measles-rubeola-data,14
+USA,United States,admin1,Utah,Utah Department of Health and Human Services (Utah DHHS),https://epi.utah.gov/measles-response/,15
+USA,United States,special_surveillance,Utah (Wastewater Surveillance),Utah Wastewater Surveillance System (UWSS / Utah DHHS) — All LHDs,https://avrpublic.dhhs.utah.gov/uwss/,5
+USA,United States,admin1,Vermont,Vermont Department of Health,https://www.healthvermont.gov/media/current-news-releases/vermont-department-health-confirms-measles-cases-orleans-county,2
+USA,United States,admin1,Virginia,Virginia Department of Health (VDH),https://www.vdh.virginia.gov/measles/,14
+USA,United States,admin1,Washington,Washington State Department of Health (WA DOH),https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state-2025,14
+USA,United States,admin1,West Virginia,West Virginia Department of Health,https://health.wv.gov/,14
+USA,United States,admin1,Wisconsin,Wisconsin Department of Health Services (WI DHS),https://www.dhs.wisconsin.gov/immunization/measles.htm,28
+USA,United States,admin1,Wyoming,Wyoming Department of Health (WDH),https://health.wyo.gov/publichealth/infectious-disease-epidemiology-unit/disease/measles/,14
+VEN,Venezuela,country,,Ministerio del Poder Popular para la Salud / PAHO,https://www.paho.org/en/topics/measles,14

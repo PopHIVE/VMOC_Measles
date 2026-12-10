@@ -30,6 +30,8 @@ All tables are UTF-8 CSV files keyed by `report_date` (`YYYY-MM-DD`), `report_id
 | `subnational_county_department_cases_by_report.csv` | 2,438 | 72 | US county-level tables (TX, NM, KS, OK, AZ, FL, OH, IN, MN) and Latin American department-level tables (Bolivia, Guatemala, Peru), including county MMR vaccination rates and departmental incidence/deaths |
 | `utah_wastewater_surveillance_by_report.csv` | 185 | 26 | Utah Local Health Department wastewater measles sample dates and detection statuses (`2026`) |
 | `demographics_and_vaccination_by_report.csv` | 550 | 74 | Age-group and MMR vaccination-status distributions by geography and report date |
+| `data_point_sources.csv` | 10,234 | 90 | 1-to-1 provenance and upstream citation table for every extracted quantitative data point (`master_geography_time_panel` + `utah_wastewater` + `demographics`), recording VMoC report/slide provenance, verbatim slide `SOURCE:` text, embedded row/slide hyperlinks, upstream public health agency, and canonical dashboard URL |
+| `jurisdiction_source_registry.csv` | 78 | — | Deduplicated directory of official national, state, provincial, and wastewater public health agencies and dashboard URLs harvested from embedded hyperlinks across the VMoC decks |
 
 ---
 
@@ -51,4 +53,5 @@ All tables are UTF-8 CSV files keyed by `report_date` (`YYYY-MM-DD`), `report_id
 3. `scripts/03_extract_unstructured_json.py` — Parses non-structured narrative text into `data/json/`.
 4. `scripts/04_validate_archive_and_data.py` — Runs slide-count checks, SHA-256 verification, arithmetic reconciliations, and JSON schema assertions.
 5. `scripts/05_compare_with_pophive.py` — Benchmarks VMoC quantitative tables against PopHIVE CDC and JHU Measles Tracker series.
-6. `scripts/06_sync_speakerdeck_weekly.py` — Incremental SpeakerDeck monitor (scheduled at 5:00 AM ET via `.github/workflows/sync_speakerdeck_reports.yml`) that downloads newly published reports and appends extracted rows/slides to `raw/`, `data/tables/`, and `data/json/`.
+6. `scripts/06_sync_speakerdeck_weekly.py` — Incremental SpeakerDeck monitor (scheduled at 5:00 AM ET via `.github/workflows/sync_speakerdeck_reports.yml`) that downloads newly published reports and appends extracted rows/slides/sources to `raw/`, `data/tables/`, and `data/json/`.
+7. `scripts/07_extract_data_point_sources.py` — Extracts embedded per-row/per-slide hyperlinks and `SOURCE:` citations to build `data/tables/data_point_sources.csv` and `data/tables/jurisdiction_source_registry.csv`.

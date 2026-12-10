@@ -46,6 +46,7 @@ if SCRIPTS_DIR not in sys.path:
 
 ext_quant = importlib.import_module("02_extract_quantitative_tables")
 ext_json = importlib.import_module("03_extract_unstructured_json")
+ext_src = importlib.import_module("07_extract_data_point_sources")
 
 COLLECTION_URL = "https://speakerdeck.com/ysph_vmoc/collections/yale-school-of-public-health-virtual-medical-operations-center-briefs"
 PROFILE_URL = "https://speakerdeck.com/ysph_vmoc"
@@ -145,6 +146,10 @@ TABLE_SCHEMAS = {
             "incidence_per_100k", "mmr_coverage_pct", "report_id", "source_slide",
         ],
         "sort_key": lambda r: (r["report_date"], r["admin_level"], r["country"], r["admin1"], r["admin2"]),
+    },
+    "data_point_sources.csv": {
+        "fields": ext_src.DATA_POINT_SOURCE_FIELDS,
+        "sort_key": lambda r: (r["report_date"], r["domain_table"], r["country"], r["admin1"], r["admin2"], int(r["source_slide"])),
     },
 }
 
@@ -573,9 +578,23 @@ def main():
             "archive_method": "native_pdf_download",
         }
 
-        # Extract quantitative data from the new PDF and append to all 8 tables
+        # Extract quantitative data from the new PDF and append to all 8 tables + data_point_sources.csv
         am, us, ca, mx, sb, ww, dm = ext_quant.extract_structured_email_deck(pdf_dest, report_id, rdate)
         master_rows = build_master_rows_for_report(am, us, ca, mx, sb)
+
+        # Load canonical jurisdiction URL registry for fallback attribution & extract per-row/per-slide links
+        registry = {}
+        reg_csv_path = os.path.join(TABLES_DIR, "jurisdiction_source_registry.csv")
+        if os.path.exists(reg_csv_path):
+            with open(reg_csv_path, encoding="utf-8") as rf:
+                for rr in csv.DictReader(rf):
+                    adm1_key = "Utah_Wastewater" if rr["admin1"] == "Utah (Wastewater Surveillance)" else rr["admin1"]
+                    registry[(rr["iso3"], adm1_key)] = {
+                        "url": rr["official_dashboard_url"],
+                        "reports_count": int(rr.get("native_decks_with_embedded_link") or 1),
+                    }
+        smeta = ext_src.parse_deck_slide_metadata(manifest_item)
+        source_rows = ext_src.build_source_rows_for_report(manifest_item, smeta, registry, master_rows, ww, dm)
 
         counts = {
             "americas": append_rows_to_csv("americas_country_morbidity_by_report.csv", report_id, am),
@@ -586,6 +605,7 @@ def main():
             "wastewater": append_rows_to_csv("utah_wastewater_surveillance_by_report.csv", report_id, ww),
             "demographics": append_rows_to_csv("demographics_and_vaccination_by_report.csv", report_id, dm),
             "master": append_rows_to_csv("master_geography_time_panel.csv", report_id, master_rows),
+            "sources": append_rows_to_csv("data_point_sources.csv", report_id, source_rows),
         }
 
         # Extract unstructured narrative JSON and append to corpus + JSONL

@@ -127,6 +127,19 @@ def main():
         assert len(rep["slides"]) == rep["slide_count"], f"JSON slide mismatch for {rep['report_id']}"
     print(f"[PASS] All {n_expected} per-report JSON files + combined corpus + slide JSONL verified ({sum(len(r['slides']) for r in corpus):,d} slides).")
 
+    # 5. Validate data_point_sources.csv 1-to-1 coverage
+    master = load_csv("master_geography_time_panel.csv")
+    ww = load_csv("utah_wastewater_surveillance_by_report.csv")
+    demo = load_csv("demographics_and_vaccination_by_report.csv")
+    srcs = load_csv("data_point_sources.csv")
+    expected_src_rows = len(master) + len(ww) + len(demo)
+    assert len(srcs) == expected_src_rows, f"Expected {expected_src_rows} rows in data_point_sources.csv, found {len(srcs)}"
+    missing_agency = sum(1 for r in srcs if not r["upstream_source_agency"])
+    missing_url = sum(1 for r in srcs if not r["canonical_upstream_url"])
+    assert missing_agency == 0, f"Found {missing_agency} rows without upstream_source_agency"
+    assert missing_url == 0, f"Found {missing_url} rows without canonical_upstream_url"
+    print(f"[PASS] data_point_sources.csv verified: {len(srcs):,d}/{expected_src_rows:,d} data points have 100% agency & URL provenance.")
+
 
 if __name__ == "__main__":
     main()
