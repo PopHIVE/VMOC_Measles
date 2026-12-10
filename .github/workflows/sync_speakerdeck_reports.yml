@@ -42,7 +42,8 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install pymupdf requests
+          # PyMuPDF 2.x changes find_tables() and breaks table extraction (e.g. the 2026-12-06 deck); outputs were built with 1.28.
+          python -m pip install "pymupdf>=1.28,<2" requests
 
       - name: Check SpeakerDeck and extract new reports
         id: sync
