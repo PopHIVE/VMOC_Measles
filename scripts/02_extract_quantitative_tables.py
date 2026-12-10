@@ -586,14 +586,17 @@ def parse_us_states_from_report(report_id: str, rdate: str, slides: list[tuple[i
                         mmr_cov[US_JURISDICTIONS[ku][1]] = float(m.group(2))
 
         # Extract Southwest US state hospitalizations & deaths summary (TX, NM, OK, KS)
+        # Guard against vaccination-status tables (e.g., 1-dose / 2-dose / unvaccinated / total)
+        # where len(nums) >= 4 or nums are not monotonically non-increasing (cases >= hosp >= deaths).
         if "HOSPITALIZATIONS" in ut and "DEATHS" in ut:
             for ln in txt.splitlines():
                 m = re.match(r"^\s*(TX|NM|OK|KS)\s+(.+)$", ln.strip())
                 if m:
                     abbr = m.group(1)
                     nums, _ = extract_nums_and_deltas(m.group(2))
-                    if len(nums) >= 3:
-                        sw_hosp_deaths[abbr] = (nums[0], nums[1], nums[2])
+                    nums_c = [n for n in nums if n is not None]
+                    if len(nums_c) == 3 and nums_c[0] >= nums_c[1] >= nums_c[2] and nums_c[2] <= 10:
+                        sw_hosp_deaths[abbr] = (nums_c[0], nums_c[1], nums_c[2])
 
     # Find the main US All-State table slide
     best_slide = None
