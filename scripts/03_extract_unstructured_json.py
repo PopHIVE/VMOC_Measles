@@ -14,6 +14,8 @@ Reports (March 4, 2025 – December 6, 2026) into structured JSON files under `d
 import json
 import os
 import re
+import xml.etree.ElementTree as ET
+import zipfile
 from typing import Optional
 
 import fitz  # PyMuPDF
@@ -238,17 +240,77 @@ def extract_contributors(slides: list[tuple[int, str]]) -> dict:
     return {}
 
 
+PPTX_NS = {
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+    "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
+}
+
+
+def read_pptx_slides(pptx_path: str) -> list[tuple[int, str]]:
+    """Extracts per-slide text (including paragraphs and table rows) from a native .pptx archive."""
+    slides_out = []
+    with zipfile.ZipFile(pptx_path) as z:
+        sfiles = sorted(
+            [n for n in z.namelist() if re.match(r"^ppt/slides/slide\d+\.xml$", n)],
+            key=lambda s: int(re.search(r"slide(\d+)\.xml$", s).group(1)),
+        )
+        for idx, sf in enumerate(sfiles, 1):
+            root = ET.fromstring(z.read(sf))
+            sp_tree = root.find(".//p:spTree", PPTX_NS)
+            elements = list(sp_tree) if sp_tree is not None else [root]
+            lines = []
+            for elem in elements:
+                tbls = elem.findall(".//a:tbl", PPTX_NS)
+                if tbls:
+                    for tbl in tbls:
+                        for tr in tbl.findall("a:tr", PPTX_NS):
+                            cells = []
+                            for tc in tr.findall("a:tc", PPTX_NS):
+                                c_paras = []
+                                for p in tc.findall(".//a:p", PPTX_NS):
+                                    runs = []
+                                    for r in p.findall(".//a:r", PPTX_NS):
+                                        rpr = r.find("a:rPr", PPTX_NS)
+                                        if rpr is not None and int(rpr.attrib.get("baseline", "0")) > 10000:
+                                            continue
+                                        t = r.find("a:t", PPTX_NS)
+                                        if t is not None and t.text:
+                                            runs.append(t.text)
+                                    if not runs:
+                                        runs = [t.text for t in p.findall(".//a:t", PPTX_NS) if t.text]
+                                    s = "".join(runs).replace("\u200b", "").strip()
+                                    if s:
+                                        c_paras.append(s)
+                                if c_paras:
+                                    cells.append(" ".join(c_paras))
+                            if cells:
+                                lines.append(" ".join(cells))
+                else:
+                    for p in elem.findall(".//a:p", PPTX_NS):
+                        s = "".join(t.text for t in p.findall(".//a:t", PPTX_NS) if t.text).replace("\u200b", "").strip()
+                        if s:
+                            lines.append(s)
+            slides_out.append((idx, "\n".join(lines).strip()))
+    return slides_out
+
+
 def build_report_json(item: dict) -> dict:
     report_id = item["report_id"]
     rdate = item["report_date"]
     platform = item["source_platform"]
+    fn = item["pdf_filename"]
+    ext = os.path.splitext(fn)[1].lower()
 
-    if platform == "speakerdeck":
-        pdf_path = os.path.join(RAW_DIR, item["pdf_filename"])
+    if ext == ".pptx":
+        pptx_path = os.path.join(RAW_DIR, fn)
+        slides = read_pptx_slides(pptx_path)
+        description = f"Yale School of Public Health Virtual Medical Operations Center Special Report on Measles in the Americas (2025-2026), dated {rdate}."
+    elif platform in ("speakerdeck", "email") or not item.get("transcript_filename"):
+        pdf_path = os.path.join(RAW_DIR, fn)
         doc = fitz.open(pdf_path)
-        slides = [(i + 1, doc[i].get_text("text").strip()) for i in range(len(doc))]
+        slides = [(i + 1, doc[i].get_text("text").replace("\u200b", "").strip()) for i in range(len(doc))]
         doc.close()
-        description = "Yale School of Public Health Virtual Medical Operations Center Special Report on Measles in the Americas (2025-2026), as of December 6, 2026."
+        description = f"Yale School of Public Health Virtual Medical Operations Center Special Report on Measles in the Americas (2025-2026), dated {rdate}."
     else:
         tr_path = os.path.join(RAW_DIR, item["transcript_filename"])
         with open(tr_path, encoding="utf-8") as f:

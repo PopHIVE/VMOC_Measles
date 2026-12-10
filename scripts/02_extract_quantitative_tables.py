@@ -20,6 +20,8 @@ import glob
 import json
 import os
 import re
+import xml.etree.ElementTree as ET
+import zipfile
 from typing import Optional
 
 import fitz  # PyMuPDF
@@ -169,6 +171,8 @@ MEXICO_STATES = {
     "MÉXICO": "Estado de México",
     "MEXICO STATE": "Estado de México",
     "MÉXICO STATE": "Estado de México",
+    "STATE OF MEXICO": "Estado de México",
+    "STATE OF MÉXICO": "Estado de México",
     "ESTADO DE MEXICO": "Estado de México",
     "ESTADO DE MÉXICO": "Estado de México",
     "MICHOACAN": "Michoacán",
@@ -230,6 +234,7 @@ PERU_DEPTS = {
     "MOQUEGUA": "Moquegua",
     "APURIMAC": "Apurímac",
     "APURÍMAC": "Apurímac",
+    "HUANCAVELICA": "Huancavelica",
 }
 
 GUATEMALA_DEPTS = {
@@ -1352,12 +1357,16 @@ def extract_speakerdeck_2026_12_06(pdf_path: str, report_id: str, rdate: str):
 
     # Page 1: Americas Morbidity & Mortality table via PyMuPDF find_tables()
     t_p1 = doc[0].find_tables().tables[0].extract()
+    seen_sd_iso = set()
     for row in t_p1:
-        if not row or not row[0]:
+        if not row or not row[0] or len(row) < 6:
             continue
-        c0 = re.sub(r"[\d,.\n]+$", "", row[0].strip()).strip().upper()
-        if c0 in AMERICAS_COUNTRIES:
+        if all(parse_cell_num_delta(c)[0] is None for c in row[1:6]):
+            continue
+        c0 = re.sub(r"^[\d,.*+\s]+|[\d,.*+\s]+$", "", row[0].strip()).strip().upper()
+        if c0 in AMERICAS_COUNTRIES and AMERICAS_COUNTRIES[c0][1] not in seen_sd_iso:
             std_c, iso3, subreg = AMERICAS_COUNTRIES[c0]
+            seen_sd_iso.add(iso3)
             c26 = parse_int_token(row[1] or "")
             d26 = parse_int_token(row[2] or "")
             c25 = parse_int_token(row[3] or "")
@@ -1619,6 +1628,604 @@ def extract_speakerdeck_2026_12_06(pdf_path: str, report_id: str, rdate: str):
     return americas_rows, us_state_rows, canada_rows, sub_rows, demo_rows
 
 
+PPTX_NS = {
+    "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
+    "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
+}
+
+
+def parse_cell_num_delta(cell: Optional[str]) -> tuple[Optional[int], Optional[int]]:
+    """Extracts (primary_integer, optional_parenthesized_delta) from a table cell."""
+    if not cell:
+        return None, None
+    s = cell.replace("\u200b", "").strip()
+    if not s or s in ("-", "—", "–", "N/A"):
+        return None, None
+    # Strip leading footnote superscript lines in PDF cells (e.g. "1,2,3\n311")
+    if "\n" in s:
+        parts = [ln.strip() for ln in s.splitlines() if ln.strip()]
+        while len(parts) > 1 and re.match(r"^\d{1,2}(?:,\d{1,2})+$", parts[0]):
+            parts = parts[1:]
+        s = " ".join(parts)
+    s = re.sub(r"(\d),\s+(\d{3}\b)", r"\1,\2", s)
+    s = re.sub(r"\b(\d{1,3})\.(\d{3})\b", r"\1,\2", s)
+    delta = None
+    m_d = re.search(r"\(([+\-]?\d[\d,]*)\)", s)
+    if m_d:
+        delta = int(m_d.group(1).replace(",", "").replace("+", ""))
+        s = s[:m_d.start()] + " " + s[m_d.end():]
+    m_n = re.search(r"-?\d[\d,]*", s)
+    if not m_n:
+        return None, delta
+    val = int(m_n.group(0).replace(",", ""))
+    return val, delta
+
+
+def load_deck_slides_and_tables(file_path: str) -> list[tuple[int, str, list[list[list[str]]]]]:
+    """Loads (slide_num, slide_text, list_of_2d_tables) from either a .pptx or native .pdf deck."""
+    ext = os.path.splitext(file_path)[1].lower()
+    out = []
+    if ext == ".pptx":
+        with zipfile.ZipFile(file_path) as z:
+            sfiles = sorted(
+                [n for n in z.namelist() if re.match(r"^ppt/slides/slide\d+\.xml$", n)],
+                key=lambda s: int(re.search(r"slide(\d+)\.xml$", s).group(1)),
+            )
+            for idx, sf in enumerate(sfiles, 1):
+                root = ET.fromstring(z.read(sf))
+                tables = []
+                for tbl in root.findall(".//a:tbl", PPTX_NS):
+                    rows = []
+                    for tr in tbl.findall("a:tr", PPTX_NS):
+                        row_cells = []
+                        for tc in tr.findall("a:tc", PPTX_NS):
+                            c_paras = []
+                            for p in tc.findall(".//a:p", PPTX_NS):
+                                runs = []
+                                for r in p.findall(".//a:r", PPTX_NS):
+                                    rpr = r.find("a:rPr", PPTX_NS)
+                                    if rpr is not None and int(rpr.attrib.get("baseline", "0")) > 10000:
+                                        continue
+                                    t = r.find("a:t", PPTX_NS)
+                                    if t is not None and t.text:
+                                        runs.append(t.text)
+                                if not runs:
+                                    runs = [t.text for t in p.findall(".//a:t", PPTX_NS) if t.text]
+                                cs = "".join(runs).replace("\u200b", "").strip()
+                                if cs:
+                                    c_paras.append(cs)
+                            row_cells.append(" ".join(c_paras).strip())
+                        rows.append(row_cells)
+                    if rows:
+                        tables.append(rows)
+                lines = []
+                for p in root.findall(".//a:p", PPTX_NS):
+                    ps = "".join(t.text for t in p.findall(".//a:t", PPTX_NS) if t.text).replace("\u200b", "").strip()
+                    if ps:
+                        lines.append(ps)
+                out.append((idx, "\n".join(lines), tables))
+    elif ext == ".pdf":
+        doc = fitz.open(file_path)
+        for idx in range(len(doc)):
+            txt = doc[idx].get_text("text").replace("\u200b", "").strip()
+            tables = []
+            for t in doc[idx].find_tables().tables:
+                raw_rows = t.extract()
+                tables.append([[(c or "").replace("\u200b", "").strip() for c in r] for r in raw_rows])
+            out.append((idx + 1, txt, tables))
+        doc.close()
+    return out
+
+
+def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
+    """
+    Extracts all 6 domain tables from native .pptx and .pdf VMoC reports
+    (August – November 2026 email archive series).
+    """
+    ext = os.path.splitext(file_path)[1].lower()
+    deck = load_deck_slides_and_tables(file_path)
+
+    americas_rows = []
+    us_state_rows = []
+    canada_rows = []
+    mexico_rows = []
+    sub_rows = []
+    ww_rows = []
+
+    hosp_by_abbr = {}
+    mx_deaths_by_state = {}
+
+    # Pass 1: Extract structured tables and spotlight callouts across all slides
+    for k, txt, tables in deck:
+        ut = txt.upper()
+        as_of = extract_as_of_date(txt, rdate)
+
+        # Check state spotlight hospitalizations in text / callout cards
+        for s_upper, (_, s_abbr, _) in sorted(US_JURISDICTIONS.items(), key=lambda x: len(x[0]), reverse=True):
+            if s_upper in ("DISTRICT OF COLUMBIA", "NEW YORK CITY"):
+                continue
+            if re.search(rf"(?:UNITED STATES\s*[–\-]\s*{re.escape(s_upper)}|^{re.escape(s_upper)}\s+(?:STATE\s+)?(?:\(202[56]\)|MEASLES OUTBREAK))", ut, re.M):
+                mh = re.search(r"HOSPITALIZATIONS?\s*:\s*(\d[\d,]*)|(\d[\d,]*)\s+HOSPITALIZATIONS?\b", txt, re.I)
+                if mh:
+                    hval = int((mh.group(1) or mh.group(2)).replace(",", ""))
+                    hosp_by_abbr[s_abbr] = hval
+
+        for tbl in tables:
+            if not tbl or not tbl[0]:
+                continue
+            nrows = len(tbl)
+            ncols = max(len(r) for r in tbl)
+            hdr_flat = " ".join(" ".join(r) for r in tbl[:3]).upper()
+
+            # 1) Slide 1 Americas Morbidity & Mortality table (6 cols)
+            if k == 1 and ncols >= 6 and ("MORBIDITY" in hdr_flat or "CONFIRMED CASES" in hdr_flat) and not americas_rows:
+                seen_iso = set()
+                for row in tbl:
+                    if len(row) < 6 or not row[0]:
+                        continue
+                    if all(parse_cell_num_delta(c)[0] is None for c in row[1:6]):
+                        continue
+                    c0 = re.sub(r"\([A-Za-z][^)]*\)", " ", row[0])
+                    c0 = re.sub(r"^[\d,.*+\s]+|[\d,.*+\s]+$", "", c0).strip().upper()
+                    c0 = re.sub(r"\s+", " ", c0)
+                    if c0 in AMERICAS_COUNTRIES:
+                        std_c, iso3, subreg = AMERICAS_COUNTRIES[c0]
+                        if iso3 in seen_iso:
+                            continue
+                        seen_iso.add(iso3)
+                        c26, new_c = parse_cell_num_delta(row[1])
+                        d26, new_d = parse_cell_num_delta(row[2])
+                        c25, _ = parse_cell_num_delta(row[3])
+                        d25, _ = parse_cell_num_delta(row[4])
+                        ctot, _ = parse_cell_num_delta(row[5])
+                        americas_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "subregion": subreg,
+                            "country": std_c,
+                            "iso3": iso3,
+                            "cases_2025": c25,
+                            "deaths_2025": d25,
+                            "cases_2026": c26,
+                            "deaths_2026": d26,
+                            "cases_cumulative": ctot,
+                            "hospitalizations_cumulative": None,
+                            "deaths_cumulative": ((d26 or 0) + (d25 or 0)) if (d26 is not None or d25 is not None) else None,
+                            "new_cases_reported": new_c,
+                            "new_deaths_reported": new_d,
+                            "source_slide": k,
+                        })
+                continue
+
+            # 2) US All-State Table (50+ rows)
+            if nrows >= 45 and ncols >= 9 and not us_state_rows:
+                seen_st = set()
+                for row in tbl:
+                    if not row or not row[0]:
+                        continue
+                    su = re.sub(r"[*+]+$", "", row[0].strip()).strip().upper()
+                    if su not in US_JURISDICTIONS:
+                        continue
+                    std_s, abbr, fips = US_JURISDICTIONS[su]
+                    if abbr in seen_st:
+                        continue
+                    seen_st.add(abbr)
+
+                    if ext == ".pptx" and len(row) == 9:
+                        new_c, _ = parse_cell_num_delta(row[1])
+                        ctot, _ = parse_cell_num_delta(row[2])
+                        c26, _ = parse_cell_num_delta(row[3])
+                        p26, _ = parse_cell_num_delta(row[4])
+                        c25, _ = parse_cell_num_delta(row[5])
+                        p25, _ = parse_cell_num_delta(row[6])
+                        d26, _ = parse_cell_num_delta(row[7])
+                        d25, _ = parse_cell_num_delta(row[8])
+                        if ctot is not None and c26 is None and c25 is not None and ctot >= c25:
+                            c26 = ctot - c25
+                        if ctot is not None and c25 is None and c26 is not None and ctot >= c26:
+                            c25 = ctot - c26
+                        if new_c is None:
+                            new_c = 0
+                    else:
+                        non_empty = [
+                            parse_cell_num_delta(c)[0]
+                            for c in row[1:]
+                            if c and parse_cell_num_delta(c)[0] is not None
+                        ]
+                        if not non_empty:
+                            continue
+                        assigned = assign_2026_us_state_cols(non_empty, True, True, abbr)
+                        new_c = assigned["new_cases"]
+                        ctot = assigned["cases_2025_2026_confirmed"]
+                        c26 = assigned["cases_2026_confirmed"]
+                        p26 = assigned["cases_2026_probable"]
+                        c25 = assigned["cases_2025_confirmed"]
+                        p25 = assigned["cases_2025_probable"]
+                        d26 = assigned["deaths_2026"]
+                        d25 = assigned["deaths_2025"]
+
+                    us_state_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "state": std_s,
+                        "state_abbr": abbr,
+                        "fips": fips,
+                        "cases_2025_confirmed": c25,
+                        "cases_2025_probable": p25,
+                        "deaths_2025": d25,
+                        "cases_2026_confirmed": c26,
+                        "cases_2026_probable": p26,
+                        "deaths_2026": d26,
+                        "cases_cumulative": ctot,
+                        "hospitalizations": None,
+                        "deaths_cumulative": ((d26 or 0) + (d25 or 0)) if (d26 is not None or d25 is not None) else None,
+                        "new_cases_since_prior": new_c,
+                        "outbreak_associated_cases": None,
+                        "non_outbreak_cases": None,
+                        "mmr_kindergarten_coverage_pct": None,
+                        "source_slide": k,
+                    })
+                continue
+
+            # 2b) US Measles Update Weekly Summary Table ("WHAT'S NEW" column mentions "326 hospitalized")
+            if ncols == 5 and "WHAT'S NEW" in hdr_flat:
+                for row in tbl[1:]:
+                    if len(row) >= 5 and row[0].strip().upper() in US_JURISDICTIONS:
+                        _, abbr, _ = US_JURISDICTIONS[row[0].strip().upper()]
+                        mh = re.search(r"(\d[\d,]*)\s+hospitalized", row[4], re.I)
+                        if mh and abbr not in hosp_by_abbr:
+                            hosp_by_abbr[abbr] = int(mh.group(1).replace(",", ""))
+                continue
+
+            # 3) Canada Provinces Table (4 cols)
+            if ncols == 4 and ("PROVINCE" in hdr_flat or any((r[0] or "").strip().upper() == "ONTARIO" for r in tbl)) and not canada_rows:
+                seen_p = set()
+                for row in tbl:
+                    if len(row) < 4 or not row[0]:
+                        continue
+                    pu = re.sub(r"[*+]+$", "", row[0].strip()).strip().upper()
+                    if pu in CANADA_PROVINCES:
+                        std_p, pcode = CANADA_PROVINCES[pu]
+                        if pcode in seen_p:
+                            continue
+                        seen_p.add(pcode)
+                        c26, new_c = parse_cell_num_delta(row[1])
+                        c25, _ = parse_cell_num_delta(row[2])
+                        ctot, _ = parse_cell_num_delta(row[3])
+                        canada_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "province": std_p,
+                            "province_code": pcode,
+                            "cases_2025_confirmed": None,
+                            "cases_2025_probable": None,
+                            "cases_2025_total": c25,
+                            "cases_2026_total": c26,
+                            "cases_cumulative": ctot,
+                            "new_cases_reported": new_c,
+                            "source_slide": k,
+                        })
+                continue
+
+            # 4a) Mexico 6-column Confirmed & Probable State Table
+            if ncols == 6 and nrows >= 20 and ("CHIHUAHUA" in " ".join(r[0] for r in tbl if r).upper()) and not mexico_rows:
+                seen_mx = set()
+                for row in tbl:
+                    if len(row) < 6 or not row[0]:
+                        continue
+                    mu = re.sub(r"[*+]+$", "", row[0].strip()).strip().upper()
+                    if mu in MEXICO_STATES:
+                        std_m = MEXICO_STATES[mu]
+                        if std_m in seen_mx:
+                            continue
+                        seen_mx.add(std_m)
+                        c26, new_c = parse_cell_num_delta(row[1])
+                        p26, _ = parse_cell_num_delta(row[2])
+                        c25, _ = parse_cell_num_delta(row[3])
+                        p25, _ = parse_cell_num_delta(row[4])
+                        ctot, _ = parse_cell_num_delta(row[5])
+                        mexico_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "state": std_m,
+                            "cases_2025_confirmed": c25,
+                            "cases_2025_probable": p25,
+                            "cases_2026_confirmed": c26,
+                            "cases_2026_probable": p26,
+                            "cases_cumulative_confirmed": ctot,
+                            "new_cases_reported": new_c,
+                            "deaths_cumulative": None,
+                            "source_slide": k,
+                        })
+                continue
+
+            # 4b) Mexico 4-column State Table (either Deaths table or Cases [State, 2025, 2026, Total] table)
+            if ncols == 4 and any((r[0] or "").strip().upper() in ("CHIHUAHUA", "JALISCO") for r in tbl):
+                is_deaths_tbl = ("DEATH" in ut or "FATALITIES" in ut) and ("CURRENT SITUATION" not in ut[:80] or "DEATH" in hdr_flat or nrows <= 16 and "JALISCO" not in (tbl[1][0] or "").upper())
+                # Check if values are small death counts (max total <= 100) vs case counts (Chihuahua >= 1000)
+                max_tot = max((parse_cell_num_delta(r[3])[0] or 0) for r in tbl[1:] if len(r) >= 4)
+                if max_tot <= 150:
+                    for row in tbl[1:]:
+                        if len(row) >= 4 and row[0].strip().upper() in MEXICO_STATES:
+                            std_m = MEXICO_STATES[row[0].strip().upper()]
+                            dtot, _ = parse_cell_num_delta(row[3])
+                            if dtot is not None:
+                                mx_deaths_by_state[std_m] = dtot
+                elif not mexico_rows:
+                    c1_is_2025 = "2025" in (tbl[0][1] or "")
+                    seen_mx = set()
+                    for row in tbl[1:]:
+                        if len(row) < 4 or not row[0]:
+                            continue
+                        mu = row[0].strip().upper()
+                        if mu in MEXICO_STATES:
+                            std_m = MEXICO_STATES[mu]
+                            if std_m in seen_mx:
+                                continue
+                            seen_mx.add(std_m)
+                            v1, d1 = parse_cell_num_delta(row[1])
+                            v2, d2 = parse_cell_num_delta(row[2])
+                            ctot, _ = parse_cell_num_delta(row[3])
+                            c25, c26 = (v1, v2) if c1_is_2025 else (v2, v1)
+                            mexico_rows.append({
+                                "report_date": rdate,
+                                "data_as_of": as_of,
+                                "report_id": report_id,
+                                "state": std_m,
+                                "cases_2025_confirmed": c25,
+                                "cases_2025_probable": None,
+                                "cases_2026_confirmed": c26,
+                                "cases_2026_probable": None,
+                                "cases_cumulative_confirmed": ctot,
+                                "new_cases_reported": d2 if c1_is_2025 else d1,
+                                "deaths_cumulative": None,
+                                "source_slide": k,
+                            })
+                continue
+
+            # 5a) Utah Wastewater Surveillance 3-column Table
+            if ncols == 3 and "LOCAL HEALTH DEPARTMENT" in hdr_flat:
+                for row in tbl[1:]:
+                    if len(row) >= 3 and row[0]:
+                        ww_rows.append({
+                            "report_date": rdate,
+                            "report_id": report_id,
+                            "local_health_department": row[0].strip(),
+                            "most_recent_sample_date": row[1].strip(),
+                            "detection_status": row[2].strip(),
+                            "source_slide": k,
+                        })
+                continue
+
+            # 5b) Arizona 3-column County Table ([Jurisdiction, 2025, 2026])
+            if ncols == 3 and "JURISDICTION OF CASES" in hdr_flat and "ARIZONA" in ut:
+                for row in tbl[2:]:
+                    if len(row) >= 3 and row[0] and row[0].strip().upper() not in ("TOTAL", "TOTALS"):
+                        cn = clean_county_name(row[0])
+                        c25, _ = parse_cell_num_delta(row[1])
+                        c26, _ = parse_cell_num_delta(row[2])
+                        if c25 is not None or c26 is not None:
+                            sub_rows.append({
+                                "report_date": rdate,
+                                "data_as_of": as_of,
+                                "report_id": report_id,
+                                "country": "United States",
+                                "iso3": "USA",
+                                "admin1": "Arizona",
+                                "admin2": cn,
+                                "admin2_type": "County",
+                                "cases_2025": c25,
+                                "cases_2026": c26,
+                                "cases_cumulative": (c25 or 0) + (c26 or 0),
+                                "cases_range_text": "",
+                                "new_cases_reported": None,
+                                "pct_of_admin1_cases": None,
+                                "deaths": None,
+                                "incidence_per_100k": None,
+                                "mmr_kindergarten_coverage_pct": None,
+                                "districts_below_95pct": None,
+                                "source_slide": k,
+                            })
+                continue
+
+            # 5c) US State 2-column (or 4-column split) County Tables (e.g., Indiana, Minnesota)
+            if ncols in (2, 4) and "COUNTY" in (tbl[0][0] or "").upper():
+                st_admin1 = None
+                for s_up, (s_std, _, _) in sorted(US_JURISDICTIONS.items(), key=lambda x: len(x[0]), reverse=True):
+                    if s_up in ut[:120]:
+                        st_admin1 = s_std
+                        break
+                if st_admin1:
+                    col_pairs = [(0, 1), (2, 3)] if ncols == 4 else [(0, 1)]
+                    for row in tbl[1:]:
+                        for c_idx, v_idx in col_pairs:
+                            if v_idx < len(row) and row[c_idx] and row[v_idx]:
+                                cn = clean_county_name(row[c_idx])
+                                if cn.upper() in ("TOTAL", "TOTALS", "COUNTY"):
+                                    continue
+                                cv, new_c = parse_cell_num_delta(row[v_idx])
+                                if cv is not None:
+                                    sub_rows.append({
+                                        "report_date": rdate,
+                                        "data_as_of": as_of,
+                                        "report_id": report_id,
+                                        "country": "United States",
+                                        "iso3": "USA",
+                                        "admin1": st_admin1,
+                                        "admin2": cn,
+                                        "admin2_type": "County",
+                                        "cases_2025": None,
+                                        "cases_2026": cv,
+                                        "cases_cumulative": cv,
+                                        "cases_range_text": "",
+                                        "new_cases_reported": new_c,
+                                        "pct_of_admin1_cases": None,
+                                        "deaths": None,
+                                        "incidence_per_100k": None,
+                                        "mmr_kindergarten_coverage_pct": None,
+                                        "districts_below_95pct": None,
+                                        "source_slide": k,
+                                    })
+                continue
+
+        # Non-table structured shape fallbacks on slide text:
+        lines = [ln.strip() for ln in txt.splitlines() if ln.strip()]
+
+        # Fallback 4c: Mexico non-table OFFICIAL STATE COUNTS 4-line tuples (e.g. 2026-10-25, 2026-11-01)
+        if not mexico_rows and "OFFICIAL STATE COUNTS" in ut and "MEXICO" in ut:
+            seen_mx = set()
+            i = 0
+            while i + 3 < len(lines):
+                ku = lines[i].upper()
+                if ku in MEXICO_STATES and ku not in ("MEXICO", "MÉXICO"):
+                    v25, _ = parse_cell_num_delta(lines[i + 1])
+                    v26, _ = parse_cell_num_delta(lines[i + 2])
+                    vtot, _ = parse_cell_num_delta(lines[i + 3])
+                    if v25 is not None and v26 is not None and vtot is not None and abs((v25 + v26) - vtot) <= 5:
+                        std_m = MEXICO_STATES[ku]
+                        if std_m not in seen_mx:
+                            seen_mx.add(std_m)
+                            mexico_rows.append({
+                                "report_date": rdate,
+                                "data_as_of": as_of,
+                                "report_id": report_id,
+                                "state": std_m,
+                                "cases_2025_confirmed": v25,
+                                "cases_2025_probable": None,
+                                "cases_2026_confirmed": v26,
+                                "cases_2026_probable": None,
+                                "cases_cumulative_confirmed": vtot,
+                                "new_cases_reported": None,
+                                "deaths_cumulative": None,
+                                "source_slide": k,
+                            })
+                        i += 4
+                        continue
+                i += 1
+
+        # Fallback 5d: Bolivia non-table department pairs ("WHERE CASES HAVE BEEN REPORTED IN 2026")
+        if "BOLIVIA" in ut and "SANTA CRUZ" in ut and not any(r["iso3"] == "BOL" for r in sub_rows):
+            seen_bo = set()
+            for i in range(len(lines) - 1):
+                bu = lines[i].upper()
+                if bu in BOLIVIA_DEPTS and re.match(r"^\d[\d,]*$", lines[i + 1]):
+                    bstd = BOLIVIA_DEPTS[bu]
+                    if bstd not in seen_bo:
+                        seen_bo.add(bstd)
+                        cv = int(lines[i + 1].replace(",", ""))
+                        sub_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "country": "Bolivia",
+                            "iso3": "BOL",
+                            "admin1": bstd,
+                            "admin2": bstd,
+                            "admin2_type": "Department",
+                            "cases_2025": None,
+                            "cases_2026": cv,
+                            "cases_cumulative": cv,
+                            "cases_range_text": "",
+                            "new_cases_reported": None,
+                            "pct_of_admin1_cases": None,
+                            "deaths": None,
+                            "incidence_per_100k": None,
+                            "mmr_kindergarten_coverage_pct": None,
+                            "districts_below_95pct": None,
+                            "source_slide": k,
+                        })
+
+        # Fallback 5e: Guatemala departmental incidence & deaths pairs
+        if "GUATEMALA" in ut and ("HIGHEST DEPARTMENTAL INCIDENCE" in ut or "DEATHS BY DEPARTMENT" in ut):
+            is_deaths = "DEATHS BY DEPARTMENT" in ut
+            for i in range(len(lines) - 1):
+                gu = lines[i].upper()
+                if gu in GUATEMALA_DEPTS and re.match(r"^\d+(?:\.\d+)?$", lines[i + 1]):
+                    gstd = GUATEMALA_DEPTS[gu]
+                    num_v = float(lines[i + 1])
+                    existing = next((r for r in sub_rows if r["iso3"] == "GTM" and r["admin1"] == gstd), None)
+                    if not existing:
+                        existing = {
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "country": "Guatemala",
+                            "iso3": "GTM",
+                            "admin1": gstd,
+                            "admin2": gstd,
+                            "admin2_type": "Department",
+                            "cases_2025": None,
+                            "cases_2026": None,
+                            "cases_cumulative": None,
+                            "cases_range_text": "",
+                            "new_cases_reported": None,
+                            "pct_of_admin1_cases": None,
+                            "deaths": None,
+                            "incidence_per_100k": None,
+                            "mmr_kindergarten_coverage_pct": None,
+                            "districts_below_95pct": None,
+                            "source_slide": k,
+                        }
+                        sub_rows.append(existing)
+                    if is_deaths and num_v <= 50:
+                        existing["deaths"] = int(num_v)
+                    elif not is_deaths and num_v >= 20:
+                        existing["incidence_per_100k"] = round(num_v, 2)
+
+        # Fallback 5f: Peru departmental incidence / cases
+        if "PERU" in ut and "LATEST DEPARTMENT INCIDENCE" in ut and not any(r["iso3"] == "PER" for r in sub_rows):
+            seen_pe = set()
+            m_puno = re.search(r"(\d[\d,]*)\s*/\s*[\d.]+\s*\n\s*Puno Confirmed Cases", txt, re.I)
+            puno_cases = int(m_puno.group(1).replace(",", "")) if m_puno else None
+            for i in range(len(lines) - 1):
+                pu = lines[i].upper()
+                if pu in PERU_DEPTS and re.match(r"^\d+(?:\.\d+)?$", lines[i + 1]):
+                    pstd = PERU_DEPTS[pu]
+                    if pstd not in seen_pe:
+                        seen_pe.add(pstd)
+                        inc_v = round(float(lines[i + 1]), 2)
+                        c_v = puno_cases if pstd == "Puno" else None
+                        sub_rows.append({
+                            "report_date": rdate,
+                            "data_as_of": as_of,
+                            "report_id": report_id,
+                            "country": "Peru",
+                            "iso3": "PER",
+                            "admin1": pstd,
+                            "admin2": pstd,
+                            "admin2_type": "Department",
+                            "cases_2025": None,
+                            "cases_2026": c_v,
+                            "cases_cumulative": c_v,
+                            "cases_range_text": "",
+                            "new_cases_reported": None,
+                            "pct_of_admin1_cases": None,
+                            "deaths": None,
+                            "incidence_per_100k": inc_v,
+                            "mmr_kindergarten_coverage_pct": None,
+                            "districts_below_95pct": None,
+                            "source_slide": k,
+                        })
+
+    # Attach spotlight hospitalizations to US state rows
+    for r in us_state_rows:
+        if r["state_abbr"] in hosp_by_abbr:
+            r["hospitalizations"] = hosp_by_abbr[r["state_abbr"]]
+
+    # Attach Mexico state deaths to Mexico rows
+    if mx_deaths_by_state:
+        for r in mexico_rows:
+            if r["state"] in mx_deaths_by_state:
+                r["deaths_cumulative"] = mx_deaths_by_state[r["state"]]
+
+    demo_rows = parse_demographics_from_report(report_id, rdate, [(k, txt) for k, txt, _ in deck])
+    return americas_rows, us_state_rows, canada_rows, mexico_rows, sub_rows, ww_rows, demo_rows
+
+
 def write_csv(path: str, rows: list[dict], fieldnames: list[str]) -> None:
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fieldnames)
@@ -1652,6 +2259,16 @@ def main():
             us_states_all.extend(us)
             canada_all.extend(ca)
             subnational_all.extend(sb)
+            demographics_all.extend(dm)
+        elif platform == "email" or item["pdf_filename"].lower().endswith(".pptx"):
+            deck_path = os.path.join(RAW_DIR, item["pdf_filename"])
+            am, us, ca, mx, sb, ww, dm = extract_structured_email_deck(deck_path, report_id, rdate)
+            americas_all.extend(am)
+            us_states_all.extend(us)
+            canada_all.extend(ca)
+            mexico_all.extend(mx)
+            subnational_all.extend(sb)
+            wastewater_all.extend(ww)
             demographics_all.extend(dm)
         else:
             tr_path = os.path.join(RAW_DIR, item["transcript_filename"])

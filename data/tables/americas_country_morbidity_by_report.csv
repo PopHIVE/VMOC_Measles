@@ -689,7 +689,240 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-08-23,2026-08-23,2026-08-23_slideshare_289460530,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
 2026-08-23,2026-08-23,2026-08-23_slideshare_289460530,South America,Peru,PER,5,0,1749,0,1754,,0,,,1
 2026-08-23,2026-08-23,2026-08-23_slideshare_289460530,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
-2026-12-06,2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Caribbean,Caribbean (unspecified PAHO),CARIB,,,,,,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Central America,Belize,BLZ,44,0,11,0,55,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Central America,El Salvador,SLV,1,0,53,0,54,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Central America,Guatemala,GTM,9,0,32566,36,32575,,36,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,North America,Canada,CAN,5462,2,1117,0,6579,,2,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,North America,Mexico,MEX,6614,27,12756,18,19370,,45,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,North America,United States,USA,2289,3,3002,2,5291,,5,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Bolivia,BOL,599,0,97,1,696,,1,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Brazil,BRA,38,0,24,0,62,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Colombia,COL,1,0,14,0,15,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Peru,PER,5,0,1899,0,1904,,0,,,1
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Central America,Belize,BLZ,44,0,12,0,56,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Central America,El Salvador,SLV,1,0,56,0,57,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Central America,Guatemala,GTM,9,0,33016,39,33025,,39,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,North America,Canada,CAN,5462,2,1118,0,6580,,2,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,North America,Mexico,MEX,6614,27,12798,19,19412,,46,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,North America,United States,USA,2289,3,3236,2,5525,,5,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Bolivia,BOL,599,0,104,1,703,,1,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Brazil,BRA,38,0,26,0,64,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Colombia,COL,1,0,14,0,15,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Peru,PER,5,0,2010,0,2015,,0,,,1
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Central America,Belize,BLZ,44,0,12,0,56,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Central America,El Salvador,SLV,1,0,56,0,57,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Central America,Guatemala,GTM,9,0,33334,41,33343,,41,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,North America,Canada,CAN,5462,2,1119,0,6581,,2,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,North America,Mexico,MEX,6614,27,12922,20,19536,,47,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,North America,United States,USA,2289,3,3393,3,5682,,6,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Bolivia,BOL,599,0,104,1,703,,1,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Brazil,BRA,38,0,24,0,62,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Colombia,COL,1,0,14,0,15,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Peru,PER,5,0,2125,0,2130,,0,,,1
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Central America,Belize,BLZ,44,0,12,0,56,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Central America,El Salvador,SLV,1,0,57,0,58,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Central America,Guatemala,GTM,9,0,33334,41,33343,,41,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,North America,Canada,CAN,5462,2,1119,0,6581,,2,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,North America,Mexico,MEX,6614,27,12943,20,19557,,47,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,North America,United States,USA,2289,3,3583,4,5872,,7,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Bolivia,BOL,599,0,110,1,709,,1,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Brazil,BRA,38,0,28,0,66,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Colombia,COL,1,0,14,0,15,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Peru,PER,5,0,2244,0,2249,,0,,,1
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Central America,Belize,BLZ,44,0,15,0,59,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Central America,Guatemala,GTM,9,0,33746,45,33755,,45,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,North America,Canada,CAN,5462,2,1121,0,6583,,2,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,North America,Mexico,MEX,6614,27,13153,22,19767,,49,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,North America,United States,USA,2289,3,3813,4,6102,,7,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Bolivia,BOL,599,0,115,1,714,,1,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Brazil,BRA,38,0,28,0,66,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Colombia,COL,1,0,15,0,16,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Peru,PER,5,0,2438,0,2443,,0,,,1
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Central America,Belize,BLZ,44,0,15,0,59,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Central America,Guatemala,GTM,9,0,34355,50,34364,,50,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,North America,Canada,CAN,5462,2,1121,0,6583,,2,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,North America,Mexico,MEX,6614,27,13645,23,20259,,50,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,North America,United States,USA,2289,3,4271,5,6560,,8,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Bolivia,BOL,599,0,120,1,719,,1,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Brazil,BRA,38,0,39,0,77,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Colombia,COL,1,0,15,0,16,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Peru,PER,5,0,2664,1,2669,,1,,,1
+2026-10-11,2026-10-11,2026-10-11_email_d0135f0a21f6,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Central America,Belize,BLZ,44,0,15,0,59,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Central America,Guatemala,GTM,9,0,34535,53,34544,,53,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,North America,Canada,CAN,5462,2,1121,0,6583,,2,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,North America,Mexico,MEX,6614,27,13691,23,20305,,50,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,North America,United States,USA,2289,3,4572,5,6861,,8,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Bolivia,BOL,599,0,120,1,719,,1,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Brazil,BRA,38,0,49,0,87,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Colombia,COL,1,0,15,0,16,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Peru,PER,5,0,2709,1,2714,,1,,,1
+2026-10-18,2026-10-18,2026-10-18_email_0e3a7580328b,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Central America,Belize,BLZ,44,0,15,0,59,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Central America,Guatemala,GTM,9,0,34637,53,34646,,53,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,North America,Canada,CAN,5462,2,1124,0,6586,,2,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,North America,Mexico,MEX,6614,27,13736,23,20350,,50,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,North America,United States,USA,2289,3,4779,5,7068,,8,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Bolivia,BOL,599,0,120,1,719,,1,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Brazil,BRA,38,0,52,0,87,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Colombia,COL,1,0,16,0,16,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Peru,PER,5,0,2805,1,2810,,1,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Central America,Belize,BLZ,44,0,15,0,59,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Central America,Guatemala,GTM,9,0,34748,53,34757,,53,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,North America,Canada,CAN,5462,2,1126,0,6588,,2,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,North America,Mexico,MEX,6614,27,13761,23,20375,,50,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,North America,United States,USA,2289,3,5079,5,7368,,8,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Bolivia,BOL,599,0,120,1,719,,1,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Brazil,BRA,38,0,61,0,99,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Colombia,COL,1,0,16,0,16,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Peru,PER,5,0,2854,1,2859,,1,,,1
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Central America,Belize,BLZ,44,0,19,0,63,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Central America,Guatemala,GTM,9,0,34806,53,34815,,53,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,North America,Canada,CAN,5462,2,1126,0,6588,,2,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,North America,Mexico,MEX,6614,27,13796,23,20410,,50,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,North America,United States,USA,2289,3,5398,8,7687,,11,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Bolivia,BOL,599,0,125,1,724,,1,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Brazil,BRA,38,0,65,0,103,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Chile,CHL,1,0,1,0,2,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Colombia,COL,1,0,16,0,17,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Peru,PER,5,0,2923,1,2928,,1,,,1
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Central America,Belize,BLZ,44,0,19,0,63,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Central America,Guatemala,GTM,9,0,34860,53,34869,,53,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,North America,Canada,CAN,5462,2,1126,0,6588,,2,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,North America,Mexico,MEX,6614,27,14087,23,20701,,50,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,North America,United States,USA,2289,3,5733,13,8022,,16,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Bolivia,BOL,599,0,125,1,724,,1,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Brazil,BRA,38,0,66,0,104,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Chile,CHL,1,0,2,0,3,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Colombia,COL,1,0,17,0,18,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Peru,PER,5,0,2923,1,2928,,1,,,1
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Belize,BLZ,44,0,19,0,63,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Guatemala,GTM,9,0,43906,53,34915,,53,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,North America,Canada,CAN,5462,2,1127,0,6589,,2,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,North America,Mexico,MEX,6614,27,14114,23,20728,,50,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,North America,United States,USA,2289,3,6195,12,8484,,15,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Bolivia,BOL,599,0,127,1,726,,1,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Brazil,BRA,38,0,67,0,105,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Chile,CHL,1,0,2,0,3,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Colombia,COL,1,0,17,0,18,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Peru,PER,5,0,3116,1,3121,,1,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Central America,Belize,BLZ,44,0,23,0,67,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Central America,Guatemala,GTM,9,0,34949,53,34958,,53,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Central America,Honduras,HND,0,0,16,0,16,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,North America,Canada,CAN,5462,2,1127,0,6589,,2,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,North America,Mexico,MEX,6614,27,14161,23,20775,,50,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,North America,United States,USA,2289,3,6597,14,8886,,17,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Bolivia,BOL,444,0,128,1,572,,1,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Brazil,BRA,38,0,69,0,107,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Chile,CHL,1,0,2,0,3,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Colombia,COL,1,0,17,0,18,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Peru,PER,5,0,3232,1,3237,,1,,,1
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,South America,Uruguay,URY,13,0,2,0,15,,0,,,1
 2026-12-06,2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
 2026-12-06,2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Central America,Belize,BLZ,44,0,23,0,67,,0,,,1
 2026-12-06,2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1

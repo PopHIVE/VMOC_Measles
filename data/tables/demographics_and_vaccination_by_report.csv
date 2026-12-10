@@ -502,6 +502,45 @@ report_date,report_id,country,admin1,reference_period,metric_category,stratum,co
 2026-08-23,2026-08-23_slideshare_289460530,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,4
 2026-08-23,2026-08-23_slideshare_289460530,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,4
 2026-08-23,2026-08-23_slideshare_289460530,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,93.0,4
+2026-08-30,2026-08-30_email_f92b67a3b33b,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,4
+2026-08-30,2026-08-30_email_f92b67a3b33b,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,4
+2026-08-30,2026-08-30_email_f92b67a3b33b,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,94.0,4
+2026-09-06,2026-09-06_email_132499a950a0,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,3
+2026-09-06,2026-09-06_email_132499a950a0,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,3
+2026-09-06,2026-09-06_email_132499a950a0,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,94.0,3
+2026-09-13,2026-09-13_email_fc978b610423,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,4
+2026-09-13,2026-09-13_email_fc978b610423,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,4
+2026-09-13,2026-09-13_email_fc978b610423,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,94.0,4
+2026-09-20,2026-09-20_email_596ebbde0b54,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,4
+2026-09-20,2026-09-20_email_596ebbde0b54,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,4
+2026-09-20,2026-09-20_email_596ebbde0b54,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,94.0,4
+2026-09-27,2026-09-27_email_efb420d19e5f,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,4
+2026-09-27,2026-09-27_email_efb420d19e5f,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,4
+2026-09-27,2026-09-27_email_efb420d19e5f,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,94.0,4
+2026-10-11,2026-10-11_email_d0135f0a21f6,United States,National,2026,case_vaccination_status,1 MMR dose,,3.0,5
+2026-10-11,2026-10-11_email_d0135f0a21f6,United States,National,2026,case_vaccination_status,2 MMR doses,,4.0,5
+2026-10-11,2026-10-11_email_d0135f0a21f6,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,94.0,5
+2026-10-18,2026-10-18_email_0e3a7580328b,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
+2026-10-18,2026-10-18_email_0e3a7580328b,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
+2026-10-18,2026-10-18_email_0e3a7580328b,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-10-25,2026-10-25_email_e43b44304fdb,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,4
+2026-10-25,2026-10-25_email_e43b44304fdb,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,4
+2026-10-25,2026-10-25_email_e43b44304fdb,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,4
+2026-11-01,2026-11-01_email_6f54408635df,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
+2026-11-01,2026-11-01_email_6f54408635df,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
+2026-11-01,2026-11-01_email_6f54408635df,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-11-08,2026-11-08_email_09466dc148ec,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
+2026-11-08,2026-11-08_email_09466dc148ec,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
+2026-11-08,2026-11-08_email_09466dc148ec,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-11-15,2026-11-15_email_b60d6397378a,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
+2026-11-15,2026-11-15_email_b60d6397378a,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
+2026-11-15,2026-11-15_email_b60d6397378a,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-11-22,2026-11-22_email_353f545772de,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,6
+2026-11-22,2026-11-22_email_353f545772de,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,6
+2026-11-22,2026-11-22_email_353f545772de,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,6
+2026-11-29,2026-11-29_email_fab7f1efbbd2,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,4
+2026-11-29,2026-11-29_email_fab7f1efbbd2,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,4
+2026-11-29,2026-11-29_email_fab7f1efbbd2,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,4
 2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Guatemala,National,2026,case_vaccination_status,No data,,0.1,28
 2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,28
 2026-12-06,2026-12-06_speakerdeck_ac9ce4975475,Guatemala,National,2026,case_vaccination_status,Unknown,,25.0,28

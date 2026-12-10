@@ -1,0 +1,1618 @@
+{
+  "report_id": "2026-11-01_email_6f54408635df",
+  "report_date": "2026-11-01",
+  "published_utc": "2026-11-02 15:32:17 UTC",
+  "source_platform": "email",
+  "source_id": "6f54408635df",
+  "title": "YSPH VMOC Special Report - Measles in the Americas (2025-2026) - 1 NOV 2026",
+  "description": "Yale School of Public Health Virtual Medical Operations Center Special Report on Measles in the Americas (2025-2026), dated 2026-11-01.",
+  "source_url": "",
+  "archived_pdf": "raw/2026-11-01_email_6f54408635df_vmoc-measles-americas.pptx",
+  "slide_count": 26,
+  "emergency_type": "LARGE MULTINATIONAL MEASLES OUTBREAK",
+  "risk_assessment": {
+    "localized_spread": "HIGH",
+    "unvaccinated_populations_in_outbreak_areas": "HIGH",
+    "children": "HIGH",
+    "sustained_transmission": "HIGH"
+  },
+  "geographies_mentioned": [
+    "United States",
+    "Canada",
+    "Mexico",
+    "Guatemala",
+    "Bolivia",
+    "Peru",
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Belize",
+    "Costa Rica",
+    "El Salvador",
+    "Honduras",
+    "Panama",
+    "Colombia",
+    "Chile",
+    "Uruguay",
+    "Caribbean",
+    "Texas",
+    "New Mexico",
+    "Kansas",
+    "Oklahoma",
+    "Arizona",
+    "Utah",
+    "South Carolina",
+    "Pennsylvania",
+    "Wisconsin",
+    "Ohio",
+    "New York",
+    "Indiana",
+    "Kentucky",
+    "Minnesota",
+    "Virginia",
+    "Florida",
+    "California",
+    "Washington",
+    "Oregon",
+    "Michigan",
+    "Montana",
+    "North Dakota",
+    "Colorado",
+    "North Carolina",
+    "Iowa",
+    "Maryland",
+    "Georgia",
+    "Illinois",
+    "Missouri",
+    "Tennessee",
+    "Idaho",
+    "Ontario",
+    "Alberta",
+    "Manitoba",
+    "British Columbia",
+    "Quebec",
+    "Saskatchewan",
+    "Nova Scotia",
+    "New Brunswick",
+    "Chihuahua",
+    "Jalisco",
+    "Sonora",
+    "Chiapas",
+    "Guerrero",
+    "Durango",
+    "Sinaloa",
+    "Puno",
+    "Arequipa",
+    "Santa Cruz",
+    "Quetzaltenango",
+    "Izabal"
+  ],
+  "contributors": {
+    "slide_number": 26,
+    "emails": [
+      "Joanne.McGovern@yale.edu"
+    ],
+    "credits_lines": [
+      "Key features of the VMOC Briefs include:",
+      "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu",
+      "Emily Locke (TA)",
+      "US DESK AND CANADA",
+      "Ted Colavecchio",
+      "Allison Traiger",
+      "MEXICO, CENTRAL AND SOUTH AMERICA",
+      "Tania de Jesús Espinosa",
+      "SPOTLIGHT TOPICS/ EDITORIALS",
+      "Ted Colavecchio",
+      "Tania de Jesús Espinosa",
+      "Allison Traiger"
+    ]
+  },
+  "slides": [
+    {
+      "slide_number": 1,
+      "slide_title": "Includes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024",
+      "slide_category": "cover_and_summary",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "El Salvador",
+        "Honduras",
+        "Panama",
+        "Colombia",
+        "Chile",
+        "Uruguay",
+        "Caribbean",
+        "Texas",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Pennsylvania",
+        "Wisconsin",
+        "Ohio",
+        "New York",
+        "Kentucky",
+        "Virginia",
+        "Florida",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "MORBIDITY AND MORTALITY",
+          "content": [
+            "COUNTRY CONFIRMED CASES 2026 DEATHS 2026 CONFIRMED CASES 2025 DEATHS 2025 2025-2026 Totals"
+          ]
+        },
+        {
+          "heading": "NORTH AMERICA – 3 ACTIVE OUTBREAKS",
+          "content": [
+            "Includes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024"
+          ]
+        },
+        {
+          "heading": "CENTRAL AMERICA – ONE  ACTIVE OUTBREAKS",
+          "content": [
+            "Guatemala’s present measles case  in three categories: laboratory-confirmed, epidemiologically linked, and clinically confirmed. Bases of PAHO ‘s case definition all of these cases are counted."
+          ]
+        },
+        {
+          "heading": "VAXOPEDIA",
+          "content": [
+            "YALE  SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT"
+          ]
+        },
+        {
+          "heading": "MEASLES – THE AMERICAS 2025 - 2026",
+          "content": [
+            "11/1/2026",
+            "2359 HRS EDTPERU"
+          ]
+        },
+        {
+          "heading": "NYSDOH",
+          "content": [
+            "YOU CAN PREVENT MEASLES"
+          ]
+        },
+        {
+          "heading": "CDC VIDEO",
+          "content": [
+            "GET VACCINATED AND PREVENT MEASLES"
+          ]
+        },
+        {
+          "heading": "RISK ASSESSMENT IN OUTBREAK AREAS",
+          "content": [
+            "Risk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained  transmission"
+          ]
+        },
+        {
+          "heading": "MEXICO",
+          "content": [
+            "INFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MORBIDITY AND MORTALITY]\nCOUNTRY CONFIRMED CASES 2026 DEATHS 2026 CONFIRMED CASES 2025 DEATHS 2025 2025-2026 Totals\n[NORTH AMERICA – 3 ACTIVE OUTBREAKS]\nIncludes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024\n[CENTRAL AMERICA – ONE  ACTIVE OUTBREAKS]\nGuatemala’s present measles case  in three categories: laboratory-confirmed, epidemiologically linked, and clinically confirmed. Bases of PAHO ‘s case definition all of these cases are counted.\n[VAXOPEDIA]\nYALE  SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\n[MEASLES – THE AMERICAS 2025 - 2026]\n11/1/2026\n2359 HRS EDTPERU\n[NYSDOH]\nYOU CAN PREVENT MEASLES\n[CDC VIDEO]\nGET VACCINATED AND PREVENT MEASLES\n[RISK ASSESSMENT IN OUTBREAK AREAS]\nRisk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained  transmission\n[MEXICO]\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO",
+      "full_slide_text": "MORBIDITY AND MORTALITY\nCOUNTRY CONFIRMED CASES 2026 DEATHS 2026 CONFIRMED CASES 2025 DEATHS 2025 2025-2026 Totals\nNORTH AMERICA – 3 ACTIVE OUTBREAKS\nUS 5079 5 2289 3 7368\nCANADA 1126 0 5,462 2 6588\nIncludes the probable cases reported by Canada under the clinically confirmed column, due to alignment with PAHO’s case definition Canada lost its measles elimination status on 10 November 2025 due to the ongoing measles outbreak that began in October 2024\nMEXICO 13,761 23 6,614 27 20,375\nCENTRAL AMERICA – ONE  ACTIVE OUTBREAKS\nBELIZE 15 0 44 0 59\nCOSTA RICA 5 0 1 0 6\nEL SALVADOR 58 0 1 0 59\nGUATEMALA 34,748 53 9 0 34,757\nGuatemala’s present measles case  in three categories: laboratory-confirmed, epidemiologically linked, and clinically confirmed. Bases of PAHO ‘s case definition all of these cases are counted.\nHONDURAS 15 0 0 0 15\nPANAMA 9 0 3 0 12\nSOUTH AMERICA – 2 ACTIVE OUTBREAKS\nARGENTINA 1 0 36 0 37\nBOLIVIA 120 1 599 0 719\nBRAZIL 61 0 38 0 99\nCHILE 1 0 1 0 2\nCOLOMBIA 16 0 1 0 16\nPARAGUAY 0 0 50 0 50\nPERU 2,854 1 5 0 2859\nURUGUAY 2 0 13 0 15\nTHE CARIBBEAN\nCARIBBEAN 1 0 44 0 45\nTOTAL 57,875 83 15210 32 73,085\nPORTALS, BLOGS, AND RESOURCES\nBEACON\nCIDRAP\nCORI\nFORCE OF INFECTION\nIVAC\nJOHN HOPKINS US MEASLES TRACKER\nKAISER HEALTH NEWS\nMEDPAGE TODAY\nYSPH POPHIVE\nTHE PANDEMIC CENTER TRACKING REPORT\nYOUR LOCAL EPIDEMIOLOGIST\nVAXOPEDIA\nYALE  SCHOOL OF PUBLIC HEALTH - ESF-8 VIRTUAL MEDICAL OPERATION CENTER SPECIAL REPORT\nMEASLES – THE AMERICAS 2025 - 2026\n11/1/2026\n2359 HRS EDT\nPERU\nMINISTRY OF HEALTH - MEASLES\nRESOURCES FOR THE PUBLIC\nCDC – MEASLES\nMEASLES CASES AND OUTBREAKS\nNYSDOH: YOU CAN PREVENT MEASLES\nCDC VIDEO: GET VACCINATED AND PREVENT MEASLES\nCDC VACCINE SHOT FOR MEASLES\nDIRECTORY FOR LOCAL HEALTH DEPARTMENTS\nRESOURCES FOR EMS PROVIDERS\nGUIDANCE FOR SUSPECTED MEASLES PATIENT\nNYSDOH POLICY STATEMENT\nRISK ASSESSMENT IN OUTBREAK AREAS\nRisk for Localized Spread Risk to unvaccinated populations in and around the outbreak areas Risk to Children Potential for sustained  transmission\nHIGH HIGH HIGH HIGH\nLINKS\nMEXICO\nUNITED STATES\nCANADA\nUNITED STATES\nCDC\nARIZONA DEPARTMENT OF HEALTH SERVICES\nFLORIDA DEPARTMENT OF HEALTH\nKENTUCKY  CABINET FOR HEALTH AND FAMILIY SVC\nNEW YORK STATE MEASLES DASHBOARD\nOHIO DEPARTMENT OF HEALTH\nPENNSYLVANIA DEPARTMENT OF HEALTH\nSOUTH CAROLINA DEPARTMENT OF PUBLIC HEALTH\nTEXAS DEPARTMENT OF STATE HEALTH SERVICES\nUTAH DEPARTMENT OF HEALTH AND HUMAN SERVICES\nVIRGINIA DEPARTMENT OF HEALTH\nWISCONSIN DEPRTMENT OF HEALTH\nCANADA\nMEASLES AND RUBELLA WEEKLY MONITORING REPORT\nALBERTA DASHBOARD\nBRITISH COLUMBIA\nMANITOBA HEALTH\nNEW BRUNSWICK\nNOVA SCOTIA\nPUBLIC HEALTH ONTARIO\nPRINCE EDWARDS ISLAND\nQUEBEC\nSASKATCHEWAN\nMEXICO\nINFORME DIARIO DEL BROTE DE SARAMPIÓN EN MÉXICO\nMEDICHIHUAHUA\nGUATEMALA\nMINISTRY OF HEALTH\n1,2,\n1.\n2.\nWHO\nIMMUNIZATION DATAPAHO\nPAHO MEASLES\nMEASLES MULTI COUNTRY OUTBREAK RESPONSE\nMEASLES DASHBOARD\nGUATEMALA\nBACKGROUND\nPERU\nOHIO\nPENNSYLVANIA\n3\n3.\nWISCONSIN\nSPOTLIGHT – CONGENITAL  MEASLES\nKENTUCKY\nNEW YORK\nBOLIVIA"
+    },
+    {
+      "slide_number": 2,
+      "slide_title": "The data presented on this page is preliminary.  Information has been compiled from individual countries, international organizations, healt",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "El Salvador",
+        "Honduras",
+        "Panama",
+        "Colombia",
+        "Chile",
+        "Uruguay",
+        "Caribbean"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "The data presented on this page is preliminary.  Information has been compiled from individual countries, international organizations, health ministries and departments, news and media reports"
+          ]
+        },
+        {
+          "heading": "TYPE OF PUBLIC HEALTH EMERGENCY",
+          "content": [
+            "LARGE MULTINATIONAL MEASLES OUTBREAK Between Epidemiological Weeks (EW) 1–53 of 2025 and EW 42 of 2026, a total of 73,085 measles cases and 115 deaths were reported across the Region of the Americas, affecting 17+ countries and the Caribbean.",
+            "Cases were distributed as follows: Argentina (37), Belize (59), Bolivia (722 and 1 death), Brazil (99), Canada (6,588) and 2 deaths), Chile (2), Colombia (17), Costa Rica (6), El Salvador (59), Guatemala (34,757 and 53 deaths), Honduras (15) Mexico (20,375 and 50 deaths), Panama (12), Paraguay (50), Peru (2,854 and 1 death) the United States (7368 and 8 deaths), Uruguay (15), and the Caribbean (45).",
+            "This regional total underscores sustained, widespread transmission, with the largest burdens concentrated in Guatemala, Mexico, the United States and Peru. Mortality is driven primarily by outbreaks in Guatemala, Mexico, and the US."
+          ]
+        },
+        {
+          "heading": "VACCINATION COVERAGE GAPS",
+          "content": [
+            "Outbreak scale and spread indicate sub-95% MMR coverage across multiple regions.",
+            "Clustering in specific communities (e.g., border regions, religious groups, mobile populations)."
+          ]
+        },
+        {
+          "heading": "OPERATIONAL NEED",
+          "content": [
+            "Targeted vaccination campaigns (ring/block)“Dose zero” strategies in outbreak zones."
+          ]
+        },
+        {
+          "heading": "MORTALITY SIGNAL (SEVERITY INDICATOR)",
+          "content": [
+            "115 deaths total, heavily concentrated in:",
+            "Guatemala (53)",
+            "Mexico (50)",
+            "United States (8)",
+            "Canada (2)",
+            "Bolivia (1)",
+            "Peru (1)",
+            "Indicates severe disease burden in under- immunized populations.",
+            "Pediatric mortality (esp. <1 year) signals immunity gaps in vulnerable groups."
+          ]
+        },
+        {
+          "heading": "UPDATES",
+          "content": [
+            "US had the most new cases reported this week (299) and has become the third largest outbreak in the region, surpassing Canada.",
+            "For the third week, Canada reported no new cases.",
+            "PAHO’s meeting to review regional measles, rubella, and congenital rubella syndrome status 10-13 November 2026."
+          ]
+        },
+        {
+          "heading": "OPERATIONAL IMPLICATION",
+          "content": [
+            "Increased international scrutiny.",
+            "Need for coordinated regional response Increased vaccinations"
+          ]
+        }
+      ],
+      "narrative_text_clean": "The data presented on this page is preliminary.  Information has been compiled from individual countries, international organizations, health ministries and departments, news and media reports\n[TYPE OF PUBLIC HEALTH EMERGENCY]\nLARGE MULTINATIONAL MEASLES OUTBREAK Between Epidemiological Weeks (EW) 1–53 of 2025 and EW 42 of 2026, a total of 73,085 measles cases and 115 deaths were reported across the Region of the Americas, affecting 17+ countries and the Caribbean.\nCases were distributed as follows: Argentina (37), Belize (59), Bolivia (722 and 1 death), Brazil (99), Canada (6,588) and 2 deaths), Chile (2), Colombia (17), Costa Rica (6), El Salvador (59), Guatemala (34,757 and 53 deaths), Honduras (15) Mexico (20,375 and 50 deaths), Panama (12), Paraguay (50), Peru (2,854 and 1 death) the United States (7368 and 8 deaths), Uruguay (15), and the Caribbean (45).\nThis regional total underscores sustained, widespread transmission, with the largest burdens concentrated in Guatemala, Mexico, the United States and Peru. Mortality is driven primarily by outbreaks in Guatemala, Mexico, and the US.\n[VACCINATION COVERAGE GAPS]\nOutbreak scale and spread indicate sub-95% MMR coverage across multiple regions.\nClustering in specific communities (e.g., border regions, religious groups, mobile populations).\n[OPERATIONAL NEED]\nTargeted vaccination campaigns (ring/block)“Dose zero” strategies in outbreak zones.\n[MORTALITY SIGNAL (SEVERITY INDICATOR)]\n115 deaths total, heavily concentrated in:\nGuatemala (53)\nMexico (50)\nUnited States (8)\nCanada (2)\nBolivia (1)\nPeru (1)\nIndicates severe disease burden in under- immunized populations.\nPediatric mortality (esp. <1 year) signals immunity gaps in vulnerable groups.\n[UPDATES]\nUS had the most new cases reported this week (299) and has become the third largest outbreak in the region, surpassing Canada.\nFor the third week, Canada reported no new cases.\nPAHO’s meeting to review regional measles, rubella, and congenital rubella syndrome status 10-13 November 2026.\n[OPERATIONAL IMPLICATION]\nIncreased international scrutiny.\nNeed for coordinated regional response Increased vaccinations",
+      "full_slide_text": "The data presented on this page is preliminary.  Information has been compiled from individual countries, international organizations, health ministries and departments, news and media reports\nBACKGROUND (2025 – 2026)\nTYPE OF PUBLIC HEALTH EMERGENCY: LARGE MULTINATIONAL MEASLES OUTBREAK\nBetween Epidemiological Weeks (EW) 1–53 of 2025 and EW 42 of 2026, a total of 73,085 measles cases and 115 deaths were reported across the Region of the Americas, affecting 17+ countries and the Caribbean.\nCases were distributed as follows: Argentina (37), Belize (59), Bolivia (722 and 1 death), Brazil (99), Canada (6,588)\nand 2 deaths), Chile (2), Colombia (17), Costa Rica (6), El Salvador (59), Guatemala (34,757 and 53 deaths), Honduras (15) Mexico (20,375 and 50 deaths), Panama (12), Paraguay (50), Peru (2,854 and 1 death) the United States (7368 and 8 deaths), Uruguay (15), and the Caribbean (45).\nThis regional total underscores sustained, widespread transmission, with the largest burdens concentrated in Guatemala, Mexico, the United States and Peru. Mortality is driven primarily by outbreaks in Guatemala, Mexico, and the US.\nVACCINATION COVERAGE GAPS\nOutbreak scale and spread indicate sub-95% MMR coverage across multiple regions.\nClustering in specific communities (e.g., border regions, religious groups, mobile populations).\nOPERATIONAL NEED: Targeted vaccination campaigns (ring/block)“Dose zero” strategies in outbreak zones.\nMORTALITY SIGNAL (SEVERITY INDICATOR)\n115 deaths total, heavily concentrated in:\nGuatemala (53)\nMexico (50)\nUnited States (8)\nCanada (2)\nBolivia (1)\nPeru (1)\nIndicates severe disease burden in under- immunized populations.\nPediatric mortality (esp. <1 year) signals immunity gaps in vulnerable groups.\nUPDATES\nUS had the most new cases reported this week (299) and has become the third largest outbreak in the region, surpassing Canada.\nFor the third week, Canada reported no new cases.\nPAHO’s meeting to review regional measles, rubella, and congenital rubella syndrome status 10-13 November 2026.\nOPERATIONAL IMPLICATION:\nIncreased international scrutiny.\nNeed for coordinated regional response\nIncreased vaccinations"
+    },
+    {
+      "slide_number": 3,
+      "slide_title": "MEASLES AND IMMUNE AMNESIA: HOW THE VIRUS ERASES IMMUNE MEMORY",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [],
+      "narrative_sections": [
+        {
+          "heading": "MEASLES AND IMMUNE AMNESIA",
+          "content": [
+            "HOW THE VIRUS ERASES IMMUNE MEMORY Measles can affect your health even after the fever and rash are gone.",
+            "The immune system remembers past infections and vaccinations. Measles can damage cells that hold those memories. This process is called “immune amnesia.”"
+          ]
+        },
+        {
+          "heading": "BEFORE MEASLES",
+          "content": [
+            "Past infections and vaccines help your body recognize germs and fight them faster next time."
+          ]
+        },
+        {
+          "heading": "DURING MEASLES",
+          "content": [
+            "Measles can infect and destroy some immune memory cells, weakening protection built over time."
+          ]
+        },
+        {
+          "heading": "AFTER RECOVERY",
+          "content": [
+            "Even after the rash clears, people may be more vulnerable to other infections for months or longer."
+          ]
+        },
+        {
+          "heading": "WHY IT MATTERS",
+          "content": [
+            "Preventing measles with the MMR vaccine also helps preserve protection against other diseases.",
+            "Immune amnesia is partial, varies by person, and does not mean every past vaccine stops working."
+          ]
+        },
+        {
+          "heading": "RESEARCH",
+          "content": [
+            "de Vries et al., PLoS Pathogens (2012)  •  Petrova et al., Science Immunology (2019)  •  Morales & Muñoz, JRSI (2021)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[MEASLES AND IMMUNE AMNESIA]\nHOW THE VIRUS ERASES IMMUNE MEMORY Measles can affect your health even after the fever and rash are gone.\nThe immune system remembers past infections and vaccinations. Measles can damage cells that hold those memories. This process is called “immune amnesia.”\n[BEFORE MEASLES]\nPast infections and vaccines help your body recognize germs and fight them faster next time.\n[DURING MEASLES]\nMeasles can infect and destroy some immune memory cells, weakening protection built over time.\n[AFTER RECOVERY]\nEven after the rash clears, people may be more vulnerable to other infections for months or longer.\n[WHY IT MATTERS]\nPreventing measles with the MMR vaccine also helps preserve protection against other diseases.\nImmune amnesia is partial, varies by person, and does not mean every past vaccine stops working.\n[RESEARCH]\nde Vries et al., PLoS Pathogens (2012)  •  Petrova et al., Science Immunology (2019)  •  Morales & Muñoz, JRSI (2021)",
+      "full_slide_text": "MEASLES AND IMMUNE AMNESIA: HOW THE VIRUS ERASES IMMUNE MEMORY\nMeasles can affect your health even after the fever and rash are gone.\nThe immune system remembers past infections and vaccinations. Measles can damage cells that hold those memories. This process is called “immune amnesia.”\n1\nBEFORE MEASLES\nPast infections and vaccines help your body recognize germs and fight them faster next time.\n2\nDURING MEASLES\nMeasles can infect and destroy some immune memory cells, weakening protection built over time.\n3\nAFTER RECOVERY\nEven after the rash clears, people may be more vulnerable to other infections for months or longer.\nWHY IT MATTERS: Preventing measles with the MMR vaccine also helps preserve protection against other diseases.\nImmune amnesia is partial, varies by person, and does not mean every past vaccine stops working.\nRESEARCH: de Vries et al., PLoS Pathogens (2012)  •  Petrova et al., Science Immunology (2019)  •  Morales & Muñoz, JRSI (2021)"
+    },
+    {
+      "slide_number": 4,
+      "slide_title": "NEWS UPDATES: US",
+      "slide_category": "news_and_jurisdiction_updates",
+      "has_text": true,
+      "geographies_mentioned": [
+        "South Carolina",
+        "Wisconsin",
+        "Ohio",
+        "Indiana",
+        "Kentucky",
+        "Minnesota",
+        "Washington"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "NEWS UPDATES",
+          "content": [
+            "US"
+          ]
+        },
+        {
+          "heading": "KENTUCKY",
+          "content": [
+            "MEASLES CASES INCREASE TO MORE THAN 200 IN ONGOING KENTUCKY OUTBREAK –NBC NEWS: The Kentucky Department for Public Health confirmed 201 cases of measles Thursday. At least 11 people have been hospitalized in the ongoing outbreak.  Health officials said most of the cases were identified primarily in close-knit, under-vaccinated communities in several counties, including 56 in Laurel County, 15 in Bath County and 4 in Jessamine County.  According to State Officials, 2026 marks the worst outbreak of measles since 1991. (10/29)"
+          ]
+        },
+        {
+          "heading": "MINNESOTA",
+          "content": [
+            "MINNESOTA'S 80 MEASLES CASES THIS YEAR ARE THE MOST SINCE 1990, HEALTH OFFICIALS SAY – CBS NEWS: Minnesota has recorded 80 measles cases this year, the most since 1990, as the count in Todd County has tripled in recent weeks, state health officials said Thursday. The Minnesota Department of Health said it has found 63 new cases in the past month. Todd County, home to roughly 25,000 people, accounts for 57 of the 80 cases. The county had 19 cases in mid-October. Everyone who has gotten sick so far has been unvaccinated, the department said. (Henderson,10/29)"
+          ]
+        },
+        {
+          "heading": "WISCONSIN",
+          "content": [
+            "MEASLES CASES CLIMB PAST 300 IN WISCONSIN SO FAR THIS YEAR – SPECTRUM NEWS 1: The Wisconsin Department of Health Services on Tuesday reported 25 new confirmed cases of measles in the state.  As of Oct. 27, Wisconsin DHS said the state had seen 335 cases of measles so far this year. According to health officials, 333 of those cases were in unvaccinated individuals. There have been seven hospitalizations and zero deaths. This is a stark increase from 2025, when DHS reported there were 36 total measles cases in the state. Measles has been confirmed or probable in 11 Wisconsin counties since Aug. 2026, per Wisconsin DHS data. (Ryan, Prouty, 10/27)"
+          ]
+        },
+        {
+          "heading": "OHIO",
+          "content": [
+            "OHIO MEASLES CASES NEAR 300 – OUTBREAK NEWS TODAY: The Ohio Department of Health has reported 296 measles cases across 24 counties so far in 2026. The 296 confirmed cases in 2026 to date is a 558% increase compared to the 45 total cases reported in all of 2025. Counties reporting the most cases include Geauga (54), Wayne (45), Ashtabula (47), and Medina (27). (Herriman. 10/29)"
+          ]
+        },
+        {
+          "heading": "INDIANA",
+          "content": [
+            "FIRST MEASLES CASE CONFIRMED IN KOSCIUSKO COUNTY AS INDIANA REPORTS 97 CASES - SOUTH BEND-ELKHART WNDU-TV:  The Indiana Department of Health reported Kosciusko County’s first confirmed measles case this week. Statewide, 97 cases have been reported, including 22 in LaGrange County and three in Elkhart County.",
+            "SOUTH CAROLINA’S MEASLES OUTBREAK JUMPED TO WASHINGTON STATE 5 TIMES IN 2 WEEK -  ARS TECHNICA: International travel used to be the main risk of measles cases in the us—not anymore. Since measles was declared eliminated in the US in 2000, the country’s occasional cases have come mainly from international travelers—visitors from far-flung places where the virus still spreads freely—or unvaccinated US residents who return from abroad with a highly infectious souvenir. But as vaccination rates have slipped nationwide in recent years and outbreaks grow bigger and more frequent, domestic travel now poses a greater risk than international incursions. In a study published this week in NEJM Evidence, Washington state health officials highlight that risk, detailing how an explosive outbreak in South Carolina reached their distant state through five distinct importation events over two weeks in January. In all, the introductions led to 26 cases among residents before officials stamped out the spread. (Mole, 10/27)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[NEWS UPDATES]\nUS\n[KENTUCKY]\nMEASLES CASES INCREASE TO MORE THAN 200 IN ONGOING KENTUCKY OUTBREAK –NBC NEWS: The Kentucky Department for Public Health confirmed 201 cases of measles Thursday. At least 11 people have been hospitalized in the ongoing outbreak.  Health officials said most of the cases were identified primarily in close-knit, under-vaccinated communities in several counties, including 56 in Laurel County, 15 in Bath County and 4 in Jessamine County.  According to State Officials, 2026 marks the worst outbreak of measles since 1991. (10/29)\n[MINNESOTA]\nMINNESOTA'S 80 MEASLES CASES THIS YEAR ARE THE MOST SINCE 1990, HEALTH OFFICIALS SAY – CBS NEWS: Minnesota has recorded 80 measles cases this year, the most since 1990, as the count in Todd County has tripled in recent weeks, state health officials said Thursday. The Minnesota Department of Health said it has found 63 new cases in the past month. Todd County, home to roughly 25,000 people, accounts for 57 of the 80 cases. The county had 19 cases in mid-October. Everyone who has gotten sick so far has been unvaccinated, the department said. (Henderson,10/29)\n[WISCONSIN]\nMEASLES CASES CLIMB PAST 300 IN WISCONSIN SO FAR THIS YEAR – SPECTRUM NEWS 1: The Wisconsin Department of Health Services on Tuesday reported 25 new confirmed cases of measles in the state.  As of Oct. 27, Wisconsin DHS said the state had seen 335 cases of measles so far this year. According to health officials, 333 of those cases were in unvaccinated individuals. There have been seven hospitalizations and zero deaths. This is a stark increase from 2025, when DHS reported there were 36 total measles cases in the state. Measles has been confirmed or probable in 11 Wisconsin counties since Aug. 2026, per Wisconsin DHS data. (Ryan, Prouty, 10/27)\n[OHIO]\nOHIO MEASLES CASES NEAR 300 – OUTBREAK NEWS TODAY: The Ohio Department of Health has reported 296 measles cases across 24 counties so far in 2026. The 296 confirmed cases in 2026 to date is a 558% increase compared to the 45 total cases reported in all of 2025. Counties reporting the most cases include Geauga (54), Wayne (45), Ashtabula (47), and Medina (27). (Herriman. 10/29)\n[INDIANA]\nFIRST MEASLES CASE CONFIRMED IN KOSCIUSKO COUNTY AS INDIANA REPORTS 97 CASES - SOUTH BEND-ELKHART WNDU-TV:  The Indiana Department of Health reported Kosciusko County’s first confirmed measles case this week. Statewide, 97 cases have been reported, including 22 in LaGrange County and three in Elkhart County.\nSOUTH CAROLINA’S MEASLES OUTBREAK JUMPED TO WASHINGTON STATE 5 TIMES IN 2 WEEK -  ARS TECHNICA: International travel used to be the main risk of measles cases in the us—not anymore. Since measles was declared eliminated in the US in 2000, the country’s occasional cases have come mainly from international travelers—visitors from far-flung places where the virus still spreads freely—or unvaccinated US residents who return from abroad with a highly infectious souvenir. But as vaccination rates have slipped nationwide in recent years and outbreaks grow bigger and more frequent, domestic travel now poses a greater risk than international incursions. In a study published this week in NEJM Evidence, Washington state health officials highlight that risk, detailing how an explosive outbreak in South Carolina reached their distant state through five distinct importation events over two weeks in January. In all, the introductions led to 26 cases among residents before officials stamped out the spread. (Mole, 10/27)",
+      "full_slide_text": "NEWS UPDATES: US\nKENTUCKY\nMEASLES CASES INCREASE TO MORE THAN 200 IN ONGOING KENTUCKY OUTBREAK –NBC NEWS: The Kentucky Department for Public Health confirmed 201 cases of measles Thursday. At least 11 people have been hospitalized in the ongoing outbreak.  Health officials said most of the cases were identified primarily in close-knit, under-vaccinated communities in several counties, including 56 in Laurel County, 15 in Bath County and 4 in Jessamine County.  According to State Officials, 2026 marks the worst outbreak of measles since 1991. (10/29)\nMINNESOTA\nMINNESOTA'S 80 MEASLES CASES THIS YEAR ARE THE MOST SINCE 1990, HEALTH OFFICIALS SAY – CBS NEWS: Minnesota has recorded 80 measles cases this year, the most since 1990, as the count in Todd County has tripled in recent weeks, state health officials said Thursday. The Minnesota Department of Health said it has found 63 new cases in the past month. Todd County, home to roughly 25,000 people, accounts for 57 of the 80 cases. The county had 19 cases in mid-October. Everyone who has gotten sick so far has been unvaccinated, the department said. (Henderson,10/29)\nWISCONSIN\nMEASLES CASES CLIMB PAST 300 IN WISCONSIN SO FAR THIS YEAR – SPECTRUM NEWS 1: The Wisconsin Department of Health Services on Tuesday reported 25 new confirmed cases of measles in the state.  As of Oct. 27, Wisconsin DHS said the state had seen 335 cases of measles so far this year. According to health officials, 333 of those cases were in unvaccinated individuals. There have been seven hospitalizations and zero deaths. This is a stark increase from 2025, when DHS reported there were 36 total measles cases in the state. Measles has been confirmed or probable in 11 Wisconsin counties since Aug. 2026, per Wisconsin DHS data. (Ryan, Prouty, 10/27)\nOHIO\nOHIO MEASLES CASES NEAR 300 – OUTBREAK NEWS TODAY: The Ohio Department of Health has reported 296 measles cases across 24 counties so far in 2026. The 296 confirmed cases in 2026 to date is a 558% increase compared to the 45 total cases reported in all of 2025. Counties reporting the most cases include Geauga (54), Wayne (45), Ashtabula (47), and Medina (27). (Herriman. 10/29)\nINDIANA\nFIRST MEASLES CASE CONFIRMED IN KOSCIUSKO COUNTY AS INDIANA REPORTS 97 CASES - SOUTH BEND-ELKHART WNDU-TV:  The Indiana Department of Health reported Kosciusko County’s first confirmed measles case this week. Statewide, 97 cases have been reported, including 22 in LaGrange County and three in Elkhart County.\nSOUTH CAROLINA’S MEASLES OUTBREAK JUMPED TO WASHINGTON STATE 5 TIMES IN 2 WEEK -  ARS TECHNICA: International travel used to be the main risk of measles cases in the us—not anymore. Since measles was declared eliminated in the US in 2000, the country’s occasional cases have come mainly from international travelers—visitors from far-flung places where the virus still spreads freely—or unvaccinated US residents who return from abroad with a highly infectious souvenir. But as vaccination rates have slipped nationwide in recent years and outbreaks grow bigger and more frequent, domestic travel now poses a greater risk than international incursions. In a study published this week in NEJM Evidence, Washington state health officials highlight that risk, detailing how an explosive outbreak in South Carolina reached their distant state through five distinct importation events over two weeks in January. In all, the introductions led to 26 cases among residents before officials stamped out the spread. (Mole, 10/27)"
+    },
+    {
+      "slide_number": 5,
+      "slide_title": "US Measles Outlook & State Summary",
+      "slide_category": "us_national_outlook",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "Texas",
+        "New Mexico",
+        "Kansas",
+        "Oklahoma",
+        "Arizona",
+        "Utah",
+        "South Carolina",
+        "Pennsylvania",
+        "Wisconsin",
+        "Ohio",
+        "New York",
+        "Indiana",
+        "Kentucky",
+        "Minnesota",
+        "Virginia",
+        "Florida",
+        "California",
+        "Washington",
+        "Oregon",
+        "Michigan",
+        "Montana",
+        "North Dakota",
+        "Colorado",
+        "North Carolina",
+        "Iowa",
+        "Maryland",
+        "Georgia",
+        "Illinois",
+        "Missouri",
+        "Tennessee",
+        "Idaho"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "Total: 4,883"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "17% - Under 5 years 42% - 5-19 years 41% - 20+ years Less than 1% - Unknown 96% of all cases were unvaccinated or had unknown vaccination status, 2% had 1 MMR dose, and 2% had 2 MMR doses.",
+            "11% of all cases required hospitalization"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "16% - Under 5 years 5% - 5-19 years 14% - 20+ years 3% - Unknown"
+          ]
+        },
+        {
+          "heading": "NOTE",
+          "content": [
+            "The data presented on this page is preliminary. Information has been compiled from state and local health departments, news media reports, the CDC and the International Vaccine Access Center – US Measles Tracker. The numbers include confirmed and probable cases.",
+            "An outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked."
+          ]
+        },
+        {
+          "heading": "MEASLES CASES – AS OF  1 NOVEMBER 2026",
+          "content": [
+            "Total: 2289"
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "18% - Under 5",
+            "6% - 5-19 years of  age 12% - 20+ years of age 0% - Unknown 93% of all cases were unvaccinated or had unknown vaccination status, 3% had 1 MMR dose, and 4% had 2 MMR doses.",
+            "11% of all cases required hospitalization."
+          ]
+        },
+        {
+          "heading": "AGES",
+          "content": [
+            "18% - Under 5",
+            "6% - 5-19 years of  age 12% - 20+ years of age 0% - Unknown."
+          ]
+        },
+        {
+          "heading": "STATE CASES DEATHS",
+          "content": [
+            "NEW CONFIRMED 2025+2026 CONFIRMED 2026 PROBABLE 2026 CONFIRMED 2025 PROBABLE 2025 2026 2025",
+            "2025 CASES 2,289 CONFIRMED + 4 PROBABLE  AND 3 DEATHS 2025 - 2026 CASES 7172 CONFIRMED  +32 PROBABLE CASES AND 8 DEATHS 2026 CASES 4883 CONFIRMED +28 PROBABLE 5 DEATHS"
+          ]
+        }
+      ],
+      "narrative_text_clean": "Total: 4,883\n[AGES]\n17% - Under 5 years 42% - 5-19 years 41% - 20+ years Less than 1% - Unknown 96% of all cases were unvaccinated or had unknown vaccination status, 2% had 1 MMR dose, and 2% had 2 MMR doses.\n11% of all cases required hospitalization\n[AGES]\n16% - Under 5 years 5% - 5-19 years 14% - 20+ years 3% - Unknown\n[NOTE]\nThe data presented on this page is preliminary. Information has been compiled from state and local health departments, news media reports, the CDC and the International Vaccine Access Center – US Measles Tracker. The numbers include confirmed and probable cases.\nAn outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked.\n[MEASLES CASES – AS OF  1 NOVEMBER 2026]\nTotal: 2289\n[AGES]\n18% - Under 5\n6% - 5-19 years of  age 12% - 20+ years of age 0% - Unknown 93% of all cases were unvaccinated or had unknown vaccination status, 3% had 1 MMR dose, and 4% had 2 MMR doses.\n11% of all cases required hospitalization.\n[AGES]\n18% - Under 5\n6% - 5-19 years of  age 12% - 20+ years of age 0% - Unknown.\n[STATE CASES DEATHS]\nNEW CONFIRMED 2025+2026 CONFIRMED 2026 PROBABLE 2026 CONFIRMED 2025 PROBABLE 2025 2026 2025\n2025 CASES 2,289 CONFIRMED + 4 PROBABLE  AND 3 DEATHS 2025 - 2026 CASES 7172 CONFIRMED  +32 PROBABLE CASES AND 8 DEATHS 2026 CASES 4883 CONFIRMED +28 PROBABLE 5 DEATHS",
+      "full_slide_text": "2026\nTotal: 4,883\nAGES:\n17% - Under 5 years\n42% - 5-19 years\n41% - 20+ years\nLess than 1% - Unknown\n96% of all cases were unvaccinated or had unknown vaccination status, 2% had 1 MMR dose, and 2% had 2 MMR doses.\n11% of all cases required hospitalization\nAGES:\n16% - Under 5 years\n5% - 5-19 years\n14% - 20+ years\n3% - Unknown\nOUTBREAKS\nNOTE: The data presented on this page is preliminary. Information has been compiled from state and local health departments, news media reports, the CDC and the International Vaccine Access Center – US Measles Tracker. The numbers include confirmed and probable cases.\nAn outbreak of measles is defined as three or more laboratory-confirmed cases that are temporally related and epidemiologically or virologically linked.\nSMALL OUTBREAK (3-9)\nMEDIUM OUTBREAK (10 - 49)\nLARGE OUTBREAK (50 OR MORE)\nMEASLES CASES – AS OF  1 NOVEMBER 2026\n2025\nTotal: 2289\nAGES:\n18% - Under 5\n6% - 5-19 years of  age\n12% - 20+ years of age\n0% - Unknown\n93% of all cases were unvaccinated or had unknown vaccination status, 3% had 1 MMR dose, and 4% had 2 MMR doses.\n11% of all cases required hospitalization.\nAGES:\n18% - Under 5\n6% - 5-19 years of  age\n12% - 20+ years of age\n0% - Unknown.\nSTATE CASES DEATHS\nNEW CONFIRMED 2025+2026 CONFIRMED 2026 PROBABLE 2026 CONFIRMED 2025 PROBABLE 2025 2026 2025\n2025 CASES\n2,289 CONFIRMED + 4 PROBABLE  AND 3 DEATHS\n2025 - 2026 CASES\n7172 CONFIRMED  +32 PROBABLE CASES AND 8 DEATHS\nAZ\nNM\nUT\nTX\nSC\nFL\n2026 CASES\n4883 CONFIRMED +28 PROBABLE\n5 DEATHS\nPENNSYLVANIA 88 1442 1426 16 5\nSOUTH CAROLINA 0 1004 671 333\nUTAH 0 724 527 197\nWISCONSIN 82 417 381 11 36\nOHIO 36 341 296 45\nKENTUCKY 4 215 201 14 1\nTEXAS 0 997 192 805 2\nVIRGINIA 0 186 180 6\nNEW YORK 8 198 170 28\nFLORIDA 0 155 148 14 7\nARIZONA 0 345 123 222\nINDIANA 30 108 97 11\nMINNESOTA 37 106 80 26\nMARYLAND 3 69 66 3\nOREGON 0 61 60 1\nCALIFORNIA 0 86 60 26\nWASHINGTON 0 70 58 12\nIOWA 2 51 42 9\nNORTH DAKOTA 0 74 38 36\nCOLORADO 0 61 26 35\nGEORGIA 4 36 26 10\nDELAWARE 0 25 25 0\nNORTH CAROLINA 0 25 23 2\nILLINOIS 0 38 24 14\nNEW MEXICO 0 119 19 100 1\nMICHIGAN 3 53 23 30\nMISSOURI 0 25 18 7\nSOUTH DAKOTA 0 27 11 16\nIDAHO 0 24 10 14\nTENNESSEE 0 17 9 8\nNEW YORK CITY 1 28 8 20\nWYOMING 0 21 6 15\nMAINE 0 6 6 0\nKANSAS 0 96 5 91\nMONTANA 0 41 5 36\nCONNECTICUT 0 4 3 1\nMASSACHUSETTS 0 2 2 0\nNEW JERSEY 0 14 2 12\nRHODE ISLAND 0 3 2 1\nWEST VIRGINIA 0 2 2 0\nALABAMA 0 3 2 1\nALASKA 0 5 1 4\nDISTRICT OF COLUMBIA 0 1 1 0\nLOUISIANA 0 4 1 3\nNEBRASKA 0 6 1 5\nOKLAHOMA 0 18 1 17 3\nVERMONT 0 3 1 2\nARKANSAS 0 8 0 8\nHAWAII 0 2 0 2\nNEVADA 0 2 0 2\nTOTALS 299 7368 5079 25 2289 4 5 3\nOH\nPA\nVA\nWI\nKY\nNY\nCO\nWA\nOR\nCA\nKS\nND"
+    },
+    {
+      "slide_number": 6,
+      "slide_title": "UNITED STATES – MEASLES UPDATE",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "United States",
+        "Pennsylvania",
+        "Wisconsin",
+        "Ohio",
+        "New York",
+        "Indiana",
+        "Kentucky",
+        "Minnesota"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "UNITED STATES – MEASLES UPDATE",
+          "content": [
+            "Changes in PA, WI, OH, NY and KY from news and health department reports — October 24 –24, 2026"
+          ]
+        },
+        {
+          "heading": "STATE LAST REPORT LATEST CHANGE WHAT'S NEW",
+          "content": [
+            "Pennsylvania 1,338  (Oct. 23) 1,426  (Oct. 30) +88  (+6.85%) Lancaster County is at 493 case while Mifflin is at 205.",
+            "Wisconsin 299  (Oct. 23) 381  (Oct.30) +82  (+27.4%) Chippewa cluster 33 (+5) cases; Lafayette is now reporting 115 (+12) cases and Grant 139 (+62).",
+            "Ohio 260  (Oct. 22) 296 (Oct 29) +36  (+13.85%) 22 of the 36 new cases are from Pike County. 24 counties are now reporting cases.",
+            "New York 162  (Oct. 17) 170  (Oct. 17) +8  (4.9%) EO expires Nov. 4",
+            "Kentucky 197  (Oct. 16) 201  (Oct.. 30) +4 (+2.03%) Hospitalizations rose to 11(+1);  new cases remain low.",
+            "Indiana 67 (Oct. 23) 97 (Oct. 30) +30 (44.78%) LaGrange County 22 cases, Adams County 17 and Wayne County 16. Cases were also listed in Jay, Jennings and Noble counties.",
+            "Minnesota 43 (Oct. 23) 80 (Oct. 30) +37 (86.05%) Todd County accounted for 57 cases, up from 19 two weeks earlier, with 6 more in Fillmore County. All but two cases were in people who had not received two MMR doses, and 71% are children under 18.",
+            "CASE GROWTH SINCE LAST REPORT (%)",
+            "Intervals: PA, WI, KY from Oct. 16; OH Oct. 15–22; NY Oct. 18–17 (dashboard).",
+            "U.S. TOTALS (CDC, OCT. 29) confirmed U.S. cases in 2026 new cases reported this week",
+            "• utbreaks in 2026; 96% of cases outbreak-linked deaths CDC has confirmed (3rd confirmed Oct. 20)",
+            "Pennsylvania accounts for about 29% of U.S. cases."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "CDC MEASLES CASES AND OUTBREAKS   ·   STATE SOURCES CITED ON EACH STATE SLIDE"
+          ]
+        },
+        {
+          "heading": "NOTE",
+          "content": [
+            "THE VMOC NUMBERS DIFFER FROM CDC BECAUSE OUR REPORTING PERIOD IS FROM SUNDAY–SATURDAY"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[UNITED STATES – MEASLES UPDATE]\nChanges in PA, WI, OH, NY and KY from news and health department reports — October 24 –24, 2026\n[STATE LAST REPORT LATEST CHANGE WHAT'S NEW]\nPennsylvania 1,338  (Oct. 23) 1,426  (Oct. 30) +88  (+6.85%) Lancaster County is at 493 case while Mifflin is at 205.\nWisconsin 299  (Oct. 23) 381  (Oct.30) +82  (+27.4%) Chippewa cluster 33 (+5) cases; Lafayette is now reporting 115 (+12) cases and Grant 139 (+62).\nOhio 260  (Oct. 22) 296 (Oct 29) +36  (+13.85%) 22 of the 36 new cases are from Pike County. 24 counties are now reporting cases.\nNew York 162  (Oct. 17) 170  (Oct. 17) +8  (4.9%) EO expires Nov. 4\nKentucky 197  (Oct. 16) 201  (Oct.. 30) +4 (+2.03%) Hospitalizations rose to 11(+1);  new cases remain low.\nIndiana 67 (Oct. 23) 97 (Oct. 30) +30 (44.78%) LaGrange County 22 cases, Adams County 17 and Wayne County 16. Cases were also listed in Jay, Jennings and Noble counties.\nMinnesota 43 (Oct. 23) 80 (Oct. 30) +37 (86.05%) Todd County accounted for 57 cases, up from 19 two weeks earlier, with 6 more in Fillmore County. All but two cases were in people who had not received two MMR doses, and 71% are children under 18.\nCASE GROWTH SINCE LAST REPORT (%)\nIntervals: PA, WI, KY from Oct. 16; OH Oct. 15–22; NY Oct. 18–17 (dashboard).\nU.S. TOTALS (CDC, OCT. 29) confirmed U.S. cases in 2026 new cases reported this week\n• utbreaks in 2026; 96% of cases outbreak-linked deaths CDC has confirmed (3rd confirmed Oct. 20)\nPennsylvania accounts for about 29% of U.S. cases.\n[SOURCES]\nCDC MEASLES CASES AND OUTBREAKS   ·   STATE SOURCES CITED ON EACH STATE SLIDE\n[NOTE]\nTHE VMOC NUMBERS DIFFER FROM CDC BECAUSE OUR REPORTING PERIOD IS FROM SUNDAY–SATURDAY",
+      "full_slide_text": "UNITED STATES – MEASLES UPDATE\nChanges in PA, WI, OH, NY and KY from news and health department reports — October 24 –24, 2026\nDATA CURRENT 1 NOV 2026\nSTATE LAST REPORT LATEST CHANGE WHAT'S NEW\nPennsylvania 1,338  (Oct. 23) 1,426  (Oct. 30) +88  (+6.85%) Lancaster County is at 493 case while Mifflin is at 205.\nWisconsin 299  (Oct. 23) 381  (Oct.30) +82  (+27.4%) Chippewa cluster 33 (+5) cases; Lafayette is now reporting 115 (+12) cases and Grant 139 (+62).\nOhio 260  (Oct. 22) 296 (Oct 29) +36  (+13.85%) 22 of the 36 new cases are from Pike County. 24 counties are now reporting cases.\nNew York 162  (Oct. 17) 170  (Oct. 17) +8  (4.9%) EO expires Nov. 4\nKentucky 197  (Oct. 16) 201  (Oct.. 30) +4 (+2.03%) Hospitalizations rose to 11(+1);  new cases remain low.\nIndiana 67 (Oct. 23) 97 (Oct. 30) +30 (44.78%) LaGrange County 22 cases, Adams County 17 and Wayne County 16. Cases were also listed in Jay, Jennings and Noble counties.\nMinnesota 43 (Oct. 23) 80 (Oct. 30) +37 (86.05%) Todd County accounted for 57 cases, up from 19 two weeks earlier, with 6 more in Fillmore County. All but two cases were in people who had not received two MMR doses, and 71% are children under 18.\nCASE GROWTH SINCE LAST REPORT (%)\nIntervals: PA, WI, KY from Oct. 16; OH Oct. 15–22; NY Oct. 18–17 (dashboard).\nU.S. TOTALS (CDC, OCT. 29)\n4,852\nconfirmed U.S. cases in 2026\n+264\nnew cases reported this week\n43\noutbreaks in 2026; 96% of cases outbreak-linked\n3\ndeaths CDC has confirmed (3rd confirmed Oct. 20)\nPennsylvania accounts for about 29% of U.S. cases.\nSOURCES:  CDC MEASLES CASES AND OUTBREAKS   ·   STATE SOURCES CITED ON EACH STATE SLIDE\nNOTE: THE VMOC NUMBERS DIFFER FROM CDC BECAUSE OUR REPORTING PERIOD IS FROM SUNDAY–SATURDAY"
+    },
+    {
+      "slide_number": 7,
+      "slide_title": "PENNSYLVANIA MEASLES OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Pennsylvania"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "PENNSYLVANIA MEASLES OUTBREAK",
+          "content": [
+            "Cases reach 1,426 in 44 counties; reporting window Oct.  24–30, 2026"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "30 OCT 2026"
+          ]
+        },
+        {
+          "heading": "CONFIRMED CASES",
+          "content": [
+            "▲ +88 SINCE OCT. 23 (1,338) cumulative hospitalizations (~19%)",
+            "DOH-confirmed deaths (+1 under review) counties affected (+1, Crawford)",
+            "<1% vaccinated (4 of 1,426)"
+          ]
+        },
+        {
+          "heading": "OCT 23",
+          "content": [
+            "1,338 cases; 247 hospitalizations. Lancaster 455, Mifflin 194."
+          ]
+        },
+        {
+          "heading": "OCT 26",
+          "content": [
+            "1360 cases (+22); 258 hospitalizations."
+          ]
+        },
+        {
+          "heading": "OCT 28",
+          "content": [
+            "1,398 cases (+38); 265 hospitalizations.."
+          ]
+        },
+        {
+          "heading": "OCT 30",
+          "content": [
+            "1,426 cases (+28) in 44 counties; 268 hospitalizations. Lancaster County 493 cases; Mifflin County 205."
+          ]
+        },
+        {
+          "heading": "OUTBREAK CONTEXT",
+          "content": [
+            "1,426confirmed cases across 44 counties; Lancaster County (493) remains the epicenter.",
+            "Weekly increase: 6.85% (1,338 → 1,338), up from 6.2% the week before.",
+            "About 28% of the 5,076 U.S cases as of 30 October"
+          ]
+        },
+        {
+          "heading": "SEVERITY & HOSPITALIZATIONS",
+          "content": [
+            "268  cumulative hospitalizations (+13 since Oct. 23) — about 1 in 5 cases.",
+            "5 confirmed deaths, including 2 infants in Lancaster County.",
+            "Franklin County death still under DOH review.",
+            "DOH dashboard now shows hospitalization rates by age group."
+          ]
+        },
+        {
+          "heading": "MEASLES IN PREGNANCY",
+          "content": [
+            "66 pregnant women have had measles since April.",
+            "Doctors report at least 6 babies born with congenital measles; state law bars releasing an exact count.",
+            "Exposed, non-immune pregnant people should get IVIG within 6 days.",
+            "Non-immune mothers should get MMR right after delivery."
+          ]
+        },
+        {
+          "heading": "VACCINATION & RESPONSE",
+          "content": [
+            "10,676+ MMR doses given by DOH in 2026.",
+            "349,860 MMR doses administered state ide/all providers 2026.",
+            "53,296+ provider doses in  October (vs. ~25,000 in a typical month).",
+            "Early \"zero dose\" advised for infants 6–11 months in sustained-transmission counties."
+          ]
+        },
+        {
+          "heading": "BOTTOM LINE",
+          "content": [
+            "Pennsylvania added 88 cases this week to reach  =1,426  in 44 counties, and weekly growth slowed to 6%.  66 pregnant women have been infected and congenital measles is being reported, making prenatal screening and post-exposure IVIG priorities."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "PA DOH UPDATE (OCT 30)"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[PENNSYLVANIA MEASLES OUTBREAK]\nCases reach 1,426 in 44 counties; reporting window Oct.  24–30, 2026\n[DATA CURRENT]\n30 OCT 2026\n[CONFIRMED CASES]\n▲ +88 SINCE OCT. 23 (1,338) cumulative hospitalizations (~19%)\nDOH-confirmed deaths (+1 under review) counties affected (+1, Crawford)\n<1% vaccinated (4 of 1,426)\n[OCT 23]\n1,338 cases; 247 hospitalizations. Lancaster 455, Mifflin 194.\n[OCT 26]\n1360 cases (+22); 258 hospitalizations.\n[OCT 28]\n1,398 cases (+38); 265 hospitalizations..\n[OCT 30]\n1,426 cases (+28) in 44 counties; 268 hospitalizations. Lancaster County 493 cases; Mifflin County 205.\n[OUTBREAK CONTEXT]\n1,426confirmed cases across 44 counties; Lancaster County (493) remains the epicenter.\nWeekly increase: 6.85% (1,338 → 1,338), up from 6.2% the week before.\nAbout 28% of the 5,076 U.S cases as of 30 October\n[SEVERITY & HOSPITALIZATIONS]\n268  cumulative hospitalizations (+13 since Oct. 23) — about 1 in 5 cases.\n5 confirmed deaths, including 2 infants in Lancaster County.\nFranklin County death still under DOH review.\nDOH dashboard now shows hospitalization rates by age group.\n[MEASLES IN PREGNANCY]\n66 pregnant women have had measles since April.\nDoctors report at least 6 babies born with congenital measles; state law bars releasing an exact count.\nExposed, non-immune pregnant people should get IVIG within 6 days.\nNon-immune mothers should get MMR right after delivery.\n[VACCINATION & RESPONSE]\n10,676+ MMR doses given by DOH in 2026.\n349,860 MMR doses administered state ide/all providers 2026.\n53,296+ provider doses in  October (vs. ~25,000 in a typical month).\nEarly \"zero dose\" advised for infants 6–11 months in sustained-transmission counties.\n[BOTTOM LINE]\nPennsylvania added 88 cases this week to reach  =1,426  in 44 counties, and weekly growth slowed to 6%.  66 pregnant women have been infected and congenital measles is being reported, making prenatal screening and post-exposure IVIG priorities.\n[SOURCES]\nPA DOH UPDATE (OCT 30)",
+      "full_slide_text": "PENNSYLVANIA MEASLES OUTBREAK\nCases reach 1,426 in 44 counties; reporting window Oct.  24–30, 2026\nDATA CURRENT: 30 OCT 2026\n1,426\nCONFIRMED CASES\n▲ +88 SINCE OCT. 23 (1,338)\n268\ncumulative hospitalizations (~19%)\n5\nDOH-confirmed deaths (+1 under review)\n44\ncounties affected (+1, Crawford)\n<1%\nvaccinated (4 of 1,426)\nWHAT CHANGED THIS WEEK\nOCT 23\n1,338 cases; 247 hospitalizations. Lancaster 455, Mifflin 194.\nOCT 26\n1360 cases (+22); 258 hospitalizations.\nOCT 28\n1,398 cases (+38); 265 hospitalizations..\nOCT 30\n1,426 cases (+28) in 44 counties; 268 hospitalizations. Lancaster County 493 cases; Mifflin County 205.\nOUTBREAK CONTEXT\n1,426confirmed cases across 44 counties; Lancaster County (493) remains the epicenter.\nWeekly increase: 6.85% (1,338 → 1,338), up from 6.2% the week before.\nAbout 28% of the 5,076 U.S cases as of 30 October\nSEVERITY & HOSPITALIZATIONS\n268  cumulative hospitalizations (+13 since Oct. 23) — about 1 in 5 cases.\n5 confirmed deaths, including 2 infants in Lancaster County.\nFranklin County death still under DOH review.\nDOH dashboard now shows hospitalization rates by age group.\nMEASLES IN PREGNANCY\n66 pregnant women have had measles since April.\nDoctors report at least 6 babies born with congenital measles; state law bars releasing an exact count.\nExposed, non-immune pregnant people should get IVIG within 6 days.\nNon-immune mothers should get MMR right after delivery.\nVACCINATION & RESPONSE\n10,676+ MMR doses given by DOH in 2026.\n349,860 MMR doses administered state ide/all providers 2026.\n53,296+ provider doses in  October (vs. ~25,000 in a typical month).\nEarly \"zero dose\" advised for infants 6–11 months in sustained-transmission counties.\nOPERATIONAL\nCONSIDERATIONS\nRAPID CASE FINDING & ISOLATION\nPRENATAL SCREENING & IVIG ACCESS\nEXPAND MMR ACCESS\nCOORDINATE CDC FIELD SUPPORT\nBOTTOM LINE\nPennsylvania added 88 cases this week to reach  =1,426  in 44 counties, and weekly growth slowed to 6%.  66 pregnant women have been infected and congenital measles is being reported, making prenatal screening and post-exposure IVIG priorities.\nSOURCES:  PA DOH UPDATE (OCT 30)\nPA MEASLES DASHBOARD"
+    },
+    {
+      "slide_number": 8,
+      "slide_title": "PENNSYLVANIA (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Pennsylvania"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "PENNSYLVANIA (2026)",
+          "content": [
+            "1,426 CASES (+88 since Oct. 23)",
+            "268  HOSPITALIZATIONS 5  DEATHS"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "PA DOH UPDATE (OCT 30)"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "30 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[PENNSYLVANIA (2026)]\n1,426 CASES (+88 since Oct. 23)\n268  HOSPITALIZATIONS 5  DEATHS\n[SOURCES]\nPA DOH UPDATE (OCT 30)\n[DATA CURRENT]\n30 OCT 2026",
+      "full_slide_text": "PENNSYLVANIA (2026)\n1,426 CASES\n(+88 since Oct. 23)\n268  HOSPITALIZATIONS\n(18.8%)\n5  DEATHS\nSOURCES:  PA DOH UPDATE (OCT 30)\nPA MEASLES DASHBOARD\nDATA CURRENT: 30 OCT 2026"
+    },
+    {
+      "slide_number": 9,
+      "slide_title": "WISCONSIN MEASLES OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Utah",
+        "South Carolina",
+        "Pennsylvania",
+        "Wisconsin",
+        "Iowa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "WISCONSIN MEASLES OUTBREAK",
+          "content": [
+            "Count reaches 392; Southwest Outbreak surges; Chippewa cluster grows; first Maquette County case — reporting window Oct. 23-30, 2026"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "30 OCT 2026",
+            "▲ +82 SINCE OCT. 23 (299) southwest outbreak (336 confirmed + 6 probable) deaths reported Chippewa County (up from 5) hospitalizations (as of Oct. 30)"
+          ]
+        },
+        {
+          "heading": "OCT 30",
+          "content": [
+            "337 confirmed cases and 6 probable cases – Grant, Iowa, Lafayette, Vernon, and Richland  ongoing investigation indicates that measles is spreading locally."
+          ]
+        },
+        {
+          "heading": "CHIPPEWA COUNTY",
+          "content": [
+            "Travel-related cluster rose from 28 to 33 confirmed"
+          ]
+        },
+        {
+          "heading": "OUTBREAK CONTEXT",
+          "content": [
+            "Wisconsin’s outbreak is the fourth largest outbreak in the US behind  Pennsylvania, South Carolina and Utah.",
+            "381 confirmed cases — Wisconsin's largest outbreak since 1990 (36 cases in all of 2025).",
+            "Southwest outbreak (Grant, Iowa, Lafayette, Vernon, Richland): 336 confirmed, 6 probable.",
+            "Originally travel-related clusters, now with ongoing community spread, not linked to the southwest: Chippewa 33"
+          ]
+        },
+        {
+          "heading": "SEVERITY & SURVEILLANCE",
+          "content": [
+            "8 hospitalized as of Oct. 30 (up from 6).",
+            "No deaths reported.",
+            "389 of 392 cases were unvaccinated (as of Oct. 30)."
+          ]
+        },
+        {
+          "heading": "DATA NOTES",
+          "content": [
+            "DHS 392 (381 confirmed + 11 probable)",
+            "Chippewa jumped from 28 to 33 cases.",
+            "Southwest outbreak saw a  significant increase in cases:  Grant County (+62) and Lafayette (+12)"
+          ]
+        },
+        {
+          "heading": "VACCINATION & RESPONSE",
+          "content": [
+            "Kindergarten MMR coverage ~85% (2024–25) vs. 92.5% nationally.",
+            "Two MMR doses are ~97% effective; one dose ~93%.",
+            "DHS and local health departments are notifying exposed people.",
+            "Residents should check records and catch up on missed doses."
+          ]
+        },
+        {
+          "heading": "BOTTOM LINE",
+          "content": [
+            "Wisconsin reached 392 confirmed cases (+82 this week). The southwest outbreak increased significantly this week (+74) , while the travel-linked Chippewa cluster rose by 5.."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "WI DHS (UPDATED OCT 30)   ·    MJS (31 OCT)",
+            "381 CONFIRMED CASES + 11 PROBABLE 2026  WISCONSIN DASHBOARD"
+          ]
+        },
+        {
+          "heading": "MARQUETTE COUNTY",
+          "content": [
+            "Newest county added – 1 confirmed travel related case."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[WISCONSIN MEASLES OUTBREAK]\nCount reaches 392; Southwest Outbreak surges; Chippewa cluster grows; first Maquette County case — reporting window Oct. 23-30, 2026\n[DATA CURRENT]\n30 OCT 2026\n▲ +82 SINCE OCT. 23 (299) southwest outbreak (336 confirmed + 6 probable) deaths reported Chippewa County (up from 5) hospitalizations (as of Oct. 30)\n[OCT 30]\n337 confirmed cases and 6 probable cases – Grant, Iowa, Lafayette, Vernon, and Richland  ongoing investigation indicates that measles is spreading locally.\n[CHIPPEWA COUNTY]\nTravel-related cluster rose from 28 to 33 confirmed\n[OUTBREAK CONTEXT]\nWisconsin’s outbreak is the fourth largest outbreak in the US behind  Pennsylvania, South Carolina and Utah.\n381 confirmed cases — Wisconsin's largest outbreak since 1990 (36 cases in all of 2025).\nSouthwest outbreak (Grant, Iowa, Lafayette, Vernon, Richland): 336 confirmed, 6 probable.\nOriginally travel-related clusters, now with ongoing community spread, not linked to the southwest: Chippewa 33\n[SEVERITY & SURVEILLANCE]\n8 hospitalized as of Oct. 30 (up from 6).\nNo deaths reported.\n389 of 392 cases were unvaccinated (as of Oct. 30).\n[DATA NOTES]\nDHS 392 (381 confirmed + 11 probable)\nChippewa jumped from 28 to 33 cases.\nSouthwest outbreak saw a  significant increase in cases:  Grant County (+62) and Lafayette (+12)\n[VACCINATION & RESPONSE]\nKindergarten MMR coverage ~85% (2024–25) vs. 92.5% nationally.\nTwo MMR doses are ~97% effective; one dose ~93%.\nDHS and local health departments are notifying exposed people.\nResidents should check records and catch up on missed doses.\n[BOTTOM LINE]\nWisconsin reached 392 confirmed cases (+82 this week). The southwest outbreak increased significantly this week (+74) , while the travel-linked Chippewa cluster rose by 5..\n[SOURCES]\nWI DHS (UPDATED OCT 30)   ·    MJS (31 OCT)\n381 CONFIRMED CASES + 11 PROBABLE 2026  WISCONSIN DASHBOARD\n[MARQUETTE COUNTY]\nNewest county added – 1 confirmed travel related case.",
+      "full_slide_text": "WISCONSIN MEASLES OUTBREAK\nCount reaches 392; Southwest Outbreak surges; Chippewa cluster grows; first Maquette County case — reporting window Oct. 23-30, 2026\nDATA CURRENT: 30 OCT 2026\n392\n▲ +82 SINCE OCT. 23 (299)\n342\nsouthwest outbreak (336 confirmed + 6 probable)\n0\ndeaths reported\n33\nChippewa County (up from 5)\n6\nhospitalizations (as of Oct. 30)\nWHAT CHANGED THIS WEEK\nOCT 30\n337 confirmed cases and 6 probable cases – Grant, Iowa, Lafayette, Vernon, and Richland  ongoing investigation indicates that measles is spreading locally.\nCHIPPEWA COUNTY\nTravel-related cluster rose from 28 to 33 confirmed\nOUTBREAK CONTEXT\nWisconsin’s outbreak is the fourth largest outbreak in the US behind  Pennsylvania, South Carolina and Utah.\n381 confirmed cases — Wisconsin's largest outbreak since 1990 (36 cases in all of 2025).\nSouthwest outbreak (Grant, Iowa, Lafayette, Vernon, Richland): 336 confirmed, 6 probable.\nOriginally travel-related clusters, now with ongoing community spread, not linked to the southwest: Chippewa 33\nSEVERITY & SURVEILLANCE\n8 hospitalized as of Oct. 30 (up from 6).\nNo deaths reported.\n389 of 392 cases were unvaccinated (as of Oct. 30).\nDATA NOTES\nDHS 392 (381 confirmed + 11 probable)\nChippewa jumped from 28 to 33 cases.\nSouthwest outbreak saw a  significant increase in cases:  Grant County (+62) and Lafayette (+12)\nVACCINATION & RESPONSE\nKindergarten MMR coverage ~85% (2024–25) vs. 92.5% nationally.\nTwo MMR doses are ~97% effective; one dose ~93%.\nDHS and local health departments are notifying exposed people.\nResidents should check records and catch up on missed doses.\nOPERATIONAL\nCONSIDERATIONS\nRAPID CASE FINDING & ISOLATION\nCHIPPEWA CLUSTER RESPONSE\nEXPAND VACCINATION EFFORTS\nWASTEWATER MONITORING\nBOTTOM LINE\nWisconsin reached 392 confirmed cases (+82 this week). The southwest outbreak increased significantly this week (+74) , while the travel-linked Chippewa cluster rose by 5..\nSOURCES:  WI DHS (UPDATED OCT 30)   ·    MJS (31 OCT)\n381 CONFIRMED CASES + 11 PROBABLE\n2026  WISCONSIN DASHBOARD\nMARQUETTE COUNTY\nNewest county added – 1 confirmed travel related case."
+    },
+    {
+      "slide_number": 10,
+      "slide_title": "WISCONSIN (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Wisconsin"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "WISCONSIN (2026)",
+          "content": [
+            "392  CONFIRMED CASES 8  HOSPITALIZATIONS (AS OF OCT. 30)",
+            "0  DEATHS 381 CONFIRMED CASES +11 PROBABLE"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "WI DHS (UPDATED OCT 30)   ·    MJS (24 OCT)",
+            "2026  WISCONSIN DASHBOARD"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "30 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[WISCONSIN (2026)]\n392  CONFIRMED CASES 8  HOSPITALIZATIONS (AS OF OCT. 30)\n0  DEATHS 381 CONFIRMED CASES +11 PROBABLE\n[SOURCES]\nWI DHS (UPDATED OCT 30)   ·    MJS (24 OCT)\n2026  WISCONSIN DASHBOARD\n[DATA CURRENT]\n30 OCT 2026",
+      "full_slide_text": "WISCONSIN (2026)\n392  CONFIRMED CASES\n8  HOSPITALIZATIONS\n(AS OF OCT. 30)\n0  DEATHS\n381 CONFIRMED CASES +11 PROBABLE\nSOURCES:  WI DHS (UPDATED OCT 30)   ·    MJS (24 OCT)\n2026  WISCONSIN DASHBOARD\nDATA CURRENT: 30 OCT 2026"
+    },
+    {
+      "slide_number": 11,
+      "slide_title": "OHIO MEASLES OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Ohio"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "OHIO MEASLES OUTBREAK",
+          "content": [
+            "Cases reach 260 in 24 counties as a Pike County cluster grows — reporting window October 21 – 28, 2026"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "28 OCT 2026"
+          ]
+        },
+        {
+          "heading": "CONFIRMED CASES",
+          "content": [
+            "▲ +36 SINCE OCT.  21 (260) counties affected (+1 since Oct. 15) deaths hospitalizations (as of Oct. 28)",
+            "5.8× the 45 cases in all of 2025"
+          ]
+        },
+        {
+          "heading": "OCT 24",
+          "content": [
+            "Medina County:  Confirmed 27 (+12 cases)"
+          ]
+        },
+        {
+          "heading": "ODH",
+          "content": [
+            "296 cases in 24 counties; 36 new this week, up from 8 new cases reported last week."
+          ]
+        },
+        {
+          "heading": "OUTBREAK CONTEXT",
+          "content": [
+            "Third outbreak of 2026 (declared July 30) continues; 260 cases is 5.8× the 45 in 2025.",
+            "Leading counties (Oct. 28): Geauga 54, Wayne 45, Ashtabula 47, Medina 27 Pike 22."
+          ]
+        },
+        {
+          "heading": "SEVERITY & HOSPITALIZATION",
+          "content": [
+            "No measles deaths reported in Ohio in 2026.",
+            "23  hospitalizations as of Oct. 28.",
+            "Children under 5 face the highest risk of severe disease."
+          ]
+        },
+        {
+          "heading": "GEOGRAPHIC SPREAD",
+          "content": [
+            "Counties with cases rose by 36",
+            "Pike:  22 confirmed cases (Up from 2)",
+            "Medina:  reports 27 confirmed cases  (up from 18)",
+            "Van Wert is reporting 2 additional cases"
+          ]
+        },
+        {
+          "heading": "VACCINATION & RESPONSE",
+          "content": [
+            "Most Ohio cases are in unvaccinated people.",
+            "Kindergarten MMR coverage is 85.4%, well below the 95% goal.",
+            "Pike County residents can call 740-947-7721 about vaccination.",
+            "Two MMR doses give about 97% protection."
+          ]
+        },
+        {
+          "heading": "BOTTOM LINE",
+          "content": [
+            "Ohio's official count rose by 36 this week to 296 in 24 counties. Pike and Medina counties saw the largest increases SOURCES ·   MEASLES USA NEWS LOG Pike County:  Confirmed 22  (+20) cases Ashtabula County 47 (+3)",
+            "Trumbull County 11 cases (+1)",
+            "2026 MEASLES CASES IN OHIO"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[OHIO MEASLES OUTBREAK]\nCases reach 260 in 24 counties as a Pike County cluster grows — reporting window October 21 – 28, 2026\n[DATA CURRENT]\n28 OCT 2026\n[CONFIRMED CASES]\n▲ +36 SINCE OCT.  21 (260) counties affected (+1 since Oct. 15) deaths hospitalizations (as of Oct. 28)\n5.8× the 45 cases in all of 2025\n[OCT 24]\nMedina County:  Confirmed 27 (+12 cases)\n[ODH]\n296 cases in 24 counties; 36 new this week, up from 8 new cases reported last week.\n[OUTBREAK CONTEXT]\nThird outbreak of 2026 (declared July 30) continues; 260 cases is 5.8× the 45 in 2025.\nLeading counties (Oct. 28): Geauga 54, Wayne 45, Ashtabula 47, Medina 27 Pike 22.\n[SEVERITY & HOSPITALIZATION]\nNo measles deaths reported in Ohio in 2026.\n23  hospitalizations as of Oct. 28.\nChildren under 5 face the highest risk of severe disease.\n[GEOGRAPHIC SPREAD]\nCounties with cases rose by 36\nPike:  22 confirmed cases (Up from 2)\nMedina:  reports 27 confirmed cases  (up from 18)\nVan Wert is reporting 2 additional cases\n[VACCINATION & RESPONSE]\nMost Ohio cases are in unvaccinated people.\nKindergarten MMR coverage is 85.4%, well below the 95% goal.\nPike County residents can call 740-947-7721 about vaccination.\nTwo MMR doses give about 97% protection.\n[BOTTOM LINE]\nOhio's official count rose by 36 this week to 296 in 24 counties. Pike and Medina counties saw the largest increases SOURCES ·   MEASLES USA NEWS LOG Pike County:  Confirmed 22  (+20) cases Ashtabula County 47 (+3)\nTrumbull County 11 cases (+1)\n2026 MEASLES CASES IN OHIO",
+      "full_slide_text": "OHIO MEASLES OUTBREAK\nCases reach 260 in 24 counties as a Pike County cluster grows — reporting window October 21 – 28, 2026\nDATA CURRENT: 28 OCT 2026\n296\nCONFIRMED CASES\n▲ +36 SINCE OCT.  21 (260)\n24\ncounties affected (+1 since Oct. 15)\n0\ndeaths\n23\nhospitalizations (as of Oct. 28)\n5.8×\nthe 45 cases in all of 2025\nWHAT CHANGED THIS WEEK\nOCT 24\nMedina County:  Confirmed 27 (+12 cases)\nOCT 28\nODH: 296 cases in 24 counties; 36 new this week, up from 8 new cases reported last week.\nOUTBREAK CONTEXT\nThird outbreak of 2026 (declared July 30) continues; 260 cases is 5.8× the 45 in 2025.\nLeading counties (Oct. 28): Geauga 54, Wayne 45, Ashtabula 47, Medina 27 Pike 22.\nSEVERITY & HOSPITALIZATION\nNo measles deaths reported in Ohio in 2026.\n23  hospitalizations as of Oct. 28.\nChildren under 5 face the highest risk of severe disease.\nGEOGRAPHIC SPREAD\nCounties with cases rose by 36\nPike:  22 confirmed cases (Up from 2)\nMedina:  reports 27 confirmed cases  (up from 18)\nVan Wert is reporting 2 additional cases\nVACCINATION & RESPONSE\nMost Ohio cases are in unvaccinated people.\nKindergarten MMR coverage is 85.4%, well below the 95% goal.\nPike County residents can call 740-947-7721 about vaccination.\nTwo MMR doses give about 97% protection.\nOPERATIONAL\nCONSIDERATIONS\nRAPID CASE FINDING & ISOLATION\nPIKE COUNTY CONTACT TRACING\nEXPAND VACCINATION CLINICS\nMONITOR HOSPITAL CAPACITY\nBOTTOM LINE\nOhio's official count rose by 36 this week to 296 in 24 counties. Pike and Medina counties saw the largest increases\nSOURCES ·   MEASLES USA NEWS LOG\nPike County:  Confirmed 22  (+20) cases\nAshtabula County 47 (+3)\nTrumbull County 11 cases (+1)\n2026 MEASLES CASES IN OHIO"
+    },
+    {
+      "slide_number": 12,
+      "slide_title": "OHIO (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Ohio"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "OHIO (2026)",
+          "content": [
+            "296  CASES (+36 SINCE OCT. 21)",
+            "23  HOSPITALIZATIONS 0  DEATHS (24 COUNTIES AFFECTED)"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "2026 MEASLES CASES IN OHIO"
+          ]
+        },
+        {
+          "heading": "AGE RANGE",
+          "content": [
+            "0-60 Years Median Age: 15 Years"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "28 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[OHIO (2026)]\n296  CASES (+36 SINCE OCT. 21)\n23  HOSPITALIZATIONS 0  DEATHS (24 COUNTIES AFFECTED)\n[SOURCES]\n2026 MEASLES CASES IN OHIO\n[AGE RANGE]\n0-60 Years Median Age: 15 Years\n[DATA CURRENT]\n28 OCT 2026",
+      "full_slide_text": "OHIO (2026)\n296  CASES\n(+36 SINCE OCT. 21)\n23  HOSPITALIZATIONS\n(7.8%)\n0  DEATHS\n(24 COUNTIES AFFECTED)\nSOURCES:  2026 MEASLES CASES IN OHIO\nCOUNTIES AND CONFIRMED CASES\nDAILY EPI CURVE\nAGE RANGE\n0-60 Years\nMedian Age: 15 Years\nDATA CURRENT: 28 OCT 2026\n50"
+    },
+    {
+      "slide_number": 13,
+      "slide_title": "NEW YORK STATE MEASLES OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "New York"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "NEW YORK STATE MEASLES OUTBREAK",
+          "content": [
+            "Dashboard count jumps to 170 — data October 18 - 24, 2026"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "24 OCT 2026"
+          ]
+        },
+        {
+          "heading": "CASES OUTSIDE NYC",
+          "content": [
+            "▲ +8 SINCE OCT. 17 (168)",
+            "Seneca County (highest) deaths reported statewide, incl. 8 in NYC",
+            "• ne-week increase for outside NYC."
+          ]
+        },
+        {
+          "heading": "OCT 24",
+          "content": [
+            "Cayuga County confirms a 3rd case, in the same household as an earlier patient.",
+            "Oswego County reports 1 new case Montgomery County went from 2 to 6 cases in one week Chatauqua County cases increased from 4 to 4.",
+            "NYC has 1 new case (8 total not part of the  170)"
+          ]
+        },
+        {
+          "heading": "NOV 4",
+          "content": [
+            "Executive Order (EO 65) expires unless extended."
+          ]
+        },
+        {
+          "heading": "OUTBREAK CONTEXT",
+          "content": [
+            "170 cases +8 in one week.",
+            "Spread concentrated in under-immunized rural areas: Finger Lakes, Central NY, North Country, Southern Tier.",
+            "Cases are more than 3.5 × New York's 2025 total of 48."
+          ]
+        },
+        {
+          "heading": "SURVEILLANCE & SEVERITY",
+          "content": [
+            "Dashboard updates Tuesdays; next update Nov 3 (data through Oct. 31).",
+            "County officials say the official count understates the spread.",
+            "The public dashboard does not list hospitalizations, vaccination status, deaths, or ages."
+          ]
+        },
+        {
+          "heading": "FEDERAL & STATE RESPONSE",
+          "content": [
+            "Hochul has asked HHS for federal staff; the number requested has not been made public.",
+            "The Governor's Executive Order 65 lets paramedics, pharmacists and midwives give MMR.",
+            "Pharmacists can vaccinate children 2 and older.",
+            "Emergency order expires Nov. 4 unless extended."
+          ]
+        },
+        {
+          "heading": "VACCINATION & RISK",
+          "content": [
+            "Infants 6–11 months can get an early dose before travel to outbreak areas.",
+            "Otsego and Lewis report all cases in unvaccinated people.",
+            "Many upstate cases are adults who never received MMR.",
+            "Two MMR doses give about 97% protection."
+          ]
+        },
+        {
+          "heading": "BOTTOM LINE",
+          "content": [
+            "New York added 8 cases in a week . The emergency order that widened who can vaccinate expires Nov. 4 unless extended."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "MEDICAL DAILY (OCT 21)   ·   MEDICAL DAILY: CAYUGA (OCT 19)   ·   NYSDOH MEASLES DASHBOARD   ·   MEASLES USA NEWS LOG"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[NEW YORK STATE MEASLES OUTBREAK]\nDashboard count jumps to 170 — data October 18 - 24, 2026\n[DATA CURRENT]\n24 OCT 2026\n[CASES OUTSIDE NYC]\n▲ +8 SINCE OCT. 17 (168)\nSeneca County (highest) deaths reported statewide, incl. 8 in NYC\n• ne-week increase for outside NYC.\n[OCT 24]\nCayuga County confirms a 3rd case, in the same household as an earlier patient.\nOswego County reports 1 new case Montgomery County went from 2 to 6 cases in one week Chatauqua County cases increased from 4 to 4.\nNYC has 1 new case (8 total not part of the  170)\n[NOV 4]\nExecutive Order (EO 65) expires unless extended.\n[OUTBREAK CONTEXT]\n170 cases +8 in one week.\nSpread concentrated in under-immunized rural areas: Finger Lakes, Central NY, North Country, Southern Tier.\nCases are more than 3.5 × New York's 2025 total of 48.\n[SURVEILLANCE & SEVERITY]\nDashboard updates Tuesdays; next update Nov 3 (data through Oct. 31).\nCounty officials say the official count understates the spread.\nThe public dashboard does not list hospitalizations, vaccination status, deaths, or ages.\n[FEDERAL & STATE RESPONSE]\nHochul has asked HHS for federal staff; the number requested has not been made public.\nThe Governor's Executive Order 65 lets paramedics, pharmacists and midwives give MMR.\nPharmacists can vaccinate children 2 and older.\nEmergency order expires Nov. 4 unless extended.\n[VACCINATION & RISK]\nInfants 6–11 months can get an early dose before travel to outbreak areas.\nOtsego and Lewis report all cases in unvaccinated people.\nMany upstate cases are adults who never received MMR.\nTwo MMR doses give about 97% protection.\n[BOTTOM LINE]\nNew York added 8 cases in a week . The emergency order that widened who can vaccinate expires Nov. 4 unless extended.\n[SOURCES]\nMEDICAL DAILY (OCT 21)   ·   MEDICAL DAILY: CAYUGA (OCT 19)   ·   NYSDOH MEASLES DASHBOARD   ·   MEASLES USA NEWS LOG",
+      "full_slide_text": "NEW YORK STATE MEASLES OUTBREAK\nDashboard count jumps to 170 — data October 18 - 24, 2026\nDATA CURRENT: 24 OCT 2026\n170\nCASES OUTSIDE NYC\n▲ +8 SINCE OCT. 17 (168)\n30\nSeneca County (highest)\n0\ndeaths reported\n178\nstatewide, incl. 8 in NYC\n+4.94%\none-week increase for outside NYC.\nWHAT CHANGED THIS WEEK\nOCT 24\nCayuga County confirms a 3rd case, in the same household as an earlier patient.\nOswego County reports 1 new case\nMontgomery County went from 2 to 6 cases in one week\nChatauqua County cases increased from 4 to 4.\nNYC has 1 new case (8 total not part of the  170)\nNOV 4\nExecutive Order (EO 65) expires unless extended.\nOUTBREAK CONTEXT\n170 cases +8 in one week.\nSpread concentrated in under-immunized rural areas: Finger Lakes, Central NY, North Country, Southern Tier.\nCases are more than 3.5 × New York's 2025 total of 48.\nSURVEILLANCE & SEVERITY\nDashboard updates Tuesdays; next update Nov 3 (data through Oct. 31).\nCounty officials say the official count understates the spread.\nThe public dashboard does not list hospitalizations, vaccination status, deaths, or ages.\nFEDERAL & STATE RESPONSE\nHochul has asked HHS for federal staff; the number requested has not been made public.\nThe Governor's Executive Order 65 lets paramedics, pharmacists and midwives give MMR.\nPharmacists can vaccinate children 2 and older.\nEmergency order expires Nov. 4 unless extended.\nVACCINATION & RISK\nInfants 6–11 months can get an early dose before travel to outbreak areas.\nOtsego and Lewis report all cases in unvaccinated people.\nMany upstate cases are adults who never received MMR.\nTwo MMR doses give about 97% protection.\nOPERATIONAL\nCONSIDERATIONS\nRAPID CASE FINDING & ISOLATION\nHOUSEHOLD CASE INTERVIEWS\nEXPAND MMR ACCESS\nDECIDE ON EO 65 EXTENSION\nBOTTOM LINE\nNew York added 8 cases in a week . The emergency order that widened who can vaccinate expires Nov. 4 unless extended.\nSOURCES:  MEDICAL DAILY (OCT 21)   ·   MEDICAL DAILY: CAYUGA (OCT 19)   ·   NYSDOH MEASLES DASHBOARD   ·   MEASLES USA NEWS LOG"
+    },
+    {
+      "slide_number": 14,
+      "slide_title": "NEW YORK STATE  (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "New York"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "NEW YORK STATE  (2026)",
+          "content": [
+            "170 CONFIRMED CASES (outside NYC · 178 statewide incl. NYC)",
+            "?  HOSPITALIZATIONS (not reported)",
+            "0  DEATHS"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "NYSDOH MEASLES DASHBOARD   ·   MEASLES USA NEWS LOG"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "24 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[NEW YORK STATE  (2026)]\n170 CONFIRMED CASES (outside NYC · 178 statewide incl. NYC)\n?  HOSPITALIZATIONS (not reported)\n0  DEATHS\n[SOURCES]\nNYSDOH MEASLES DASHBOARD   ·   MEASLES USA NEWS LOG\n[DATA CURRENT]\n24 OCT 2026",
+      "full_slide_text": "NEW YORK STATE  (2026)\n170 CONFIRMED CASES\n(outside NYC · 178 statewide incl. NYC)\n?  HOSPITALIZATIONS\n(not reported)\n0  DEATHS\nSOURCES:   NYSDOH MEASLES DASHBOARD   ·   MEASLES USA NEWS LOG\nDATA CURRENT: 24 OCT 2026\n8"
+    },
+    {
+      "slide_number": 15,
+      "slide_title": "KENTUCKY MEASLES OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Kentucky",
+        "Washington"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "KENTUCKY MEASLES OUTBREAK",
+          "content": [
+            "Cases reach 201 as Christian and Bath counties grow — reporting window October 23 –29, 2026"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "29 OCT 2026"
+          ]
+        },
+        {
+          "heading": "CONFIRMED CASES",
+          "content": [
+            "▲ +4 SINCE OCT. 23 hospitalizations (5.47%) deaths counties affected unvaccinated or unknown (195 of 197)"
+          ]
+        },
+        {
+          "heading": "OCT 29",
+          "content": [
+            "Dashboard: 201 cases; Laurel 56, Christian 65, Trigg 31;",
+            "1 new hospitalization."
+          ]
+        },
+        {
+          "heading": "OUTBREAK CONTEXT",
+          "content": [
+            "Kentucky's worst measles year since 1991; 201is nearly double the 104 on Oct. 9.",
+            "Christian 65, Laurel 56, Trigg 31, Bath 15; Caldwell 7; Barren, Carroll, Washington 5 each.",
+            "Lewis and Owen each has 2 cases.",
+            "Jessamine (4) cases are from early 2026 and not part of this outbreak."
+          ]
+        },
+        {
+          "heading": "SEVERITY & HOSPITALIZATION",
+          "content": [
+            "11 people hospitalized (+1) (5.47%)",
+            "No deaths reported.",
+            "Ages (185-case update): 20 under 5, 79 aged 5–17, 86 adults.",
+            "More than half of cases are children."
+          ]
+        },
+        {
+          "heading": "WHERE IT'S GROWING",
+          "content": [
+            "Christian: +2 (63 → 65). fastest-growing county.",
+            "Bath: +11 (14 → 15), Trigg: +1 (30 → 31);",
+            "Laurel: no change (56).",
+            "All of the remaining counties remain unchanged from the numbers reported last week."
+          ]
+        },
+        {
+          "heading": "VACCINATION & RESPONSE",
+          "content": [
+            "199 of 201 cases unvaccinated or unknown; 1 had one MMR dose, 1 had two.",
+            "About 90% of Kentucky kindergartners are fully vaccinated vs. 93% nationally."
+          ]
+        },
+        {
+          "heading": "MMR",
+          "content": [
+            "~93% effective after one dose, ~97% after two.",
+            "KDPH updates the measles dashboard every weekday."
+          ]
+        },
+        {
+          "heading": "BOTTOM LINE",
+          "content": [
+            "Kentucky reached  201 cases (+4 this week). Growth has shifted from Laurel County to Christian (+2), Bath (+1), and Tigg (+1) counties, while hospitalizations increased by 1."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "MEASLES USA NEWS LOG   ·   KENTUCKY MEASLES CASE DATA 3 of the new cases are in the 18+ age category, 1 is in the <5 age category."
+          ]
+        }
+      ],
+      "narrative_text_clean": "[KENTUCKY MEASLES OUTBREAK]\nCases reach 201 as Christian and Bath counties grow — reporting window October 23 –29, 2026\n[DATA CURRENT]\n29 OCT 2026\n[CONFIRMED CASES]\n▲ +4 SINCE OCT. 23 hospitalizations (5.47%) deaths counties affected unvaccinated or unknown (195 of 197)\n[OCT 29]\nDashboard: 201 cases; Laurel 56, Christian 65, Trigg 31;\n1 new hospitalization.\n[OUTBREAK CONTEXT]\nKentucky's worst measles year since 1991; 201is nearly double the 104 on Oct. 9.\nChristian 65, Laurel 56, Trigg 31, Bath 15; Caldwell 7; Barren, Carroll, Washington 5 each.\nLewis and Owen each has 2 cases.\nJessamine (4) cases are from early 2026 and not part of this outbreak.\n[SEVERITY & HOSPITALIZATION]\n11 people hospitalized (+1) (5.47%)\nNo deaths reported.\nAges (185-case update): 20 under 5, 79 aged 5–17, 86 adults.\nMore than half of cases are children.\n[WHERE IT'S GROWING]\nChristian: +2 (63 → 65). fastest-growing county.\nBath: +11 (14 → 15), Trigg: +1 (30 → 31);\nLaurel: no change (56).\nAll of the remaining counties remain unchanged from the numbers reported last week.\n[VACCINATION & RESPONSE]\n199 of 201 cases unvaccinated or unknown; 1 had one MMR dose, 1 had two.\nAbout 90% of Kentucky kindergartners are fully vaccinated vs. 93% nationally.\n[MMR]\n~93% effective after one dose, ~97% after two.\nKDPH updates the measles dashboard every weekday.\n[BOTTOM LINE]\nKentucky reached  201 cases (+4 this week). Growth has shifted from Laurel County to Christian (+2), Bath (+1), and Tigg (+1) counties, while hospitalizations increased by 1.\n[SOURCES]\nMEASLES USA NEWS LOG   ·   KENTUCKY MEASLES CASE DATA 3 of the new cases are in the 18+ age category, 1 is in the <5 age category.",
+      "full_slide_text": "KENTUCKY MEASLES OUTBREAK\nCases reach 201 as Christian and Bath counties grow — reporting window October 23 –29, 2026\nDATA CURRENT: 29 OCT 2026\n201\nCONFIRMED CASES\n▲ +4 SINCE OCT. 23\n11\nhospitalizations (5.47%)\n0\ndeaths\n13\ncounties affected\n99%\nunvaccinated or unknown (195 of 197)\nWHAT CHANGED THIS WEEK\nOCT 29\nDashboard: 201 cases; Laurel 56, Christian 65, Trigg 31;\n1 new hospitalization.\nOUTBREAK CONTEXT\nKentucky's worst measles year since 1991; 201is nearly double the 104 on Oct. 9.\nChristian 65, Laurel 56, Trigg 31, Bath 15; Caldwell 7; Barren, Carroll, Washington 5 each.\nLewis and Owen each has 2 cases.\nJessamine (4) cases are from early 2026 and not part of this outbreak.\nSEVERITY & HOSPITALIZATION\n11 people hospitalized (+1) (5.47%)\nNo deaths reported.\nAges (185-case update): 20 under 5, 79 aged 5–17, 86 adults.\nMore than half of cases are children.\nWHERE IT'S GROWING\nChristian: +2 (63 → 65). fastest-growing county.\nBath: +11 (14 → 15),\nTrigg: +1 (30 → 31);\nLaurel: no change (56).\nAll of the remaining counties remain unchanged from the numbers reported last week.\nVACCINATION & RESPONSE\n199 of 201 cases unvaccinated or unknown; 1 had one MMR dose, 1 had two.\nAbout 90% of Kentucky kindergartners are fully vaccinated vs. 93% nationally.\nMMR: ~93% effective after one dose, ~97% after two.\nKDPH updates the measles dashboard every weekday.\nOPERATIONAL\nCONSIDERATIONS\nRAPID CASE FINDING & ISOLATION\nBATH COUNTY RESPONSE\nEXPAND MMR OUTREACH\nMONITOR HOSPITAL CAPACITY\nBOTTOM LINE\nKentucky reached  201 cases (+4 this week). Growth has shifted from Laurel County to Christian (+2), Bath (+1), and Tigg (+1) counties, while hospitalizations increased by 1.\nSOURCES:  MEASLES USA NEWS LOG   ·   KENTUCKY MEASLES CASE DATA\n3 of the new cases are in the 18+ age category, 1 is in the <5 age category."
+    },
+    {
+      "slide_number": 16,
+      "slide_title": "KENTUCKY (2026)",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Kentucky"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "KENTUCKY (2026)",
+          "content": [
+            "201  CONFIRMED CASES (+4 SINCE OCT. 23)",
+            "11 HOSPITALIZATIONS 0  DEATHS"
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "·   MEASLES USA NEWS LOG   ·   KENTUCKY MEASLES CASE DATA"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "29 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[KENTUCKY (2026)]\n201  CONFIRMED CASES (+4 SINCE OCT. 23)\n11 HOSPITALIZATIONS 0  DEATHS\n[SOURCES]\n·   MEASLES USA NEWS LOG   ·   KENTUCKY MEASLES CASE DATA\n[DATA CURRENT]\n29 OCT 2026",
+      "full_slide_text": "KENTUCKY (2026)\n201  CONFIRMED CASES\n(+4 SINCE OCT. 23)\n11 HOSPITALIZATIONS\n(5.1%)\n0  DEATHS\nSOURCES:  ·   MEASLES USA NEWS LOG   ·   KENTUCKY MEASLES CASE DATA\nDATA CURRENT: 29 OCT 2026"
+    },
+    {
+      "slide_number": 17,
+      "slide_title": "As of October 2026, a total of 1,124 measles cases (1,045  confirmed, 81 probable) have been reported in 2026 in eight jurisdictions (Albert",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Ontario",
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Quebec",
+        "Saskatchewan",
+        "Nova Scotia",
+        "New Brunswick"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "As of October 2026, a total of 1,124 measles cases (1,045  confirmed, 81 probable) have been reported in 2026 in eight jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Nova Scotia, Ontario, Quebec, and  Saskatchewan).",
+            "On 16 October 2026, the Manitoba government has declared its almost 20-month measles outbreak over, following weeks without a lab-confirmed case.",
+            "2025: A total of 5,462 measles cases (5,085 confirmed, 377 probable) have been reported by 10 jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Northwest Territories, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) as of 23 May 2026.",
+            "Measles was first eliminated in Canada in 1998. In 2025, Canada’s measles elimination status was lost due to sustained transmission of the measles virus strain associated with the multijurisdictional outbreak for more than 1 year."
+          ]
+        },
+        {
+          "heading": "SOURCES",
+          "content": [
+            "MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA"
+          ]
+        },
+        {
+          "heading": "NEW BRUNSWICK",
+          "content": [
+            "PROVINCE 2026 2025 2026 +2025"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "26 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "As of October 2026, a total of 1,124 measles cases (1,045  confirmed, 81 probable) have been reported in 2026 in eight jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Nova Scotia, Ontario, Quebec, and  Saskatchewan).\nOn 16 October 2026, the Manitoba government has declared its almost 20-month measles outbreak over, following weeks without a lab-confirmed case.\n2025: A total of 5,462 measles cases (5,085 confirmed, 377 probable) have been reported by 10 jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Northwest Territories, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) as of 23 May 2026.\nMeasles was first eliminated in Canada in 1998. In 2025, Canada’s measles elimination status was lost due to sustained transmission of the measles virus strain associated with the multijurisdictional outbreak for more than 1 year.\n[SOURCES]\nMANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA\n[NEW BRUNSWICK]\nPROVINCE 2026 2025 2026 +2025\n[DATA CURRENT]\n26 OCT 2026",
+      "full_slide_text": "As of October 2026, a total of 1,124 measles cases (1,045  confirmed, 81 probable) have been reported in 2026 in eight jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Nova Scotia, Ontario, Quebec, and  Saskatchewan).\nOn 16 October 2026, the Manitoba government has declared its almost 20-month measles outbreak over, following weeks without a lab-confirmed case.\n2025: A total of 5,462 measles cases (5,085 confirmed, 377 probable) have been reported by 10 jurisdictions (Alberta, British Columbia, Manitoba, New Brunswick, Northwest Territories, Nova Scotia, Ontario, Prince Edward Island, Quebec, Saskatchewan) as of 23 May 2026.\nMeasles was first eliminated in Canada in 1998. In 2025, Canada’s measles elimination status was lost due to sustained transmission of the measles virus strain associated with the multijurisdictional outbreak for more than 1 year.\nCANADA – CURRENT SITUATION (2025 – 2026)\nSOURCES: MANITOBA HEALTH, ALBERTA DASHBOARD, QUEBEC, PUBLIC HEALTH ONTARIO, SASKATCHEWAN, CA MEASLES AND RUBELLA WEEKLY MONITORING REPORT, BC, NEW BRUNSWICK, NOVA SCOTIA\nNORTHWEST TERRITORIES\nBRITISH\nCOLUMBIA\nALBERTA\nNOVA SCOTIA\nPRINCE EDWARD ISLAND\nQUEBEC\nONTARIO\nMANITOBA\nSKATCHEWAN\nNEW BRUNSWICK\n1,2,3\n4\nPROVINCE 2026 2025 2026 +2025\nTOTAL CASES TOTALS\nALBERTA 311 2014 2325\nBRITISH COLUMBIA 50 440 490\nMANITOBA 680 358 1038\nNEW BRUNSWICK 1 16 17\nNORTHWEST TERRITORIES 0 1 1\nNOVA SCOTIA 10 62 72\nONTARIO 35 2,397 2432\nPRINCE EDWARD ISLAND 0 3 3\nQUEBEC 34 45 79\nSASKATCHEWAN 5 126 131\nTOTALS 1,124 5,462 6586\n1\n3\n1038\n2432\n79\n17\n72\n131\n2325\n490\nDATA CURRENT: 26 OCT 2026"
+    },
+    {
+      "slide_number": 18,
+      "slide_title": "LATIN AMERICA & THE CARIBBEAN  |  2026",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Mexico",
+        "Guatemala",
+        "Bolivia",
+        "Peru",
+        "Brazil",
+        "Argentina",
+        "Paraguay",
+        "Belize",
+        "Costa Rica",
+        "El Salvador",
+        "Honduras",
+        "Panama",
+        "Colombia",
+        "Chile",
+        "Uruguay",
+        "Caribbean"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "LATIN AMERICA & THE CARIBBEAN  |  2026",
+            "PAHO regional table through EW 41; later national updates shown separately Sources: PAHO measles board (EW 41, report 22 Oct 2026); Guatemala MSPAS 20 Oct; Mexico SSA 23 Oct; Peru MINSA dashboard (EW 42).",
+            "PAHO COUNTRY TOTALS – WEEK 43 |  2026"
+          ]
+        },
+        {
+          "heading": "DEATHS",
+          "content": [
+            "Argentina Belize Bolivia Bonaire Brazil Chile Colombia Costa Rica"
+          ]
+        },
+        {
+          "heading": "DEATHS",
+          "content": [
+            "El Salvador Guatemala Honduras Mexico Panama Paraguay Peru Uruguay cases excluding US/Canada deaths excluding US/Canada all Americas incl. US/Canada The newer national counts (Guatemala 34,637; Mexico 13,736; Peru 2,805) use different cutoffs and must not be substituted into the PAHO EW 43 total."
+          ]
+        }
+      ],
+      "narrative_text_clean": "LATIN AMERICA & THE CARIBBEAN  |  2026\nPAHO regional table through EW 41; later national updates shown separately Sources: PAHO measles board (EW 41, report 22 Oct 2026); Guatemala MSPAS 20 Oct; Mexico SSA 23 Oct; Peru MINSA dashboard (EW 42).\nPAHO COUNTRY TOTALS – WEEK 43 |  2026\n[DEATHS]\nArgentina Belize Bolivia Bonaire Brazil Chile Colombia Costa Rica\n[DEATHS]\nEl Salvador Guatemala Honduras Mexico Panama Paraguay Peru Uruguay cases excluding US/Canada deaths excluding US/Canada all Americas incl. US/Canada The newer national counts (Guatemala 34,637; Mexico 13,736; Peru 2,805) use different cutoffs and must not be substituted into the PAHO EW 43 total.",
+      "full_slide_text": "LATIN AMERICA & THE CARIBBEAN  |  2026\nPAHO regional table through EW 41; later national updates shown separately\nSources: PAHO measles board (EW 41, report 22 Oct 2026); Guatemala MSPAS 20 Oct; Mexico SSA 23 Oct; Peru MINSA dashboard (EW 42).\nPAHO COUNTRY TOTALS – WEEK 43 |  2026\nCOUNTRY\nCASES\nDEATHS\nArgentina\n1\n0\nBelize\n15\n0\nBolivia\n125\n1\nBonaire\n1\n0\nBrazil\n61\n0\nChile\n1\n0\nColombia\n16\n0\nCosta Rica\n5\n0\nCOUNTRY\nCASES\nDEATHS\nEl Salvador\n58\n0\nGuatemala\n34,748\n53\nHonduras\n15\n0\nMexico\n13,761\n23\nPanama\n9\n0\nParaguay\n0\n0\nPeru\n2,698\n1\nUruguay\n2\n0\n51,516\ncases excluding US/Canada\n78\ndeaths excluding US/Canada\n57,229\nall Americas incl. US/Canada\nThe newer national counts (Guatemala 34,637; Mexico 13,736; Peru 2,805) use different cutoffs and must not be substituted into the PAHO EW 43 total."
+    },
+    {
+      "slide_number": 19,
+      "slide_title": "MEXICO  |  CURRENT SITUATION 2025–2026",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico",
+        "California",
+        "Chihuahua",
+        "Jalisco",
+        "Sonora",
+        "Chiapas",
+        "Guerrero",
+        "Durango",
+        "Sinaloa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "MEXICO  |  CURRENT SITUATION 2025–2026",
+            "Source: SSA/DGE Mexico, Informe diario del brote de sarampión, 26 Oct 2026,"
+          ]
+        },
+        {
+          "heading": "OFFICIAL STATE COUNTSSTATETOTAL",
+          "content": [
+            "Jalisco Chihuahua Chiapas Mexico City Durango Sonora Michoacan State of Mexico Quintana Roo Guerrero Sinaloa Zacatecas Puebla Coahuila Tabasco Colima Nuevo Leon Veracruz Nayarit Baja California Morelos Oaxaca Queretaro Aguascalientes Tlaxcala Yucatan Campeche San Luis Potosi Hidalgo Baja California Sur Guanajuato Tamaulipas 2025–2026 cumulative 2026 cases alone"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "26 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "MEXICO  |  CURRENT SITUATION 2025–2026\nSource: SSA/DGE Mexico, Informe diario del brote de sarampión, 26 Oct 2026,\n[OFFICIAL STATE COUNTSSTATETOTAL]\nJalisco Chihuahua Chiapas Mexico City Durango Sonora Michoacan State of Mexico Quintana Roo Guerrero Sinaloa Zacatecas Puebla Coahuila Tabasco Colima Nuevo Leon Veracruz Nayarit Baja California Morelos Oaxaca Queretaro Aguascalientes Tlaxcala Yucatan Campeche San Luis Potosi Hidalgo Baja California Sur Guanajuato Tamaulipas 2025–2026 cumulative 2026 cases alone\n[DATA CURRENT]\n26 OCT 2026",
+      "full_slide_text": "MEXICO  |  CURRENT SITUATION 2025–2026\nSource: SSA/DGE Mexico, Informe diario del brote de sarampión, 26 Oct 2026,\nOFFICIAL STATE COUNTS\nSTATE\n2025\n2026\nTOTAL\nJalisco\n736\n7,290\n8,026\nChihuahua\n4,497\n109\n4,606\nChiapas\n277\n987\n1,264\nMexico City\n50\n1,033\n1,083\nDurango\n62\n737\n799\nSonora\n114\n395\n509\nMichoacan\n259\n209\n468\nState of Mexico\n12\n407\n419\nQuintana Roo\n2\n406\n408\nGuerrero\n271\n131\n402\nSinaloa\n91\n309\n400\nZacatecas\n22\n372\n394\nPuebla\n0\n256\n256\nCoahuila\n55\n180\n235\nTabasco\n4\n144\n148\nColima\n33\n95\n128\nNuevo Leon\n2\n104\n106\nVeracruz\n0\n84\n84\nNayarit\n7\n72\n79\nBaja California\n21\n55\n76\nMorelos\n6\n60\n66\nOaxaca\n26\n38\n64\nQueretaro\n12\n45\n57\nAguascalientes\n2\n54\n56\nTlaxcala\n0\n52\n52\nYucatan\n3\n47\n50\nCampeche\n17\n18\n35\nSan Luis Potosi\n7\n25\n32\nHidalgo\n1\n22\n23\nBaja California Sur\n8\n14\n22\nGuanajuato\n5\n11\n16\nTamaulipas\n12\n0\n12\nTOTAL    \t\t\t 6,614                           13,761                              20,375\n20,375 (+25)\n2025–2026 cumulative\n13,761\n2026 cases alone\nDATA CURRENT: 26 OCT 2026"
+    },
+    {
+      "slide_number": 20,
+      "slide_title": "MEXICO  |  SEVERITY AND FATALITIES 2025–2026",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Mexico"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "MEXICO  |  SEVERITY AND FATALITIES 2025–2026",
+            "Official national report dated 23 October 2026",
+            "Source: SSA/DGE Mexico, 26 Oct 2026, age chart, state death counts and retrospective adjudication note.",
+            "cumulative measles deaths municipalities reporting cases"
+          ]
+        },
+        {
+          "heading": "EVIDENCE OF CONTINUING SPREAD",
+          "content": [
+            "• All 32 states have reported confirmed cases.",
+            "• Highest case count: children ages 1–4 (2,753).",
+            "• Highest incidence: infants under 1 year (102.02 per 100,000).",
+            "• 23 deaths occurred in 2026; 27 in 2025.",
+            "Important: From 4 September onward, retrospective classification of previously pending cases may increase cumulative totals without representing recently occurring infections."
+          ]
+        },
+        {
+          "heading": "DEATHS BY STATE (2025–2026)",
+          "content": [
+            "Death map: cumulative 50; source figures unchanged as of 23 Oct."
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "26 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "MEXICO  |  SEVERITY AND FATALITIES 2025–2026\nOfficial national report dated 23 October 2026\nSource: SSA/DGE Mexico, 26 Oct 2026, age chart, state death counts and retrospective adjudication note.\ncumulative measles deaths municipalities reporting cases\n[EVIDENCE OF CONTINUING SPREAD]\n• All 32 states have reported confirmed cases.\n• Highest case count: children ages 1–4 (2,753).\n• Highest incidence: infants under 1 year (102.02 per 100,000).\n• 23 deaths occurred in 2026; 27 in 2025.\nImportant: From 4 September onward, retrospective classification of previously pending cases may increase cumulative totals without representing recently occurring infections.\n[DEATHS BY STATE (2025–2026)]\nDeath map: cumulative 50; source figures unchanged as of 23 Oct.\n[DATA CURRENT]\n26 OCT 2026",
+      "full_slide_text": "MEXICO  |  SEVERITY AND FATALITIES 2025–2026\nOfficial national report dated 23 October 2026\nSource: SSA/DGE Mexico, 26 Oct 2026, age chart, state death counts and retrospective adjudication note.\n50\ncumulative measles deaths\n529\nmunicipalities reporting cases\nEVIDENCE OF CONTINUING SPREAD\n•  All 32 states have reported confirmed cases.\n•  Highest case count: children ages 1–4 (2,753).\n•  Highest incidence: infants under 1 year (102.02 per 100,000).\n•  23 deaths occurred in 2026; 27 in 2025.\nImportant: From 4 September onward, retrospective classification of previously pending cases may increase cumulative totals without representing recently occurring infections.\nDEATHS BY STATE (2025–2026)\nDeath map: cumulative 50; source figures unchanged as of 23 Oct.\nDATA CURRENT: 26 OCT 2026"
+    },
+    {
+      "slide_number": 21,
+      "slide_title": "GUATEMALA  |  2026 OUTBREAK",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Guatemala",
+        "Quetzaltenango",
+        "Izabal"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "GUATEMALA  |  2026 OUTBREAK Updated 20 October 2026",
+            "Sources: MSPAS Guatemala 20 Oct 2026 portal screenshots provided by user; regional map illustration as of 20 Oct 2026.",
+            "confirmed cases deaths case fatality 8 / 22 departments >180 /100k"
+          ]
+        },
+        {
+          "heading": "UPDATED DEPARTMENT INCIDENCE /100,000",
+          "content": [
+            "Izabal Guatemala Solola Quetzaltenango Totonicapan Quiche Jalapa"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "26 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "GUATEMALA  |  2026 OUTBREAK Updated 20 October 2026\nSources: MSPAS Guatemala 20 Oct 2026 portal screenshots provided by user; regional map illustration as of 20 Oct 2026.\nconfirmed cases deaths case fatality 8 / 22 departments >180 /100k\n[UPDATED DEPARTMENT INCIDENCE /100,000]\nIzabal Guatemala Solola Quetzaltenango Totonicapan Quiche Jalapa\n[DATA CURRENT]\n26 OCT 2026",
+      "full_slide_text": "GUATEMALA  |  2026 OUTBREAK\nUpdated 20 October 2026\nSources: MSPAS Guatemala 20 Oct 2026 portal screenshots provided by user; regional map illustration as of 20 Oct 2026.\n34,748 (+111)\nconfirmed cases\n53\ndeaths\n0.15%\ncase fatality\n8 / 22\ndepartments >180 /100k\nUPDATED DEPARTMENT INCIDENCE /100,000\nIzabal\n402.5\nGuatemala\n331.9\nSolola\nQuetzaltenango\n272.0\nTotonicapan\n210.6\nQuiche\n207.3\nJalapa\n202.8\nDATA CURRENT: 26 OCT 2026\n309.3"
+    },
+    {
+      "slide_number": 22,
+      "slide_title": "Complete list of 53 fatal case summaries supplied, regrouped for geographic reporting",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Guatemala",
+        "Quetzaltenango",
+        "Izabal"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "Complete list of 53 fatal case summaries supplied, regrouped for geographic reporting GUATEMALA  |  2026 FATALITIES Source: MSPAS Guatemala 20 Oct 2026. Department tally manually compiled from the 53 publicly displayed fatal-case summaries.",
+            "measles-attributed deaths 14 / 22 departments with fatalities deaths per 100k population 4.79 / 100k infant population mortality DEATHS BY DEPARTMENT • 53 CASE SUMMARIES Quiche Solola Guatemala Izabal Huehuetenango Totonicapan Retalhuleu Quetzaltenango Escuintla Chimaltenango Alta Verapaz Sacatepequez Jalapa El Progreso Totals recalculated from the 53 case summaries supplied by the user."
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "26 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "Complete list of 53 fatal case summaries supplied, regrouped for geographic reporting GUATEMALA  |  2026 FATALITIES Source: MSPAS Guatemala 20 Oct 2026. Department tally manually compiled from the 53 publicly displayed fatal-case summaries.\nmeasles-attributed deaths 14 / 22 departments with fatalities deaths per 100k population 4.79 / 100k infant population mortality DEATHS BY DEPARTMENT • 53 CASE SUMMARIES Quiche Solola Guatemala Izabal Huehuetenango Totonicapan Retalhuleu Quetzaltenango Escuintla Chimaltenango Alta Verapaz Sacatepequez Jalapa El Progreso Totals recalculated from the 53 case summaries supplied by the user.\n[DATA CURRENT]\n26 OCT 2026",
+      "full_slide_text": "Complete list of 53 fatal case summaries supplied, regrouped for geographic reporting\nGUATEMALA  |  2026 FATALITIES\nSource: MSPAS Guatemala 20 Oct 2026. Department tally manually compiled from the 53 publicly displayed fatal-case summaries.\n53\nmeasles-attributed deaths\n14 / 22\ndepartments with fatalities\n0.29\ndeaths per 100k population\n4.79 / 100k\ninfant population mortality\nDEATHS BY DEPARTMENT • 53 CASE SUMMARIES\nQuiche\n9\nSolola\n7\nGuatemala\n6\nIzabal\n6\nHuehuetenango\n5\nTotonicapan\n4\nRetalhuleu\n3\nQuetzaltenango\n3\nEscuintla\n3\nChimaltenango\n2\nAlta Verapaz\n2\nSacatepequez\n1\nJalapa\n1\nEl Progreso\n1\nTotals recalculated from the 53 case summaries supplied by the user.\nGEOGRAPHIC REFERENCE\n6\n6\n1\n3\n3\n1\n2\n9\n5\n2\n7\n4\n3\n1\nDATA CURRENT: 26 OCT 2026"
+    },
+    {
+      "slide_number": 23,
+      "slide_title": "GUATEMALA  |  WHO IS AFFECTED?",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Guatemala"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "GUATEMALA  |  WHO IS AFFECTED?",
+            "Vaccination history and infant-age breakdown from 20 October 2026 MSPAS dashboard Source: MSPAS dashboard screenshots supplied by user; vaccination n=34,624; infant ages known n=2,413 of 3,257."
+          ]
+        },
+        {
+          "heading": "YOUNG ADULTS",
+          "content": [
+            "LARGEST CASE BURDEN cases among people 20–29 years About 62% of cases occurred at ages 15–39. This represents case burden, not age-specific incidence."
+          ]
+        },
+        {
+          "heading": "INFANTS",
+          "content": [
+            "CASES BY MONTH OF AGE 0m 1m 2m 3m 4m 5m 6m 7m 8m 9m 10m 11m 3,272 infant cases; age in months known for 2,429. Cases concentrate from four months onward."
+          ]
+        },
+        {
+          "heading": "VACCINATION HISTORY AMONG CONFIRMED CASES",
+          "content": [
+            "Unvaccinated Unknown Vaccinated Not eligible No data “No vaccination history” is not a vaccine-effectiveness estimate; approximately one-quarter of case vaccination status is unknown."
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "26 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "GUATEMALA  |  WHO IS AFFECTED?\nVaccination history and infant-age breakdown from 20 October 2026 MSPAS dashboard Source: MSPAS dashboard screenshots supplied by user; vaccination n=34,624; infant ages known n=2,413 of 3,257.\n[YOUNG ADULTS]\nLARGEST CASE BURDEN cases among people 20–29 years About 62% of cases occurred at ages 15–39. This represents case burden, not age-specific incidence.\n[INFANTS]\nCASES BY MONTH OF AGE 0m 1m 2m 3m 4m 5m 6m 7m 8m 9m 10m 11m 3,272 infant cases; age in months known for 2,429. Cases concentrate from four months onward.\n[VACCINATION HISTORY AMONG CONFIRMED CASES]\nUnvaccinated Unknown Vaccinated Not eligible No data “No vaccination history” is not a vaccine-effectiveness estimate; approximately one-quarter of case vaccination status is unknown.\n[DATA CURRENT]\n26 OCT 2026",
+      "full_slide_text": "GUATEMALA  |  WHO IS AFFECTED?\nVaccination history and infant-age breakdown from 20 October 2026 MSPAS dashboard\nSource: MSPAS dashboard screenshots supplied by user; vaccination n=34,624; infant ages known n=2,413 of 3,257.\nYOUNG ADULTS: LARGEST CASE BURDEN\n12,721\ncases among people 20–29 years\nAbout 62% of cases occurred at ages 15–39. This represents case burden, not age-specific incidence.\nINFANTS: CASES BY MONTH OF AGE\n145\n0m\n82\n1m\n140\n2m\n173\n3m\n238\n4m\n273\n5m\n292\n6m\n245\n7m\n250\n8m\n245\n9m\n211\n10m\n135\n11m\n3,272 infant cases; age in months known for 2,429. Cases concentrate from four months onward.\nVACCINATION HISTORY AMONG CONFIRMED CASES\nUnvaccinated\n67.6%\nUnknown\n25.1%\nVaccinated\n3.8%\nNot eligible\n3.4%\nNo data\n0.1%\n“No vaccination history” is not a vaccine-effectiveness estimate; approximately one-quarter of case vaccination status is unknown.\nDATA CURRENT: 26 OCT 2026"
+    },
+    {
+      "slide_number": 24,
+      "slide_title": "PIRU",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Peru",
+        "Puno",
+        "Arequipa"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "HUANUCA",
+          "content": [
+            "National Confirmed Cases National Suspected Cases Deaths reported 1,492/124.04",
+            "Puno Confirmed Cases/ Incidence Rate per 100K"
+          ]
+        },
+        {
+          "heading": "PERU ( 2026) OUTBREAK",
+          "content": [
+            "National Incidence Rate per 100k"
+          ]
+        },
+        {
+          "heading": "LATEST DEPARTMENT INCIDENCE  / 100,000",
+          "content": [
+            "Puno Madre de Dios Loreto Arequipa Ucayali Callao Moquegua Tacna Piura Cusco Puno and Madre de Dios remain the highest-incidence regions. Incidence is a population-adjusted rate; the older map shows case counts, a different measure.",
+            "Source: MINSA/CDC Peru dashboard screenshot provided by user, epidemiological week 42"
+          ]
+        },
+        {
+          "heading": "DATA CURRENT",
+          "content": [
+            "29 OCT 2026"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[HUANUCA]\nNational Confirmed Cases National Suspected Cases Deaths reported 1,492/124.04\nPuno Confirmed Cases/ Incidence Rate per 100K\n[PERU ( 2026) OUTBREAK]\nNational Incidence Rate per 100k\n[LATEST DEPARTMENT INCIDENCE  / 100,000]\nPuno Madre de Dios Loreto Arequipa Ucayali Callao Moquegua Tacna Piura Cusco Puno and Madre de Dios remain the highest-incidence regions. Incidence is a population-adjusted rate; the older map shows case counts, a different measure.\nSource: MINSA/CDC Peru dashboard screenshot provided by user, epidemiological week 42\n[DATA CURRENT]\n29 OCT 2026",
+      "full_slide_text": "PIRU\nLANBAYEQUE\nCAMJAMARCA\n2\n3\n1\nLA LIBERTAD\n32\nCALLAO\n40\n116\nLIMA\nPASCO\nICA\nPUNO\nMADRE DE DIOS\nUCAYALI\nCUSCO\nAREQUIPA\n2\n1\nSAN MARTIN\n4\nLORETO\n1\n109\n32\nJUNIN\n8\n7\n143\n253\n501\n1.492\n7\nHUANCAVELICA\nAYACUCHO\nAPURIMMAC\n4\n7\nTACNA\nMOQUEGUA\nHUANUCA\n2,854 (+49)\nNational Confirmed Cases\n7,676\nNational Suspected Cases\n1\nDeaths reported\n1,492/124.04\nPuno Confirmed Cases/ Incidence Rate per 100K\nPERU ( 2026) OUTBREAK\n522\n181\n149\n29\n11\nNational Incidence Rate per 100k\n8.24\nLATEST DEPARTMENT INCIDENCE  / 100,000\nPuno\n124.04\nMadre de Dios\n118.850\nLoreto\n16.95\nArequipa\n31.53\nUcayali\n4.85\nCallao\n3.23\nMoquegua\n3.41\nTacna\n2.71\nPiura\n1.32\nCusco\n1.21\nPuno and Madre de Dios remain the highest-incidence regions. Incidence is a population-adjusted rate; the older map shows case counts, a different measure.\nSource: MINSA/CDC Peru dashboard screenshot provided by user, epidemiological week 42\nDATA CURRENT: 29 OCT 2026"
+    },
+    {
+      "slide_number": 25,
+      "slide_title": "BOLIVIA  |  MEASLES UPDATE 2026",
+      "slide_category": "jurisdiction_spotlight",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Bolivia",
+        "Peru",
+        "Santa Cruz"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "General",
+          "content": [
+            "BOLIVIA  |  MEASLES UPDATE 2026",
+            "National surveillance through epidemiological week 41 (11–17 October)  •  Published 28 October 2026",
+            "2026 confirmed cases National bulletin • EW 41",
+            "New cases in EW 41",
+            "Both in La Paz Cases in Santa Cruz 63% of 2026 national total PAHO regional snapshot 27 October • different cutoff"
+          ]
+        },
+        {
+          "heading": "WHERE CASES HAVE BEEN REPORTED IN 2026",
+          "content": [
+            "Santa Cruz La Paz Cochabamba Beni Chuquisaca Tarija"
+          ]
+        },
+        {
+          "heading": "WHAT CHANGED",
+          "content": [
+            "Two measles cases were confirmed in La Paz during week 41. The ministry linked them to a case from week 39 involving travel near the Peru border."
+          ]
+        },
+        {
+          "heading": "PUBLIC HEALTH PRIORITY",
+          "content": [
+            "Continue vaccination, rapid case detection and contact investigation. Travel-related introductions remain a concern.",
+            "Note: PAHO reports 125 cases (27 Oct); Bolivia’s detailed departmental bulletin totals 123 (through EW 41). Figures have different reporting cutoffs.",
+            "Source: Bolivia Ministry of Health, Epidemiological Bulletin 41, p. 27 (2026); PAHO dashboard, 27 Oct 2026."
+          ]
+        }
+      ],
+      "narrative_text_clean": "BOLIVIA  |  MEASLES UPDATE 2026\nNational surveillance through epidemiological week 41 (11–17 October)  •  Published 28 October 2026\n2026 confirmed cases National bulletin • EW 41\nNew cases in EW 41\nBoth in La Paz Cases in Santa Cruz 63% of 2026 national total PAHO regional snapshot 27 October • different cutoff\n[WHERE CASES HAVE BEEN REPORTED IN 2026]\nSanta Cruz La Paz Cochabamba Beni Chuquisaca Tarija\n[WHAT CHANGED]\nTwo measles cases were confirmed in La Paz during week 41. The ministry linked them to a case from week 39 involving travel near the Peru border.\n[PUBLIC HEALTH PRIORITY]\nContinue vaccination, rapid case detection and contact investigation. Travel-related introductions remain a concern.\nNote: PAHO reports 125 cases (27 Oct); Bolivia’s detailed departmental bulletin totals 123 (through EW 41). Figures have different reporting cutoffs.\nSource: Bolivia Ministry of Health, Epidemiological Bulletin 41, p. 27 (2026); PAHO dashboard, 27 Oct 2026.",
+      "full_slide_text": "BOLIVIA  |  MEASLES UPDATE 2026\nNational surveillance through epidemiological week 41 (11–17 October)  •  Published 28 October 2026\n123\n2026 confirmed cases\nNational bulletin • EW 41\n2\nNew cases in EW 41\nBoth in La Paz\n77\nCases in Santa Cruz\n63% of 2026 national total\n125\nPAHO regional snapshot\n27 October • different cutoff\nWHERE CASES HAVE BEEN REPORTED IN 2026\nSanta Cruz\n77\nLa Paz\n19\nCochabamba\n11\nBeni\n10\nChuquisaca\n3\nTarija\n3\nWHAT CHANGED\nTwo measles cases were confirmed in La Paz during week 41. The ministry linked them to a case from week 39 involving travel near the Peru border.\nPUBLIC HEALTH PRIORITY\nContinue vaccination, rapid case detection and contact investigation. Travel-related introductions remain a concern.\nNote: PAHO reports 125 cases (27 Oct); Bolivia’s detailed departmental bulletin totals 123 (through EW 41). Figures have different reporting cutoffs.\nSource: Bolivia Ministry of Health, Epidemiological Bulletin 41, p. 27 (2026); PAHO dashboard, 27 Oct 2026."
+    },
+    {
+      "slide_number": 26,
+      "slide_title": "Contributors",
+      "slide_category": "contributors",
+      "has_text": true,
+      "geographies_mentioned": [
+        "Canada",
+        "Mexico"
+      ],
+      "narrative_sections": [
+        {
+          "heading": "CONTRIBUTORS",
+          "content": [
+            "The Virtual Medical Operations Center (VMOC) Briefs were created as a service-learning project by Yale School of Public Health faculty and graduate students in response to the 2010 Haiti earthquake. Each year, students enrolled in Environmental Health Sciences Course 581—Public Health Emergencies: Disaster Planning and Response—produce VMOC Briefs.",
+            "These briefs bring together diverse information sources, including situation reports, maps, curated news coverage, and web-based resources, into a single, accessible resource that can be widely shared and used interactively.",
+            "Key features of the VMOC Briefs include:",
+            "Comprehensive overview: Provides situation updates, maps, relevant news, and web resources.",
+            "Accessibility: Designed for clear reading, broad distribution, and interactive use.",
+            "Collaboration: The open, “unlocked” format enables other responders to share, copy, adapt, and build upon the material.",
+            "Students learn by doing—rapidly identifying where to find critical information, assessing its relevance, and presenting it in a clear, easily understood format.",
+            "LTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health This is an educational product.",
+            "CC - attribution – noncommercial – share alike.",
+            "Emily Locke (TA)"
+          ]
+        },
+        {
+          "heading": "US DESK AND CANADA",
+          "content": [
+            "Ted Colavecchio Allison Traiger"
+          ]
+        },
+        {
+          "heading": "MEXICO, CENTRAL AND SOUTH AMERICA",
+          "content": [
+            "Tania de Jesús Espinosa"
+          ]
+        },
+        {
+          "heading": "SPOTLIGHT TOPICS/ EDITORIALS",
+          "content": [
+            "Ted Colavecchio Tania de Jesús Espinosa Allison Traiger"
+          ]
+        }
+      ],
+      "narrative_text_clean": "[CONTRIBUTORS]\nThe Virtual Medical Operations Center (VMOC) Briefs were created as a service-learning project by Yale School of Public Health faculty and graduate students in response to the 2010 Haiti earthquake. Each year, students enrolled in Environmental Health Sciences Course 581—Public Health Emergencies: Disaster Planning and Response—produce VMOC Briefs.\nThese briefs bring together diverse information sources, including situation reports, maps, curated news coverage, and web-based resources, into a single, accessible resource that can be widely shared and used interactively.\nKey features of the VMOC Briefs include:\nComprehensive overview: Provides situation updates, maps, relevant news, and web resources.\nAccessibility: Designed for clear reading, broad distribution, and interactive use.\nCollaboration: The open, “unlocked” format enables other responders to share, copy, adapt, and build upon the material.\nStudents learn by doing—rapidly identifying where to find critical information, assessing its relevance, and presenting it in a clear, easily understood format.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu Lecturer, Department of Environmental Health Sciences, Yale School of Public Health This is an educational product.\nCC - attribution – noncommercial – share alike.\nEmily Locke (TA)\n[US DESK AND CANADA]\nTed Colavecchio Allison Traiger\n[MEXICO, CENTRAL AND SOUTH AMERICA]\nTania de Jesús Espinosa\n[SPOTLIGHT TOPICS/ EDITORIALS]\nTed Colavecchio Tania de Jesús Espinosa Allison Traiger",
+      "full_slide_text": "CONTRIBUTORS\nThe Virtual Medical Operations Center (VMOC) Briefs were created as a service-learning project by Yale School of Public Health faculty and graduate students in response to the 2010 Haiti earthquake. Each year, students enrolled in Environmental Health Sciences Course 581—Public Health Emergencies: Disaster Planning and Response—produce VMOC Briefs.\nThese briefs bring together diverse information sources, including situation reports, maps, curated news coverage, and web-based resources, into a single, accessible resource that can be widely shared and used interactively.\nKey features of the VMOC Briefs include:\nComprehensive overview: Provides situation updates, maps, relevant news, and web resources.\nAccessibility: Designed for clear reading, broad distribution, and interactive use.\nCollaboration: The open, “unlocked” format enables other responders to share, copy, adapt, and build upon the material.\nStudents learn by doing—rapidly identifying where to find critical information, assessing its relevance, and presenting it in a clear, easily understood format.\nLTC (R) Joanne McGovern – Joanne.McGovern@yale.edu\nLecturer, Department of Environmental Health Sciences, Yale School of Public Health\nThis is an educational product.\nCC - attribution – noncommercial – share alike.\nEmily Locke (TA)\nUS DESK AND CANADA\nTed Colavecchio\nAllison Traiger\nMEXICO, CENTRAL AND SOUTH AMERICA\nTania de Jesús Espinosa\nSPOTLIGHT TOPICS/ EDITORIALS\nTed Colavecchio\nTania de Jesús Espinosa\nAllison Traiger"
+    }
+  ]
+}

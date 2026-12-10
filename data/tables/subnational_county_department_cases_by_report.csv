@@ -1992,6 +1992,387 @@ report_date,data_as_of,report_id,country,iso3,admin1,admin2,admin2_type,cases_20
 2026-08-23,2026-08-23,2026-08-23_slideshare_289460530,United States,USA,Ohio,Trumbull,County,,3,3,,,,,,,,7
 2026-08-23,2026-08-23,2026-08-23_slideshare_289460530,United States,USA,Ohio,Tuscarawas,County,,12,12,,,,,,,,7
 2026-08-23,2026-08-23,2026-08-23_slideshare_289460530,United States,USA,Ohio,Wayne,County,,5,5,,,,,,,,7
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Apache,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Cochise,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Coconino,County,1,4,5,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Gila,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Graham,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Greenlee,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,La Paz,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Maricopa,County,0,27,27,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Mohave,County,216,69,285,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Navajo,County,4,0,4,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Pima,County,1,3,4,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Pinal,County,0,18,18,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Santa Cruz,County,0,0,0,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Yavapai,County,0,1,1,,,,,,,,9
+2026-08-30,2026-08-30,2026-08-30_email_f92b67a3b33b,United States,USA,Arizona,Yuma,County,0,0,0,,,,,,,,9
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Apache,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Cochise,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Coconino,County,1,4,5,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Gila,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Graham,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Greenlee,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,La Paz,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Maricopa,County,0,27,27,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Mohave,County,216,69,285,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Navajo,County,4,0,4,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Pima,County,1,3,4,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Pinal,County,0,18,18,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Santa Cruz,County,0,0,0,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Yavapai,County,0,1,1,,,,,,,,8
+2026-09-06,2026-09-06,2026-09-06_email_132499a950a0,United States,USA,Arizona,Yuma,County,0,0,0,,,,,,,,8
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Apache,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Cochise,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Coconino,County,1,4,5,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Gila,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Graham,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Greenlee,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,La Paz,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Maricopa,County,0,27,27,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Mohave,County,216,69,285,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Navajo,County,4,0,4,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Pima,County,1,3,4,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Pinal,County,0,18,18,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Santa Cruz,County,0,0,0,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Yavapai,County,0,1,1,,,,,,,,10
+2026-09-13,2026-09-13,2026-09-13_email_fc978b610423,United States,USA,Arizona,Yuma,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Apache,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Cochise,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Coconino,County,1,4,5,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Gila,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Graham,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Greenlee,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,La Paz,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Maricopa,County,0,28,28,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Mohave,County,216,69,285,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Navajo,County,4,0,4,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Pima,County,1,3,4,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Pinal,County,0,18,18,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Santa Cruz,County,0,0,0,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Yavapai,County,0,1,1,,,,,,,,10
+2026-09-20,2026-09-20,2026-09-20_email_596ebbde0b54,United States,USA,Arizona,Yuma,County,0,0,0,,,,,,,,10
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Apache,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Cochise,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Coconino,County,1,4,5,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Gila,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Graham,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Greenlee,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,La Paz,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Maricopa,County,0,28,28,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Mohave,County,216,69,285,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Navajo,County,4,0,4,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Pima,County,1,3,4,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Pinal,County,0,18,18,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Santa Cruz,County,0,0,0,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Yavapai,County,0,1,1,,,,,,,,11
+2026-09-27,2026-09-27,2026-09-27_email_efb420d19e5f,United States,USA,Arizona,Yuma,County,0,0,0,,,,,,,,11
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,,,,22
+2026-10-25,20 OCT 2026,2026-10-25_email_e43b44304fdb,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,,,,22
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Arequipa,Arequipa,Department,,,,,,,,2.0,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Callao,Callao,Department,,,,,,,,41.0,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Cusco,Cusco,Department,,,,,,,,1.21,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Junín,Junín,Department,,,,,,,,8.0,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Loreto,Loreto,Department,,,,,,,,1.0,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Madre de Dios,Madre de Dios,Department,,,,,,,,111.8,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Moquegua,Moquegua,Department,,,,,,,,2.41,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Puno,Puno,Department,,1489,1489,,,,,123.79,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Tacna,Tacna,Department,,,,,,,,2.21,,,24
+2026-10-25,23 OCT 2026,2026-10-25_email_e43b44304fdb,Peru,PER,Ucayali,Ucayali,Department,,,,,,,,4.85,,,24
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Bolivia,BOL,Beni,Beni,Department,,10,10,,,,,,,,25
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Bolivia,BOL,Chuquisaca,Chuquisaca,Department,,3,3,,,,,,,,25
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Bolivia,BOL,Cochabamba,Cochabamba,Department,,11,11,,,,,,,,25
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Bolivia,BOL,La Paz,La Paz,Department,,19,19,,,,,,,,25
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Bolivia,BOL,Santa Cruz,Santa Cruz,Department,,77,77,,,,,,,,25
+2026-11-01,2026-11-01,2026-11-01_email_6f54408635df,Bolivia,BOL,Tarija,Tarija,Department,,3,3,,,,,,,,25
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,,,,22
+2026-11-01,26 OCT 2026,2026-11-01_email_6f54408635df,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,,,,22
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Arequipa,Arequipa,Department,,,,,,,,2.0,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Callao,Callao,Department,,,,,,,,40.0,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Cusco,Cusco,Department,,,,,,,,1.21,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Junín,Junín,Department,,,,,,,,8.0,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Loreto,Loreto,Department,,,,,,,,1.0,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Madre de Dios,Madre de Dios,Department,,,,,,,,118.85,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Moquegua,Moquegua,Department,,,,,,,,3.41,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Puno,Puno,Department,,1492,1492,,,,,124.04,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Tacna,Tacna,Department,,,,,,,,2.71,,,24
+2026-11-01,29 OCT 2026,2026-11-01_email_6f54408635df,Peru,PER,Ucayali,Ucayali,Department,,,,,,,,4.85,,,24
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Bolivia,BOL,Beni,Beni,Department,,10,10,,,,,,,,29
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Bolivia,BOL,Chuquisaca,Chuquisaca,Department,,3,3,,,,,,,,29
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Bolivia,BOL,Cochabamba,Cochabamba,Department,,11,11,,,,,,,,29
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Bolivia,BOL,La Paz,La Paz,Department,,20,20,,,,,,,,29
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Bolivia,BOL,Santa Cruz,Santa Cruz,Department,,78,78,,,,,,,,29
+2026-11-08,2026-11-08,2026-11-08_email_09466dc148ec,Bolivia,BOL,Tarija,Tarija,Department,,3,3,,,,,,,,29
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,,,,26
+2026-11-08,3 NOV 2026,2026-11-08_email_09466dc148ec,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,,,,26
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Arequipa,Arequipa,Department,,,,,,,,2.0,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Callao,Callao,Department,,,,,,,,40.0,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Cusco,Cusco,Department,,,,,,,,1.21,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Junín,Junín,Department,,,,,,,,8.0,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Loreto,Loreto,Department,,,,,,,,1.0,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Madre de Dios,Madre de Dios,Department,,,,,,,,118.85,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Moquegua,Moquegua,Department,,,,,,,,3.41,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Puno,Puno,Department,,1500,1500,,,,,124.04,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Tacna,Tacna,Department,,,,,,,,2.71,,,28
+2026-11-08,6 NOV 2026,2026-11-08_email_09466dc148ec,Peru,PER,Ucayali,Ucayali,Department,,,,,,,,4.85,,,28
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Adams,County,,18,18,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Allen,County,,14,14,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Clark,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,DeKalb,County,,5,5,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Elkhart,County,,3,3,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Henry,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Jay,County,,3,3,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Jennings,County,,8,8,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Kosciusko,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,LaGrange,County,,31,31,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Marshall,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Miami,County,,10,10,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Noble,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Ohio,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Parke,County,,8,8,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Putnam,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Randolph,County,,2,2,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Ripley,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Steuben,County,,1,1,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Switzerland,County,,6,6,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Indiana,Wayne,County,,17,17,,,,,,,,20
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Anoka,County,,6,6,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Dakota,County,,1,1,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Fillmore,County,,6,6,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Hennepin,County,,4,4,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Polk,County,,2,2,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Scott,County,,2,2,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Todd,County,,115,115,,,,,,,,18
+2026-11-08,5 NOV 2026,2026-11-08_email_09466dc148ec,United States,USA,Minnesota,Wright,County,,3,3,,,,,,,,18
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Bolivia,BOL,Beni,Beni,Department,,10,10,,,,,,,,29
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Bolivia,BOL,Chuquisaca,Chuquisaca,Department,,3,3,,,,,,,,29
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Bolivia,BOL,Cochabamba,Cochabamba,Department,,11,11,,,,,,,,29
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Bolivia,BOL,La Paz,La Paz,Department,,20,20,,,,,,,,29
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Bolivia,BOL,Santa Cruz,Santa Cruz,Department,,78,78,,,,,,,,29
+2026-11-15,2026-11-15,2026-11-15_email_b60d6397378a,Bolivia,BOL,Tarija,Tarija,Department,,3,3,,,,,,,,29
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,,,,26
+2026-11-15,9 NOV 2026,2026-11-15_email_b60d6397378a,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,,,,26
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Amazonas,Amazonas,Department,,,,,,,,14.0,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Arequipa,Arequipa,Department,,,,,,,,3.0,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Callao,Callao,Department,,,,,,,,45.0,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Cusco,Cusco,Department,,,,,,,,10.0,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Junín,Junín,Department,,,,,,,,8.0,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Loreto,Loreto,Department,,,,,,,,1.0,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Madre de Dios,Madre de Dios,Department,,,,,,,,108.98,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Moquegua,Moquegua,Department,,,,,,,,3.89,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Puno,Puno,Department,,1462,1462,,,,,121.55,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Tacna,Tacna,Department,,,,,,,,3.45,,,28
+2026-11-15,9  NOV 2026,2026-11-15_email_b60d6397378a,Peru,PER,Ucayali,Ucayali,Department,,,,,,,,5.15,,,28
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Adams,County,,20,20,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Allen,County,,16,16,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Clark,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Daviess,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,DeKalb,County,,5,5,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Elkhart,County,,4,4,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Fayette,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Henry,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Jay,County,,4,4,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Jennings,County,,11,11,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Kosciusko,County,,2,2,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,LaGrange,County,,36,36,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Marshall,County,,2,2,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Miami,County,,10,10,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Noble,County,,3,3,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Ohio,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Parke,County,,9,9,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Putnam,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Randolph,County,,4,4,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Ripley,County,,1,1,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Steuben,County,,2,2,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Switzerland,County,,6,6,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Indiana,Wayne,County,,21,21,,,,,,,,18
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Anoka,County,,6,6,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Dakota,County,,1,1,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Fillmore,County,,6,6,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Hennepin,County,,4,4,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Polk,County,,2,2,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Scott,County,,2,2,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Todd,County,,136,136,,,,,,,,20
+2026-11-15,12 NOV 2026,2026-11-15_email_b60d6397378a,United States,USA,Minnesota,Wright,County,,3,3,,,,,,,,20
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Bolivia,BOL,Beni,Beni,Department,,10,10,,,,,,,,30
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Bolivia,BOL,Chuquisaca,Chuquisaca,Department,,3,3,,,,,,,,30
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Bolivia,BOL,Cochabamba,Cochabamba,Department,,11,11,,,,,,,,30
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Bolivia,BOL,La Paz,La Paz,Department,,20,20,,,,,,,,30
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Bolivia,BOL,Santa Cruz,Santa Cruz,Department,,80,80,,,,,,,,30
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Bolivia,BOL,Tarija,Tarija,Department,,3,3,,,,,,,,30
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,332.6,,,26
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,402.5,,,26
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,203.4,,,26
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,273.5,,,26
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,208.0,,,26
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,,,,27
+2026-11-22,16 NOV 2026,2026-11-22_email_353f545772de,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,210.4,,,26
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Amazonas,Amazonas,Department,,,,,,,,3.45,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Arequipa,Arequipa,Department,,,,,,,,34.97,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Callao,Callao,Department,,,,,,,,3.63,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Cusco,Cusco,Department,,,,,,,,10.07,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Loreto,Loreto,Department,,,,,,,,25.09,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Madre de Dios,Madre de Dios,Department,,,,,,,,220.86,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Moquegua,Moquegua,Department,,,,,,,,3.89,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Puno,Puno,Department,,1465,1465,,,,,121.8,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Tacna,Tacna,Department,,,,,,,,3.45,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,Peru,PER,Ucayali,Ucayali,Department,,,,,,,,5.45,,,29
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Adams,County,,38,38,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Allen,County,,32,32,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Clark,County,,3,3,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Daviess,County,,4,4,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,DeKalb,County,,7,7,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Elkhart,County,,9,9,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Fayette,County,,3,3,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Henry,County,,1,1,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Jay,County,,5,5,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Jennings,County,,12,12,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Kosciusko,County,,2,2,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,LaGrange,County,,43,43,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Miami,County,,10,10,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Montgomery,County,,1,1,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Noble,County,,3,3,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Ohio,County,,2,2,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Parke,County,,12,12,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Putnam,County,,1,1,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Randolph,County,,4,4,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Ripley,County,,1,1,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Steuben,County,,3,3,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Switzerland,County,,6,6,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Wabash,County,,1,1,,,,,,,,19
+2026-11-22,20 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Indiana,Wayne,County,,24,24,,,,,,,,19
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Anoka,County,,6,6,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Dakota,County,,1,1,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Fillmore,County,,6,6,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Hennepin,County,,4,4,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Kanabec,County,,1,1,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Polk,County,,2,2,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Ramsey,County,,1,1,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Scott,County,,2,2,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Todd,County,,177,177,,,,,,,,21
+2026-11-22,19 NOV 2026,2026-11-22_email_353f545772de,United States,USA,Minnesota,Wright,County,,3,3,,,,,,,,21
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Bolivia,BOL,Beni,Beni,Department,,10,10,,,,,,,,28
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Bolivia,BOL,Chuquisaca,Chuquisaca,Department,,3,3,,,,,,,,28
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Bolivia,BOL,Cochabamba,Cochabamba,Department,,11,11,,,,,,,,28
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Bolivia,BOL,La Paz,La Paz,Department,,20,20,,,,,,,,28
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Bolivia,BOL,Santa Cruz,Santa Cruz,Department,,80,80,,,,,,,,28
+2026-11-29,2026-11-29,2026-11-29_email_fab7f1efbbd2,Bolivia,BOL,Tarija,Tarija,Department,,3,3,,,,,,,,28
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,,,,25
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,,,,25
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,,,,25
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,,,,25
+2026-11-29,23 NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,332.7,,,24
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,,,,25
+2026-11-29,23 NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,402.7,,,24
+2026-11-29,23 NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,203.24,,,24
+2026-11-29,23 NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,274.2,,,24
+2026-11-29,23 NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,207.9,,,24
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,,,,25
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,,,,25
+2026-11-29,23  NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,,,,25
+2026-11-29,23 NOV 2026,2026-11-29_email_fab7f1efbbd2,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,210.4,,,24
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Amazonas,Amazonas,Department,,,,,,,,3.76,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Arequipa,Arequipa,Department,,,,,,,,35.76,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Callao,Callao,Department,,,,,,,,3.89,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Cusco,Cusco,Department,,,,,,,,13.26,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Huancavelica,Huancavelica,Department,,,,,,,,3.87,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Loreto,Loreto,Department,,,,,,,,29.04,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Madre de Dios,Madre de Dios,Department,,,,,,,,123.04,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Moquegua,Moquegua,Department,,,,,,,,6.06,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Puno,Puno,Department,,1480,1480,,,,,112.27,,,27
+2026-11-29,27 NOV 2026,2026-11-29_email_fab7f1efbbd2,Peru,PER,Ucayali,Ucayali,Department,,,,,,,,10.5,,,27
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Adams,County,,45,45,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Allen,County,,36,36,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Clark,County,,3,3,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Daviess,County,,4,4,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,DeKalb,County,,9,9,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Elkhart,County,,9,9,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Fayette,County,,4,4,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Henry,County,,2,2,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Jay,County,,6,6,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Jefferson,County,,1,1,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Jennings,County,,13,13,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Kosciusko,County,,5,5,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,LaGrange,County,,60,60,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Miami,County,,10,10,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Montgomery,County,,1,1,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Noble,County,,3,3,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Ohio,County,,2,2,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Parke,County,,13,13,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Porter,County,,1,1,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Putnam,County,,1,1,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Randolph,County,,4,4,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Ripley,County,,1,1,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Steuben,County,,4,4,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Switzerland,County,,6,6,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Wabash,County,,1,1,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Indiana,Wayne,County,,25,25,,,,,,,,17
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Anoka,County,,6,6,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Crow Wing,County,,1,1,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Dakota,County,,1,1,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Fillmore,County,,6,6,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Hennepin,County,,4,4,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Kanabec,County,,1,1,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Polk,County,,2,2,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Ramsey,County,,1,1,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Scott,County,,2,2,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Todd,County,,201,201,,,,,,,,19
+2026-11-29,25 NOV 2026,2026-11-29_email_fab7f1efbbd2,United States,USA,Minnesota,Wright,County,,3,3,,,,,,,,19
 2026-12-06,2026-11-30,2026-12-06_speakerdeck_ac9ce4975475,Bolivia,BOL,Beni,Beni,Department,,10,10,,,,,,,,30
 2026-12-06,2026-11-30,2026-12-06_speakerdeck_ac9ce4975475,Bolivia,BOL,Chuquisaca,Chuquisaca,Department,,3,3,,,,,,,,30
 2026-12-06,2026-11-30,2026-12-06_speakerdeck_ac9ce4975475,Bolivia,BOL,Cochabamba,Cochabamba,Department,,11,11,,,,,,,,30

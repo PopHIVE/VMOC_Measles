@@ -21,6 +21,7 @@ sys.modules["pandas"] = None  # Pure PyArrow execution without numpy/pandas ABI 
 
 import csv
 import gzip
+import lzma
 import math
 import os
 import re
@@ -39,6 +40,9 @@ def parse_iso(d_str: str) -> date:
 
 
 def load_csv(path: str) -> list[dict]:
+    if path.endswith(".xz"):
+        with lzma.open(path, "rt", encoding="utf-8") as f:
+            return list(csv.DictReader(f))
     with open(path, encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
@@ -62,8 +66,12 @@ def pearson_r(xs: list[float], ys: list[float]) -> float:
 
 
 def main():
-    pophive_dir = sys.argv[1]
+    pophive_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(REPO_ROOT), "ingest")
     os.makedirs(COMP_DIR, exist_ok=True)
+
+    def resolve_ph(rel_ingest: str, flat_name: str) -> str:
+        p1 = os.path.join(pophive_dir, rel_ingest)
+        return p1 if os.path.exists(p1) else os.path.join(pophive_dir, flat_name)
 
     # --------------------------------------------------------------------------
     # 1. Load FIPS lookup from PopHIVE resources/all_fips.csv.gz
@@ -71,8 +79,12 @@ def main():
     state_name_to_fips = {}
     county_lookup = {}  # (state_name_upper, clean_county_upper) -> 5-digit fips
     fips_to_county_name = {}
-    with gzip.open(os.path.join(pophive_dir, "all_fips.csv.gz"), "rt", encoding="utf-8-sig") as f:
-        for r in csv.DictReader(f, delimiter="\t"):
+    fips_path = resolve_ph(os.path.join("resources", "all_fips.csv.gz"), "all_fips.csv.gz")
+    with gzip.open(fips_path, "rt", encoding="utf-8-sig") as f:
+        first_line = f.readline()
+        delim = "\t" if "\t" in first_line and "," not in first_line else ","
+        f.seek(0)
+        for r in csv.DictReader(f, delimiter=delim):
             g = r["geography"].strip()
             gn = r["geography_name"].strip()
             st_abbr = r.get("state", "").strip()
@@ -95,10 +107,10 @@ def main():
     # --------------------------------------------------------------------------
     # 2. Load PopHIVE Parquet Tables + Raw JHU CSSE Table
     # --------------------------------------------------------------------------
-    st_pq = pq.ParquetFile(os.path.join(pophive_dir, "measles_state.parquet")).read().to_pylist()
-    cnty_pq = pq.ParquetFile(os.path.join(pophive_dir, "measles_county.parquet")).read().to_pylist()
-    age_pq = pq.ParquetFile(os.path.join(pophive_dir, "measles_cases_by_age.parquet")).read().to_pylist()
-    jhu_raw_rows = load_csv(os.path.join(pophive_dir, "measles_county_all_updates_detailed.csv"))
+    st_pq = pq.ParquetFile(resolve_ph(os.path.join("data", "bundle_measles", "dist", "measles_state.parquet"), "measles_state.parquet")).read().to_pylist()
+    cnty_pq = pq.ParquetFile(resolve_ph(os.path.join("data", "bundle_measles", "dist", "measles_county.parquet"), "measles_county.parquet")).read().to_pylist()
+    age_pq = pq.ParquetFile(resolve_ph(os.path.join("data", "bundle_measles", "dist", "measles_cases_by_age.parquet"), "measles_cases_by_age.parquet")).read().to_pylist()
+    jhu_raw_rows = load_csv(resolve_ph(os.path.join("data", "measles_jhu", "raw", "measles_county_all_updates_detailed.csv.xz"), "measles_county_all_updates_detailed.csv"))
 
     # Build cumulative series by date for:
     #  a) PopHIVE CDC onset-week series (`cdc_measles_cases`, United States)
@@ -451,7 +463,7 @@ def main():
     # --------------------------------------------------------------------------
     # 8. Print Quantitative Summary Metrics
     # --------------------------------------------------------------------------
-    print("=== 1. NATIONAL TIME-SERIES CORRELATIONS & DIFFERENCES (N=77 REPORT DATES) ===")
+    print(f"=== 1. NATIONAL TIME-SERIES CORRELATIONS & DIFFERENCES (N={len(nat_rows)} REPORT DATES) ===")
     v_nat = [float(r["vmoc_us_confirmed_cumulative"]) for r in nat_rows]
     c_pub = [float(r["pophive_cdc_published_cumulative"]) for r in nat_rows]
     j_ph = [float(r["pophive_jhu_cumulative"]) for r in nat_rows]
@@ -472,7 +484,11 @@ def main():
         print(f"  VMoC vs {label:36s}: r={r_val:.5f} | mean_diff(VMoC-Other)={mean_bias:+7.1f} | MAE={mae:6.1f} | VMoC>=Other on {pct_lead:5.1f}% of dates")
 
     print("\n=== 2. KEY NATIONAL MILESTONES ===")
-    for dt_check in ["2025-03-04", "2025-05-17", "2025-08-17", "2025-12-28", "2026-03-15", "2026-05-17", "2026-08-16", "2026-08-23", "2026-12-06"]:
+    for dt_check in [
+        "2025-03-04", "2025-05-17", "2025-08-17", "2025-12-28",
+        "2026-03-15", "2026-05-17", "2026-08-23", "2026-08-30",
+        "2026-09-27", "2026-10-25", "2026-11-15", "2026-11-29", "2026-12-06",
+    ]:
         r = [x for x in nat_rows if x["report_date"] == dt_check][0]
         print(
             f"  {dt_check}: VMoC={r['vmoc_us_confirmed_cumulative']:5,d} (+{r['vmoc_us_probable_cumulative']:2d} prob) | "

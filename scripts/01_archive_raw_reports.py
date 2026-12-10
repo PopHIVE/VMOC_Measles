@@ -257,5 +257,169 @@ def main():
     print(f"\nDONE! Archived {len(manifest)} Measles reports ({total_slides} total slides, {total_bytes/1e6:.2f} MB) into {RAW_DIR}")
 
 
+import xml.etree.ElementTree as ET
+import zipfile
+from datetime import datetime, timezone
+
+
+def parse_staging_date(filename: str) -> str:
+    base = os.path.splitext(filename)[0]
+    m = re.search(r"(?<!\d)(\d{1,2})\s*[-_]\s*(\d{1,2})\s*[-_]\s*(202[56])(?!\d)", base)
+    if m:
+        return f"{int(m.group(3)):04d}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+    m = re.search(
+        r"(?<!\d)(\d{1,2})[\s_]+(JAN|JANUARY|FEB|FEBRUARY|MAR|MARCH|APR|APRIL|MAY|JUN|JUNE|JUL|JULY|AUG|AUGUST|SEP|SEPT|SEPTEMBER|OCT|OCTOBER|NOV|NOVEMBER|DEC|DECEMBER)[\s_]+(202[56])(?!\d)",
+        base,
+        re.I,
+    )
+    if m:
+        return f"{int(m.group(3)):04d}-{MONTHS[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
+    raise ValueError(f"Cannot parse report date from staging filename: {filename}")
+
+
+def inspect_presentation_file(path: str) -> tuple[int, str]:
+    """Returns (slide_count, published_utc_str) for a .pptx or .pdf file."""
+    ext = os.path.splitext(path)[1].lower()
+    if ext == ".pptx":
+        ns = {"dcterms": "http://purl.org/dc/terms/"}
+        with zipfile.ZipFile(path) as z:
+            slides = [n for n in z.namelist() if re.match(r"^ppt/slides/slide\d+\.xml$", n)]
+            pub = ""
+            if "docProps/core.xml" in z.namelist():
+                root = ET.fromstring(z.read("docProps/core.xml"))
+                mod = root.find("dcterms:modified", ns)
+                if mod is not None and mod.text:
+                    pub = mod.text.replace("T", " ").replace("Z", " UTC")
+            return len(slides), pub
+    elif ext == ".pdf":
+        doc = fitz.open(path)
+        n_slides = len(doc)
+        cdate = doc.metadata.get("creationDate", "") or ""
+        doc.close()
+        pub = ""
+        m = re.match(r"^D:(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})", cdate)
+        if m:
+            pub = f"{m.group(1)}-{m.group(2)}-{m.group(3)} {m.group(4)}:{m.group(5)}:{m.group(6)} UTC"
+        return n_slides, pub
+    raise ValueError(f"Unsupported presentation extension: {ext}")
+
+
+def ingest_email_staging() -> None:
+    """
+    Renames staged email presentations in `raw/email_staging/` to match the
+    canonical archive scheme `<YYYY-MM-DD>_email_<sha256[:12]>_vmoc-measles-americas.<ext>`,
+    moves them into `raw/`, removes empty `raw/email_staging/`, and updates
+    `raw/manifest.json` and `raw/manifest.csv`.
+    """
+    staging_dir = os.path.join(RAW_DIR, "email_staging")
+    manifest_json_path = os.path.join(RAW_DIR, "manifest.json")
+    with open(manifest_json_path, encoding="utf-8") as f:
+        manifest = json.load(f)
+
+    by_id = {m["report_id"]: m for m in manifest}
+    moved_count = 0
+
+    if os.path.isdir(staging_dir):
+        for fn in sorted(os.listdir(staging_dir)):
+            src_path = os.path.join(staging_dir, fn)
+            if not os.path.isfile(src_path):
+                continue
+            ext = os.path.splitext(fn)[1].lower()
+            if ext not in (".pptx", ".pdf"):
+                continue
+
+            rdate = parse_staging_date(fn)
+            sha = sha256_file(src_path)
+            sha12 = sha[:12]
+            report_id = f"{rdate}_email_{sha12}"
+            dest_fn = f"{report_id}_vmoc-measles-americas{ext}"
+            dest_path = os.path.join(RAW_DIR, dest_fn)
+
+            n_slides, pub_utc = inspect_presentation_file(src_path)
+            fsize = os.path.getsize(src_path)
+            dt_obj = datetime.strptime(rdate, "%Y-%m-%d")
+            nice_dt = f"{dt_obj.day} {dt_obj.strftime('%b').upper()} {dt_obj.year}"
+            title = f"YSPH VMOC Special Report - Measles in the Americas (2025-2026) - {nice_dt}"
+
+            shutil.move(src_path, dest_path)
+            moved_count += 1
+            print(f"Moved '{fn}' -> 'raw/{dest_fn}' ({n_slides} slides, {fsize/1e6:.2f} MB)")
+
+            by_id[report_id] = {
+                "report_id": report_id,
+                "report_date": rdate,
+                "published_utc": pub_utc,
+                "source_platform": "email",
+                "source_id": sha12,
+                "title": title,
+                "source_url": "",
+                "collection_url": "",
+                "direct_asset_url": fn,
+                "slide_count": n_slides,
+                "pdf_filename": dest_fn,
+                "transcript_filename": "",
+                "file_size_bytes": fsize,
+                "sha256": sha,
+                "archive_method": "native_pptx_email_archive" if ext == ".pptx" else "native_pdf_email_archive",
+            }
+
+    # Also ensure any `*_email_*_vmoc-measles-americas.*` already moved into `raw/` are registered in manifest
+    for fn in sorted(os.listdir(RAW_DIR)):
+        m_em = re.match(r"^((\d{4}-\d{2}-\d{2})_email_([0-9a-f]{12}))_vmoc-measles-americas\.(pptx|pdf)$", fn)
+        if not m_em:
+            continue
+        report_id, rdate, sha12, ext_no_dot = m_em.groups()
+        if report_id in by_id:
+            continue
+        full_p = os.path.join(RAW_DIR, fn)
+        n_slides, pub_utc = inspect_presentation_file(full_p)
+        fsize = os.path.getsize(full_p)
+        sha = sha256_file(full_p)
+        dt_obj = datetime.strptime(rdate, "%Y-%m-%d")
+        nice_dt = f"{dt_obj.day} {dt_obj.strftime('%b').upper()} {dt_obj.year}"
+        by_id[report_id] = {
+            "report_id": report_id,
+            "report_date": rdate,
+            "published_utc": pub_utc,
+            "source_platform": "email",
+            "source_id": sha12,
+            "title": f"YSPH VMOC Special Report - Measles in the Americas (2025-2026) - {nice_dt}",
+            "source_url": "",
+            "collection_url": "",
+            "direct_asset_url": fn,
+            "slide_count": n_slides,
+            "pdf_filename": fn,
+            "transcript_filename": "",
+            "file_size_bytes": fsize,
+            "sha256": sha,
+            "archive_method": "native_pptx_email_archive" if ext_no_dot == "pptx" else "native_pdf_email_archive",
+        }
+
+    updated_manifest = sorted(by_id.values(), key=lambda x: (x["report_date"], x["report_id"]))
+    with open(manifest_json_path, "w", encoding="utf-8") as f:
+        json.dump(updated_manifest, f, indent=2, ensure_ascii=False)
+
+    fieldnames = list(updated_manifest[0].keys())
+    with open(os.path.join(RAW_DIR, "manifest.csv"), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        w.writerows(updated_manifest)
+
+    if os.path.isdir(staging_dir) and not os.listdir(staging_dir):
+        try:
+            os.chmod(staging_dir, 0o777)
+            os.rmdir(staging_dir)
+            print("Removed empty raw/email_staging/ directory.")
+        except OSError as e:
+            print(f"Note: could not rmdir {staging_dir} ({e}); empty directory.")
+
+    total_slides = sum(m["slide_count"] for m in updated_manifest)
+    total_bytes = sum(m["file_size_bytes"] for m in updated_manifest)
+    print(f"Manifest updated: {len(updated_manifest)} total reports ({moved_count} newly moved from email_staging), {total_slides:,d} total slides, {total_bytes/1e6:.2f} MB.")
+
+
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--ingest-staging":
+        ingest_email_staging()
+    else:
+        main()
