@@ -1,0 +1,426 @@
+{
+  "worksheets": {
+    "Age Rates": [
+      {
+        "Age Group (Years)": "85+",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Age Group (Years)": "75-84",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Age Group (Years)": "65-74",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Age Group (Years)": "55-64",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.3"
+      },
+      {
+        "Age Group (Years)": "45-54",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.7"
+      },
+      {
+        "Age Group (Years)": "35-44",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "1.3"
+      },
+      {
+        "Age Group (Years)": "25-34",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "2.4"
+      },
+      {
+        "Age Group (Years)": "18-24",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "1.2"
+      },
+      {
+        "Age Group (Years)": "14-17",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "4.6"
+      },
+      {
+        "Age Group (Years)": "11-13",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "8.3"
+      },
+      {
+        "Age Group (Years)": "5-10",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "11.0"
+      },
+      {
+        "Age Group (Years)": "0-4",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "25.7"
+      },
+      {
+        "Age Group (Years)": "85+",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Age Group (Years)": "75-84",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Age Group (Years)": "65-74",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Age Group (Years)": "55-64",
+        "Measure Names": "Cases",
+        "Measure Values": "1"
+      },
+      {
+        "Age Group (Years)": "45-54",
+        "Measure Names": "Cases",
+        "Measure Values": "2"
+      },
+      {
+        "Age Group (Years)": "35-44",
+        "Measure Names": "Cases",
+        "Measure Values": "4"
+      },
+      {
+        "Age Group (Years)": "25-34",
+        "Measure Names": "Cases",
+        "Measure Values": "8"
+      },
+      {
+        "Age Group (Years)": "18-24",
+        "Measure Names": "Cases",
+        "Measure Values": "3"
+      },
+      {
+        "Age Group (Years)": "14-17",
+        "Measure Names": "Cases",
+        "Measure Values": "6"
+      },
+      {
+        "Age Group (Years)": "11-13",
+        "Measure Names": "Cases",
+        "Measure Values": "8"
+      },
+      {
+        "Age Group (Years)": "5-10",
+        "Measure Names": "Cases",
+        "Measure Values": "21"
+      },
+      {
+        "Age Group (Years)": "0-4",
+        "Measure Names": "Cases",
+        "Measure Values": "38"
+      }
+    ],
+    "Case Rate per 100k": [
+      {
+        "AGG(Case Rate per 100k)": "3.12306417210486"
+      }
+    ],
+    "Current Month Totals": [
+      {
+        "SUM(Measles Case)": "87"
+      }
+    ],
+    "Ethnicity Table": [
+      {
+        "Ethnicity": "Unknown",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Ethnicity": "Not Hispanic or Latino",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "3.2"
+      },
+      {
+        "Ethnicity": "Hispanic or Latino",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "1.9"
+      },
+      {
+        "Ethnicity": "Unknown",
+        "Measure Names": "Cases",
+        "Measure Values": "2"
+      },
+      {
+        "Ethnicity": "Not Hispanic or Latino",
+        "Measure Names": "Cases",
+        "Measure Values": "82"
+      },
+      {
+        "Ethnicity": "Hispanic or Latino",
+        "Measure Names": "Cases",
+        "Measure Values": "7"
+      }
+    ],
+    "KS Counties Table": [
+      {
+        "Calculation1": "29",
+        "County": "Gray"
+      },
+      {
+        "Calculation1": "19",
+        "County": "Haskell"
+      },
+      {
+        "Calculation1": "10",
+        "County": "Stevens"
+      },
+      {
+        "Calculation1": "7",
+        "County": "Pawnee"
+      },
+      {
+        "Calculation1": "6",
+        "County": "Kiowa"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Wyandotte"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Seward"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Sedgwick"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Reno"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Morton"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Grant"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Ford"
+      },
+      {
+        "Calculation1": "1-5",
+        "County": "Finney"
+      }
+    ],
+    "KS Epi Curve": [
+      {
+        "week_starting": "November 2",
+        "SUM(Cases)": "1",
+        "ATTR(week_starting)": "11/2/2025"
+      },
+      {
+        "week_starting": "July 6",
+        "SUM(Cases)": "2",
+        "ATTR(week_starting)": "7/6/2025"
+      },
+      {
+        "week_starting": "June 29",
+        "SUM(Cases)": "2",
+        "ATTR(week_starting)": "6/29/2025"
+      },
+      {
+        "week_starting": "June 22",
+        "SUM(Cases)": "6",
+        "ATTR(week_starting)": "6/22/2025"
+      },
+      {
+        "week_starting": "June 15",
+        "SUM(Cases)": "1",
+        "ATTR(week_starting)": "6/15/2025"
+      },
+      {
+        "week_starting": "June 8",
+        "SUM(Cases)": "3",
+        "ATTR(week_starting)": "6/8/2025"
+      },
+      {
+        "week_starting": "June 1",
+        "SUM(Cases)": "3",
+        "ATTR(week_starting)": "6/1/2025"
+      },
+      {
+        "week_starting": "May 25",
+        "SUM(Cases)": "2",
+        "ATTR(week_starting)": "5/25/2025"
+      },
+      {
+        "week_starting": "May 18",
+        "SUM(Cases)": "10",
+        "ATTR(week_starting)": "5/18/2025"
+      },
+      {
+        "week_starting": "May 11",
+        "SUM(Cases)": "2",
+        "ATTR(week_starting)": "5/11/2025"
+      },
+      {
+        "week_starting": "May 4",
+        "SUM(Cases)": "8",
+        "ATTR(week_starting)": "5/4/2025"
+      },
+      {
+        "week_starting": "April 27",
+        "SUM(Cases)": "3",
+        "ATTR(week_starting)": "4/27/2025"
+      },
+      {
+        "week_starting": "April 20",
+        "SUM(Cases)": "8",
+        "ATTR(week_starting)": "4/20/2025"
+      },
+      {
+        "week_starting": "April 13",
+        "SUM(Cases)": "2",
+        "ATTR(week_starting)": "4/13/2025"
+      },
+      {
+        "week_starting": "April 6",
+        "SUM(Cases)": "5",
+        "ATTR(week_starting)": "4/6/2025"
+      },
+      {
+        "week_starting": "March 30",
+        "SUM(Cases)": "7",
+        "ATTR(week_starting)": "3/30/2025"
+      },
+      {
+        "week_starting": "March 23",
+        "SUM(Cases)": "6",
+        "ATTR(week_starting)": "3/23/2025"
+      },
+      {
+        "week_starting": "March 16",
+        "SUM(Cases)": "9",
+        "ATTR(week_starting)": "3/16/2025"
+      },
+      {
+        "week_starting": "March 9",
+        "SUM(Cases)": "7",
+        "ATTR(week_starting)": "3/9/2025"
+      },
+      {
+        "week_starting": "March 2",
+        "SUM(Cases)": "1",
+        "ATTR(week_starting)": "3/2/2025"
+      },
+      {
+        "week_starting": "February 23",
+        "SUM(Cases)": "1",
+        "ATTR(week_starting)": "2/23/2025"
+      },
+      {
+        "week_starting": "February 2",
+        "SUM(Cases)": "1",
+        "ATTR(week_starting)": "2/2/2025"
+      },
+      {
+        "week_starting": "January 26",
+        "SUM(Cases)": "1",
+        "ATTR(week_starting)": "1/26/2025"
+      }
+    ],
+    "Race Table": [
+      {
+        "Race": "Unknown",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Race": "Other Race",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Race": "Native Hawaiian or Other Pacific Islander",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Race": "Black or African American",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Race": "Asian",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Race": "American Indian or Alaska Native",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "0.0"
+      },
+      {
+        "Race": "White",
+        "Measure Names": "Rate per 100k",
+        "Measure Values": "3.6"
+      },
+      {
+        "Race": "Unknown",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Race": "Other Race",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Race": "Native Hawaiian or Other Pacific Islander",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Race": "Black or African American",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Race": "Asian",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Race": "American Indian or Alaska Native",
+        "Measure Names": "Cases",
+        "Measure Values": "0"
+      },
+      {
+        "Race": "White",
+        "Measure Names": "Cases",
+        "Measure Values": "91"
+      }
+    ],
+    "Summary Language": [
+      {
+        "Last Updated": "Thursday, Apr 02"
+      }
+    ],
+    "Total Counties": [
+      {
+        "CNTD(county_diagnosis)": "13"
+      }
+    ],
+    "Total KS Cases": [
+      {
+        "SUM(Cases)": "91"
+      }
+    ]
+  }
+}

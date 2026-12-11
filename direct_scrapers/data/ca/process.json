@@ -1,0 +1,31 @@
+{
+  "name": "ca",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:24",
+      "run_time": 1,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:28:14",
+  "check_results": {
+    "data/ca/standard/data_age.csv.gz": [],
+    "data/ca/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "fcc34fcb33e0939d5ef51e454dbc798e"
+  },
+  "standard_state": {
+    "./data/ca/measure_info.json": "ca8db2230273e117f051755472ad3202",
+    "./data/ca/standard/data_age.csv.gz": "5a72e9e09378b81d98fc1315a3e53bfb",
+    "./data/ca/standard/data_state.csv.gz": "338fcb7fa4be1e3941d8cd1d2ed9b81a"
+  }
+}

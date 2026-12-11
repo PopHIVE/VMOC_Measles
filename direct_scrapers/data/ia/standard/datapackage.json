@@ -1,0 +1,333 @@
+{
+  "name": "ia",
+  "title": "Ia",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 130,
+      "encoding": "ISO-8859-1",
+      "md5": "07dafa0cd0a427300f7b1eb66d476a79",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:34.634899",
+      "last_modified": "2026-12-11 12:29:34.6257",
+      "vintage": {},
+      "row_count": 6,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 5,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19,
+            "sd": 0,
+            "min": 19,
+            "max": 19
+          },
+          {
+            "name": "time",
+            "duplicates": 4,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 3,
+              "2026-12-10": 3
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 3,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Iowa.",
+              "long_description": "Age group stratification as published by Iowa Department of Health and Human Services (Iowa HHS).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "iowa_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "20+ years": 2,
+              "5-19 years": 2,
+              "Under 5 years": 2
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 1,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Iowa",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Iowa from Iowa Department of Health and Human Services (Iowa HHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Iowa Department of Health and Human Services (Iowa HHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "iowa_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 16.333333,
+            "sd": 17.511901,
+            "min": 2,
+            "max": 46
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 5,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "iowa_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 85,
+      "encoding": "ISO-8859-1",
+      "md5": "fac35ca776ede4d37accbd3de582594d",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:34.614361",
+      "last_modified": "2026-12-11 12:29:34.606018",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19,
+            "sd": 0,
+            "min": 19,
+            "max": 19
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 1,
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Iowa",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Iowa from Iowa Department of Health and Human Services (Iowa HHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Iowa Department of Health and Human Services (Iowa HHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "iowa_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 49,
+            "sd": 56.568542,
+            "min": 9,
+            "max": 89
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "iowa_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Iowa",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Iowa from Iowa Department of Health and Human Services (Iowa HHS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Iowa Department of Health and Human Services (Iowa HHS).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "iowa_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "iowa_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Iowa.",
+      "long_description": "Age group stratification as published by Iowa Department of Health and Human Services (Iowa HHS).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "iowa_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "iowa_measles": {
+        "name": "Iowa Department of Health and Human Services (Iowa HHS) — Measles Surveillance",
+        "url": "https://hhs.iowa.gov/center-acute-disease-epidemiology/disease-information",
+        "organization": "Iowa Department of Health and Human Services (Iowa HHS)",
+        "organization_url": "https://hhs.iowa.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Iowa Department of Health and Human Services (Iowa HHS).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Iowa from Iowa Department of Health and Human Services (Iowa HHS).",
+      "search_terms": [
+        "Measles",
+        "Iowa"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide measles cases in Iowa (2025 and 2026 YTD)",
+        "data_age.csv.gz": "Iowa measles cases stratified by age group"
+      },
+      "id": "_catalog"
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "name": "ri",
+  "title": "Ri",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 89,
+      "encoding": "ISO-8859-1",
+      "md5": "439d00fa8bb22628f6fcf366f1a84079",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:15.091223",
+      "last_modified": "2026-12-11 12:30:15.089216",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 44,
+            "sd": "NA",
+            "min": 44,
+            "max": 44
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-01-18": 1
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Rhode Island.",
+              "long_description": "Age group stratification as published by Rhode Island Department of Health (RIDOH).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "rhode_island_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "<18 years": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Rhode Island",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Rhode Island from Rhode Island Department of Health (RIDOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Rhode Island Department of Health (RIDOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "rhode_island_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1,
+            "sd": "NA",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "rhode_island_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-01-18": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 75,
+      "encoding": "ISO-8859-1",
+      "md5": "462df17b4e19aa36fe15dc694ce3913f",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:15.079393",
+      "last_modified": "2026-12-11 12:30:15.075865",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 44,
+            "sd": "NA",
+            "min": 44,
+            "max": 44
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-01-18": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Rhode Island",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Rhode Island from Rhode Island Department of Health (RIDOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Rhode Island Department of Health (RIDOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "rhode_island_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1,
+            "sd": "NA",
+            "min": 1,
+            "max": 1
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "rhode_island_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-01-18": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Rhode Island",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Rhode Island from Rhode Island Department of Health (RIDOH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Rhode Island Department of Health (RIDOH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "rhode_island_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "rhode_island_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Rhode Island.",
+      "long_description": "Age group stratification as published by Rhode Island Department of Health (RIDOH).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "rhode_island_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "rhode_island_measles": {
+        "name": "Rhode Island Department of Health (RIDOH) — Measles Surveillance",
+        "url": "https://www.ri.gov/press/view/48669",
+        "organization": "Rhode Island Department of Health (RIDOH)",
+        "organization_url": "https://www.ri.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Rhode Island Department of Health (RIDOH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Rhode Island from Rhode Island Department of Health (RIDOH).",
+      "search_terms": [
+        "Measles",
+        "Rhode Island"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Confirmed measles cases in Rhode Island",
+        "data_age.csv.gz": "Rhode Island confirmed measles cases by age category"
+      },
+      "id": "_catalog"
+    }
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "name": "nv",
+  "title": "Nv",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 449,
+      "encoding": "ISO-8859-1",
+      "md5": "28aca76948ee787589c7077752c4477d",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.03937",
+      "last_modified": "2026-12-11 13:01:03.454271",
+      "vintage": {},
+      "row_count": 120,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 119,
+            "info": [],
+            "time_range": [0, 14],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32,
+            "sd": 0,
+            "min": 32,
+            "max": 32
+          },
+          {
+            "name": "time",
+            "duplicates": 105,
+            "info": [],
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2012-12-31": 8,
+              "2013-12-31": 8,
+              "2014-12-31": 8,
+              "2015-12-31": 8,
+              "2016-12-31": 8,
+              "2017-12-31": 8,
+              "2018-12-31": 8,
+              "2019-12-31": 8,
+              "2020-12-31": 8,
+              "2021-12-31": 8,
+              "2022-12-31": 8,
+              "2023-12-31": 8,
+              "2024-12-31": 8,
+              "2025-12-31": 8,
+              "2026-12-08": 8
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 112,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Nevada.",
+              "long_description": "Age group stratification as published by Nevada Department of Health and Human Services.",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "<10": 15,
+              "10-19": 15,
+              "20-29": 15,
+              "30-39": 15,
+              "40-49": 15,
+              "50-59": 15,
+              "60-69": 15,
+              "70+": 15
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 116,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Nevada",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Nevada from Nevada Department of Health and Human Services.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.108333,
+            "sd": 0.425961,
+            "min": 0,
+            "max": 3
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 119,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 120
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 725,
+      "encoding": "ISO-8859-1",
+      "md5": "e092a91acb2a5bc97adc65a3a33ce684",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.043358",
+      "last_modified": "2026-12-11 13:01:03.200378",
+      "vintage": {},
+      "row_count": 255,
+      "entity_count": 17,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 238,
+            "info": [],
+            "time_range": [0, 14],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32045.529412,
+            "sd": 116.742255,
+            "min": 32001,
+            "max": 32510
+          },
+          {
+            "name": "time",
+            "duplicates": 240,
+            "info": [],
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2012-12-31": 17,
+              "2013-12-31": 17,
+              "2014-12-31": 17,
+              "2015-12-31": 17,
+              "2016-12-31": 17,
+              "2017-12-31": 17,
+              "2018-12-31": 17,
+              "2019-12-31": 17,
+              "2020-12-31": 17,
+              "2021-12-31": 17,
+              "2022-12-31": 17,
+              "2023-12-31": 17,
+              "2024-12-31": 17,
+              "2025-12-31": 17,
+              "2026-12-08": 17
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 252,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Nevada",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Nevada from Nevada Department of Health and Human Services.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.05098,
+            "sd": 0.576226,
+            "min": 0,
+            "max": 9
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 254,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 255
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 131,
+      "encoding": "ISO-8859-1",
+      "md5": "450cdc45d4fcfee94a641f162d1969a7",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.045353",
+      "last_modified": "2026-12-11 13:01:03.179001",
+      "vintage": {},
+      "row_count": 15,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 14,
+            "info": [],
+            "time_range": [0, 14],
+            "type": "integer",
+            "missing": 0,
+            "mean": 32,
+            "sd": 0,
+            "min": 32,
+            "max": 32
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2012-12-31": 1,
+              "2013-12-31": 1,
+              "2014-12-31": 1,
+              "2015-12-31": 1,
+              "2016-12-31": 1,
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1,
+              "2021-12-31": 1,
+              "2022-12-31": 1,
+              "2023-12-31": 1,
+              "2024-12-31": 1,
+              "2025-12-31": 1,
+              "2026-12-08": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 12,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Nevada",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Nevada from Nevada Department of Health and Human Services.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.866667,
+            "sd": 2.356349,
+            "min": 0,
+            "max": 9
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 14,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nevada_measles"
+                }
+              ]
+            },
+            "time_range": [0, 14],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 15
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Nevada",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Nevada from Nevada Department of Health and Human Services.",
+      "long_description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "nevada_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "nevada_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Nevada.",
+      "long_description": "Age group stratification as published by Nevada Department of Health and Human Services.",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "nevada_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "nevada_measles": {
+        "name": "Nevada Department of Health and Human Services — Measles Surveillance",
+        "url": "https://nvose.org/data-statistics/",
+        "organization": "Nevada Department of Health and Human Services",
+        "organization_url": "https://nvose.org/",
+        "description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Nevada from Nevada Department of Health and Human Services.",
+      "search_terms": [
+        "Measles",
+        "Nevada"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual and YTD confirmed measles cases in Nevada from NVOSE reportable disease dashboard",
+        "data_age.csv.gz": "Nevada measles cases by age group and year",
+        "data_county.csv.gz": "Nevada measles cases by county and year"
+      },
+      "id": "_catalog"
+    }
+  }
+}

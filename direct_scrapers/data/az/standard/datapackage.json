@@ -1,0 +1,340 @@
+{
+  "name": "az",
+  "title": "Az",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 102,
+      "encoding": "ISO-8859-1",
+      "md5": "d9bfd34791c910eb265bf8c1bba5ee89",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.122217",
+      "last_modified": "2026-12-11 17:07:10.121222",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4,
+            "sd": 0,
+            "min": 4,
+            "max": 4
+          },
+          {
+            "name": "time",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 2
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Arizona.",
+              "long_description": "Age group stratification as published by Arizona Department of Health Services (AZDHS).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "arizona_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "<18 years": 1,
+              "18+ years": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Arizona",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Arizona from Arizona Department of Health Services (AZDHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Arizona Department of Health Services (AZDHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "arizona_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 172.5,
+            "sd": 58.689863,
+            "min": 131,
+            "max": 214
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "arizona_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 77,
+      "encoding": "ISO-8859-1",
+      "md5": "9a1eb66c2bc49a9a9780538db8555902",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.12521",
+      "last_modified": "2026-12-11 17:07:10.124212",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4,
+            "sd": "NA",
+            "min": 4,
+            "max": 4
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Arizona",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Arizona from Arizona Department of Health Services (AZDHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Arizona Department of Health Services (AZDHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "arizona_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 345,
+            "sd": "NA",
+            "min": 345,
+            "max": 345
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "arizona_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Arizona",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Arizona from Arizona Department of Health Services (AZDHS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Arizona Department of Health Services (AZDHS).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "arizona_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "arizona_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Arizona.",
+      "long_description": "Age group stratification as published by Arizona Department of Health Services (AZDHS).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "arizona_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "arizona_measles": {
+        "name": "Arizona Department of Health Services (AZDHS) — Measles Surveillance",
+        "url": "https://www.azdhs.gov/preparedness/epidemiology-disease-control/measles/index.php",
+        "organization": "Arizona Department of Health Services (AZDHS)",
+        "organization_url": "https://www.azdhs.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Arizona Department of Health Services (AZDHS).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Arizona from Arizona Department of Health Services (AZDHS).",
+      "search_terms": [
+        "Measles",
+        "Arizona"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Cumulative outbreak measles cases in Arizona from AZDHS Power BI dashboard",
+        "data_age.csv.gz": "Arizona measles cases by age group (<18 vs 18+ years) derived from AZDHS KPI table"
+      },
+      "id": "_catalog"
+    }
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "name": "bundle_measles",
+  "type": "bundle",
+  "scripts": [
+    {
+      "path": "build.R",
+      "last_run": "2026-12-11 17:09:34",
+      "run_time": 0.39,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'arrow'",
+          "",
+          "The following object is masked from 'package:lubridate':",
+          "",
+          "    duration",
+          "",
+          "The following object is masked from 'package:utils':",
+          "",
+          "    timestamp",
+          "",
+          "Wrote 2008 rows across 48 sources (108 files) to dist/measles_direct.parquet"
+        ],
+        "success": true
+      }
+    }
+  ],
+  "source_files": {
+    "ak/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ak/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ak/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "al/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "al/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ar/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "az/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "az/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ca/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ca/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "co/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "co/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "co/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ct/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "de/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "de/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "de/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "fl/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "fl/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "fl/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ga/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "hi/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ia/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ia/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "id/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "id/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "id/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "il/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "il/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "il/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "in/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "in/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "in/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ks/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ks/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ks/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ky/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ky/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ky/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "la/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ma/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ma/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "md/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "me/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "me/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mi/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mi/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mi/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mn/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mn/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mo/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mo/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mt/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mt/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "mt/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nc/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nc/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nc/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nd/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ne/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nj/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nm/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nm/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nm/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nv/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nv/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nv/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ny/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ny/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nyc/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nyc/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "nyc/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "oh/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "oh/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "or/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "pa/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "pa/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "pa/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ri/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ri/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "sc/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "sc/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "sc/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "sd/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "sd/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "sd/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "tn/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "tn/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "tn/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "tx/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "tx/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "tx/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ut/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ut/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "ut/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "va/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "va/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "va/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "vt/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "vt/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wa/standard/data_age.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wa/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wa/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wi/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wi/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wv/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wy/standard/data_county.csv.gz": [
+      "measles_direct.parquet"
+    ],
+    "wy/standard/data_state.csv.gz": [
+      "measles_direct.parquet"
+    ]
+  },
+  "dist_state": {
+    "./data/bundle_measles/dist/measles_direct.parquet": "cf333d095a11361b2940ff947fd5488a",
+    "./data/ak/standard/datapackage.json": "f5dc9034b40aba4d10d51081f084407a",
+    "./data/al/standard/datapackage.json": "18a34faa42482322b32e7f91d4d0e5b8",
+    "./data/ar/standard/datapackage.json": "ee0d45eadc98cae7c8dbc489af877d41",
+    "./data/az/standard/datapackage.json": "4b1f45073b1c1c25977f590cec8ecc29",
+    "./data/ca/standard/datapackage.json": "68abf73bd266e3bd6df3aa5caa13d648",
+    "./data/co/standard/datapackage.json": "37012c10ab6cd699c5c92a2e0840b996",
+    "./data/ct/standard/datapackage.json": "f27182fcd877fcda946712a4d9faa669",
+    "./data/de/standard/datapackage.json": "711392d2239fcdc19f7df571e3b5653a",
+    "./data/fl/standard/datapackage.json": "9e595d1dc054e6fab73bb682873c45da",
+    "./data/ga/standard/datapackage.json": "3cc8f42447708dcf854e22ddb2a9a849",
+    "./data/hi/standard/datapackage.json": "f96a0a54b5d950ab6ff08132ca9f72f0",
+    "./data/ia/standard/datapackage.json": "8c33509a5e7ed95aa92cd4d3ce6ed88e",
+    "./data/id/standard/datapackage.json": "191fa71940e629dfacbe44157f08bd21",
+    "./data/il/standard/datapackage.json": "65c905c0881a419d3297cedb0e3d1793",
+    "./data/in/standard/datapackage.json": "f13af34c8f08493caaac8624f7921417",
+    "./data/ks/standard/datapackage.json": "1999aa77fd8b89c585066199c1e9a0e0",
+    "./data/ky/standard/datapackage.json": "f735b2aa4c2ad76f43f96f466de374e6",
+    "./data/la/standard/datapackage.json": "ef10c104d78def6dcb91a50ff5111f9d",
+    "./data/ma/standard/datapackage.json": "6b8513ca31ea5c040eb45b6b2ccbd167",
+    "./data/md/standard/datapackage.json": "3afadc9a6b54d1effebab178d9872cee",
+    "./data/me/standard/datapackage.json": "c432c16d891f9fbc5319f2e759bec224",
+    "./data/mi/standard/datapackage.json": "ae3f12efbdc206b2f7fa3538c6083e5f",
+    "./data/mn/standard/datapackage.json": "cfb4ca2f234ae395c62b8256bda57661",
+    "./data/mo/standard/datapackage.json": "3419f8e1882194a3b7c6231aa41d994b",
+    "./data/mt/standard/datapackage.json": "910d1cf4c2dcd6233af0d003f6536432",
+    "./data/nc/standard/datapackage.json": "2d84a84442430d89c35352ba2e3e619d",
+    "./data/nd/standard/datapackage.json": "98642682be64d68d3511a979d3be8709",
+    "./data/ne/standard/datapackage.json": "bf0e30e76b738ecde7f11c3b2a3de45b",
+    "./data/nj/standard/datapackage.json": "e546b6230656dba11a280d916aad177c",
+    "./data/nm/standard/datapackage.json": "6052385505c15ed5b9dd7c4f41a97515",
+    "./data/nv/standard/datapackage.json": "f9e67f9afa186bd552cd146eb7bb8ca9",
+    "./data/ny/standard/datapackage.json": "6b0df9ae968662d1bfa3fe61d9674654",
+    "./data/nyc/standard/datapackage.json": "ba19b43a7b0755c778e062a18052309d",
+    "./data/oh/standard/datapackage.json": "c4a474f565a4076d83237bbcf036868a",
+    "./data/or/standard/datapackage.json": "8799fb8bb2c2b04d83555fff38d93418",
+    "./data/pa/standard/datapackage.json": "e36b7a02370b82633b3ab13319eace36",
+    "./data/ri/standard/datapackage.json": "86be8cc36f4369996d584ed316c86428",
+    "./data/sc/standard/datapackage.json": "c8c26b5d4312e55ee8169ea832424753",
+    "./data/sd/standard/datapackage.json": "a73ff324332019dc8c71affef39b8445",
+    "./data/tn/standard/datapackage.json": "75cc2a0a959f4b7180f5aa0317545263",
+    "./data/tx/standard/datapackage.json": "5f776fc39628a4e7cc09d8ee57332427",
+    "./data/ut/standard/datapackage.json": "207b6c50f3cdcd1a087294b8284daab2",
+    "./data/va/standard/datapackage.json": "c85b9b77557a48bf852469ac37b0aa57",
+    "./data/vt/standard/datapackage.json": "d6886426f90a5a3c894324618f33346a",
+    "./data/wa/standard/datapackage.json": "e382d6153318cf66e335fde29cde3059",
+    "./data/wi/standard/datapackage.json": "a971d84475a86a69d4b1a403fb8b391a",
+    "./data/wv/standard/datapackage.json": "15cf12e194f83b286eecf5ad10c00067",
+    "./data/wy/standard/datapackage.json": "66ccabe9c3de4bd49fa83f025b2869f3"
+  },
+  "standard_state": {
+    "./data/ak/standard/data_age.csv.gz": "f14994e9281a72c7ddd3449affdf24ed",
+    "./data/ak/standard/data_county.csv.gz": "1f348cc30d83300a8f26af0e57c375dc",
+    "./data/ak/standard/data_state.csv.gz": "85b094f119c2c407b486731a6632fd06",
+    "./data/al/standard/data_age.csv.gz": "f5ee38047b93162bc5424159a0f8c4b9",
+    "./data/al/standard/data_state.csv.gz": "23b96f3b94c7689d6b87217218d6c463",
+    "./data/ar/standard/data_state.csv.gz": "875090fb3aca401a7eaccf5dc9389cbb",
+    "./data/az/standard/data_age.csv.gz": "d9bfd34791c910eb265bf8c1bba5ee89",
+    "./data/az/standard/data_state.csv.gz": "9a1eb66c2bc49a9a9780538db8555902",
+    "./data/ca/standard/data_age.csv.gz": "5a72e9e09378b81d98fc1315a3e53bfb",
+    "./data/ca/standard/data_state.csv.gz": "338fcb7fa4be1e3941d8cd1d2ed9b81a",
+    "./data/co/standard/data_age.csv.gz": "5ca215bcc757b3e728d4deab366cf232",
+    "./data/co/standard/data_county.csv.gz": "9f75260f0f4e4712973f135c4a6a7e50",
+    "./data/co/standard/data_state.csv.gz": "b8f5ecb9ee6c3e87989c71ddc236dd8b",
+    "./data/ct/standard/data_state.csv.gz": "41865ede4d7b5aaba284a8e5e37c1624",
+    "./data/de/standard/data_age.csv.gz": "55adb884328f2630626eec8bb6f2e0b0",
+    "./data/de/standard/data_county.csv.gz": "a7814203b6c94df7f7cf4349008d8e07",
+    "./data/de/standard/data_state.csv.gz": "236c0f1887c5e0ca5d6c9a5b1aef28ae",
+    "./data/fl/standard/data_age.csv.gz": "8c1f35e2abdca8c793a41fac367a7b3c",
+    "./data/fl/standard/data_county.csv.gz": "17168fb7a93b3f04b58bd129ae0269f9",
+    "./data/fl/standard/data_state.csv.gz": "000c8af280c288e378a063a20f0d1acb",
+    "./data/ga/standard/data_state.csv.gz": "df7380647952a30049db0ab7c79bb84d",
+    "./data/hi/standard/data_state.csv.gz": "fe778cc0ebf98da5ad2d518baaf75aaa",
+    "./data/ia/standard/data_age.csv.gz": "07dafa0cd0a427300f7b1eb66d476a79",
+    "./data/ia/standard/data_state.csv.gz": "fac35ca776ede4d37accbd3de582594d",
+    "./data/id/standard/data_age.csv.gz": "f1d8a456d53975abb846127d0aba9a84",
+    "./data/id/standard/data_county.csv.gz": "b840b39a44671cb4f92cab61b9b4fbe3",
+    "./data/id/standard/data_state.csv.gz": "7a0fd4ed033d782df80fdac8ae6416f8",
+    "./data/il/standard/data_age.csv.gz": "9605a048beabaadbc5b7805913b5a28d",
+    "./data/il/standard/data_county.csv.gz": "c2a9be428940dfe59b7f33d225607754",
+    "./data/il/standard/data_state.csv.gz": "81206efa5decd24194cd30556ccb74dd",
+    "./data/in/standard/data_age.csv.gz": "d1cee15508713ed9946defb0428fb512",
+    "./data/in/standard/data_county.csv.gz": "f61cd4ac789ba4243641b6c2c56e3403",
+    "./data/in/standard/data_state.csv.gz": "a6d183fe23d25e9fd62a544a3fa9ea56",
+    "./data/ks/standard/data_age.csv.gz": "8b24d43d9bb79bfe140e805a5c19ab02",
+    "./data/ks/standard/data_county.csv.gz": "17ae4c348f3b3347e8e59ed9e70ebb35",
+    "./data/ks/standard/data_state.csv.gz": "c89531e7c0fbb1ec6898767d367d01c7",
+    "./data/ky/standard/data_age.csv.gz": "170fb3c3d9f6a19eb4b5920854959f71",
+    "./data/ky/standard/data_county.csv.gz": "81eb99e7bf1297c03b9d04dd1c1b7d01",
+    "./data/ky/standard/data_state.csv.gz": "6776f9c7482f01c399fbdd97c4ece35e",
+    "./data/la/standard/data_state.csv.gz": "bb9786948a98d64db3cfc5184f6c00cc",
+    "./data/ma/standard/data_age.csv.gz": "348a3fd0c8d9749d89d5ca7d764cbf62",
+    "./data/ma/standard/data_state.csv.gz": "255ecb19b0d48e2d0a75235763c6a11e",
+    "./data/md/standard/data_state.csv.gz": "18aae18c62f66de9171083c1f523c48b",
+    "./data/me/standard/data_county.csv.gz": "45801f3ad4a0d9210fb55eb76f138e79",
+    "./data/me/standard/data_state.csv.gz": "426b74a825f440915a91f44665db2761",
+    "./data/mi/standard/data_age.csv.gz": "4035a34adca602213fd01fa358af3937",
+    "./data/mi/standard/data_county.csv.gz": "969207504bfc456fb81ce5b0d9d268b5",
+    "./data/mi/standard/data_state.csv.gz": "f9ee189cd8301ad330902e7d4b87d2fb",
+    "./data/mn/standard/data_county.csv.gz": "6108f8b5c6f19144ede6da79b993c888",
+    "./data/mn/standard/data_state.csv.gz": "b9b8868343d6a399bd8bad3839b716b0",
+    "./data/mo/standard/data_county.csv.gz": "06640c3482b0cd2f397b80e71afe5b3c",
+    "./data/mo/standard/data_state.csv.gz": "7af2f21eb7032694fbf2909abe054aaa",
+    "./data/mt/standard/data_age.csv.gz": "52e8d7e3b8887b78ac4e73de2325fc98",
+    "./data/mt/standard/data_county.csv.gz": "86d921f1a3182023a4319fc858feeb97",
+    "./data/mt/standard/data_state.csv.gz": "994fbdf73915415622b670d229a911d5",
+    "./data/nc/standard/data_age.csv.gz": "cd67b6543cebc05979d1764356d695bc",
+    "./data/nc/standard/data_county.csv.gz": "2811985b0bc347d43dfdcbdd06d41fb8",
+    "./data/nc/standard/data_state.csv.gz": "64b40adc3ef36b93589c28ca1a917502",
+    "./data/nd/standard/data_state.csv.gz": "98ef25de4f18e44c07501ac9fe9bbea0",
+    "./data/ne/standard/data_state.csv.gz": "c6c026dafaae4e5e394e398cb401dd11",
+    "./data/nj/standard/data_state.csv.gz": "16f163e902fa2fd8389e8b79b1b935be",
+    "./data/nm/standard/data_age.csv.gz": "32937d6a3fa71a6a3aa6853390491a36",
+    "./data/nm/standard/data_county.csv.gz": "f7f13a07af65ea7a6a273a8bfb07d03f",
+    "./data/nm/standard/data_state.csv.gz": "d204adebcc3a716bc1dbbd5925567f81",
+    "./data/nv/standard/data_age.csv.gz": "28aca76948ee787589c7077752c4477d",
+    "./data/nv/standard/data_county.csv.gz": "e092a91acb2a5bc97adc65a3a33ce684",
+    "./data/nv/standard/data_state.csv.gz": "450cdc45d4fcfee94a641f162d1969a7",
+    "./data/ny/standard/data_county.csv.gz": "a74d46f27f17434a92dbc475b9c61b35",
+    "./data/ny/standard/data_state.csv.gz": "9c226a25c0b07c2bb276f8b1f28d556c",
+    "./data/nyc/standard/data_age.csv.gz": "33a49d60d4d64ac11622229a075c624b",
+    "./data/nyc/standard/data_county.csv.gz": "5a803d2b820cc0c2b63ffee1036008f0",
+    "./data/nyc/standard/data_state.csv.gz": "899edc4de7e813127fc465dfaa1bbbed",
+    "./data/oh/standard/data_county.csv.gz": "712c1681e85e67d2a7cd555e83708bcc",
+    "./data/oh/standard/data_state.csv.gz": "7da2c8e2ef047bb4c151a33a610763a6",
+    "./data/or/standard/data_state.csv.gz": "84ca0fb83e4c9a0c01d54b280c87ceda",
+    "./data/pa/standard/data_age.csv.gz": "9e21392a77621b5bb1fc830f24ddd724",
+    "./data/pa/standard/data_county.csv.gz": "1470294136458bc34f003c15b54b2c48",
+    "./data/pa/standard/data_state.csv.gz": "659648805052077ccf3f62a620a6ab2d",
+    "./data/ri/standard/data_age.csv.gz": "439d00fa8bb22628f6fcf366f1a84079",
+    "./data/ri/standard/data_state.csv.gz": "462df17b4e19aa36fe15dc694ce3913f",
+    "./data/sc/standard/data_age.csv.gz": "895090f1496653053bfdc5379ecb693c",
+    "./data/sc/standard/data_county.csv.gz": "75640daad8b9cfdc276d6422bd32a4a9",
+    "./data/sc/standard/data_state.csv.gz": "551f6711f0934b4e7b034e806abd2db8",
+    "./data/sd/standard/data_age.csv.gz": "af39dd4204d72f6821c2273801b00f65",
+    "./data/sd/standard/data_county.csv.gz": "f7108905ddff6a2adcfadbbca051a663",
+    "./data/sd/standard/data_state.csv.gz": "cd1e8f061f931f3356e3d34b08fa80a5",
+    "./data/tn/standard/data_age.csv.gz": "733dc93a63848d3c7e5bf276869c026b",
+    "./data/tn/standard/data_county.csv.gz": "22967327e4a47061ab5473e2e7959f39",
+    "./data/tn/standard/data_state.csv.gz": "e2d44a279eed4ccb3d40c52d41c9ee9e",
+    "./data/tx/standard/data_age.csv.gz": "c6599d0aa0b6bb70cf5ed22fb5d8069e",
+    "./data/tx/standard/data_county.csv.gz": "505ca47a965f1e3cc1457b8ee8ee7843",
+    "./data/tx/standard/data_state.csv.gz": "48cc1e32c487bbddf868aab13a59d8f1",
+    "./data/ut/standard/data_age.csv.gz": "fc6b8a24e051d221c640e3b235e393e5",
+    "./data/ut/standard/data_county.csv.gz": "01b3eac0d6259583a1aab77084d3afdb",
+    "./data/ut/standard/data_state.csv.gz": "6244ef7872bd1102c4b839924beb31c4",
+    "./data/va/standard/data_age.csv.gz": "d74a0ce4bd5b5ded0728085c75e2913d",
+    "./data/va/standard/data_county.csv.gz": "c33ddd202ed0a66df852df2f2ad4067a",
+    "./data/va/standard/data_state.csv.gz": "49c107282604f7d3ce642c7d8cf758e8",
+    "./data/vt/standard/data_county.csv.gz": "f58a3fedc75f4ce4019c772e453066f1",
+    "./data/vt/standard/data_state.csv.gz": "67ca4752479c1861288c4d5c2ce42394",
+    "./data/wa/standard/data_age.csv.gz": "6619fc84e5bce8f936219208b18b7a6a",
+    "./data/wa/standard/data_county.csv.gz": "cddc56ae9edff70805bb87fba69771a1",
+    "./data/wa/standard/data_state.csv.gz": "15ed1b2c7cba02066e6779d448d79e0d",
+    "./data/wi/standard/data_county.csv.gz": "3c129830450793a2ba916429bacd9567",
+    "./data/wi/standard/data_state.csv.gz": "7733317e7469cc974bf5240e262f8ee2",
+    "./data/wv/standard/data_state.csv.gz": "2045a25bc15e9c92a966754606595c86",
+    "./data/wy/standard/data_county.csv.gz": "6605707866b7076e50ea731e97ba1778",
+    "./data/wy/standard/data_state.csv.gz": "1ee4b106da7f177793fa41123191eaf2"
+  },
+  "checked": "2026-12-11 15:18:10",
+  "check_results": {
+    "data/bundle_measles/dist/measles_direct.parquet": []
+  }
+}

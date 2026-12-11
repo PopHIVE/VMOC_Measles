@@ -1,0 +1,287 @@
+{
+  "name": "vt",
+  "title": "Vt",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 79,
+      "encoding": "ISO-8859-1",
+      "md5": "f58a3fedc75f4ce4019c772e453066f1",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:24.540466",
+      "last_modified": "2026-12-11 12:30:24.537474",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 50019,
+            "sd": "NA",
+            "min": 50019,
+            "max": 50019
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Vermont",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Vermont from Vermont Department of Health.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Vermont Department of Health.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "vermont_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 15,
+            "sd": "NA",
+            "min": 15,
+            "max": 15
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "vermont_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 87,
+      "encoding": "ISO-8859-1",
+      "md5": "67ca4752479c1861288c4d5c2ce42394",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:24.530493",
+      "last_modified": "2026-12-11 12:30:24.525503",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 50,
+            "sd": 0,
+            "min": 50,
+            "max": 50
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 1,
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Vermont",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Vermont from Vermont Department of Health.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Vermont Department of Health.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "vermont_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 9,
+            "sd": 9.899495,
+            "min": 2,
+            "max": 16
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "vermont_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Vermont",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Vermont from Vermont Department of Health.",
+      "long_description": "Official measles surveillance and outbreak reporting published by Vermont Department of Health.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "vermont_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "vermont_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "vermont_measles": {
+        "name": "Vermont Department of Health — Measles Surveillance",
+        "url": "https://www.healthvermont.gov/media/current-news-releases/vermont-department-health-confirms-measles-cases-orleans-county",
+        "organization": "Vermont Department of Health",
+        "organization_url": "https://www.healthvermont.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Vermont Department of Health.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Vermont from Vermont Department of Health.",
+      "search_terms": [
+        "Measles",
+        "Vermont"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide confirmed measles cases in Vermont (2025 and 2026 YTD)",
+        "data_county.csv.gz": "Vermont current outbreak measles cases by county"
+      },
+      "id": "_catalog"
+    }
+  }
+}

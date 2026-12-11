@@ -1,0 +1,79 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in California",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in California from California Department of Public Health (CDPH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by California Department of Public Health (CDPH).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "california_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "california_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in California.",
+    "long_description": "Age group stratification as published by California Department of Public Health (CDPH).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "california_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "california_measles": {
+      "name": "California Department of Public Health (CDPH) \u2014 Measles Surveillance",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/measles.aspx",
+      "organization": "California Department of Public Health (CDPH)",
+      "organization_url": "https://www.cdph.ca.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by California Department of Public Health (CDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in California from California Department of Public Health (CDPH).",
+    "search_terms": [
+      "Measles",
+      "California"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Statewide confirmed measles cases in California",
+      "data_age.csv.gz": "California confirmed measles cases by age group"
+    }
+  }
+}

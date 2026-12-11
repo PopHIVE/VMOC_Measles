@@ -1,0 +1,31 @@
+{
+  "name": "mo",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:30:00",
+      "run_time": 1.11,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:30:01",
+  "check_results": {
+    "data/mo/standard/data_county.csv.gz": [],
+    "data/mo/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "8b10b3a167100a82104d5c3e136aa58a"
+  },
+  "standard_state": {
+    "./data/mo/measure_info.json": "a5f2590a69198157a309ffa6b977684b",
+    "./data/mo/standard/data_county.csv.gz": "06640c3482b0cd2f397b80e71afe5b3c",
+    "./data/mo/standard/data_state.csv.gz": "7af2f21eb7032694fbf2909abe054aaa"
+  }
+}

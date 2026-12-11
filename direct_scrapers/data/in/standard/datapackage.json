@@ -1,0 +1,450 @@
+{
+  "name": "in",
+  "title": "In",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 188,
+      "encoding": "ISO-8859-1",
+      "md5": "d1cee15508713ed9946defb0428fb512",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:34:08.062153",
+      "last_modified": "2026-12-11 12:29:38.639734",
+      "vintage": {},
+      "row_count": 14,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 13,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 18,
+            "sd": 0,
+            "min": 18,
+            "max": 18
+          },
+          {
+            "name": "time",
+            "duplicates": 13,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 14
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Indiana.",
+              "long_description": "Age group stratification as published by Indiana Department of Health (IDOH).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4 years": 1,
+              "10-14 years": 1,
+              "15-19 years": 1,
+              "20-24 years": 1,
+              "25-29 years": 1,
+              "30-34 years": 1,
+              "35-39 years": 1,
+              "40-44 years": 1,
+              "45-49 years": 1,
+              "5-9 years": 1,
+              "50-54 years": 1,
+              "55-59 years": 1,
+              "60-64 years": 1,
+              "65 and older": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 1,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Indiana",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Indiana from Indiana Department of Health (IDOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26.214286,
+            "sd": 22.06347,
+            "min": 1,
+            "max": 77
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 13,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 14
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 209,
+      "encoding": "ISO-8859-1",
+      "md5": "f61cd4ac789ba4243641b6c2c56e3403",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:34:08.100634",
+      "last_modified": "2026-12-11 12:34:08.0821",
+      "vintage": {},
+      "row_count": 34,
+      "entity_count": 34,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 18095.470588,
+            "sd": 53.307703,
+            "min": 18001,
+            "max": 18183
+          },
+          {
+            "name": "time",
+            "duplicates": 33,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 34
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 19,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Indiana",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Indiana from Indiana Department of Health (IDOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 11.735294,
+            "sd": 20.414357,
+            "min": 1,
+            "max": 82
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 33,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 34
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 87,
+      "encoding": "ISO-8859-1",
+      "md5": "a6d183fe23d25e9fd62a544a3fa9ea56",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:34:08.020487",
+      "last_modified": "2026-12-11 12:29:38.62994",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 18,
+            "sd": 0,
+            "min": 18,
+            "max": 18
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1,
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Indiana",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Indiana from Indiana Department of Health (IDOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 383,
+            "sd": 22.627417,
+            "min": 367,
+            "max": 399
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1,
+              "2026-12-10": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Indiana",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Indiana from Indiana Department of Health (IDOH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "indiana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "indiana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Indiana.",
+      "long_description": "Age group stratification as published by Indiana Department of Health (IDOH).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "indiana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "indiana_measles": {
+        "name": "Indiana Department of Health (IDOH) — Measles Surveillance",
+        "url": "https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/",
+        "organization": "Indiana Department of Health (IDOH)",
+        "organization_url": "https://www.in.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Indiana from Indiana Department of Health (IDOH).",
+      "search_terms": [
+        "Measles",
+        "Indiana"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide measles cases in Indiana",
+        "data_age.csv.gz": "Indiana measles cases stratified by 5-year age group",
+        "data_county.csv.gz": "Indiana measles cases stratified by county of residence"
+      },
+      "id": "_catalog"
+    }
+  }
+}

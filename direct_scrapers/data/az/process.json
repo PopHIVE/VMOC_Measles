@@ -1,0 +1,50 @@
+{
+  "name": "az",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 13:00:53",
+      "run_time": 2.28,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          "",
+          "",
+          "Attaching package: 'lubridate'",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    date, intersect, setdiff, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:40",
+  "check_results": {
+    "data/az/standard/data_age.csv.gz": [],
+    "data/az/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "1f675bc39bfaf27186608e250d963c44"
+  },
+  "standard_state": {
+    "./data/az/measure_info.json": "7fddf7797f9b07eca93ec0c2e8ca16e2",
+    "./data/az/standard/data_age.csv.gz": "d9bfd34791c910eb265bf8c1bba5ee89",
+    "./data/az/standard/data_state.csv.gz": "9a1eb66c2bc49a9a9780538db8555902"
+  }
+}

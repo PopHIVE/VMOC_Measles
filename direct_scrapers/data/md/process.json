@@ -1,0 +1,29 @@
+{
+  "name": "md",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:55",
+      "run_time": 0.55,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:29:55",
+  "check_results": {
+    "data/md/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "2f7abee71fe1a9fd41ae35a45bed403c"
+  },
+  "standard_state": {
+    "./data/md/measure_info.json": "a4664f815df2776c9f286a0dcc0ee768",
+    "./data/md/standard/data_state.csv.gz": "18aae18c62f66de9171083c1f523c48b"
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "name": "co",
+  "title": "Co",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 108,
+      "encoding": "ISO-8859-1",
+      "md5": "5ca215bcc757b3e728d4deab366cf232",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.213959",
+      "last_modified": "2026-12-11 17:07:10.211966",
+      "vintage": {},
+      "row_count": 3,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 8,
+            "sd": 0,
+            "min": 8,
+            "max": 8
+          },
+          {
+            "name": "time",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-04": 3
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases.",
+              "long_description": "Age group stratification as published by the Colorado Department of Public Health and Environment (0-4 years, 5-17 years, 18+ years).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4 years": 1,
+              "18+ years": 1,
+              "5-17 years": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Confirmed Measles Cases in Colorado",
+              "category": "infectious_disease",
+              "short_description": "Cumulative confirmed measles cases reported by the Colorado Department of Public Health and Environment (CDPHE).",
+              "long_description": "Cumulative confirmed measles cases among Colorado residents reported by the Colorado Department of Public Health and Environment (CDPHE), available statewide, by age group, and by county of residence.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 9,
+            "sd": 5.291503,
+            "min": 5,
+            "max": 15
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 2,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted directly from the upstream state health department page or dashboard indicating when the measles case data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-04": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 114,
+      "encoding": "ISO-8859-1",
+      "md5": "9f75260f0f4e4712973f135c4a6a7e50",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 4,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.216951",
+      "last_modified": "2026-12-11 17:07:10.215956",
+      "vintage": {},
+      "row_count": 9,
+      "entity_count": 9,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 8052.666667,
+            "sd": 44.124823,
+            "min": 8001,
+            "max": 8123
+          },
+          {
+            "name": "time",
+            "duplicates": 8,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-04": 9
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 6,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Confirmed Measles Cases in Colorado",
+              "category": "infectious_disease",
+              "short_description": "Cumulative confirmed measles cases reported by the Colorado Department of Public Health and Environment (CDPHE).",
+              "long_description": "Cumulative confirmed measles cases among Colorado residents reported by the Colorado Department of Public Health and Environment (CDPHE), available statewide, by age group, and by county of residence.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3,
+            "sd": 2.397916,
+            "min": 1,
+            "max": 6
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 8,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted directly from the upstream state health department page or dashboard indicating when the measles case data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-04": 9
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 76,
+      "encoding": "ISO-8859-1",
+      "md5": "b8f5ecb9ee6c3e87989c71ddc236dd8b",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 1,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.218946",
+      "last_modified": "2026-12-11 17:07:10.217949",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 8,
+            "sd": "NA",
+            "min": 8,
+            "max": 8
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-04": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Confirmed Measles Cases in Colorado",
+              "category": "infectious_disease",
+              "short_description": "Cumulative confirmed measles cases reported by the Colorado Department of Public Health and Environment (CDPHE).",
+              "long_description": "Cumulative confirmed measles cases among Colorado residents reported by the Colorado Department of Public Health and Environment (CDPHE), available statewide, by age group, and by county of residence.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 27,
+            "sd": "NA",
+            "min": 27,
+            "max": 27
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted directly from the upstream state health department page or dashboard indicating when the measles case data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "cdphe_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-11-04": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Confirmed Measles Cases in Colorado",
+      "category": "infectious_disease",
+      "short_description": "Cumulative confirmed measles cases reported by the Colorado Department of Public Health and Environment (CDPHE).",
+      "long_description": "Cumulative confirmed measles cases among Colorado residents reported by the Colorado Department of Public Health and Environment (CDPHE), available statewide, by age group, and by county of residence.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "cdphe_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases.",
+      "long_description": "Age group stratification as published by the Colorado Department of Public Health and Environment (0-4 years, 5-17 years, 18+ years).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "cdphe_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted directly from the upstream state health department page or dashboard indicating when the measles case data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "cdphe_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "cdphe_measles": {
+        "name": "Colorado Department of Public Health and Environment — 2026 Measles Case Information",
+        "url": "https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information",
+        "organization": "Colorado Department of Public Health and Environment (CDPHE)",
+        "organization_url": "https://cdphe.colorado.gov/",
+        "description": "Official Colorado measles surveillance tables reporting cumulative 2026 measles cases among Colorado residents statewide, by county, by age group, and by vaccination status.",
+        "restrictions": "Public domain. State public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Confirmed measles cases in Colorado statewide, by age group, and by county from CDPHE.",
+      "search_terms": [
+        "Measles",
+        "Colorado",
+        "CDPHE"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide total measles cases in Colorado",
+        "data_age.csv.gz": "Colorado measles cases stratified by age group",
+        "data_county.csv.gz": "Colorado measles cases stratified by county"
+      },
+      "id": "_catalog"
+    }
+  }
+}

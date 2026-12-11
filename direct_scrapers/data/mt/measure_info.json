@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Montana",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "montana_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "montana_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Montana.",
+    "long_description": "Age group stratification as published by Montana Department of Public Health and Human Services (DPHHS).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "montana_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "montana_measles": {
+      "name": "Montana Department of Public Health and Human Services (DPHHS) \u2014 Measles Surveillance",
+      "url": "https://dphhs.mt.gov/InteractiveDashboards/Health/MeaslesCases",
+      "organization": "Montana Department of Public Health and Human Services (DPHHS)",
+      "organization_url": "https://dphhs.mt.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+    "search_terms": [
+      "Measles",
+      "Montana"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in Montana",
+      "data_age.csv.gz": "Montana measles cases by age group and year",
+      "data_county.csv.gz": "Montana measles cases by county and year"
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "name": "sd",
+  "title": "Sd",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 115,
+      "encoding": "ISO-8859-1",
+      "md5": "af39dd4204d72f6821c2273801b00f65",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.284224",
+      "last_modified": "2026-12-11 13:01:06.320562",
+      "vintage": {},
+      "row_count": 4,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 3,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 46,
+            "sd": 0,
+            "min": 46,
+            "max": 46
+          },
+          {
+            "name": "time",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 2,
+              "2026-12-09": 2
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 2,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in South Dakota.",
+              "long_description": "Age group stratification as published by South Dakota Department of Health (SD DOH).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "Adults": 2,
+              "Children": 2
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 1,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in South Dakota",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in South Dakota from South Dakota Department of Health (SD DOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7,
+            "sd": 2.44949,
+            "min": 4,
+            "max": 10
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 3,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 124,
+      "encoding": "ISO-8859-1",
+      "md5": "f7108905ddff6a2adcfadbbca051a663",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.28772",
+      "last_modified": "2026-12-11 13:01:06.28718",
+      "vintage": {},
+      "row_count": 8,
+      "entity_count": 8,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 46052.25,
+            "sd": 37.000965,
+            "min": 46011,
+            "max": 46103
+          },
+          {
+            "name": "time",
+            "duplicates": 6,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 4,
+              "2026-12-09": 4
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 2,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in South Dakota",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in South Dakota from South Dakota Department of Health (SD DOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3.5,
+            "sd": 2.44949,
+            "min": 1,
+            "max": 8
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 7,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 8
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 88,
+      "encoding": "ISO-8859-1",
+      "md5": "cd1e8f061f931f3356e3d34b08fa80a5",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.290714",
+      "last_modified": "2026-12-11 13:01:06.206123",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 46,
+            "sd": 0,
+            "min": 46,
+            "max": 46
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 1,
+              "2026-12-09": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in South Dakota",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in South Dakota from South Dakota Department of Health (SD DOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 14,
+            "sd": 4.242641,
+            "min": 11,
+            "max": 17
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "south_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in South Dakota",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in South Dakota from South Dakota Department of Health (SD DOH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "south_dakota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "south_dakota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in South Dakota.",
+      "long_description": "Age group stratification as published by South Dakota Department of Health (SD DOH).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "south_dakota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "south_dakota_measles": {
+        "name": "South Dakota Department of Health (SD DOH) — Measles Surveillance",
+        "url": "https://doh.sd.gov/diseases/measles/",
+        "organization": "South Dakota Department of Health (SD DOH)",
+        "organization_url": "https://doh.sd.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in South Dakota from South Dakota Department of Health (SD DOH).",
+      "search_terms": [
+        "Measles",
+        "South Dakota"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in South Dakota",
+        "data_age.csv.gz": "South Dakota measles cases by age category (Adult vs Child) and year",
+        "data_county.csv.gz": "South Dakota measles cases by county and year"
+      },
+      "id": "_catalog"
+    }
+  }
+}

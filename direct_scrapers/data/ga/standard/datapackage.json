@@ -1,0 +1,192 @@
+{
+  "name": "ga",
+  "title": "Ga",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 131,
+      "encoding": "ISO-8859-1",
+      "md5": "df7380647952a30049db0ab7c79bb84d",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:29.773554",
+      "last_modified": "2026-12-11 12:29:29.75709",
+      "vintage": {},
+      "row_count": 13,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 12,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 13,
+            "sd": 0,
+            "min": 13,
+            "max": 13
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 12],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2014-12-31": 1,
+              "2015-12-31": 1,
+              "2016-12-31": 1,
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1,
+              "2021-12-31": 1,
+              "2022-12-31": 1,
+              "2023-12-31": 1,
+              "2024-12-31": 1,
+              "2025-12-31": 1,
+              "2026-12-07": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 7,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Georgia",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Georgia from Georgia Department of Public Health (GDPH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "georgia_measles"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "integer",
+            "missing": 0,
+            "mean": 5,
+            "sd": 9.027735,
+            "min": 0,
+            "max": 29
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 12,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "georgia_measles"
+                }
+              ]
+            },
+            "time_range": [0, 12],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-07": 13
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Georgia",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Georgia from Georgia Department of Public Health (GDPH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "georgia_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "georgia_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "georgia_measles": {
+        "name": "Georgia Department of Public Health (GDPH) — Measles Surveillance",
+        "url": "https://dph.georgia.gov/epidemiology/acute-disease-epidemiology/vaccine-preventable-diseases/measles",
+        "organization": "Georgia Department of Public Health (GDPH)",
+        "organization_url": "https://dph.georgia.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Georgia from Georgia Department of Public Health (GDPH).",
+      "search_terms": [
+        "Measles",
+        "Georgia"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual and year-to-date confirmed measles cases in Georgia"
+      },
+      "id": "_catalog"
+    }
+  }
+}

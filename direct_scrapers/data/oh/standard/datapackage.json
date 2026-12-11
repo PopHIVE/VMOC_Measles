@@ -1,0 +1,296 @@
+{
+  "name": "oh",
+  "title": "Oh",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 213,
+      "encoding": "ISO-8859-1",
+      "md5": "712c1681e85e67d2a7cd555e83708bcc",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.144773",
+      "last_modified": "2026-12-11 13:03:54.954609",
+      "vintage": {},
+      "row_count": 34,
+      "entity_count": 34,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39098.529412,
+            "sd": 51.449437,
+            "min": 39003,
+            "max": 39173
+          },
+          {
+            "name": "time",
+            "duplicates": 33,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 34
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 15,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Ohio",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Ohio from Ohio Department of Health (ODH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Ohio Department of Health (ODH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "ohio_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 14.588235,
+            "sd": 21.15329,
+            "min": 1,
+            "max": 77
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 33,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "ohio_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 34
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 77,
+      "encoding": "ISO-8859-1",
+      "md5": "7da2c8e2ef047bb4c151a33a610763a6",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.147768",
+      "last_modified": "2026-12-11 13:01:55.336895",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 39,
+            "sd": "NA",
+            "min": 39,
+            "max": 39
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Ohio",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Ohio from Ohio Department of Health (ODH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Ohio Department of Health (ODH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "ohio_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 496,
+            "sd": "NA",
+            "min": 496,
+            "max": 496
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "ohio_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Ohio",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Ohio from Ohio Department of Health (ODH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Ohio Department of Health (ODH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "ohio_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "ohio_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "ohio_measles": {
+        "name": "Ohio Department of Health (ODH) — Measles Surveillance",
+        "url": "https://data.ohio.gov/wps/portal/gov/data/view/summary-of-infectious-diseases-in-ohio?visualize=true",
+        "organization": "Ohio Department of Health (ODH)",
+        "organization_url": "https://odh.ohio.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Ohio Department of Health (ODH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Ohio from Ohio Department of Health (ODH).",
+      "search_terms": [
+        "Measles",
+        "Ohio"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Reported measles cases (indigenous, imported, and status pending) in Ohio from ODH infectious disease dashboard",
+        "data_county.csv.gz": "Reported measles cases by county in Ohio from ODH infectious disease dashboard"
+      },
+      "id": "_catalog"
+    }
+  }
+}

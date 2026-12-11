@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Illinois",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Illinois from Illinois Department of Public Health (IDPH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Illinois Department of Public Health (IDPH). IDPH reports total cases and percentage by age group; age counts are computed as round(total * pct / 100), matching PopHIVE measles_age_cdc2 conventions.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "illinois_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "illinois_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Illinois.",
+    "long_description": "Age group stratification as published by Illinois Department of Public Health (IDPH).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "illinois_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "illinois_measles": {
+      "name": "Illinois Department of Public Health (IDPH) \u2014 Measles Surveillance",
+      "url": "https://dph.illinois.gov/topics-services/diseases-and-conditions/measles.html",
+      "organization": "Illinois Department of Public Health (IDPH)",
+      "organization_url": "https://dph.illinois.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Illinois Department of Public Health (IDPH). IDPH reports total cases and percentage by age group; age counts are computed as round(total * pct / 100), matching PopHIVE measles_age_cdc2 conventions.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Illinois from Illinois Department of Public Health (IDPH).",
+    "search_terms": [
+      "Measles",
+      "Illinois"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Statewide measles cases in Illinois",
+      "data_age.csv.gz": "Illinois measles cases by age group (derived from IDPH total cases and age percentages)",
+      "data_county.csv.gz": "Illinois measles cases by county from IDPH AEM datatable JSON"
+    }
+  }
+}

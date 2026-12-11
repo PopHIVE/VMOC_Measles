@@ -1,0 +1,37 @@
+{
+  "name": "fl",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 13:01:12",
+      "run_time": 5.24,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:40",
+  "check_results": {
+    "data/fl/standard/data_age.csv.gz": [],
+    "data/fl/standard/data_county.csv.gz": [],
+    "data/fl/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "cutoff": "2026-12-05",
+    "hash": [
+      "d446b698336187f19193555c58caefce",
+      "6d76fa1d3937e57b4fe9f9e5d7b7f558"
+    ]
+  },
+  "standard_state": {
+    "./data/fl/measure_info.json": "a194a4512f06b1d30fbea267d72cc4fb",
+    "./data/fl/standard/data_age.csv.gz": "8c1f35e2abdca8c793a41fac367a7b3c",
+    "./data/fl/standard/data_county.csv.gz": "17168fb7a93b3f04b58bd129ae0269f9",
+    "./data/fl/standard/data_state.csv.gz": "000c8af280c288e378a063a20f0d1acb"
+  }
+}

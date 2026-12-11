@@ -1,0 +1,29 @@
+{
+  "name": "wv",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:30:29",
+      "run_time": 0.21,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:30:29",
+  "check_results": {
+    "data/wv/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "21fd3cfdc3292553324a5bcad1cfecd0"
+  },
+  "standard_state": {
+    "./data/wv/measure_info.json": "ee5c0c167702adb3f2aa88bed601ec5c",
+    "./data/wv/standard/data_state.csv.gz": "2045a25bc15e9c92a966754606595c86"
+  }
+}

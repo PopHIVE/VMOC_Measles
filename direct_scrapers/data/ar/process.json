@@ -1,0 +1,29 @@
+{
+  "name": "ar",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:22",
+      "run_time": 3.13,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:28:13",
+  "check_results": {
+    "data/ar/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "07de5c53b29de0d48e3cc2eb29481393"
+  },
+  "standard_state": {
+    "./data/ar/measure_info.json": "8b14df04d26a325cd26d68148406c2d2",
+    "./data/ar/standard/data_state.csv.gz": "875090fb3aca401a7eaccf5dc9389cbb"
+  }
+}

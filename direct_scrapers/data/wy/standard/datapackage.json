@@ -1,0 +1,286 @@
+{
+  "name": "wy",
+  "title": "Wy",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 93,
+      "encoding": "ISO-8859-1",
+      "md5": "6605707866b7076e50ea731e97ba1778",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:30.313482",
+      "last_modified": "2026-12-11 12:30:30.309216",
+      "vintage": {},
+      "row_count": 3,
+      "entity_count": 3,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 56032.333333,
+            "sd": 17.009801,
+            "min": 56013,
+            "max": 56045
+          },
+          {
+            "name": "time",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 3
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Wyoming",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Wyoming from Wyoming Department of Health (WDH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Wyoming Department of Health (WDH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wyoming_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4.333333,
+            "sd": 3.05505,
+            "min": 1,
+            "max": 7
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 2,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wyoming_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 76,
+      "encoding": "ISO-8859-1",
+      "md5": "1ee4b106da7f177793fa41123191eaf2",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:30.302137",
+      "last_modified": "2026-12-11 12:30:30.299036",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 56,
+            "sd": "NA",
+            "min": 56,
+            "max": 56
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Wyoming",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Wyoming from Wyoming Department of Health (WDH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Wyoming Department of Health (WDH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wyoming_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 13,
+            "sd": "NA",
+            "min": 13,
+            "max": 13
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wyoming_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Wyoming",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Wyoming from Wyoming Department of Health (WDH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Wyoming Department of Health (WDH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "wyoming_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "wyoming_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "wyoming_measles": {
+        "name": "Wyoming Department of Health (WDH) — Measles Surveillance",
+        "url": "https://health.wyo.gov/publichealth/infectious-disease-epidemiology-unit/disease/measles/",
+        "organization": "Wyoming Department of Health (WDH)",
+        "organization_url": "https://health.wyo.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Wyoming Department of Health (WDH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Wyoming from Wyoming Department of Health (WDH).",
+      "search_terms": [
+        "Measles",
+        "Wyoming"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide detected measles cases in Wyoming",
+        "data_county.csv.gz": "Wyoming detected measles cases by county"
+      },
+      "id": "_catalog"
+    }
+  }
+}

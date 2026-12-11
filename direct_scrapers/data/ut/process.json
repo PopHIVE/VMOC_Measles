@@ -1,0 +1,44 @@
+{
+  "name": "ut",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:48:52",
+      "run_time": 6.23,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'lubridate'",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    date, intersect, setdiff, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:44",
+  "check_results": {
+    "data/ut/standard/data_age.csv.gz": [],
+    "data/ut/standard/data_county.csv.gz": [],
+    "data/ut/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": [
+      "b51e316660643ff7419e7174d8729ea7",
+      "665e71da6e27570624690e39ee0bbde1"
+    ]
+  },
+  "standard_state": {
+    "./data/ut/measure_info.json": "0c9ff0d16b7439f60fddd8e3c3a953a7",
+    "./data/ut/standard/data_age.csv.gz": "fc6b8a24e051d221c640e3b235e393e5",
+    "./data/ut/standard/data_county.csv.gz": "01b3eac0d6259583a1aab77084d3afdb",
+    "./data/ut/standard/data_state.csv.gz": "6244ef7872bd1102c4b839924beb31c4"
+  }
+}

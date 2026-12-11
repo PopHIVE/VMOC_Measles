@@ -1,0 +1,296 @@
+{
+  "name": "mn",
+  "title": "Mn",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 147,
+      "encoding": "ISO-8859-1",
+      "md5": "6108f8b5c6f19144ede6da79b993c888",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:57.954651",
+      "last_modified": "2026-12-11 12:29:57.937187",
+      "vintage": {},
+      "row_count": 16,
+      "entity_count": 16,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 27087.625,
+            "sd": 53.33526,
+            "min": 27003,
+            "max": 27171
+          },
+          {
+            "name": "time",
+            "duplicates": 15,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 16
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 8,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Minnesota",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Minnesota from Minnesota Department of Health (MDH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Minnesota Department of Health (MDH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "minnesota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19.3125,
+            "sd": 63.945517,
+            "min": 1,
+            "max": 259
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 15,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "minnesota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 16
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 129,
+      "encoding": "ISO-8859-1",
+      "md5": "b9b8868343d6a399bd8bad3839b716b0",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:57.925219",
+      "last_modified": "2026-12-11 12:29:57.892305",
+      "vintage": {},
+      "row_count": 11,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 10,
+            "info": [],
+            "time_range": [0, 10],
+            "type": "integer",
+            "missing": 0,
+            "mean": 27,
+            "sd": 0,
+            "min": 27,
+            "max": 27
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 10],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2016-12-31": 1,
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1,
+              "2021-12-31": 1,
+              "2022-12-31": 1,
+              "2023-12-31": 1,
+              "2024-12-31": 1,
+              "2025-12-31": 1,
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 4,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Minnesota",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Minnesota from Minnesota Department of Health (MDH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Minnesota Department of Health (MDH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "minnesota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 10],
+            "type": "integer",
+            "missing": 0,
+            "mean": 46.090909,
+            "sd": 91.883028,
+            "min": 0,
+            "max": 310
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 10,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "minnesota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 10],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 11
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Minnesota",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Minnesota from Minnesota Department of Health (MDH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Minnesota Department of Health (MDH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "minnesota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "minnesota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "minnesota_measles": {
+        "name": "Minnesota Department of Health (MDH) — Measles Surveillance",
+        "url": "https://www.health.state.mn.us/diseases/measles/stats.html",
+        "organization": "Minnesota Department of Health (MDH)",
+        "organization_url": "https://www.health.state.mn.us/",
+        "description": "Official measles surveillance and outbreak reporting published by Minnesota Department of Health (MDH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Minnesota from Minnesota Department of Health (MDH).",
+      "search_terms": [
+        "Measles",
+        "Minnesota"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual and year-to-date measles cases in Minnesota",
+        "data_county.csv.gz": "Minnesota year-to-date measles cases by county"
+      },
+      "id": "_catalog"
+    }
+  }
+}

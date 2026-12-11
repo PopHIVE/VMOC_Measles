@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Washington",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Washington from Washington State Department of Health (WA DOH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Washington State Department of Health (WA DOH). WA DOH migrated /measles-cases-washington-state-2025 to /measles-cases-washington-state.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "washington_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "washington_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Washington.",
+    "long_description": "Age group stratification as published by Washington State Department of Health (WA DOH).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "washington_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "washington_measles": {
+      "name": "Washington State Department of Health (WA DOH) \u2014 Measles Surveillance",
+      "url": "https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state-2025",
+      "organization": "Washington State Department of Health (WA DOH)",
+      "organization_url": "https://doh.wa.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Washington State Department of Health (WA DOH). WA DOH migrated /measles-cases-washington-state-2025 to /measles-cases-washington-state.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Washington from Washington State Department of Health (WA DOH).",
+    "search_terms": [
+      "Measles",
+      "Washington"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Statewide confirmed measles cases in Washington (2025 and 2026 YTD)",
+      "data_age.csv.gz": "Washington confirmed measles cases by age group (2025 and 2026)",
+      "data_county.csv.gz": "Washington 2026 confirmed measles cases by county of residence"
+    }
+  }
+}

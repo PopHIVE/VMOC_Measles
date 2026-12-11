@@ -1,0 +1,33 @@
+{
+  "name": "pa",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:57:29",
+      "run_time": 2.15,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:43",
+  "check_results": {
+    "data/pa/standard/data_age.csv.gz": [],
+    "data/pa/standard/data_county.csv.gz": [],
+    "data/pa/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "f8c2b25d42c054efd9cfff9ee775a512"
+  },
+  "standard_state": {
+    "./data/pa/measure_info.json": "17a4d5bd1fffe5d4d50666a34d0a478d",
+    "./data/pa/standard/data_age.csv.gz": "9e21392a77621b5bb1fc830f24ddd724",
+    "./data/pa/standard/data_county.csv.gz": "1470294136458bc34f003c15b54b2c48",
+    "./data/pa/standard/data_state.csv.gz": "659648805052077ccf3f62a620a6ab2d"
+  }
+}

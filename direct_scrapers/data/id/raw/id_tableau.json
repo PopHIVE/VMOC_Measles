@@ -1,0 +1,587 @@
+{
+  "source_update_date": "2026-12-09",
+  "worksheets": {
+    "By age group final": [
+      {
+        "Age Group": "5-12",
+        "count by age group": "8",
+        "Cases": "Cases"
+      },
+      {
+        "Age Group": "1-4",
+        "count by age group": "6",
+        "Cases": "Cases"
+      },
+      {
+        "Age Group": "18+",
+        "count by age group": "5",
+        "Cases": "Cases"
+      },
+      {
+        "Age Group": "13-17",
+        "count by age group": "3",
+        "Cases": "Cases"
+      },
+      {
+        "Age Group": "<0",
+        "count by age group": "2",
+        "Cases": "Cases"
+      }
+    ],
+    "County Map final": [
+      {
+        "County ": "Washington County",
+        "Latitude (generated)": "44.498",
+        "Longitude (generated)": "-116.862",
+        "Count by County (group)": "Washington County",
+        "County (recap)": "44.498",
+        "SUM(Count by County)": "-116.862"
+      },
+      {
+        "County ": "Valley County",
+        "Latitude (generated)": "44.686",
+        "Longitude (generated)": "-115.657",
+        "Count by County (group)": "Valley County",
+        "County (recap)": "44.686",
+        "SUM(Count by County)": "-115.657"
+      },
+      {
+        "County ": "Twin Falls County",
+        "Latitude (generated)": "42.457",
+        "Longitude (generated)": "-114.554",
+        "Count by County (group)": "Twin Falls County",
+        "County (recap)": "42.457",
+        "SUM(Count by County)": "-114.554"
+      },
+      {
+        "County ": "Teton County",
+        "Latitude (generated)": "43.727",
+        "Longitude (generated)": "-111.223",
+        "Count by County (group)": "Teton County",
+        "County (recap)": "43.727",
+        "SUM(Count by County)": "-111.223"
+      },
+      {
+        "County ": "Shoshone County",
+        "Latitude (generated)": "47.504",
+        "Longitude (generated)": "-116.015",
+        "Count by County (group)": "Shoshone County",
+        "County (recap)": "47.504",
+        "SUM(Count by County)": "-116.015"
+      },
+      {
+        "County ": "Power County",
+        "Latitude (generated)": "42.722",
+        "Longitude (generated)": "-112.818",
+        "Count by County (group)": "Power County",
+        "County (recap)": "42.722",
+        "SUM(Count by County)": "-112.818"
+      },
+      {
+        "County ": "Payette County",
+        "Latitude (generated)": "43.973",
+        "Longitude (generated)": "-116.835",
+        "Count by County (group)": "Payette County",
+        "County (recap)": "43.973",
+        "SUM(Count by County)": "-116.835"
+      },
+      {
+        "County ": "Owyhee County",
+        "Latitude (generated)": "42.841",
+        "Longitude (generated)": "-116.240",
+        "Count by County (group)": "Owyhee County",
+        "County (recap)": "42.841",
+        "SUM(Count by County)": "-116.240"
+      },
+      {
+        "County ": "Oneida County",
+        "Latitude (generated)": "42.251",
+        "Longitude (generated)": "-112.544",
+        "Count by County (group)": "Oneida County",
+        "County (recap)": "42.251",
+        "SUM(Count by County)": "-112.544"
+      },
+      {
+        "County ": "Nez Perce County",
+        "Latitude (generated)": "46.244",
+        "Longitude (generated)": "-116.822",
+        "Count by County (group)": "Nez Perce County",
+        "County (recap)": "46.244",
+        "SUM(Count by County)": "-116.822"
+      },
+      {
+        "County ": "Minidoka County",
+        "Latitude (generated)": "42.857",
+        "Longitude (generated)": "-113.564",
+        "Count by County (group)": "Minidoka County",
+        "County (recap)": "42.857",
+        "SUM(Count by County)": "-113.564"
+      },
+      {
+        "County ": "Madison County",
+        "Latitude (generated)": "43.786",
+        "Longitude (generated)": "-111.692",
+        "Count by County (group)": "Madison County",
+        "County (recap)": "43.786",
+        "SUM(Count by County)": "-111.692"
+      },
+      {
+        "County ": "Lincoln County",
+        "Latitude (generated)": "42.984",
+        "Longitude (generated)": "-114.155",
+        "Count by County (group)": "Lincoln County",
+        "County (recap)": "42.984",
+        "SUM(Count by County)": "-114.155"
+      },
+      {
+        "County ": "Lewis County",
+        "Latitude (generated)": "46.231",
+        "Longitude (generated)": "-116.360",
+        "Count by County (group)": "Lewis County",
+        "County (recap)": "46.231",
+        "SUM(Count by County)": "-116.360"
+      },
+      {
+        "County ": "Lemhi County",
+        "Latitude (generated)": "44.973",
+        "Longitude (generated)": "-114.090",
+        "Count by County (group)": "Lemhi County",
+        "County (recap)": "44.973",
+        "SUM(Count by County)": "-114.090"
+      },
+      {
+        "County ": "Latah County",
+        "Latitude (generated)": "46.839",
+        "Longitude (generated)": "-116.685",
+        "Count by County (group)": "Latah County",
+        "County (recap)": "46.839",
+        "SUM(Count by County)": "-116.685"
+      },
+      {
+        "County ": "Kootenai County",
+        "Latitude (generated)": "47.678",
+        "Longitude (generated)": "-116.683",
+        "Count by County (group)": "Kootenai County",
+        "County (recap)": "47.678",
+        "SUM(Count by County)": "-116.683"
+      },
+      {
+        "County ": "Jerome County",
+        "Latitude (generated)": "42.672",
+        "Longitude (generated)": "-114.275",
+        "Count by County (group)": "Jerome County",
+        "County (recap)": "42.672",
+        "SUM(Count by County)": "-114.275"
+      },
+      {
+        "County ": "Jefferson County",
+        "Latitude (generated)": "43.841",
+        "Longitude (generated)": "-112.336",
+        "Count by County (group)": "Jefferson County",
+        "County (recap)": "43.841",
+        "SUM(Count by County)": "-112.336"
+      },
+      {
+        "County ": "Idaho County",
+        "Latitude (generated)": "45.895",
+        "Longitude (generated)": "-115.562",
+        "Count by County (group)": "Idaho County",
+        "County (recap)": "45.895",
+        "SUM(Count by County)": "-115.562"
+      },
+      {
+        "County ": "Gooding County",
+        "Latitude (generated)": "42.922",
+        "Longitude (generated)": "-114.841",
+        "Count by County (group)": "Gooding County",
+        "County (recap)": "42.922",
+        "SUM(Count by County)": "-114.841"
+      },
+      {
+        "County ": "Gem County",
+        "Latitude (generated)": "44.156",
+        "Longitude (generated)": "-116.286",
+        "Count by County (group)": "Gem County",
+        "County (recap)": "44.156",
+        "SUM(Count by County)": "-116.286"
+      },
+      {
+        "County ": "Fremont County",
+        "Latitude (generated)": "44.335",
+        "Longitude (generated)": "-111.421",
+        "Count by County (group)": "Fremont County",
+        "County (recap)": "44.335",
+        "SUM(Count by County)": "-111.421"
+      },
+      {
+        "County ": "Franklin County",
+        "Latitude (generated)": "42.215",
+        "Longitude (generated)": "-111.846",
+        "Count by County (group)": "Franklin County",
+        "County (recap)": "42.215",
+        "SUM(Count by County)": "-111.846"
+      },
+      {
+        "County ": "Elmore County",
+        "Latitude (generated)": "43.455",
+        "Longitude (generated)": "-115.529",
+        "Count by County (group)": "Elmore County",
+        "County (recap)": "43.455",
+        "SUM(Count by County)": "-115.529"
+      },
+      {
+        "County ": "Custer County",
+        "Latitude (generated)": "44.228",
+        "Longitude (generated)": "-114.294",
+        "Count by County (group)": "Custer County",
+        "County (recap)": "44.228",
+        "SUM(Count by County)": "-114.294"
+      },
+      {
+        "County ": "Clearwater County",
+        "Latitude (generated)": "46.596",
+        "Longitude (generated)": "-115.649",
+        "Count by County (group)": "Clearwater County",
+        "County (recap)": "46.596",
+        "SUM(Count by County)": "-115.649"
+      },
+      {
+        "County ": "Clark County",
+        "Latitude (generated)": "44.274",
+        "Longitude (generated)": "-112.333",
+        "Count by County (group)": "Clark County",
+        "County (recap)": "44.274",
+        "SUM(Count by County)": "-112.333"
+      },
+      {
+        "County ": "Cassia County",
+        "Latitude (generated)": "42.342",
+        "Longitude (generated)": "-113.644",
+        "Count by County (group)": "Cassia County",
+        "County (recap)": "42.342",
+        "SUM(Count by County)": "-113.644"
+      },
+      {
+        "County ": "Caribou County",
+        "Latitude (generated)": "42.720",
+        "Longitude (generated)": "-111.579",
+        "Count by County (group)": "Caribou County",
+        "County (recap)": "42.720",
+        "SUM(Count by County)": "-111.579"
+      },
+      {
+        "County ": "Canyon County",
+        "Latitude (generated)": "43.587",
+        "Longitude (generated)": "-116.653",
+        "Count by County (group)": "Canyon County",
+        "County (recap)": "43.587",
+        "SUM(Count by County)": "-116.653"
+      },
+      {
+        "County ": "Camas County",
+        "Latitude (generated)": "43.529",
+        "Longitude (generated)": "-114.836",
+        "Count by County (group)": "Camas County",
+        "County (recap)": "43.529",
+        "SUM(Count by County)": "-114.836"
+      },
+      {
+        "County ": "Butte County",
+        "Latitude (generated)": "43.761",
+        "Longitude (generated)": "-113.081",
+        "Count by County (group)": "Butte County",
+        "County (recap)": "43.761",
+        "SUM(Count by County)": "-113.081"
+      },
+      {
+        "County ": "Boundary County",
+        "Latitude (generated)": "48.798",
+        "Longitude (generated)": "-116.417",
+        "Count by County (group)": "Boundary County",
+        "County (recap)": "48.798",
+        "SUM(Count by County)": "-116.417"
+      },
+      {
+        "County ": "Bonneville County",
+        "Latitude (generated)": "43.332",
+        "Longitude (generated)": "-111.434",
+        "Count by County (group)": "Bonneville County",
+        "County (recap)": "43.332",
+        "SUM(Count by County)": "-111.434"
+      },
+      {
+        "County ": "Bonner County",
+        "Latitude (generated)": "48.373",
+        "Longitude (generated)": "-116.543",
+        "Count by County (group)": "Bonner County",
+        "County (recap)": "48.373",
+        "SUM(Count by County)": "-116.543"
+      },
+      {
+        "County ": "Boise County",
+        "Latitude (generated)": "43.970",
+        "Longitude (generated)": "-115.771",
+        "Count by County (group)": "Boise County",
+        "County (recap)": "43.970",
+        "SUM(Count by County)": "-115.771"
+      },
+      {
+        "County ": "Blaine County",
+        "Latitude (generated)": "43.310",
+        "Longitude (generated)": "-113.878",
+        "Count by County (group)": "Blaine County",
+        "County (recap)": "43.310",
+        "SUM(Count by County)": "-113.878"
+      },
+      {
+        "County ": "Bingham County",
+        "Latitude (generated)": "43.247",
+        "Longitude (generated)": "-112.298",
+        "Count by County (group)": "Bingham County",
+        "County (recap)": "43.247",
+        "SUM(Count by County)": "-112.298"
+      },
+      {
+        "County ": "Benewah County",
+        "Latitude (generated)": "47.217",
+        "Longitude (generated)": "-116.685",
+        "Count by County (group)": "Benewah County",
+        "County (recap)": "47.217",
+        "SUM(Count by County)": "-116.685"
+      },
+      {
+        "County ": "Bear Lake County",
+        "Latitude (generated)": "42.302",
+        "Longitude (generated)": "-111.316",
+        "Count by County (group)": "Bear Lake County",
+        "County (recap)": "42.302",
+        "SUM(Count by County)": "-111.316"
+      },
+      {
+        "County ": "Bannock County",
+        "Latitude (generated)": "42.641",
+        "Longitude (generated)": "-112.163",
+        "Count by County (group)": "Bannock County",
+        "County (recap)": "42.641",
+        "SUM(Count by County)": "-112.163"
+      },
+      {
+        "County ": "Adams County",
+        "Latitude (generated)": "44.857",
+        "Longitude (generated)": "-116.541",
+        "Count by County (group)": "Adams County",
+        "County (recap)": "44.857",
+        "SUM(Count by County)": "-116.541"
+      },
+      {
+        "County ": "Ada County",
+        "Latitude (generated)": "43.467",
+        "Longitude (generated)": "-116.224",
+        "Count by County (group)": "Ada County",
+        "County (recap)": "43.467",
+        "SUM(Count by County)": "-116.224"
+      }
+    ],
+    "County Map final__pane2": [
+      {
+        "County ": "6-10",
+        "Latitude (generated)": "48.3729",
+        "Longitude (generated)": "42.8412",
+        "Count by County (group)": "6-10",
+        "County (recap)": "Canyon County",
+        "SUM(Count by County)": "6"
+      },
+      {
+        "County ": "6-10",
+        "Latitude (generated)": "43.9699",
+        "Longitude (generated)": "42.8412",
+        "Count by County (group)": "6-10",
+        "County (recap)": "Boundary County",
+        "SUM(Count by County)": "6"
+      },
+      {
+        "County ": "1-5",
+        "Latitude (generated)": "43.7614",
+        "Longitude (generated)": "47.5044",
+        "Count by County (group)": "1-5",
+        "County (recap)": "Teton County",
+        "SUM(Count by County)": "1"
+      },
+      {
+        "County ": "1-5",
+        "Latitude (generated)": "48.7983",
+        "Longitude (generated)": "43.9728",
+        "Count by County (group)": "1-5",
+        "County (recap)": "Madison County",
+        "SUM(Count by County)": "3"
+      },
+      {
+        "County ": "1-5",
+        "Latitude (generated)": "43.3324",
+        "Longitude (generated)": "42.7221",
+        "Count by County (group)": "1-5",
+        "County (recap)": "Kootenai County",
+        "SUM(Count by County)": "2"
+      },
+      {
+        "County ": "1-5",
+        "Latitude (generated)": "43.3095",
+        "Longitude (generated)": "42.2508",
+        "Count by County (group)": "1-5",
+        "County (recap)": "Bonneville County",
+        "SUM(Count by County)": "5"
+      },
+      {
+        "County ": "1-5",
+        "Latitude (generated)": "43.2471",
+        "Longitude (generated)": "47.5044",
+        "Count by County (group)": "1-5",
+        "County (recap)": "Bonner County",
+        "SUM(Count by County)": "1"
+      }
+    ],
+    "County Table": [
+      {
+        "Cases": "Cases",
+        "County ": "Teton County",
+        "SUM(Count by County)": "1"
+      },
+      {
+        "Cases": "Cases",
+        "County ": "Madison County",
+        "SUM(Count by County)": "3"
+      },
+      {
+        "Cases": "Cases",
+        "County ": "Kootenai County",
+        "SUM(Count by County)": "2"
+      },
+      {
+        "Cases": "Cases",
+        "County ": "Canyon County",
+        "SUM(Count by County)": "6"
+      },
+      {
+        "Cases": "Cases",
+        "County ": "Boundary County",
+        "SUM(Count by County)": "6"
+      },
+      {
+        "Cases": "Cases",
+        "County ": "Bonneville County",
+        "SUM(Count by County)": "5"
+      },
+      {
+        "Cases": "Cases",
+        "County ": "Bonner County",
+        "SUM(Count by County)": "1"
+      }
+    ],
+    "County with Cases": [
+      {
+        "Blank": "",
+        "AGG(Unique County)": "7"
+      }
+    ],
+    "Epi Curve": [
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "7/10/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "3/9/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "2/24/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "1/21/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "1/20/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "1/19/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "1/17/26"
+      },
+      {
+        "CNT(Measle)": "2",
+        "DAY(Investigation Illness Onset Date)": "1/11/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "1/9/26"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "12/28/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "11/7/25"
+      },
+      {
+        "CNT(Measle)": "2",
+        "DAY(Investigation Illness Onset Date)": "11/2/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "11/1/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "10/23/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "10/21/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "8/27/25"
+      },
+      {
+        "CNT(Measle)": "3",
+        "DAY(Investigation Illness Onset Date)": "8/20/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "8/11/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "8/9/25"
+      },
+      {
+        "CNT(Measle)": "1",
+        "DAY(Investigation Illness Onset Date)": "8/4/25"
+      }
+    ],
+    "Total cases": [
+      {
+        "CNT(Measle)": "24",
+        "Blank": ""
+      }
+    ],
+    "Total deaths": [
+      {
+        "Blank": "",
+        "SUM(Confirmed Death)": "0"
+      }
+    ],
+    "Vaccination status": [
+      {
+        "Blank": "",
+        "AGG(Unvaccinated Count)": "23"
+      }
+    ]
+  }
+}

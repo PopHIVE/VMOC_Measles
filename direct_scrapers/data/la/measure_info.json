@@ -1,0 +1,61 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Louisiana",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Louisiana from Louisiana Department of Health (LDH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Louisiana Department of Health (LDH). LDH's measles page is currently an informational resource without an embedded case table (value is NA unless a numeric Louisiana case count is published on the page).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "louisiana_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "louisiana_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "louisiana_measles": {
+      "name": "Louisiana Department of Health (LDH) \u2014 Measles Surveillance",
+      "url": "https://ldh.la.gov/page/measles",
+      "organization": "Louisiana Department of Health (LDH)",
+      "organization_url": "https://ldh.la.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Louisiana Department of Health (LDH). LDH's measles page is currently an informational resource without an embedded case table (value is NA unless a numeric Louisiana case count is published on the page).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Louisiana from Louisiana Department of Health (LDH).",
+    "search_terms": [
+      "Measles",
+      "Louisiana"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Louisiana Department of Health measles surveillance status"
+    }
+  }
+}

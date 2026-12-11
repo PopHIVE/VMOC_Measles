@@ -1,0 +1,456 @@
+{
+  "name": "pa",
+  "title": "Pa",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 132,
+      "encoding": "ISO-8859-1",
+      "md5": "9e21392a77621b5bb1fc830f24ddd724",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.194517",
+      "last_modified": "2026-12-11 12:57:28.60799",
+      "vintage": {},
+      "row_count": 7,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 6,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42,
+            "sd": 0,
+            "min": 42,
+            "max": 42
+          },
+          {
+            "name": "time",
+            "duplicates": 6,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 7
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Pennsylvania.",
+              "long_description": "Age group stratification as published by Pennsylvania Department of Health (PA DOH).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4": 1,
+              "10-17": 1,
+              "18-24": 1,
+              "25-49": 1,
+              "5-9": 1,
+              "50-64": 1,
+              "65+": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Pennsylvania",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Pennsylvania from Pennsylvania Department of Health (PA DOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 266.285714,
+            "sd": 240.84069,
+            "min": 8,
+            "max": 711
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 6,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 7
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 274,
+      "encoding": "ISO-8859-1",
+      "md5": "1470294136458bc34f003c15b54b2c48",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.200533",
+      "last_modified": "2026-12-11 12:57:28.946695",
+      "vintage": {},
+      "row_count": 46,
+      "entity_count": 46,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42063.217391,
+            "sd": 40.091514,
+            "min": 42001,
+            "max": 42133
+          },
+          {
+            "name": "time",
+            "duplicates": 45,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 46
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 14,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Pennsylvania",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Pennsylvania from Pennsylvania Department of Health (PA DOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 40.521739,
+            "sd": 100.424375,
+            "min": 1,
+            "max": 651
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 45,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 46
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 78,
+      "encoding": "ISO-8859-1",
+      "md5": "659648805052077ccf3f62a620a6ab2d",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.203476",
+      "last_modified": "2026-12-11 12:57:28.463837",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42,
+            "sd": "NA",
+            "min": 42,
+            "max": 42
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Pennsylvania",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Pennsylvania from Pennsylvania Department of Health (PA DOH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1864,
+            "sd": "NA",
+            "min": 1864,
+            "max": 1864
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "pennsylvania_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-09": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Pennsylvania",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Pennsylvania from Pennsylvania Department of Health (PA DOH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "pennsylvania_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "pennsylvania_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Pennsylvania.",
+      "long_description": "Age group stratification as published by Pennsylvania Department of Health (PA DOH).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "pennsylvania_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "pennsylvania_measles": {
+        "name": "Pennsylvania Department of Health (PA DOH) — Measles Surveillance",
+        "url": "https://www.pa.gov/agencies/health/diseases-conditions/infectious-disease/measles",
+        "organization": "Pennsylvania Department of Health (PA DOH)",
+        "organization_url": "https://www.pa.gov/agencies/health",
+        "description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Pennsylvania from Pennsylvania Department of Health (PA DOH).",
+      "search_terms": [
+        "Measles",
+        "Pennsylvania"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Year-to-date confirmed measles cases in Pennsylvania",
+        "data_age.csv.gz": "Pennsylvania year-to-date measles cases by age group",
+        "data_county.csv.gz": "Pennsylvania year-to-date measles cases by county"
+      },
+      "id": "_catalog"
+    }
+  }
+}

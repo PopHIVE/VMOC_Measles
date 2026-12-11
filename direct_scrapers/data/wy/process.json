@@ -1,0 +1,31 @@
+{
+  "name": "wy",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:30:30",
+      "run_time": 0.45,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:30:30",
+  "check_results": {
+    "data/wy/standard/data_county.csv.gz": [],
+    "data/wy/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "2c4415bd41e1a9d757c3a38593a2cef9"
+  },
+  "standard_state": {
+    "./data/wy/measure_info.json": "70fe2c593b170f4e8da96882eaf53d9d",
+    "./data/wy/standard/data_county.csv.gz": "6605707866b7076e50ea731e97ba1778",
+    "./data/wy/standard/data_state.csv.gz": "1ee4b106da7f177793fa41123191eaf2"
+  }
+}

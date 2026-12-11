@@ -1,0 +1,286 @@
+{
+  "name": "me",
+  "title": "Me",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 86,
+      "encoding": "ISO-8859-1",
+      "md5": "45801f3ad4a0d9210fb55eb76f138e79",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:56.10766",
+      "last_modified": "2026-12-11 12:29:56.102674",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 2,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23022,
+            "sd": 4.242641,
+            "min": 23019,
+            "max": 23025
+          },
+          {
+            "name": "time",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-09-22": 2
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Maine",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Maine from Maine Center for Disease Control and Prevention.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Maine Center for Disease Control and Prevention.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "maine_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3,
+            "sd": 2.828427,
+            "min": 1,
+            "max": 5
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "maine_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-09-22": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 75,
+      "encoding": "ISO-8859-1",
+      "md5": "426b74a825f440915a91f44665db2761",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:56.093569",
+      "last_modified": "2026-12-11 12:29:56.091026",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23,
+            "sd": "NA",
+            "min": 23,
+            "max": 23
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-09-22": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Maine",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Maine from Maine Center for Disease Control and Prevention.",
+              "long_description": "Official measles surveillance and outbreak reporting published by Maine Center for Disease Control and Prevention.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "maine_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 6,
+            "sd": "NA",
+            "min": 6,
+            "max": 6
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "maine_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-09-22": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Maine",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Maine from Maine Center for Disease Control and Prevention.",
+      "long_description": "Official measles surveillance and outbreak reporting published by Maine Center for Disease Control and Prevention.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "maine_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "maine_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "maine_measles": {
+        "name": "Maine Center for Disease Control and Prevention — Measles Surveillance",
+        "url": "https://www.maine.gov/dhhs/mecdc/diseases-conditions/infectious-diseases/rash-illness/measles",
+        "organization": "Maine Center for Disease Control and Prevention",
+        "organization_url": "https://www.maine.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Maine Center for Disease Control and Prevention.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Maine from Maine Center for Disease Control and Prevention.",
+      "search_terms": [
+        "Measles",
+        "Maine"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide confirmed measles cases in Maine",
+        "data_county.csv.gz": "Maine confirmed measles cases by county of residence"
+      },
+      "id": "_catalog"
+    }
+  }
+}

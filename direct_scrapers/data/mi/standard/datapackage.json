@@ -1,0 +1,453 @@
+{
+  "name": "mi",
+  "title": "Mi",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 115,
+      "encoding": "ISO-8859-1",
+      "md5": "4035a34adca602213fd01fa358af3937",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.763109",
+      "last_modified": "2026-12-11 17:07:10.762075",
+      "vintage": {},
+      "row_count": 3,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26,
+            "sd": 0,
+            "min": 26,
+            "max": 26
+          },
+          {
+            "name": "time",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 3
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Michigan.",
+              "long_description": "Age group stratification as published by Michigan Department of Health and Human Services (MDHHS).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0 - 4 yrs": 1,
+              "18+ yrs": 1,
+              "5 - 17 yrs": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Michigan",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Michigan from Michigan Department of Health and Human Services (MDHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 10,
+            "sd": 5.567764,
+            "min": 5,
+            "max": 16
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 2,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-05": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 298,
+      "encoding": "ISO-8859-1",
+      "md5": "969207504bfc456fb81ce5b0d9d268b5",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.765871",
+      "last_modified": "2026-12-11 17:07:10.764963",
+      "vintage": {},
+      "row_count": 83,
+      "entity_count": 83,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26083,
+            "sd": 48.207883,
+            "min": 26001,
+            "max": 26165
+          },
+          {
+            "name": "time",
+            "duplicates": 82,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-05": 83
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 74,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Michigan",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Michigan from Michigan Department of Health and Human Services (MDHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 0.650602,
+            "sd": 1.996544,
+            "min": 0,
+            "max": 13
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 82,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-05": 83
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 88,
+      "encoding": "ISO-8859-1",
+      "md5": "f9ee189cd8301ad330902e7d4b87d2fb",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.76878",
+      "last_modified": "2026-12-11 17:07:10.767773",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 26,
+            "sd": 0,
+            "min": 26,
+            "max": 26
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 1,
+              "2026-12-05": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Michigan",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Michigan from Michigan Department of Health and Human Services (MDHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 42,
+            "sd": 16.970563,
+            "min": 30,
+            "max": 54
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "michigan_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-05": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Michigan",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Michigan from Michigan Department of Health and Human Services (MDHHS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "michigan_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "michigan_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Michigan.",
+      "long_description": "Age group stratification as published by Michigan Department of Health and Human Services (MDHHS).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "michigan_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "michigan_measles": {
+        "name": "Michigan Department of Health and Human Services (MDHHS) — Measles Surveillance",
+        "url": "https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/measlesupdates",
+        "organization": "Michigan Department of Health and Human Services (MDHHS)",
+        "organization_url": "https://www.michigan.gov/mdhhs",
+        "description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Michigan from Michigan Department of Health and Human Services (MDHHS).",
+      "search_terms": [
+        "Measles",
+        "Michigan"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in Michigan",
+        "data_age.csv.gz": "Michigan confirmed measles cases by age group from MDHHS updates table",
+        "data_county.csv.gz": "Michigan current-year confirmed measles cases across all 83 counties from MDHHS Tableau dashboard"
+      },
+      "id": "_catalog"
+    }
+  }
+}

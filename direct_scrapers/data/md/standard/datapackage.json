@@ -1,0 +1,189 @@
+{
+  "name": "md",
+  "title": "Md",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 120,
+      "encoding": "ISO-8859-1",
+      "md5": "18aae18c62f66de9171083c1f523c48b",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:29:55.150438",
+      "last_modified": "2026-12-11 12:29:55.14286",
+      "vintage": {},
+      "row_count": 10,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 9,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 24,
+            "sd": 0,
+            "min": 24,
+            "max": 24
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1,
+              "2021-12-31": 1,
+              "2022-12-31": 1,
+              "2023-12-31": 1,
+              "2024-12-31": 1,
+              "2025-12-31": 1,
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 5,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Maryland",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Maryland from Maryland Department of Health (MDH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Maryland Department of Health (MDH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "maryland_measles"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "integer",
+            "missing": 0,
+            "mean": 9.2,
+            "sd": 24.925667,
+            "min": 0,
+            "max": 80
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 9,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "maryland_measles"
+                }
+              ]
+            },
+            "time_range": [0, 9],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 10
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Maryland",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Maryland from Maryland Department of Health (MDH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Maryland Department of Health (MDH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "maryland_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "maryland_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "maryland_measles": {
+        "name": "Maryland Department of Health (MDH) — Measles Surveillance",
+        "url": "https://health.maryland.gov/phpa/OIDEOR/IMMUN/Pages/Measles.aspx",
+        "organization": "Maryland Department of Health (MDH)",
+        "organization_url": "https://health.maryland.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Maryland Department of Health (MDH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Maryland from Maryland Department of Health (MDH).",
+      "search_terms": [
+        "Measles",
+        "Maryland"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual and year-to-date confirmed measles cases in Maryland"
+      },
+      "id": "_catalog"
+    }
+  }
+}

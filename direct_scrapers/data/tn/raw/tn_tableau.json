@@ -1,0 +1,281 @@
+{
+  "worksheets": {
+    "About the Data": [
+      {
+        "About the Data": "Case counts represent the number of Tennessee residents who have been investigated by public health officials and confirmed to have measles. Confirmed measles cases are defined as individuals with an acute febrile rash illness who meet one of the following criteria: (1) laboratory confirmation of measles virus, or (2) a direct epidemiologic link to a laboratory-confirmed case. Date of reporting: If the rash onset date is unavailable, the specimen collection date used for laboratory confirmation is reported instead. Vaccination status is determined using available sources, including the Tennessee Immunization Information System (TennIIS) and medical records, and reflects the individual's status at the time of illness onset. A status of 'unknown' may indicate that efforts to verify vaccination history are still in progress. Public health region is determined by the case's residential address. A list of counties within each public health region is available here: https://www.tn.gov/health/health-program-areas/localdepartments.html."
+      }
+    ],
+    "Annual Cases": [
+      {
+        "CNT(Case Count)": "11",
+        "ATTR(Year Text)": "2026",
+        "AGG(Tooltip Year)": " in 2026"
+      }
+    ],
+    "Cases by Age": [
+      {
+        "Age Group": "0-4 Years",
+        "SUM(Case Count)": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "0%"
+      },
+      {
+        "Age Group": "5-17 Years",
+        "SUM(Case Count)": "3",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0.272727272727273",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "27%"
+      },
+      {
+        "Age Group": "18-49 Years",
+        "SUM(Case Count)": "7",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0.636363636363636",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "64%"
+      },
+      {
+        "Age Group": "50+ Years",
+        "SUM(Case Count)": "1",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0.0909090909090909",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "9%"
+      },
+      {
+        "Age Group": "Unknown",
+        "SUM(Case Count)": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "0%"
+      }
+    ],
+    "Cases by Region": [
+      {
+        "Public Health Region": "Chattanooga-Hamilton County Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Chattanooga-Hamilton County Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "East Tennessee Region",
+        "SUM(Case Count)": "7",
+        "ATTR(Public Health Region)": "East Tennessee Region",
+        "AGG(ZN(SUM([Case Count])))": "7",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0.636363636363636",
+        "Measure Names": "%",
+        "Measure Values": "64%"
+      },
+      {
+        "Public Health Region": "Jackson-Madison County Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Jackson-Madison County Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "Knoxville-Knox County Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Knoxville-Knox County Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "Memphis-Shelby County Region",
+        "SUM(Case Count)": "1",
+        "ATTR(Public Health Region)": "Memphis-Shelby County Region",
+        "AGG(ZN(SUM([Case Count])))": "1",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0.0909090909090909",
+        "Measure Names": "%",
+        "Measure Values": "9%"
+      },
+      {
+        "Public Health Region": "Mid-Cumberland Region",
+        "SUM(Case Count)": "1",
+        "ATTR(Public Health Region)": "Mid-Cumberland Region",
+        "AGG(ZN(SUM([Case Count])))": "1",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0.0909090909090909",
+        "Measure Names": "%",
+        "Measure Values": "9%"
+      },
+      {
+        "Public Health Region": "Nashville-Davidson County Region",
+        "SUM(Case Count)": "2",
+        "ATTR(Public Health Region)": "Nashville-Davidson County Region",
+        "AGG(ZN(SUM([Case Count])))": "2",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0.181818181818182",
+        "Measure Names": "%",
+        "Measure Values": "18%"
+      },
+      {
+        "Public Health Region": "Northeast Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Northeast Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "Southeast Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Southeast Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "Sullivan County Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Sullivan County Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "Upper Cumberland Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "Upper Cumberland Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      },
+      {
+        "Public Health Region": "West Tennessee Region",
+        "SUM(Case Count)": "0",
+        "ATTR(Public Health Region)": "West Tennessee Region",
+        "AGG(ZN(SUM([Case Count])))": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(% )": "0",
+        "Measure Names": "%",
+        "Measure Values": "0%"
+      }
+    ],
+    "Cases by Symptom Onset": [
+      {
+        "SUM(Case Count)": "1",
+        "WEEK(Rash Onset / Specimen Collection)": "11/1/26",
+        "ATTR(Rash Onset)": "11/2/2026",
+        "ATTR(Speciman Date)": "11/3/2026"
+      },
+      {
+        "SUM(Case Count)": "1",
+        "WEEK(Rash Onset / Specimen Collection)": "10/25/26",
+        "ATTR(Rash Onset)": "10/30/2026",
+        "ATTR(Speciman Date)": "10/30/2026"
+      },
+      {
+        "SUM(Case Count)": "1",
+        "WEEK(Rash Onset / Specimen Collection)": "9/6/26",
+        "ATTR(Rash Onset)": "9/8/2026",
+        "ATTR(Speciman Date)": "9/8/2026"
+      },
+      {
+        "SUM(Case Count)": "2",
+        "WEEK(Rash Onset / Specimen Collection)": "8/30/26",
+        "ATTR(Rash Onset)": "9/4/2026",
+        "ATTR(Speciman Date)": "9/8/2026"
+      },
+      {
+        "SUM(Case Count)": "3",
+        "WEEK(Rash Onset / Specimen Collection)": "8/23/26",
+        "ATTR(Rash Onset)": "8/27/2026",
+        "ATTR(Speciman Date)": "*"
+      },
+      {
+        "SUM(Case Count)": "1",
+        "WEEK(Rash Onset / Specimen Collection)": "7/5/26",
+        "ATTR(Rash Onset)": "7/11/2026",
+        "ATTR(Speciman Date)": "7/13/2026"
+      },
+      {
+        "SUM(Case Count)": "2",
+        "WEEK(Rash Onset / Specimen Collection)": "6/28/26",
+        "ATTR(Rash Onset)": "7/1/2026",
+        "ATTR(Speciman Date)": "7/1/2026"
+      }
+    ],
+    "Data Last Updated": [
+      {
+        "''": "",
+        "DAY(LUD-Friday)": "December 11, 2026"
+      }
+    ],
+    "Deaths": [
+      {
+        "SUM(Death)": "0",
+        "AGG(Tooltip Year)": " in 2026"
+      }
+    ],
+    "Description & Instructions": [
+      {
+        "Dashboard Description & Instructions": "This interactive dashboard displays measles data reported to the Tennessee Department of Health (TDH). The dashboard may be used to view current measles data at the state and health department region level."
+      }
+    ],
+    "Hospitalizations": [
+      {
+        "SUM(HOSPITALIZED)": "0",
+        "AGG(Tooltip Year)": " in 2026"
+      }
+    ],
+    "Vacc Status by Case": [
+      {
+        "Vaccination Status": "Unvaccinated",
+        "SUM(Case Count)": "7",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0.636363636363636",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "64%"
+      },
+      {
+        "Vaccination Status": "1 MMR Dose",
+        "SUM(Case Count)": "0",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "0%"
+      },
+      {
+        "Vaccination Status": "2 MMR Doses",
+        "SUM(Case Count)": "3",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0.272727272727273",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "27%"
+      },
+      {
+        "Vaccination Status": "Unknown",
+        "SUM(Case Count)": "1",
+        "AGG(Tooltip Year)": " in 2026",
+        "AGG(%)": "0.0909090909090909",
+        "Measure Names": "Percent of Cases",
+        "Measure Values": "9%"
+      }
+    ]
+  }
+}

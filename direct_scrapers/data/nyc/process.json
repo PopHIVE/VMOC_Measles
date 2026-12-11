@@ -1,0 +1,36 @@
+{
+  "name": "nyc",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:30:13",
+      "run_time": 0.79,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:30:14",
+  "check_results": {
+    "data/nyc/standard/data_age.csv.gz": [],
+    "data/nyc/standard/data_county.csv.gz": [],
+    "data/nyc/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": [
+      "35af5a8f93958bee90eb60867cddbf1f",
+      "3834390a04670124588a09f069c5892f"
+    ]
+  },
+  "standard_state": {
+    "./data/nyc/measure_info.json": "c38a2723b13a36b0d1160cbb890b3006",
+    "./data/nyc/standard/data_age.csv.gz": "33a49d60d4d64ac11622229a075c624b",
+    "./data/nyc/standard/data_county.csv.gz": "5a803d2b820cc0c2b63ffee1036008f0",
+    "./data/nyc/standard/data_state.csv.gz": "899edc4de7e813127fc465dfaa1bbbed"
+  }
+}

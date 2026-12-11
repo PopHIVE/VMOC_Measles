@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Florida",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Florida from Florida Department of Health (FLHealthCHARTS / Merlin).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Florida Department of Health (FLHealthCHARTS / Merlin).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "florida_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "florida_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Florida.",
+    "long_description": "Age group stratification as published by Florida Department of Health (FLHealthCHARTS / Merlin).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "florida_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "florida_measles": {
+      "name": "Florida Department of Health (FLHealthCHARTS / Merlin) \u2014 Measles Surveillance",
+      "url": "https://www.flhealthcharts.gov/ChartsReports/rdPage.aspx?rdReport=FrequencyMerlin.Frequency&FirstTime=True",
+      "organization": "Florida Department of Health (FLHealthCHARTS / Merlin)",
+      "organization_url": "https://www.flhealthcharts.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Florida Department of Health (FLHealthCHARTS / Merlin).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Florida from Florida Department of Health (FLHealthCHARTS / Merlin).",
+    "search_terms": [
+      "Measles",
+      "Florida"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed and probable measles cases in Florida from Merlin",
+      "data_age.csv.gz": "Florida measles cases by 5-year age group and year from Merlin",
+      "data_county.csv.gz": "Florida measles cases by county of residence and year from Merlin"
+    }
+  }
+}

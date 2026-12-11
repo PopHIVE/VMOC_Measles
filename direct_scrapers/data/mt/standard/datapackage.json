@@ -1,0 +1,455 @@
+{
+  "name": "mt",
+  "title": "Mt",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 133,
+      "encoding": "ISO-8859-1",
+      "md5": "52e8d7e3b8887b78ac4e73de2325fc98",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.854309",
+      "last_modified": "2026-12-11 17:07:10.85331",
+      "vintage": {},
+      "row_count": 6,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 5,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30,
+            "sd": 0,
+            "min": 30,
+            "max": 30
+          },
+          {
+            "name": "time",
+            "duplicates": 4,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 3,
+              "2026-12-11": 3
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 3,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Montana.",
+              "long_description": "Age group stratification as published by Montana Department of Public Health and Human Services (DPHHS).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4 years old": 2,
+              "20+ years old": 2,
+              "5-19 years old": 2
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 1,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Montana",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7.833333,
+            "sd": 7.935154,
+            "min": 1,
+            "max": 21
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 5,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 134,
+      "encoding": "ISO-8859-1",
+      "md5": "86d921f1a3182023a4319fc858feeb97",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.857302",
+      "last_modified": "2026-12-11 17:07:10.856302",
+      "vintage": {},
+      "row_count": 11,
+      "entity_count": 10,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30036.636364,
+            "sd": 28.702867,
+            "min": 30007,
+            "max": 30111
+          },
+          {
+            "name": "time",
+            "duplicates": 9,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 7,
+              "2026-12-11": 4
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 5,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Montana",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4.272727,
+            "sd": 5.693697,
+            "min": 1,
+            "max": 21
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 10,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 11
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 88,
+      "encoding": "ISO-8859-1",
+      "md5": "994fbdf73915415622b670d229a911d5",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.86129",
+      "last_modified": "2026-12-11 17:07:10.859297",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 30,
+            "sd": 0,
+            "min": 30,
+            "max": 30
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2025-12-31": 1,
+              "2026-12-11": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Montana",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23.5,
+            "sd": 17.67767,
+            "min": 11,
+            "max": 36
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "montana_measles"
+                }
+              ]
+            },
+            "time_range": [0, 1],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Montana",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "montana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "montana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Montana.",
+      "long_description": "Age group stratification as published by Montana Department of Public Health and Human Services (DPHHS).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "montana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "montana_measles": {
+        "name": "Montana Department of Public Health and Human Services (DPHHS) — Measles Surveillance",
+        "url": "https://dphhs.mt.gov/InteractiveDashboards/Health/MeaslesCases",
+        "organization": "Montana Department of Public Health and Human Services (DPHHS)",
+        "organization_url": "https://dphhs.mt.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Montana from Montana Department of Public Health and Human Services (DPHHS).",
+      "search_terms": [
+        "Measles",
+        "Montana"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in Montana",
+        "data_age.csv.gz": "Montana measles cases by age group and year",
+        "data_county.csv.gz": "Montana measles cases by county and year"
+      },
+      "id": "_catalog"
+    }
+  }
+}

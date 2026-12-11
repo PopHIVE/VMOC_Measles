@@ -1,0 +1,61 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Georgia",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Georgia from Georgia Department of Public Health (GDPH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "georgia_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "georgia_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "georgia_measles": {
+      "name": "Georgia Department of Public Health (GDPH) \u2014 Measles Surveillance",
+      "url": "https://dph.georgia.gov/epidemiology/acute-disease-epidemiology/vaccine-preventable-diseases/measles",
+      "organization": "Georgia Department of Public Health (GDPH)",
+      "organization_url": "https://dph.georgia.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Georgia from Georgia Department of Public Health (GDPH).",
+    "search_terms": [
+      "Measles",
+      "Georgia"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Annual and year-to-date confirmed measles cases in Georgia"
+    }
+  }
+}

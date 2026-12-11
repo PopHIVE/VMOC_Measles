@@ -1,0 +1,33 @@
+{
+  "name": "co",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:25",
+      "run_time": 0.37,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:16:44",
+  "check_results": {
+    "data/co/standard/data_age.csv.gz": [],
+    "data/co/standard/data_county.csv.gz": [],
+    "data/co/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "3ae65e3eab3d668071276291f3b7fca1"
+  },
+  "standard_state": {
+    "./data/co/measure_info.json": "d0acfba9c713b168c365dd2d469774f5",
+    "./data/co/standard/data_age.csv.gz": "5ca215bcc757b3e728d4deab366cf232",
+    "./data/co/standard/data_county.csv.gz": "9f75260f0f4e4712973f135c4a6a7e50",
+    "./data/co/standard/data_state.csv.gz": "b8f5ecb9ee6c3e87989c71ddc236dd8b"
+  }
+}

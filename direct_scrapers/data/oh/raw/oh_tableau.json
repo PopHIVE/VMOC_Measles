@@ -1,0 +1,354 @@
+{
+  "source_update_date": "2026-12-08",
+  "worksheets": {
+    "zone_17": [
+      {
+        "County (group)": "Wood",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.391",
+        "Longitude (generated)": "-83.650"
+      },
+      {
+        "County (group)": "Williams",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.569",
+        "Longitude (generated)": "-84.593"
+      },
+      {
+        "County (group)": "Wayne",
+        "AGG(Case Count)": "67",
+        "Latitude (generated)": "40.826",
+        "Longitude (generated)": "-81.887"
+      },
+      {
+        "County (group)": "Vinton",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "39.212",
+        "Longitude (generated)": "-82.515"
+      },
+      {
+        "County (group)": "Van Wert",
+        "AGG(Case Count)": "4",
+        "Latitude (generated)": "40.838",
+        "Longitude (generated)": "-84.571"
+      },
+      {
+        "County (group)": "Tuscarawas",
+        "AGG(Case Count)": "15",
+        "Latitude (generated)": "40.442",
+        "Longitude (generated)": "-81.490"
+      },
+      {
+        "County (group)": "Trumbull",
+        "AGG(Case Count)": "21",
+        "Latitude (generated)": "41.320",
+        "Longitude (generated)": "-80.760"
+      },
+      {
+        "County (group)": "Stark",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "40.812",
+        "Longitude (generated)": "-81.368"
+      },
+      {
+        "County (group)": "Putnam",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.015",
+        "Longitude (generated)": "-84.111"
+      },
+      {
+        "County (group)": "Portage",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.168",
+        "Longitude (generated)": "-81.198"
+      },
+      {
+        "County (group)": "Pike",
+        "AGG(Case Count)": "28",
+        "Latitude (generated)": "39.077",
+        "Longitude (generated)": "-83.088"
+      },
+      {
+        "County (group)": "Paulding",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.122",
+        "Longitude (generated)": "-84.573"
+      },
+      {
+        "County (group)": "Ottawa",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.540",
+        "Longitude (generated)": "-83.208"
+      },
+      {
+        "County (group)": "Morrow",
+        "AGG(Case Count)": "13",
+        "Latitude (generated)": "40.535",
+        "Longitude (generated)": "-82.801"
+      },
+      {
+        "County (group)": "Morgan",
+        "AGG(Case Count)": "3",
+        "Latitude (generated)": "39.610",
+        "Longitude (generated)": "-81.811"
+      },
+      {
+        "County (group)": "Monroe",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "39.705",
+        "Longitude (generated)": "-81.057"
+      },
+      {
+        "County (group)": "Mercer",
+        "AGG(Case Count)": "12",
+        "Latitude (generated)": "40.542",
+        "Longitude (generated)": "-84.629"
+      },
+      {
+        "County (group)": "Meigs",
+        "AGG(Case Count)": "4",
+        "Latitude (generated)": "39.040",
+        "Longitude (generated)": "-82.057"
+      },
+      {
+        "County (group)": "Medina",
+        "AGG(Case Count)": "54",
+        "Latitude (generated)": "41.132",
+        "Longitude (generated)": "-81.928"
+      },
+      {
+        "County (group)": "Mahoning",
+        "AGG(Case Count)": "2",
+        "Latitude (generated)": "41.019",
+        "Longitude (generated)": "-80.759"
+      },
+      {
+        "County (group)": "Knox",
+        "AGG(Case Count)": "5",
+        "Latitude (generated)": "40.405",
+        "Longitude (generated)": "-82.414"
+      },
+      {
+        "County (group)": "Jackson",
+        "AGG(Case Count)": "2",
+        "Latitude (generated)": "39.028",
+        "Longitude (generated)": "-82.617"
+      },
+      {
+        "County (group)": "Holmes",
+        "AGG(Case Count)": "16",
+        "Latitude (generated)": "40.560",
+        "Longitude (generated)": "-81.923"
+      },
+      {
+        "County (group)": "Harrison",
+        "AGG(Case Count)": "18",
+        "Latitude (generated)": "40.297",
+        "Longitude (generated)": "-81.105"
+      },
+      {
+        "County (group)": "Hancock",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "41.000",
+        "Longitude (generated)": "-83.650"
+      },
+      {
+        "County (group)": "Geauga",
+        "AGG(Case Count)": "77",
+        "Latitude (generated)": "41.529",
+        "Longitude (generated)": "-81.197"
+      },
+      {
+        "County (group)": "Gallia",
+        "AGG(Case Count)": "38",
+        "Latitude (generated)": "38.809",
+        "Longitude (generated)": "-82.389"
+      },
+      {
+        "County (group)": "Franklin",
+        "AGG(Case Count)": "8",
+        "Latitude (generated)": "39.969",
+        "Longitude (generated)": "-83.013"
+      },
+      {
+        "County (group)": "Defiance",
+        "AGG(Case Count)": "2",
+        "Latitude (generated)": "41.297",
+        "Longitude (generated)": "-84.516"
+      },
+      {
+        "County (group)": "Cuyahoga",
+        "AGG(Case Count)": "4",
+        "Latitude (generated)": "41.456",
+        "Longitude (generated)": "-81.680"
+      },
+      {
+        "County (group)": "Coshocton",
+        "AGG(Case Count)": "10",
+        "Latitude (generated)": "40.306",
+        "Longitude (generated)": "-81.906"
+      },
+      {
+        "County (group)": "Ashtabula",
+        "AGG(Case Count)": "66",
+        "Latitude (generated)": "41.734",
+        "Longitude (generated)": "-80.762"
+      },
+      {
+        "County (group)": "Ashland",
+        "AGG(Case Count)": "16",
+        "Latitude (generated)": "40.811",
+        "Longitude (generated)": "-82.267"
+      },
+      {
+        "County (group)": "Allen",
+        "AGG(Case Count)": "1",
+        "Latitude (generated)": "40.785",
+        "Longitude (generated)": "-84.139"
+      }
+    ],
+    "zone_216": [
+      {
+        "AGG(Case Count)": "496"
+      }
+    ],
+    "zone_84": [
+      {
+        "County (group)": "Wood",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Williams",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Wayne",
+        "AGG(Case Count)": "67"
+      },
+      {
+        "County (group)": "Vinton",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Van Wert",
+        "AGG(Case Count)": "4"
+      },
+      {
+        "County (group)": "Tuscarawas",
+        "AGG(Case Count)": "15"
+      },
+      {
+        "County (group)": "Trumbull",
+        "AGG(Case Count)": "21"
+      },
+      {
+        "County (group)": "Stark",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Putnam",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Portage",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Pike",
+        "AGG(Case Count)": "28"
+      },
+      {
+        "County (group)": "Paulding",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Ottawa",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Morrow",
+        "AGG(Case Count)": "13"
+      },
+      {
+        "County (group)": "Morgan",
+        "AGG(Case Count)": "3"
+      },
+      {
+        "County (group)": "Monroe",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Mercer",
+        "AGG(Case Count)": "12"
+      },
+      {
+        "County (group)": "Meigs",
+        "AGG(Case Count)": "4"
+      },
+      {
+        "County (group)": "Medina",
+        "AGG(Case Count)": "54"
+      },
+      {
+        "County (group)": "Mahoning",
+        "AGG(Case Count)": "2"
+      },
+      {
+        "County (group)": "Knox",
+        "AGG(Case Count)": "5"
+      },
+      {
+        "County (group)": "Jackson",
+        "AGG(Case Count)": "2"
+      },
+      {
+        "County (group)": "Holmes",
+        "AGG(Case Count)": "16"
+      },
+      {
+        "County (group)": "Harrison",
+        "AGG(Case Count)": "18"
+      },
+      {
+        "County (group)": "Hancock",
+        "AGG(Case Count)": "1"
+      },
+      {
+        "County (group)": "Geauga",
+        "AGG(Case Count)": "77"
+      },
+      {
+        "County (group)": "Gallia",
+        "AGG(Case Count)": "38"
+      },
+      {
+        "County (group)": "Franklin",
+        "AGG(Case Count)": "8"
+      },
+      {
+        "County (group)": "Defiance",
+        "AGG(Case Count)": "2"
+      },
+      {
+        "County (group)": "Cuyahoga",
+        "AGG(Case Count)": "4"
+      },
+      {
+        "County (group)": "Coshocton",
+        "AGG(Case Count)": "10"
+      },
+      {
+        "County (group)": "Ashtabula",
+        "AGG(Case Count)": "66"
+      },
+      {
+        "County (group)": "Ashland",
+        "AGG(Case Count)": "16"
+      },
+      {
+        "County (group)": "Allen",
+        "AGG(Case Count)": "1"
+      }
+    ]
+  }
+}

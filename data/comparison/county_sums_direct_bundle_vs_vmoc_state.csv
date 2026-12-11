@@ -1,0 +1,49 @@
+source,geography,jurisdiction,has_county_data,comparison_basis,direct_update_date,n_positive_counties,n_suppressed_counties,direct_county_sum_2025,direct_county_sum_2026,direct_county_sum_aligned,direct_state_aligned,diff_county_sum_minus_direct_state,vmoc_report_date,vmoc_state_2025_confirmed,vmoc_state_2026_confirmed,vmoc_state_2026_probable,vmoc_state_cumulative_confirmed,vmoc_state_cumulative_incl_probable,vmoc_state_aligned,diff_county_sum_minus_vmoc_state
+ak,02,Alaska,True,2025_only,2025-05-31,2,0,2.0,,2.0,2.0,0.0,2026-12-06,4,1,0,5,5,4,-2.0
+al,01,Alabama,False,no_county_data_upstream,2026-10-13,0,0,,,,1.0,,2026-12-06,1,2,0,3,3,2,
+ar,05,Arkansas,False,no_county_data_upstream,2026-11-20,0,0,,,,5.0,,2026-12-06,8,0,0,8,8,8,
+az,04,Arizona,False,no_county_data_upstream,2026-12-08,0,0,,,,345.0,,2026-12-06,222,123,0,345,345,123,
+ca,06,California,False,no_county_data_upstream,2026-12-07,0,0,,,,60.0,,2026-12-06,26,60,0,86,86,60,
+co,08,Colorado,True,2026_ytd,2026-11-04,9,0,,27.0,27.0,27.0,0.0,2026-12-06,35,27,0,62,62,27,0.0
+ct,09,Connecticut,False,no_county_data_upstream,2026-08-24,0,0,,,,3.0,,2026-12-06,1,3,0,4,4,3,
+de,10,Delaware,True,2026_ytd,2026-11-24,1,0,,26.0,26.0,26.0,0.0,2026-12-06,0,26,0,26,26,26,0.0
+fl,12,Florida,True,2025+2026_both_years,2026-12-05,18,0,7.0,164.0,171.0,171.0,0.0,2026-12-06,7,150,14,157,171,157,14.0
+ga,13,Georgia,False,no_county_data_upstream,2026-12-07,0,0,,,,29.0,,2026-12-06,10,28,0,38,38,28,
+hi,15,Hawaii,False,no_county_data_upstream,2026-11-16,0,0,,,,,,2026-12-06,2,0,0,2,2,2,
+ia,19,Iowa,False,no_county_data_upstream,2026-12-10,0,0,,,,89.0,,2026-12-06,9,90,0,99,99,90,
+id,16,Idaho,True,2025-2026_cumulative,2026-12-09,7,0,,,24.0,24.0,0.0,2026-12-06,14,10,0,24,24,24,0.0
+il,17,Illinois,True,2026_ytd,2026-12-10,9,0,,32.0,32.0,32.0,0.0,2026-12-06,14,31,0,45,45,31,1.0
+in,18,Indiana,True,2026_ytd,2026-12-10,34,0,,399.0,399.0,399.0,0.0,2026-12-06,11,350,0,361,361,350,49.0
+ks,20,Kansas,True,2025_only,2026-04-02,5,8,71.0,,71.0,91.0,-20.0,2026-12-06,91,30,0,121,121,91,-20.0
+ky,21,Kentucky,True,2026_ytd,2026-12-11,17,0,,302.0,302.0,302.0,0.0,2026-12-06,14,262,0,276,276,262,40.0
+la,22,Louisiana,False,no_county_data_upstream,,0,0,,,,,,2026-12-06,3,1,0,4,4,1,
+ma,25,Massachusetts,False,no_county_data_upstream,2026-02-27,0,0,,,,2.0,,2026-12-06,0,2,0,2,2,2,
+md,24,Maryland,False,no_county_data_upstream,2026-12-10,0,0,,,,80.0,,2026-12-06,3,74,0,77,77,74,
+me,23,Maine,True,2026_ytd,2026-09-22,2,0,,6.0,6.0,6.0,0.0,2026-12-06,0,6,0,6,6,6,0.0
+mi,26,Michigan,True,2026_ytd,2026-12-05,14,0,,54.0,54.0,54.0,0.0,2026-12-06,30,49,0,79,79,49,5.0
+mn,27,Minnesota,True,2026_ytd,2026-12-10,16,0,,309.0,309.0,310.0,-1.0,2026-12-06,26,245,0,271,271,245,64.0
+mo,29,Missouri,True,rolling_12mo_or_cumulative,2026-12-10,15,0,,44.0,44.0,44.0,0.0,2026-12-06,7,34,0,41,41,41,3.0
+mt,30,Montana,True,2025+2026_both_years,2026-12-11,10,0,36.0,11.0,47.0,47.0,0.0,2026-12-06,36,11,0,47,47,47,0.0
+nc,37,North Carolina,True,2026_ytd,2026-12-11,10,0,,24.0,24.0,24.0,0.0,2026-12-06,2,23,0,25,25,23,1.0
+nd,38,North Dakota,False,no_county_data_upstream,2026-10-16,0,0,,,,,,2026-12-06,36,38,0,74,74,38,
+ne,31,Nebraska,False,no_county_data_upstream,2026-12-04,0,0,,,,3.0,,2026-12-06,5,1,0,6,6,1,
+nj,34,New Jersey,False,no_county_data_upstream,2026-12-03,0,0,,,,2.0,,2026-12-06,12,2,0,14,14,2,
+nm,35,New Mexico,True,2026_ytd,2026-11-05,4,0,,18.0,18.0,18.0,0.0,2026-12-06,100,19,0,119,119,19,-1.0
+nv,32,Nevada,True,2025+2026_both_years,2026-12-08,2,0,2.0,0.0,2.0,2.0,0.0,2026-12-06,2,0,0,2,2,2,0.0
+ny,36,New York,True,2026_ytd,2026-12-08,27,0,,365.0,365.0,365.0,0.0,2026-12-06,28,344,0,372,372,344,21.0
+nyc,3651000,New York City,True,2026_ytd,2026-12-11,3,0,,8.0,8.0,8.0,0.0,2026-12-06,20,8,0,28,28,8,0.0
+oh,39,Ohio,True,rolling_12mo_or_cumulative,2026-12-08,34,0,,496.0,496.0,496.0,0.0,2026-12-06,46,456,0,501,501,501,-5.0
+or,41,Oregon,False,no_county_data_upstream,2026-12-02,0,0,,,,60.0,,2026-12-06,1,60,0,61,61,60,
+pa,42,Pennsylvania,True,2026_ytd,2026-12-09,46,0,,1864.0,1864.0,1864.0,0.0,2026-12-06,16,1804,0,1820,1820,1804,60.0
+ri,44,Rhode Island,False,no_county_data_upstream,2025-01-18,0,0,,,,1.0,,2026-12-06,1,2,0,3,3,2,
+sc,45,South Carolina,True,2025-2026_cumulative,2026-07-30,7,0,,,997.0,997.0,0.0,2026-12-06,333,672,0,1005,1005,1005,-8.0
+sd,46,South Dakota,True,2025+2026_both_years,2026-12-09,8,0,17.0,11.0,28.0,28.0,0.0,2026-12-06,16,11,0,27,27,27,1.0
+tn,47,Tennessee,True,2026_ytd,2026-12-11,4,0,,11.0,11.0,11.0,0.0,2026-12-06,8,11,0,19,19,11,0.0
+tx,48,Texas,True,2025+2026_both_years,2026-09-16,56,0,804.0,192.0,996.0,995.0,1.0,2026-12-06,805,192,0,997,997,997,-1.0
+ut,49,Utah,True,2025-2026_cumulative,2026-12-08,13,0,,,725.0,725.0,0.0,2026-12-06,197,528,0,725,725,725,0.0
+va,51,Virginia,True,2026_ytd,2026-12-10,5,0,,23.0,23.0,241.0,-218.0,2026-12-06,6,233,0,239,239,233,-210.0
+vt,50,Vermont,True,2026_ytd,2026-12-10,1,0,,15.0,15.0,16.0,-1.0,2026-12-06,2,16,0,18,18,16,-1.0
+wa,53,Washington,True,2026_ytd,2026-11-10,8,0,,58.0,58.0,58.0,0.0,2026-12-06,12,58,0,70,70,58,0.0
+wi,55,Wisconsin,True,2026_ytd,2026-12-08,35,0,,1668.0,1668.0,1668.0,0.0,2026-12-06,36,1432,31,1468,1499,1432,236.0
+wv,54,West Virginia,False,no_county_data_upstream,2026-12-10,0,0,,,,,,2026-12-06,0,2,0,2,2,2,
+wy,56,Wyoming,True,2026_ytd,2026-12-09,3,0,,13.0,13.0,13.0,0.0,2026-12-06,15,6,0,21,21,6,7.0

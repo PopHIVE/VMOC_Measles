@@ -1,0 +1,1261 @@
+{
+  "source_update_date": "2026-12-11",
+  "worksheets": {
+    "# Confirmed cases": [
+      {
+        "SUM(#Confirmed cases)": "302"
+      }
+    ],
+    "# Hospitalizations": [
+      {
+        "SUM(Hospitalization_Yes (copy))": "40"
+      }
+    ],
+    "# deaths": [
+      {
+        "SUM(# Deaths)": "0"
+      }
+    ],
+    "Case Count by Year": [
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2026",
+        "SUM(#Confirmed cases)": "302"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2025",
+        "SUM(#Confirmed cases)": "13"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2024",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2023",
+        "SUM(#Confirmed cases)": "2"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2022",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2021",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2020",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2019",
+        "SUM(#Confirmed cases)": "2"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2018",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2017",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2016",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2015",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2014",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2013",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2012",
+        "SUM(#Confirmed cases)": "0"
+      },
+      {
+        "blank": "",
+        "Case Rpt Mmwr Yr (copy)": "2011",
+        "SUM(#Confirmed cases)": "0"
+      }
+    ],
+    "Confirmed cases by Age (2)": [
+      {
+        "Measure Names": ">=18",
+        "Measure Values": "142"
+      },
+      {
+        "Measure Names": "<5 years _t (copy)",
+        "Measure Values": "115"
+      },
+      {
+        "Measure Names": "<5 years _t",
+        "Measure Values": "45"
+      }
+    ],
+    "Confirmed cases by Age (3)": [
+      {
+        "Age Group dimension": "18+ years",
+        "blank": ""
+      },
+      {
+        "Age Group dimension": "5-17 years",
+        "blank": ""
+      },
+      {
+        "Age Group dimension": "<5 years",
+        "blank": ""
+      }
+    ],
+    "Counties with Cases": [
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Allen County",
+        "AGG(Confirmed)": "2"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Barren County",
+        "AGG(Confirmed)": "5"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Bath County",
+        "AGG(Confirmed)": "41"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Caldwell County",
+        "AGG(Confirmed)": "7"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Carroll County",
+        "AGG(Confirmed)": "5"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Christian County",
+        "AGG(Confirmed)": "81"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Henderson County",
+        "AGG(Confirmed)": "1"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Jessamine County",
+        "AGG(Confirmed)": "4"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Laurel County",
+        "AGG(Confirmed)": "56"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Lewis County",
+        "AGG(Confirmed)": "2"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Logan County",
+        "AGG(Confirmed)": "28"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Nicholas County",
+        "AGG(Confirmed)": "8"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Owen County",
+        "AGG(Confirmed)": "2"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Todd County",
+        "AGG(Confirmed)": "12"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Trigg County",
+        "AGG(Confirmed)": "42"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Trimble County",
+        "AGG(Confirmed)": "1"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Washington County",
+        "AGG(Confirmed)": "5"
+      }
+    ],
+    "Counties with Cases (2)": [
+      {
+        "County Name": "Woodford County",
+        "Latitude (generated)": "38.021",
+        "Longitude (generated)": "-84.744",
+        "County.": "Woodford County",
+        "AGG(# Cases_f)": "38.021"
+      },
+      {
+        "County Name": "Wolfe County",
+        "Latitude (generated)": "37.740",
+        "Longitude (generated)": "-83.489",
+        "County.": "Wolfe County",
+        "AGG(# Cases_f)": "37.740"
+      },
+      {
+        "County Name": "Whitley County",
+        "Latitude (generated)": "36.780",
+        "Longitude (generated)": "-84.164",
+        "County.": "Whitley County",
+        "AGG(# Cases_f)": "36.780"
+      },
+      {
+        "County Name": "Webster County",
+        "Latitude (generated)": "37.495",
+        "Longitude (generated)": "-87.702",
+        "County.": "Webster County",
+        "AGG(# Cases_f)": "37.495"
+      },
+      {
+        "County Name": "Wayne County",
+        "Latitude (generated)": "36.801",
+        "Longitude (generated)": "-84.815",
+        "County.": "Wayne County",
+        "AGG(# Cases_f)": "36.801"
+      },
+      {
+        "County Name": "Washington County",
+        "Latitude (generated)": "37.774",
+        "Longitude (generated)": "-85.182",
+        "County.": "Washington County",
+        "AGG(# Cases_f)": "37.774"
+      },
+      {
+        "County Name": "Warren County",
+        "Latitude (generated)": "36.983",
+        "Longitude (generated)": "-86.406",
+        "County.": "Warren County",
+        "AGG(# Cases_f)": "36.983"
+      },
+      {
+        "County Name": "Union County",
+        "Latitude (generated)": "37.686",
+        "Longitude (generated)": "-87.947",
+        "County.": "Union County",
+        "AGG(# Cases_f)": "37.686"
+      },
+      {
+        "County Name": "Trimble County",
+        "Latitude (generated)": "38.615",
+        "Longitude (generated)": "-85.333",
+        "County.": "Trimble County",
+        "AGG(# Cases_f)": "38.615"
+      },
+      {
+        "County Name": "Trigg County",
+        "Latitude (generated)": "36.820",
+        "Longitude (generated)": "-87.905",
+        "County.": "Trigg County",
+        "AGG(# Cases_f)": "36.820"
+      },
+      {
+        "County Name": "Todd County",
+        "Latitude (generated)": "36.859",
+        "Longitude (generated)": "-87.177",
+        "County.": "Todd County",
+        "AGG(# Cases_f)": "36.859"
+      },
+      {
+        "County Name": "Taylor County",
+        "Latitude (generated)": "37.338",
+        "Longitude (generated)": "-85.303",
+        "County.": "Taylor County",
+        "AGG(# Cases_f)": "37.338"
+      },
+      {
+        "County Name": "Spencer County",
+        "Latitude (generated)": "38.045",
+        "Longitude (generated)": "-85.308",
+        "County.": "Spencer County",
+        "AGG(# Cases_f)": "38.045"
+      },
+      {
+        "County Name": "Simpson County",
+        "Latitude (generated)": "36.763",
+        "Longitude (generated)": "-86.572",
+        "County.": "Simpson County",
+        "AGG(# Cases_f)": "36.763"
+      },
+      {
+        "County Name": "Shelby County",
+        "Latitude (generated)": "38.196",
+        "Longitude (generated)": "-85.210",
+        "County.": "Shelby County",
+        "AGG(# Cases_f)": "38.196"
+      },
+      {
+        "County Name": "Scott County",
+        "Latitude (generated)": "38.302",
+        "Longitude (generated)": "-84.586",
+        "County.": "Scott County",
+        "AGG(# Cases_f)": "38.302"
+      },
+      {
+        "County Name": "Russell County",
+        "Latitude (generated)": "37.007",
+        "Longitude (generated)": "-85.029",
+        "County.": "Russell County",
+        "AGG(# Cases_f)": "37.007"
+      },
+      {
+        "County Name": "Rowan County",
+        "Latitude (generated)": "38.207",
+        "Longitude (generated)": "-83.443",
+        "County.": "Rowan County",
+        "AGG(# Cases_f)": "38.207"
+      },
+      {
+        "County Name": "Rockcastle County",
+        "Latitude (generated)": "37.346",
+        "Longitude (generated)": "-84.315",
+        "County.": "Rockcastle County",
+        "AGG(# Cases_f)": "37.346"
+      },
+      {
+        "County Name": "Robertson County",
+        "Latitude (generated)": "38.514",
+        "Longitude (generated)": "-84.065",
+        "County.": "Robertson County",
+        "AGG(# Cases_f)": "38.514"
+      },
+      {
+        "County Name": "Pulaski County",
+        "Latitude (generated)": "37.112",
+        "Longitude (generated)": "-84.597",
+        "County.": "Pulaski County",
+        "AGG(# Cases_f)": "37.112"
+      },
+      {
+        "County Name": "Powell County",
+        "Latitude (generated)": "37.825",
+        "Longitude (generated)": "-83.797",
+        "County.": "Powell County",
+        "AGG(# Cases_f)": "37.825"
+      },
+      {
+        "County Name": "Pike County",
+        "Latitude (generated)": "37.471",
+        "Longitude (generated)": "-82.325",
+        "County.": "Pike County",
+        "AGG(# Cases_f)": "37.471"
+      },
+      {
+        "County Name": "Perry County",
+        "Latitude (generated)": "37.218",
+        "Longitude (generated)": "-83.179",
+        "County.": "Perry County",
+        "AGG(# Cases_f)": "37.218"
+      },
+      {
+        "County Name": "Pendleton County",
+        "Latitude (generated)": "38.695",
+        "Longitude (generated)": "-84.365",
+        "County.": "Pendleton County",
+        "AGG(# Cases_f)": "38.695"
+      },
+      {
+        "County Name": "Owsley County",
+        "Latitude (generated)": "37.399",
+        "Longitude (generated)": "-83.685",
+        "County.": "Owsley County",
+        "AGG(# Cases_f)": "37.399"
+      },
+      {
+        "County Name": "Owen County",
+        "Latitude (generated)": "38.532",
+        "Longitude (generated)": "-84.847",
+        "County.": "Owen County",
+        "AGG(# Cases_f)": "38.532"
+      },
+      {
+        "County Name": "Oldham County",
+        "Latitude (generated)": "38.405",
+        "Longitude (generated)": "-85.477",
+        "County.": "Oldham County",
+        "AGG(# Cases_f)": "38.405"
+      },
+      {
+        "County Name": "Ohio County",
+        "Latitude (generated)": "37.476",
+        "Longitude (generated)": "-86.875",
+        "County.": "Ohio County",
+        "AGG(# Cases_f)": "37.476"
+      },
+      {
+        "County Name": "Nicholas County",
+        "Latitude (generated)": "38.327",
+        "Longitude (generated)": "-83.997",
+        "County.": "Nicholas County",
+        "AGG(# Cases_f)": "38.327"
+      },
+      {
+        "County Name": "Nelson County",
+        "Latitude (generated)": "37.758",
+        "Longitude (generated)": "-85.529",
+        "County.": "Nelson County",
+        "AGG(# Cases_f)": "37.758"
+      },
+      {
+        "County Name": "Muhlenberg County",
+        "Latitude (generated)": "37.229",
+        "Longitude (generated)": "-87.137",
+        "County.": "Muhlenberg County",
+        "AGG(# Cases_f)": "37.229"
+      },
+      {
+        "County Name": "Morgan County",
+        "Latitude (generated)": "37.914",
+        "Longitude (generated)": "-83.223",
+        "County.": "Morgan County",
+        "AGG(# Cases_f)": "37.914"
+      },
+      {
+        "County Name": "Montgomery County",
+        "Latitude (generated)": "38.046",
+        "Longitude (generated)": "-83.920",
+        "County.": "Montgomery County",
+        "AGG(# Cases_f)": "38.046"
+      },
+      {
+        "County Name": "Monroe County",
+        "Latitude (generated)": "36.729",
+        "Longitude (generated)": "-85.719",
+        "County.": "Monroe County",
+        "AGG(# Cases_f)": "36.729"
+      },
+      {
+        "County Name": "Metcalfe County",
+        "Latitude (generated)": "37.002",
+        "Longitude (generated)": "-85.624",
+        "County.": "Metcalfe County",
+        "AGG(# Cases_f)": "37.002"
+      },
+      {
+        "County Name": "Mercer County",
+        "Latitude (generated)": "37.825",
+        "Longitude (generated)": "-84.868",
+        "County.": "Mercer County",
+        "AGG(# Cases_f)": "37.825"
+      },
+      {
+        "County Name": "Menifee County",
+        "Latitude (generated)": "37.939",
+        "Longitude (generated)": "-83.611",
+        "County.": "Menifee County",
+        "AGG(# Cases_f)": "37.939"
+      },
+      {
+        "County Name": "Meade County",
+        "Latitude (generated)": "37.999",
+        "Longitude (generated)": "-86.253",
+        "County.": "Meade County",
+        "AGG(# Cases_f)": "37.999"
+      },
+      {
+        "County Name": "McLean County",
+        "Latitude (generated)": "37.532",
+        "Longitude (generated)": "-87.212",
+        "County.": "McLean County",
+        "AGG(# Cases_f)": "37.532"
+      },
+      {
+        "County Name": "McCreary County",
+        "Latitude (generated)": "36.778",
+        "Longitude (generated)": "-84.491",
+        "County.": "McCreary County",
+        "AGG(# Cases_f)": "36.778"
+      },
+      {
+        "County Name": "McCracken County",
+        "Latitude (generated)": "37.085",
+        "Longitude (generated)": "-88.724",
+        "County.": "McCracken County",
+        "AGG(# Cases_f)": "37.085"
+      },
+      {
+        "County Name": "Mason County",
+        "Latitude (generated)": "38.615",
+        "Longitude (generated)": "-83.804",
+        "County.": "Mason County",
+        "AGG(# Cases_f)": "38.615"
+      },
+      {
+        "County Name": "Martin County",
+        "Latitude (generated)": "37.816",
+        "Longitude (generated)": "-82.526",
+        "County.": "Martin County",
+        "AGG(# Cases_f)": "37.816"
+      },
+      {
+        "County Name": "Marshall County",
+        "Latitude (generated)": "36.905",
+        "Longitude (generated)": "-88.333",
+        "County.": "Marshall County",
+        "AGG(# Cases_f)": "36.905"
+      },
+      {
+        "County Name": "Marion County",
+        "Latitude (generated)": "37.578",
+        "Longitude (generated)": "-85.272",
+        "County.": "Marion County",
+        "AGG(# Cases_f)": "37.578"
+      },
+      {
+        "County Name": "Magoffin County",
+        "Latitude (generated)": "37.691",
+        "Longitude (generated)": "-83.097",
+        "County.": "Magoffin County",
+        "AGG(# Cases_f)": "37.691"
+      },
+      {
+        "County Name": "Madison County",
+        "Latitude (generated)": "37.717",
+        "Longitude (generated)": "-84.291",
+        "County.": "Madison County",
+        "AGG(# Cases_f)": "37.717"
+      },
+      {
+        "County Name": "Lyon County",
+        "Latitude (generated)": "37.026",
+        "Longitude (generated)": "-88.082",
+        "County.": "Lyon County",
+        "AGG(# Cases_f)": "37.026"
+      },
+      {
+        "County Name": "Logan County",
+        "Latitude (generated)": "36.859",
+        "Longitude (generated)": "-86.864",
+        "County.": "Logan County",
+        "AGG(# Cases_f)": "36.859"
+      },
+      {
+        "County Name": "Livingston County",
+        "Latitude (generated)": "37.203",
+        "Longitude (generated)": "-88.327",
+        "County.": "Livingston County",
+        "AGG(# Cases_f)": "37.203"
+      },
+      {
+        "County Name": "Lincoln County",
+        "Latitude (generated)": "37.443",
+        "Longitude (generated)": "-84.659",
+        "County.": "Lincoln County",
+        "AGG(# Cases_f)": "37.443"
+      },
+      {
+        "County Name": "Lewis County",
+        "Latitude (generated)": "38.522",
+        "Longitude (generated)": "-83.394",
+        "County.": "Lewis County",
+        "AGG(# Cases_f)": "38.522"
+      },
+      {
+        "County Name": "Letcher County",
+        "Latitude (generated)": "37.114",
+        "Longitude (generated)": "-82.893",
+        "County.": "Letcher County",
+        "AGG(# Cases_f)": "37.114"
+      },
+      {
+        "County Name": "Leslie County",
+        "Latitude (generated)": "37.102",
+        "Longitude (generated)": "-83.352",
+        "County.": "Leslie County",
+        "AGG(# Cases_f)": "37.102"
+      },
+      {
+        "County Name": "Lee County",
+        "Latitude (generated)": "37.604",
+        "Longitude (generated)": "-83.700",
+        "County.": "Lee County",
+        "AGG(# Cases_f)": "37.604"
+      },
+      {
+        "County Name": "Lawrence County",
+        "Latitude (generated)": "38.075",
+        "Longitude (generated)": "-82.751",
+        "County.": "Lawrence County",
+        "AGG(# Cases_f)": "38.075"
+      },
+      {
+        "County Name": "Laurel County",
+        "Latitude (generated)": "37.138",
+        "Longitude (generated)": "-84.115",
+        "County.": "Laurel County",
+        "AGG(# Cases_f)": "37.138"
+      },
+      {
+        "County Name": "Larue County",
+        "Latitude (generated)": "37.577",
+        "Longitude (generated)": "-85.712",
+        "County.": "Larue County",
+        "AGG(# Cases_f)": "37.577"
+      },
+      {
+        "County Name": "Knox County",
+        "Latitude (generated)": "36.872",
+        "Longitude (generated)": "-83.855",
+        "County.": "Knox County",
+        "AGG(# Cases_f)": "36.872"
+      },
+      {
+        "County Name": "Knott County",
+        "Latitude (generated)": "37.350",
+        "Longitude (generated)": "-82.938",
+        "County.": "Knott County",
+        "AGG(# Cases_f)": "37.350"
+      },
+      {
+        "County Name": "Kenton County",
+        "Latitude (generated)": "38.946",
+        "Longitude (generated)": "-84.535",
+        "County.": "Kenton County",
+        "AGG(# Cases_f)": "38.946"
+      },
+      {
+        "County Name": "Johnson County",
+        "Latitude (generated)": "37.853",
+        "Longitude (generated)": "-82.833",
+        "County.": "Johnson County",
+        "AGG(# Cases_f)": "37.853"
+      },
+      {
+        "County Name": "Jessamine County",
+        "Latitude (generated)": "37.866",
+        "Longitude (generated)": "-84.572",
+        "County.": "Jessamine County",
+        "AGG(# Cases_f)": "37.866"
+      },
+      {
+        "County Name": "Jefferson County",
+        "Latitude (generated)": "38.194",
+        "Longitude (generated)": "-85.653",
+        "County.": "Jefferson County",
+        "AGG(# Cases_f)": "38.194"
+      },
+      {
+        "County Name": "Jackson County",
+        "Latitude (generated)": "37.416",
+        "Longitude (generated)": "-83.996",
+        "County.": "Jackson County",
+        "AGG(# Cases_f)": "37.416"
+      },
+      {
+        "County Name": "Hopkins County",
+        "Latitude (generated)": "37.338",
+        "Longitude (generated)": "-87.585",
+        "County.": "Hopkins County",
+        "AGG(# Cases_f)": "37.338"
+      },
+      {
+        "County Name": "Hickman County",
+        "Latitude (generated)": "36.650",
+        "Longitude (generated)": "-88.993",
+        "County.": "Hickman County",
+        "AGG(# Cases_f)": "36.650"
+      },
+      {
+        "County Name": "Henry County",
+        "Latitude (generated)": "38.467",
+        "Longitude (generated)": "-85.146",
+        "County.": "Henry County",
+        "AGG(# Cases_f)": "38.467"
+      },
+      {
+        "County Name": "Henderson County",
+        "Latitude (generated)": "37.807",
+        "Longitude (generated)": "-87.577",
+        "County.": "Henderson County",
+        "AGG(# Cases_f)": "37.807"
+      },
+      {
+        "County Name": "Hart County",
+        "Latitude (generated)": "37.300",
+        "Longitude (generated)": "-85.909",
+        "County.": "Hart County",
+        "AGG(# Cases_f)": "37.300"
+      },
+      {
+        "County Name": "Harrison County",
+        "Latitude (generated)": "38.430",
+        "Longitude (generated)": "-84.328",
+        "County.": "Harrison County",
+        "AGG(# Cases_f)": "38.430"
+      },
+      {
+        "County Name": "Harlan County",
+        "Latitude (generated)": "36.844",
+        "Longitude (generated)": "-83.280",
+        "County.": "Harlan County",
+        "AGG(# Cases_f)": "36.844"
+      },
+      {
+        "County Name": "Hardin County",
+        "Latitude (generated)": "37.726",
+        "Longitude (generated)": "-85.940",
+        "County.": "Hardin County",
+        "AGG(# Cases_f)": "37.726"
+      },
+      {
+        "County Name": "Hancock County",
+        "Latitude (generated)": "37.827",
+        "Longitude (generated)": "-86.757",
+        "County.": "Hancock County",
+        "AGG(# Cases_f)": "37.827"
+      },
+      {
+        "County Name": "Greenup County",
+        "Latitude (generated)": "38.566",
+        "Longitude (generated)": "-82.952",
+        "County.": "Greenup County",
+        "AGG(# Cases_f)": "38.566"
+      },
+      {
+        "County Name": "Green County",
+        "Latitude (generated)": "37.291",
+        "Longitude (generated)": "-85.554",
+        "County.": "Green County",
+        "AGG(# Cases_f)": "37.291"
+      },
+      {
+        "County Name": "Grayson County",
+        "Latitude (generated)": "37.472",
+        "Longitude (generated)": "-86.350",
+        "County.": "Grayson County",
+        "AGG(# Cases_f)": "37.472"
+      },
+      {
+        "County Name": "Graves County",
+        "Latitude (generated)": "36.724",
+        "Longitude (generated)": "-88.652",
+        "County.": "Graves County",
+        "AGG(# Cases_f)": "36.724"
+      },
+      {
+        "County Name": "Grant County",
+        "Latitude (generated)": "38.640",
+        "Longitude (generated)": "-84.638",
+        "County.": "Grant County",
+        "AGG(# Cases_f)": "38.640"
+      },
+      {
+        "County Name": "Garrard County",
+        "Latitude (generated)": "37.652",
+        "Longitude (generated)": "-84.550",
+        "County.": "Garrard County",
+        "AGG(# Cases_f)": "37.652"
+      },
+      {
+        "County Name": "Gallatin County",
+        "Latitude (generated)": "38.759",
+        "Longitude (generated)": "-84.902",
+        "County.": "Gallatin County",
+        "AGG(# Cases_f)": "38.759"
+      },
+      {
+        "County Name": "Fulton County",
+        "Latitude (generated)": "36.575",
+        "Longitude (generated)": "-89.063",
+        "County.": "Fulton County",
+        "AGG(# Cases_f)": "36.575"
+      },
+      {
+        "County Name": "Franklin County",
+        "Latitude (generated)": "38.240",
+        "Longitude (generated)": "-84.867",
+        "County.": "Franklin County",
+        "AGG(# Cases_f)": "38.240"
+      },
+      {
+        "County Name": "Floyd County",
+        "Latitude (generated)": "37.521",
+        "Longitude (generated)": "-82.759",
+        "County.": "Floyd County",
+        "AGG(# Cases_f)": "37.521"
+      },
+      {
+        "County Name": "Fleming County",
+        "Latitude (generated)": "38.348",
+        "Longitude (generated)": "-83.678",
+        "County.": "Fleming County",
+        "AGG(# Cases_f)": "38.348"
+      },
+      {
+        "County Name": "Fayette County",
+        "Latitude (generated)": "38.028",
+        "Longitude (generated)": "-84.472",
+        "County.": "Fayette County",
+        "AGG(# Cases_f)": "38.028"
+      },
+      {
+        "County Name": "Estill County",
+        "Latitude (generated)": "37.698",
+        "Longitude (generated)": "-83.931",
+        "County.": "Estill County",
+        "AGG(# Cases_f)": "37.698"
+      },
+      {
+        "County Name": "Elliott County",
+        "Latitude (generated)": "38.132",
+        "Longitude (generated)": "-83.063",
+        "County.": "Elliott County",
+        "AGG(# Cases_f)": "38.132"
+      },
+      {
+        "County Name": "Edmonson County",
+        "Latitude (generated)": "37.203",
+        "Longitude (generated)": "-86.233",
+        "County.": "Edmonson County",
+        "AGG(# Cases_f)": "37.203"
+      },
+      {
+        "County Name": "Daviess County",
+        "Latitude (generated)": "37.746",
+        "Longitude (generated)": "-87.069",
+        "County.": "Daviess County",
+        "AGG(# Cases_f)": "37.746"
+      },
+      {
+        "County Name": "Cumberland County",
+        "Latitude (generated)": "36.778",
+        "Longitude (generated)": "-85.408",
+        "County.": "Cumberland County",
+        "AGG(# Cases_f)": "36.778"
+      },
+      {
+        "County Name": "Crittenden County",
+        "Latitude (generated)": "37.337",
+        "Longitude (generated)": "-88.085",
+        "County.": "Crittenden County",
+        "AGG(# Cases_f)": "37.337"
+      },
+      {
+        "County Name": "Clinton County",
+        "Latitude (generated)": "36.754",
+        "Longitude (generated)": "-85.125",
+        "County.": "Clinton County",
+        "AGG(# Cases_f)": "36.754"
+      },
+      {
+        "County Name": "Clay County",
+        "Latitude (generated)": "37.148",
+        "Longitude (generated)": "-83.748",
+        "County.": "Clay County",
+        "AGG(# Cases_f)": "37.148"
+      },
+      {
+        "County Name": "Clark County",
+        "Latitude (generated)": "37.970",
+        "Longitude (generated)": "-84.156",
+        "County.": "Clark County",
+        "AGG(# Cases_f)": "37.970"
+      },
+      {
+        "County Name": "Christian County",
+        "Latitude (generated)": "36.910",
+        "Longitude (generated)": "-87.478",
+        "County.": "Christian County",
+        "AGG(# Cases_f)": "36.910"
+      },
+      {
+        "County Name": "Casey County",
+        "Latitude (generated)": "37.327",
+        "Longitude (generated)": "-84.934",
+        "County.": "Casey County",
+        "AGG(# Cases_f)": "37.327"
+      },
+      {
+        "County Name": "Carter County",
+        "Latitude (generated)": "38.337",
+        "Longitude (generated)": "-83.009",
+        "County.": "Carter County",
+        "AGG(# Cases_f)": "38.337"
+      },
+      {
+        "County Name": "Carroll County",
+        "Latitude (generated)": "38.669",
+        "Longitude (generated)": "-85.109",
+        "County.": "Carroll County",
+        "AGG(# Cases_f)": "38.669"
+      },
+      {
+        "County Name": "Carlisle County",
+        "Latitude (generated)": "36.863",
+        "Longitude (generated)": "-88.972",
+        "County.": "Carlisle County",
+        "AGG(# Cases_f)": "36.863"
+      },
+      {
+        "County Name": "Campbell County",
+        "Latitude (generated)": "38.962",
+        "Longitude (generated)": "-84.366",
+        "County.": "Campbell County",
+        "AGG(# Cases_f)": "38.962"
+      },
+      {
+        "County Name": "Calloway County",
+        "Latitude (generated)": "36.624",
+        "Longitude (generated)": "-88.270",
+        "County.": "Calloway County",
+        "AGG(# Cases_f)": "36.624"
+      },
+      {
+        "County Name": "Caldwell County",
+        "Latitude (generated)": "37.165",
+        "Longitude (generated)": "-87.871",
+        "County.": "Caldwell County",
+        "AGG(# Cases_f)": "37.165"
+      },
+      {
+        "County Name": "Butler County",
+        "Latitude (generated)": "37.198",
+        "Longitude (generated)": "-86.658",
+        "County.": "Butler County",
+        "AGG(# Cases_f)": "37.198"
+      },
+      {
+        "County Name": "Bullitt County",
+        "Latitude (generated)": "37.962",
+        "Longitude (generated)": "-85.716",
+        "County.": "Bullitt County",
+        "AGG(# Cases_f)": "37.962"
+      },
+      {
+        "County Name": "Breckinridge County",
+        "Latitude (generated)": "37.812",
+        "Longitude (generated)": "-86.421",
+        "County.": "Breckinridge County",
+        "AGG(# Cases_f)": "37.812"
+      },
+      {
+        "County Name": "Breathitt County",
+        "Latitude (generated)": "37.515",
+        "Longitude (generated)": "-83.335",
+        "County.": "Breathitt County",
+        "AGG(# Cases_f)": "37.515"
+      },
+      {
+        "County Name": "Bracken County",
+        "Latitude (generated)": "38.715",
+        "Longitude (generated)": "-84.077",
+        "County.": "Bracken County",
+        "AGG(# Cases_f)": "38.715"
+      },
+      {
+        "County Name": "Boyle County",
+        "Latitude (generated)": "37.625",
+        "Longitude (generated)": "-84.861",
+        "County.": "Boyle County",
+        "AGG(# Cases_f)": "37.625"
+      },
+      {
+        "County Name": "Boyd County",
+        "Latitude (generated)": "38.370",
+        "Longitude (generated)": "-82.699",
+        "County.": "Boyd County",
+        "AGG(# Cases_f)": "38.370"
+      },
+      {
+        "County Name": "Bourbon County",
+        "Latitude (generated)": "38.220",
+        "Longitude (generated)": "-84.224",
+        "County.": "Bourbon County",
+        "AGG(# Cases_f)": "38.220"
+      },
+      {
+        "County Name": "Boone County",
+        "Latitude (generated)": "38.962",
+        "Longitude (generated)": "-84.721",
+        "County.": "Boone County",
+        "AGG(# Cases_f)": "38.962"
+      },
+      {
+        "County Name": "Bell County",
+        "Latitude (generated)": "36.769",
+        "Longitude (generated)": "-83.644",
+        "County.": "Bell County",
+        "AGG(# Cases_f)": "36.769"
+      },
+      {
+        "County Name": "Bath County",
+        "Latitude (generated)": "38.148",
+        "Longitude (generated)": "-83.776",
+        "County.": "Bath County",
+        "AGG(# Cases_f)": "38.148"
+      },
+      {
+        "County Name": "Barren County",
+        "Latitude (generated)": "36.956",
+        "Longitude (generated)": "-85.952",
+        "County.": "Barren County",
+        "AGG(# Cases_f)": "36.956"
+      },
+      {
+        "County Name": "Ballard County",
+        "Latitude (generated)": "37.073",
+        "Longitude (generated)": "-89.018",
+        "County.": "Ballard County",
+        "AGG(# Cases_f)": "37.073"
+      },
+      {
+        "County Name": "Anderson County",
+        "Latitude (generated)": "38.007",
+        "Longitude (generated)": "-84.981",
+        "County.": "Anderson County",
+        "AGG(# Cases_f)": "38.007"
+      },
+      {
+        "County Name": "Allen County",
+        "Latitude (generated)": "36.782",
+        "Longitude (generated)": "-86.216",
+        "County.": "Allen County",
+        "AGG(# Cases_f)": "36.782"
+      },
+      {
+        "County Name": "Adair County",
+        "Latitude (generated)": "37.118",
+        "Longitude (generated)": "-85.301",
+        "County.": "Adair County",
+        "AGG(# Cases_f)": "37.118"
+      }
+    ],
+    "Counties with Cases (2)__pane2": [
+      {
+        "County Name": "Washington County",
+        "Latitude (generated)": "36.8007",
+        "Longitude (generated)": "37.774",
+        "County.": "Washington County",
+        "AGG(# Cases_f)": "5",
+        "AGG(Case category (copy))": "2-5 Cases"
+      },
+      {
+        "County Name": "Trimble County",
+        "Latitude (generated)": "38.6152",
+        "Longitude (generated)": "38.615",
+        "County.": "Trimble County",
+        "AGG(# Cases_f)": "1",
+        "AGG(Case category (copy))": "1 Case"
+      },
+      {
+        "County Name": "Trigg County",
+        "Latitude (generated)": "38.1963",
+        "Longitude (generated)": "36.820",
+        "County.": "Trigg County",
+        "AGG(# Cases_f)": "42",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Todd County",
+        "Latitude (generated)": "36.7631",
+        "Longitude (generated)": "36.859",
+        "County.": "Todd County",
+        "AGG(# Cases_f)": "12",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Owen County",
+        "Latitude (generated)": "37.4948",
+        "Longitude (generated)": "38.532",
+        "County.": "Owen County",
+        "AGG(# Cases_f)": "2",
+        "AGG(Case category (copy))": "2-5 Cases"
+      },
+      {
+        "County Name": "Nicholas County",
+        "Latitude (generated)": "38.0446",
+        "Longitude (generated)": "38.327",
+        "County.": "Nicholas County",
+        "AGG(# Cases_f)": "8",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Logan County",
+        "Latitude (generated)": "37.338",
+        "Longitude (generated)": "36.859",
+        "County.": "Logan County",
+        "AGG(# Cases_f)": "28",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Lewis County",
+        "Latitude (generated)": "37.4948",
+        "Longitude (generated)": "38.522",
+        "County.": "Lewis County",
+        "AGG(# Cases_f)": "2",
+        "AGG(Case category (copy))": "2-5 Cases"
+      },
+      {
+        "County Name": "Laurel County",
+        "Latitude (generated)": "36.8587",
+        "Longitude (generated)": "37.138",
+        "County.": "Laurel County",
+        "AGG(# Cases_f)": "56",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Jessamine County",
+        "Latitude (generated)": "36.8204",
+        "Longitude (generated)": "37.866",
+        "County.": "Jessamine County",
+        "AGG(# Cases_f)": "4",
+        "AGG(Case category (copy))": "2-5 Cases"
+      },
+      {
+        "County Name": "Henderson County",
+        "Latitude (generated)": "38.6152",
+        "Longitude (generated)": "37.807",
+        "County.": "Henderson County",
+        "AGG(# Cases_f)": "1",
+        "AGG(Case category (copy))": "1 Case"
+      },
+      {
+        "County Name": "Christian County",
+        "Latitude (generated)": "37.6855",
+        "Longitude (generated)": "36.910",
+        "County.": "Christian County",
+        "AGG(# Cases_f)": "81",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Carroll County",
+        "Latitude (generated)": "36.8007",
+        "Longitude (generated)": "38.669",
+        "County.": "Carroll County",
+        "AGG(# Cases_f)": "5",
+        "AGG(Case category (copy))": "2-5 Cases"
+      },
+      {
+        "County Name": "Caldwell County",
+        "Latitude (generated)": "36.9834",
+        "Longitude (generated)": "37.165",
+        "County.": "Caldwell County",
+        "AGG(# Cases_f)": "7",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Bath County",
+        "Latitude (generated)": "37.7743",
+        "Longitude (generated)": "38.148",
+        "County.": "Bath County",
+        "AGG(# Cases_f)": "41",
+        "AGG(Case category (copy))": "6+ Cases"
+      },
+      {
+        "County Name": "Barren County",
+        "Latitude (generated)": "36.8007",
+        "Longitude (generated)": "36.956",
+        "County.": "Barren County",
+        "AGG(# Cases_f)": "5",
+        "AGG(Case category (copy))": "2-5 Cases"
+      },
+      {
+        "County Name": "Allen County",
+        "Latitude (generated)": "37.4948",
+        "Longitude (generated)": "36.782",
+        "County.": "Allen County",
+        "AGG(# Cases_f)": "2",
+        "AGG(Case category (copy))": "2-5 Cases"
+      }
+    ],
+    "Epi Curve": [
+      {
+        "CNTD(INV_LOCAL_ID)": "3",
+        "MONTH(MMWR WY)": "Dec"
+      },
+      {
+        "CNTD(INV_LOCAL_ID)": "83",
+        "MONTH(MMWR WY)": "Nov"
+      },
+      {
+        "CNTD(INV_LOCAL_ID)": "66",
+        "MONTH(MMWR WY)": "Oct"
+      },
+      {
+        "CNTD(INV_LOCAL_ID)": "96",
+        "MONTH(MMWR WY)": "Sep"
+      },
+      {
+        "CNTD(INV_LOCAL_ID)": "41",
+        "MONTH(MMWR WY)": "Aug"
+      },
+      {
+        "CNTD(INV_LOCAL_ID)": "9",
+        "MONTH(MMWR WY)": "Jul"
+      },
+      {
+        "CNTD(INV_LOCAL_ID)": "4",
+        "MONTH(MMWR WY)": "Jan"
+      }
+    ],
+    "Vaccination status": [
+      {
+        "Measure Names": "2+ MMR Dose",
+        "Measure Values": "1"
+      },
+      {
+        "Measure Names": "1 MMR Dose",
+        "Measure Values": "1"
+      },
+      {
+        "Measure Names": "Unknown/unvaccinated",
+        "Measure Values": "300"
+      }
+    ],
+    "today": [
+      {
+        "blank": ""
+      }
+    ],
+    "yr Measles Cases by Age Group": [
+      {
+        "Case Rpt Mmwr Yr (copy)": "2026"
+      }
+    ],
+    "yr Measles Cases by County": [
+      {
+        "Case Rpt Mmwr Yr (copy)": "2026"
+      }
+    ],
+    "yr Measles Cases by Vaccination Status": [
+      {
+        "Case Rpt Mmwr Yr (copy)": "2026"
+      }
+    ]
+  }
+}

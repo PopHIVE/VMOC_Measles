@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in South Dakota",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in South Dakota from South Dakota Department of Health (SD DOH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "south_dakota_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "south_dakota_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in South Dakota.",
+    "long_description": "Age group stratification as published by South Dakota Department of Health (SD DOH).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "south_dakota_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "south_dakota_measles": {
+      "name": "South Dakota Department of Health (SD DOH) \u2014 Measles Surveillance",
+      "url": "https://doh.sd.gov/diseases/measles/",
+      "organization": "South Dakota Department of Health (SD DOH)",
+      "organization_url": "https://doh.sd.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in South Dakota from South Dakota Department of Health (SD DOH).",
+    "search_terms": [
+      "Measles",
+      "South Dakota"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in South Dakota",
+      "data_age.csv.gz": "South Dakota measles cases by age category (Adult vs Child) and year",
+      "data_county.csv.gz": "South Dakota measles cases by county and year"
+    }
+  }
+}

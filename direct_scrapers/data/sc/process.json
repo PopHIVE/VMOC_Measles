@@ -1,0 +1,33 @@
+{
+  "name": "sc",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:57:32",
+      "run_time": 1.55,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:43",
+  "check_results": {
+    "data/sc/standard/data_age.csv.gz": [],
+    "data/sc/standard/data_county.csv.gz": [],
+    "data/sc/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "56b4e21d395651613760b48b2822833d"
+  },
+  "standard_state": {
+    "./data/sc/measure_info.json": "9aab30bd8187afd374ca6b7bfd73583c",
+    "./data/sc/standard/data_age.csv.gz": "895090f1496653053bfdc5379ecb693c",
+    "./data/sc/standard/data_county.csv.gz": "75640daad8b9cfdc276d6422bd32a4a9",
+    "./data/sc/standard/data_state.csv.gz": "551f6711f0934b4e7b034e806abd2db8"
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "name": "nyc",
+  "title": "Nyc",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 105,
+      "encoding": "ISO-8859-1",
+      "md5": "33a49d60d4d64ac11622229a075c624b",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 7,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:13.627995",
+      "last_modified": "2026-12-11 12:30:13.625401",
+      "vintage": {},
+      "row_count": 2,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3651000,
+            "sd": 0,
+            "min": 3651000,
+            "max": 3651000
+          },
+          {
+            "name": "time",
+            "duplicates": 1,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 2
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in New York City.",
+              "long_description": "Age group stratification as published by New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-18 years": 1,
+              "19+ years": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in New York City",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in New York City from New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 4,
+            "sd": 1.414214,
+            "min": 3,
+            "max": 5
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 1,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 101,
+      "encoding": "ISO-8859-1",
+      "md5": "5a803d2b820cc0c2b63ffee1036008f0",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:13.6409",
+      "last_modified": "2026-12-11 12:30:13.635818",
+      "vintage": {},
+      "row_count": 5,
+      "entity_count": 5,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 36055.8,
+            "sd": 32.298607,
+            "min": 36005,
+            "max": 36085
+          },
+          {
+            "name": "time",
+            "duplicates": 4,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 5
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 1,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in New York City",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in New York City from New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1.6,
+            "sd": 1.81659,
+            "min": 0,
+            "max": 4
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 4,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 5
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 80,
+      "encoding": "ISO-8859-1",
+      "md5": "899edc4de7e813127fc465dfaa1bbbed",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 7,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:13.614481",
+      "last_modified": "2026-12-11 12:30:13.611729",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 3651000,
+            "sd": "NA",
+            "min": 3651000,
+            "max": 3651000
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in New York City",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in New York City from New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 8,
+            "sd": "NA",
+            "min": 8,
+            "max": 8
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "new_york_city_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in New York City",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in New York City from New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "new_york_city_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "new_york_city_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in New York City.",
+      "long_description": "Age group stratification as published by New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "new_york_city_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "new_york_city_measles": {
+        "name": "New York City Department of Health and Mental Hygiene (NYC DOHMH) — Measles Surveillance",
+        "url": "https://www.nyc.gov/site/doh/health/health-topics/measles.page",
+        "organization": "New York City Department of Health and Mental Hygiene (NYC DOHMH)",
+        "organization_url": "https://www.nyc.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in New York City from New York City Department of Health and Mental Hygiene (NYC DOHMH).",
+      "search_terms": [
+        "Measles",
+        "New York City"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Citywide confirmed measles cases in New York City (geography = 3651000)",
+        "data_age.csv.gz": "New York City confirmed measles cases by age group (children 0-18 vs adults 19+)",
+        "data_county.csv.gz": "New York City confirmed measles cases by borough (5-digit county FIPS)"
+      },
+      "id": "_catalog"
+    }
+  }
+}

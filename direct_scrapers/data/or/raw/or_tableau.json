@@ -1,0 +1,54 @@
+{
+  "worksheets": {
+    "Cases Summary Table": [
+      {
+        "Measure": "Deaths",
+        "SUM(Cases)": "0"
+      },
+      {
+        "Measure": "Hospitalizations",
+        "SUM(Cases)": "5"
+      },
+      {
+        "Measure": "2 MMR Doses",
+        "SUM(Cases)": "2"
+      },
+      {
+        "Measure": "1 MMR Dose",
+        "SUM(Cases)": "2"
+      },
+      {
+        "Measure": "Unvaccinated or Unknown",
+        "SUM(Cases)": "56"
+      },
+      {
+        "Measure": "Total Cases",
+        "SUM(Cases)": "60"
+      }
+    ],
+    "Data Update Date": [
+      {
+        "RunDate": "December 2, 2026"
+      }
+    ],
+    "SR - Deaths": [
+      {
+        "SUM(Cases)": "0",
+        "AGG(case/cases)": "cases",
+        "AGG(has/have)": "have"
+      }
+    ],
+    "SR - Hospitalizations": [
+      {
+        "SUM(Cases)": "5",
+        "AGG(case/cases)": "cases",
+        "AGG(was/were)": "were"
+      }
+    ],
+    "SR - Total Cases": [
+      {
+        "SUM(Cases)": "60"
+      }
+    ]
+  }
+}

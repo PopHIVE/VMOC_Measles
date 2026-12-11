@@ -1,0 +1,52 @@
+{
+  "name": "id",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 13:03:25",
+      "run_time": 4.03,
+      "last_status": {
+        "log": [
+          "",
+          "Attaching package: 'dplyr'",
+          "",
+          "The following objects are masked from 'package:stats':",
+          "",
+          "    filter, lag",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    intersect, setdiff, setequal, union",
+          "",
+          "",
+          "Attaching package: 'lubridate'",
+          "",
+          "The following objects are masked from 'package:base':",
+          "",
+          "    date, intersect, setdiff, union",
+          ""
+        ],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:41",
+  "check_results": {
+    "data/id/standard/data_age.csv.gz": [],
+    "data/id/standard/data_county.csv.gz": [],
+    "data/id/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "8d1425dc178ead2fe39f568db900bf65"
+  },
+  "standard_state": {
+    "./data/id/measure_info.json": "9ba3e0b6209ba6a632cc4e3a92638196",
+    "./data/id/standard/data_age.csv.gz": "f1d8a456d53975abb846127d0aba9a84",
+    "./data/id/standard/data_county.csv.gz": "b840b39a44671cb4f92cab61b9b4fbe3",
+    "./data/id/standard/data_state.csv.gz": "7a0fd4ed033d782df80fdac8ae6416f8"
+  }
+}

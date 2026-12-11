@@ -1,0 +1,33 @@
+{
+  "name": "ky",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 13:01:45",
+      "run_time": 1.82,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:41",
+  "check_results": {
+    "data/ky/standard/data_age.csv.gz": [],
+    "data/ky/standard/data_county.csv.gz": [],
+    "data/ky/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "75e60e5ba7a34009be3c007368152800"
+  },
+  "standard_state": {
+    "./data/ky/measure_info.json": "fda7e3e7f9559b58257233e834ca7a0f",
+    "./data/ky/standard/data_age.csv.gz": "170fb3c3d9f6a19eb4b5920854959f71",
+    "./data/ky/standard/data_county.csv.gz": "81eb99e7bf1297c03b9d04dd1c1b7d01",
+    "./data/ky/standard/data_state.csv.gz": "6776f9c7482f01c399fbdd97c4ece35e"
+  }
+}

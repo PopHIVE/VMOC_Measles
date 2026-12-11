@@ -1,0 +1,35 @@
+{
+  "name": "ny",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 13:01:16",
+      "run_time": 2.24,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:42",
+  "check_results": {
+    "data/ny/standard/data_county.csv.gz": [],
+    "data/ny/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": [
+      "7a53db9c6e75fb3c0d15e707ab3a4107",
+      "b40e64a96ecc6a7f235a8b87bad2f794",
+      "81ae3598795e828c53769949e4b27868"
+    ]
+  },
+  "standard_state": {
+    "./data/ny/measure_info.json": "75bca2a690f04b99dfed2af1527ed822",
+    "./data/ny/standard/data_county.csv.gz": "a74d46f27f17434a92dbc475b9c61b35",
+    "./data/ny/standard/data_state.csv.gz": "9c226a25c0b07c2bb276f8b1f28d556c"
+  }
+}

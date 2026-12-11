@@ -1,0 +1,237 @@
+# =============================================================================
+# Illinois Measles Data Ingestion
+# Source: https://dph.illinois.gov/topics-services/diseases-and-conditions/measles.html
+# Agency: Illinois Department of Public Health (IDPH)
+# =============================================================================
+
+library(dplyr)
+library(rvest)
+library(stringr)
+library(lubridate)
+
+process <- dcf::dcf_process_record()
+
+append_snapshot <- function(new_df, path, key_cols) {
+  new_df <- new_df %>%
+    mutate(
+      geography = as.character(geography),
+      time = as.character(time),
+      value = as.numeric(value),
+      source_update_date = as.character(source_update_date)
+    )
+  if (file.exists(path)) {
+    old_df <- tryCatch(
+      vroom::vroom(path, show_col_types = FALSE, col_types = vroom::cols(.default = "c")),
+      error = function(e) NULL
+    )
+    if (!is.null(old_df) && nrow(old_df) > 0) {
+      old_df$value <- as.numeric(old_df$value)
+      combined <- bind_rows(old_df, new_df)
+      combined <- combined[!duplicated(combined[key_cols], fromLast = TRUE), , drop = FALSE]
+      return(combined[do.call(order, combined[key_cols]), , drop = FALSE])
+    }
+  }
+  new_df[do.call(order, new_df[key_cols]), , drop = FALSE]
+}
+
+fetch_html_resilient <- function(url, dest) {
+  resp <- tryCatch(
+    httr::GET(
+      url,
+      httr::user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"),
+      httr::timeout(60)
+    ),
+    error = function(e) NULL
+  )
+  redact_tokens <- function(p) {
+    if (file.exists(p)) {
+      txt <- tryCatch(paste(readLines(p, warn = FALSE, encoding = "UTF-8"), collapse = "\n"), error = function(e) NULL)
+      if (!is.null(txt) && grepl("[ps]k\\.eyJ[A-Za-z0-9._-]{20,}", txt)) {
+        writeLines(gsub("[ps]k\\.eyJ[A-Za-z0-9._-]{20,}", "REDACTED_MAPBOX_TOKEN", txt), p, useBytes = TRUE)
+      }
+    }
+  }
+  if (!is.null(resp) && httr::status_code(resp) == 200) {
+    writeBin(httr::content(resp, "raw"), dest)
+    redact_tokens(dest)
+    return(httr::headers(resp)[["last-modified"]])
+  }
+  # Fallback for servers with strict TLS/WAF rules (e.g., healthy.arkansas.gov, mass.gov)
+  if (.Platform$OS.type == "windows") {
+    ps_cmd <- sprintf(
+      "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $r = Invoke-WebRequest -Uri '%s' -UseBasicParsing -UserAgent 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' -TimeoutSec 45; [IO.File]::WriteAllText('%s', $r.Content, [Text.Encoding]::UTF8)",
+      url, normalizePath(dest, winslash = "/", mustWork = FALSE)
+    )
+    system2("powershell", c("-NoProfile", "-Command", ps_cmd), stdout = FALSE, stderr = FALSE)
+  } else {
+    system2(
+      "curl",
+      c(
+        "-fsSL", "--tlsv1.2", "--retry", "2", "--max-time", "45",
+        "-A", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "-o", dest, url
+      ),
+      stdout = FALSE, stderr = FALSE
+    )
+  }
+  if (!file.exists(dest) || file.info(dest)$size < 200) {
+    # Final fallback via chromote headless browser
+    if (.Platform$OS.type != "windows") {
+      chromote::set_chrome_args(c("--headless", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage"))
+    }
+    b <- chromote::ChromoteSession$new()
+    on.exit(tryCatch(b$close(), error = function(e) NULL), add = TRUE)
+    b$Network$setUserAgentOverride(userAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+    b$Page$navigate(url, wait_ = FALSE)
+    Sys.sleep(7)
+    html_str <- b$Runtime$evaluate("document.documentElement.outerHTML")$result$value
+    writeLines(html_str, dest, useBytes = TRUE)
+  }
+  redact_tokens(dest)
+  NULL
+}
+
+load_county_lookup <- function(state_fips) {
+  all_fips <- vroom::vroom(
+    "../../resources/all_fips.csv.gz",
+    show_col_types = FALSE,
+    col_types = list(geography = "c", geography_name = "c", state = "c")
+  )
+  all_fips %>%
+    filter(nchar(geography) == 5, substr(geography, 1, 2) == state_fips) %>%
+    mutate(
+      county_clean = tolower(str_trim(geography_name)),
+      county_clean = sub(" county$", "", county_clean),
+      county_clean = sub(" parish$", "", county_clean),
+      county_clean = sub(" borough$", "", county_clean),
+      county_clean = sub(" census area$", "", county_clean),
+      county_clean = sub(" municipality$", "", county_clean),
+      county_clean = sub(" city and borough$", "", county_clean),
+      county_clean = gsub("^st\\.\\s+", "saint ", county_clean),
+      county_clean = gsub("[^a-z0-9 ]", "", county_clean),
+      county_clean = str_squish(county_clean)
+    )
+}
+
+clean_county_key <- function(x) {
+  x <- tolower(str_trim(as.character(x)))
+  x <- sub(" county$", "", x)
+  x <- sub(" parish$", "", x)
+  x <- sub(" borough$", "", x)
+  x <- sub(" municipality$", "", x)
+  x <- gsub("^st\\.\\s+", "saint ", x)
+  x <- gsub("[^a-z0-9 ]", "", x)
+  str_squish(x)
+}
+
+extract_meta_or_hdr_date <- function(doc, page_text, last_mod_hdr = NULL) {
+  # Check common date text patterns first
+  pats <- c(
+    "(?i)(?:last\\s+updated?|updated\\s+on|data\\s+last\\s+updated|current\\s+outbreak\\s+as\\s+of|data\\s+as\\s+of|report\\s+date|as\\s+of\\s+(?:12pm\\s+on\\s+)?|measles\\s+update\\s*\\(|updated:?\\s*)([A-Za-z]+\\.?\\s+\\d{1,2},?\\s+202\\d|\\d{1,2}[./-]\\d{1,2}[./-]\\d{2,4})"
+  )
+  for (p in pats) {
+    m <- str_match(page_text, p)[, 2]
+    if (!is.na(m)) {
+      m_clean <- gsub("\\.", "/", m)
+      d <- suppressWarnings(lubridate::mdy(m_clean))
+      if (!is.na(d) && lubridate::year(d) >= 2024 && lubridate::year(d) <= 2027) {
+        return(format(d, "%Y-%m-%d"))
+      }
+    }
+  }
+  # Check HTML meta tags
+  metas <- rvest::html_elements(doc, "meta")
+  for (mt in metas) {
+     nm <- tolower(paste(rvest::html_attr(mt, "name"), rvest::html_attr(mt, "property")))
+     ct <- rvest::html_attr(mt, "content")
+     if (!is.na(ct) && grepl("modified|published|date", nm)) {
+       d <- tryCatch(as.Date(substr(ct, 1, 10)), error = function(e) as.Date(NA))
+       if (is.na(d)) d <- suppressWarnings(lubridate::mdy(ct))
+       if (!is.na(d) && lubridate::year(d) >= 2024 && lubridate::year(d) <= 2027) {
+         return(format(d, "%Y-%m-%d"))
+       }
+     }
+  }
+  if (!is.null(last_mod_hdr)) {
+    d <- tryCatch(as.Date(httr::parse_http_date(last_mod_hdr)), error = function(e) as.Date(NA))
+    if (!is.na(d)) return(format(d, "%Y-%m-%d"))
+  }
+  NA_character_
+}
+
+
+url <- "https://dph.illinois.gov/topics-services/diseases-and-conditions/measles.html"
+raw_html <- "raw/il_measles.html"
+lm_hdr <- fetch_html_resilient(url, raw_html)
+
+doc <- read_html(raw_html, encoding = "UTF-8")
+dt_el <- html_element(doc, "[data-table-api]")
+api_rel <- if (!is.na(dt_el)) html_attr(dt_el, "data-table-api") else NA_character_
+raw_json <- "raw/il_counties.json"
+if (!is.na(api_rel) && api_rel != "") {
+  api_url <- if (grepl("^http", api_rel)) api_rel else paste0("https://dph.illinois.gov", api_rel)
+  fetch_html_resilient(api_url, raw_json)
+}
+
+raw_files <- c(raw_html, if (file.exists(raw_json)) raw_json else NULL)
+raw_state <- list(hash = unname(tools::md5sum(raw_files)))
+
+if (!identical(process$raw_state, raw_state)) {
+  txt <- html_text2(doc)
+  src_date <- extract_meta_or_hdr_date(doc, txt, lm_hdr)
+  if (is.na(src_date)) src_date <- format(Sys.Date(), "%Y-%m-%d")
+
+  tables <- html_table(doc, fill = TRUE)
+  tot_val <- NA_real_
+  age_pct_df <- NULL
+
+  for (tb in tables) {
+    nms <- tolower(str_trim(gsub("[\ufeff\u200b]", "", names(tb))))
+    if ("year" %in% nms && "cases" %in% nms && nrow(tb) >= 1) {
+      tot_val <- suppressWarnings(as.numeric(gsub("[^0-9.]", "", as.character(tb[[which(nms == "cases")[1]]][1]))))
+    } else if (any(grepl("^age", nms)) && any(grepl("percent", nms))) {
+      age_pct_df <- tibble(
+        age = paste0(str_trim(as.character(tb[[1]])), " years"),
+        pct = suppressWarnings(as.numeric(gsub("[^0-9.]", "", as.character(tb[[2]]))))
+      ) %>% filter(!is.na(pct))
+    }
+  }
+
+  state_df <- tibble(geography = "17", time = src_date, value = as.numeric(tot_val), source_update_date = src_date)
+  vroom::vroom_write(append_snapshot(state_df, "standard/data_state.csv.gz", c("geography", "time")), "standard/data_state.csv.gz", delim = ",")
+
+  if (!is.null(age_pct_df) && nrow(age_pct_df) > 0 && !is.na(tot_val)) {
+    age_df <- age_pct_df %>%
+      transmute(
+        geography = "17",
+        time = src_date,
+        age = age,
+        value = round(tot_val * pct / 100),
+        source_update_date = src_date
+      )
+    vroom::vroom_write(append_snapshot(age_df, "standard/data_age.csv.gz", c("geography", "time", "age")), "standard/data_age.csv.gz", delim = ",")
+  }
+
+  if (file.exists(raw_json)) {
+    j <- jsonlite::fromJSON(raw_json)
+    if (!is.null(j$data) && length(j$data) > 0) {
+      mat <- as.matrix(j$data)
+      il_lk <- load_county_lookup("17")
+      county_df <- tibble(
+        county_clean = clean_county_key(mat[, 1]),
+        value = suppressWarnings(as.numeric(gsub("[^0-9.]", "", mat[, 2])))
+      ) %>%
+        filter(!is.na(value)) %>%
+        left_join(il_lk, by = "county_clean") %>%
+        filter(!is.na(geography)) %>%
+        transmute(geography = geography, time = src_date, value = value, source_update_date = src_date)
+      if (nrow(county_df) > 0) {
+        vroom::vroom_write(append_snapshot(county_df, "standard/data_county.csv.gz", c("geography", "time")), "standard/data_county.csv.gz", delim = ",")
+      }
+    }
+  }
+
+  process$raw_state <- raw_state
+  dcf::dcf_process_record(updated = process)
+}
+

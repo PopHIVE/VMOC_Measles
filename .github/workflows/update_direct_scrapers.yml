@@ -1,0 +1,142 @@
+name: Update Direct Measles Scrapers (dcf)
+
+on:
+  schedule:
+    # Run weekly on Saturday at 3:00 AM Eastern Time (America/New_York):
+    # - 07:00 UTC Saturday = 3:00 AM EDT (March - November)
+    # - 08:00 UTC Saturday = 3:00 AM EST (November - March)
+    # The DST guard step ensures only the active 3:00 AM ET slot executes.
+    - cron: "0 7 * * 6"
+    - cron: "0 8 * * 6"
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Optional single source package to recheck (e.g., tx, pa); leave blank to update all 48 sources"
+        required: false
+        default: ""
+        type: string
+      clear_state:
+        description: "Force re-parsing cached raw payloads (clear_state = TRUE)"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Run scrapers and dcf_check without committing or pushing changes"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-direct-measles-scrapers
+  cancel-in-progress: false
+
+jobs:
+  update-scrapers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Check active 3:00 AM Eastern Time DST slot
+        id: tz_guard
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          ET_OFFSET="$(TZ=America/New_York date +%z)"
+          CRON_EXPR="${{ github.event.schedule }}"
+          echo "Triggered by schedule '${CRON_EXPR}' with America/New_York offset ${ET_OFFSET}"
+          if [ "${ET_OFFSET}" = "-0400" ] && [ "${CRON_EXPR}" = "0 7 * * 6" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          elif [ "${ET_OFFSET}" = "-0500" ] && [ "${CRON_EXPR}" = "0 8 * * 6" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping inactive DST cron slot (${CRON_EXPR} while ET is ${ET_OFFSET})."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check out repository
+        if: steps.tz_guard.outputs.should_run == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Install system libraries
+        if: steps.tz_guard.outputs.should_run == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            cmake \
+            curl \
+            libcurl4-openssl-dev \
+            libfreetype6-dev \
+            libfribidi-dev \
+            libharfbuzz-dev \
+            libjpeg-dev \
+            libpng-dev \
+            libpoppler-cpp-dev \
+            libssl-dev \
+            libtiff5-dev \
+            libxml2-dev
+
+      - name: Set up R
+        if: steps.tz_guard.outputs.should_run == 'true'
+        uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "release"
+          use-public-rspm: true
+
+      - name: Install and cache R dependencies
+        if: steps.tz_guard.outputs.should_run == 'true'
+        uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          cache-version: 1
+          packages: |
+            dissc-yale/dcf
+            any::arrow
+            any::chromote
+            any::dplyr
+            any::httr
+            any::httr2
+            any::jsonlite
+            any::lubridate
+            any::pdftools
+            any::rvest
+            any::stringr
+            any::tidyr
+            any::vroom
+            any::xml2
+
+      - name: Recheck and update all dcf source packages and bundle
+        if: steps.tz_guard.outputs.should_run == 'true'
+        working-directory: direct_scrapers
+        env:
+          DCF_SOURCE: ${{ inputs.source }}
+          DCF_CLEAR_STATE: ${{ inputs.clear_state }}
+        run: |
+          CHROME_BIN="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium || true)"
+          if [ -n "${CHROME_BIN}" ]; then
+            export CHROMOTE_CHROME="${CHROME_BIN}"
+            echo "Using headless browser fallback: ${CHROMOTE_CHROME}"
+          fi
+          Rscript scripts/build.R
+
+      - name: Commit and push updated dcf packages
+        if: steps.tz_guard.outputs.should_run == 'true' && inputs.dry_run != true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add direct_scrapers/
+          if git diff --cached --quiet; then
+            echo "No changes in direct_scrapers/ to commit."
+            exit 0
+          fi
+          DATA_CHANGED_COUNT="$(git diff --cached --name-only -- 'direct_scrapers/data/*/standard/*.csv.gz' 'direct_scrapers/data/bundle_measles/dist/*' | wc -l | tr -d ' ')"
+          RUN_DATE="$(TZ=America/New_York date +%Y-%m-%d)"
+          git commit -m "chore(direct-scrapers): weekly dcf source update (${RUN_DATE}, ${DATA_CHANGED_COUNT} data file(s) updated)"
+          git pull --rebase origin main
+          git push origin HEAD:main

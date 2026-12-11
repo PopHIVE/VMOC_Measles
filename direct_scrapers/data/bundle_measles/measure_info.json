@@ -1,0 +1,1403 @@
+{
+  "bundle_measles/dist/measles_direct.parquet|geography": {
+    "id": "bundle_measles/dist/measles_direct.parquet|geography",
+    "short_name": "Geography FIPS / Place Code",
+    "long_name": "Geographic Identifier (State FIPS, County FIPS, or NYC Place Code)",
+    "category": "infectious_disease",
+    "short_description": "2-digit state FIPS code, 5-digit county FIPS code, or '3651000' for New York City.",
+    "long_description": "Standardized Census geographic identifier string with leading zeros preserved: 2-digit state FIPS for state-level totals and state age-stratified rows, 5-digit county FIPS for county/district rows, and 7-digit Census Place code '3651000' for New York City.",
+    "measure_type": "Category",
+    "unit": "FIPS",
+    "time_resolution": "Day"
+  },
+  "bundle_measles/dist/measles_direct.parquet|geography_name": {
+    "id": "bundle_measles/dist/measles_direct.parquet|geography_name",
+    "short_name": "Geography Name",
+    "long_name": "State, County, or City Name",
+    "category": "infectious_disease",
+    "short_description": "Human-readable name corresponding to the geography FIPS code.",
+    "long_description": "Full state, county, parish, borough, census area, or city name joined from resources/all_fips.csv.gz (with '3651000' mapped to 'New York City').",
+    "measure_type": "Category",
+    "unit": "Name",
+    "time_resolution": "Day"
+  },
+  "bundle_measles/dist/measles_direct.parquet|state": {
+    "id": "bundle_measles/dist/measles_direct.parquet|state",
+    "short_name": "State Postal Code",
+    "long_name": "Two-Letter US State Postal Abbreviation",
+    "category": "infectious_disease",
+    "short_description": "Two-letter postal abbreviation of the state containing the geography.",
+    "long_description": "Two-letter US postal state code (e.g., 'TX', 'PA', 'NY') joined from resources/all_fips.csv.gz.",
+    "measure_type": "Category",
+    "unit": "Postal Code",
+    "time_resolution": "Day"
+  },
+  "bundle_measles/dist/measles_direct.parquet|geography_level": {
+    "id": "bundle_measles/dist/measles_direct.parquet|geography_level",
+    "short_name": "Geographic Level",
+    "long_name": "Administrative Geographic Level",
+    "category": "infectious_disease",
+    "short_description": "Administrative resolution of the row ('state', 'county', or 'city').",
+    "long_description": "Indicates whether the geography column represents a 2-digit US state ('state'), a 5-digit county or primary county of a local health district ('county'), or New York City ('city').",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "levels": {
+      "state": {
+        "short_name": "State (2-digit FIPS)"
+      },
+      "county": {
+        "short_name": "County / Health District Primary County (5-digit FIPS)"
+      },
+      "city": {
+        "short_name": "City (7-digit Census Place FIPS, New York City)"
+      }
+    }
+  },
+  "bundle_measles/dist/measles_direct.parquet|dataset": {
+    "id": "bundle_measles/dist/measles_direct.parquet|dataset",
+    "short_name": "Standard Dataset Stratum",
+    "long_name": "Originating Standardized Dataset Type (state, age, or county)",
+    "category": "infectious_disease",
+    "short_description": "Identifies whether the row comes from data_state ('state'), data_age ('age'), or data_county ('county').",
+    "long_description": "Distinguishes overall jurisdiction totals ('state', where age = 'Total'), age-stratified jurisdiction counts ('age', where age holds the source's reported age bracket), and county/substate counts ('county', where age = 'Total'). Filter on dataset == 'state' for overall jurisdiction totals without double-counting age- or county-stratified rows.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "levels": {
+      "state": {
+        "short_name": "Total jurisdiction measles cases (from data_state.csv.gz)"
+      },
+      "age": {
+        "short_name": "Age-stratified measles cases (from data_age.csv.gz)"
+      },
+      "county": {
+        "short_name": "County/substate measles cases (from data_county.csv.gz)"
+      }
+    }
+  },
+  "bundle_measles/dist/measles_direct.parquet|age": {
+    "id": "bundle_measles/dist/measles_direct.parquet|age",
+    "short_name": "Age Group",
+    "long_name": "Reported Age Group Stratification",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category ('Total' for unstratified state and county rows).",
+    "long_description": "Age group label as published by the upstream jurisdiction health department for rows from data_age.csv.gz, or 'Total' for overall state (data_state.csv.gz) and county (data_county.csv.gz) rows.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day"
+  },
+  "bundle_measles/dist/measles_direct.parquet|value": {
+    "id": "bundle_measles/dist/measles_direct.parquet|value",
+    "short_name": "Reported Measles Cases",
+    "long_name": "Reported Measles Case Count from Direct Jurisdiction Surveillance",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count for the specified geography, time, dataset stratum, and age group.",
+    "long_description": "Measles case count extracted directly from official state and city public health department dashboards, surveillance tables, OLAP reports, and epidemiological summaries. Missing (NA) values indicate either small-number suppression by the jurisdiction (e.g., Kansas county counts of 1-5) or informational upstream pages that do not currently publish numeric state counts (HI, LA, ND, WV).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "alabama_measles"
+      },
+      {
+        "id": "alaska_measles"
+      },
+      {
+        "id": "arizona_measles"
+      },
+      {
+        "id": "arkansas_measles"
+      },
+      {
+        "id": "california_measles"
+      },
+      {
+        "id": "cdphe_measles"
+      },
+      {
+        "id": "connecticut_measles"
+      },
+      {
+        "id": "delaware_measles"
+      },
+      {
+        "id": "florida_measles"
+      },
+      {
+        "id": "georgia_measles"
+      },
+      {
+        "id": "hawaii_measles"
+      },
+      {
+        "id": "idaho_measles"
+      },
+      {
+        "id": "illinois_measles"
+      },
+      {
+        "id": "indiana_measles"
+      },
+      {
+        "id": "iowa_measles"
+      },
+      {
+        "id": "kansas_measles"
+      },
+      {
+        "id": "kentucky_measles"
+      },
+      {
+        "id": "louisiana_measles"
+      },
+      {
+        "id": "maine_measles"
+      },
+      {
+        "id": "maryland_measles"
+      },
+      {
+        "id": "massachusetts_measles"
+      },
+      {
+        "id": "michigan_measles"
+      },
+      {
+        "id": "minnesota_measles"
+      },
+      {
+        "id": "missouri_measles"
+      },
+      {
+        "id": "montana_measles"
+      },
+      {
+        "id": "nebraska_measles"
+      },
+      {
+        "id": "nevada_measles"
+      },
+      {
+        "id": "new_jersey_measles"
+      },
+      {
+        "id": "new_mexico_measles"
+      },
+      {
+        "id": "new_york_city_measles"
+      },
+      {
+        "id": "new_york_measles"
+      },
+      {
+        "id": "north_carolina_measles"
+      },
+      {
+        "id": "north_dakota_measles"
+      },
+      {
+        "id": "ohio_measles"
+      },
+      {
+        "id": "oregon_measles"
+      },
+      {
+        "id": "pennsylvania_measles"
+      },
+      {
+        "id": "rhode_island_measles"
+      },
+      {
+        "id": "south_carolina_measles"
+      },
+      {
+        "id": "south_dakota_measles"
+      },
+      {
+        "id": "tennessee_measles"
+      },
+      {
+        "id": "texas_measles"
+      },
+      {
+        "id": "utah_measles"
+      },
+      {
+        "id": "vermont_measles"
+      },
+      {
+        "id": "virginia_measles"
+      },
+      {
+        "id": "washington_measles"
+      },
+      {
+        "id": "west_virginia_measles"
+      },
+      {
+        "id": "wisconsin_measles"
+      },
+      {
+        "id": "wyoming_measles"
+      }
+    ]
+  },
+  "bundle_measles/dist/measles_direct.parquet|source_update_date": {
+    "id": "bundle_measles/dist/measles_direct.parquet|source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "ISO 8601 date (YYYY-MM-DD) when the upstream public health source last updated the data.",
+    "long_description": "Date on which the upstream state or city health department reported that its dashboard, surveillance table, or feed was last updated or refreshed (YYYY-MM-DD).",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day"
+  },
+  "bundle_measles/dist/measles_direct.parquet|source": {
+    "id": "bundle_measles/dist/measles_direct.parquet|source",
+    "short_name": "Jurisdiction Scraper Source ID",
+    "long_name": "Direct Scraper Jurisdiction Folder Identifier",
+    "category": "infectious_disease",
+    "short_description": "Lowercase dcf source folder identifier (e.g., 'tx', 'pa', 'nyc') that produced the row.",
+    "long_description": "Identifies which of the 48 direct jurisdiction dcf scrapers produced the observation.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "levels": {
+      "ak": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ak",
+        "short_name": "Alaska Department of Health / Bristol Bay Area Health Corporation",
+        "short_description": "Official measles surveillance and outbreak reporting published by Alaska Department of Health / Bristol Bay Area Health Corporation.",
+        "sources": [
+          {
+            "id": "alaska_measles"
+          }
+        ]
+      },
+      "al": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=al",
+        "short_name": "Alabama Department of Public Health (ADPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Alabama Department of Public Health (ADPH).",
+        "sources": [
+          {
+            "id": "alabama_measles"
+          }
+        ]
+      },
+      "ar": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ar",
+        "short_name": "Arkansas Department of Health (ADH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Arkansas Department of Health (ADH). ADH moved its measles case count table from /arkansas-measles-exposure-locations/ to /measles-case-information/.",
+        "sources": [
+          {
+            "id": "arkansas_measles"
+          }
+        ]
+      },
+      "az": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=az",
+        "short_name": "Arizona Department of Health Services (AZDHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Arizona Department of Health Services (AZDHS).",
+        "sources": [
+          {
+            "id": "arizona_measles"
+          }
+        ]
+      },
+      "ca": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ca",
+        "short_name": "California Department of Public Health (CDPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by California Department of Public Health (CDPH).",
+        "sources": [
+          {
+            "id": "california_measles"
+          }
+        ]
+      },
+      "co": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=co",
+        "short_name": "Colorado Department of Public Health and Environment (CDPHE)",
+        "short_description": "Official Colorado measles surveillance tables reporting cumulative 2026 measles cases among Colorado residents statewide, by county, by age group, and by vaccination status.",
+        "sources": [
+          {
+            "id": "cdphe_measles"
+          }
+        ]
+      },
+      "ct": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ct",
+        "short_name": "Connecticut Department of Public Health (CT DPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Connecticut Department of Public Health (CT DPH).",
+        "sources": [
+          {
+            "id": "connecticut_measles"
+          }
+        ]
+      },
+      "de": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=de",
+        "short_name": "Delaware Division of Public Health",
+        "short_description": "Official measles surveillance and outbreak reporting published by Delaware Division of Public Health.",
+        "sources": [
+          {
+            "id": "delaware_measles"
+          }
+        ]
+      },
+      "fl": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=fl",
+        "short_name": "Florida Department of Health (FLHealthCHARTS / Merlin)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Florida Department of Health (FLHealthCHARTS / Merlin).",
+        "sources": [
+          {
+            "id": "florida_measles"
+          }
+        ]
+      },
+      "ga": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ga",
+        "short_name": "Georgia Department of Public Health (GDPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+        "sources": [
+          {
+            "id": "georgia_measles"
+          }
+        ]
+      },
+      "hi": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=hi",
+        "short_name": "Hawaii State Department of Health",
+        "short_description": "Official measles surveillance and outbreak reporting published by Hawaii State Department of Health. Hawaii DOH's measles listing currently provides national situation updates without publishing a statewide Hawaii case count table (recorded as NA unless a Hawaii-specific count is posted).",
+        "sources": [
+          {
+            "id": "hawaii_measles"
+          }
+        ]
+      },
+      "ia": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ia",
+        "short_name": "Iowa Department of Health and Human Services (Iowa HHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Iowa Department of Health and Human Services (Iowa HHS).",
+        "sources": [
+          {
+            "id": "iowa_measles"
+          }
+        ]
+      },
+      "id": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=id",
+        "short_name": "Idaho Department of Health and Welfare",
+        "short_description": "Official measles surveillance and outbreak reporting published by Idaho Department of Health and Welfare.",
+        "sources": [
+          {
+            "id": "idaho_measles"
+          }
+        ]
+      },
+      "il": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=il",
+        "short_name": "Illinois Department of Public Health (IDPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Illinois Department of Public Health (IDPH). IDPH reports total cases and percentage by age group; age counts are computed as round(total * pct / 100), matching PopHIVE measles_age_cdc2 conventions.",
+        "sources": [
+          {
+            "id": "illinois_measles"
+          }
+        ]
+      },
+      "in": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=in",
+        "short_name": "Indiana Department of Health (IDOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+        "sources": [
+          {
+            "id": "indiana_measles"
+          }
+        ]
+      },
+      "ks": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ks",
+        "short_name": "Kansas Department of Health and Environment (KDHE)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+        "sources": [
+          {
+            "id": "kansas_measles"
+          }
+        ]
+      },
+      "ky": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ky",
+        "short_name": "Kentucky Department for Public Health (KDPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+        "sources": [
+          {
+            "id": "kentucky_measles"
+          }
+        ]
+      },
+      "la": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=la",
+        "short_name": "Louisiana Department of Health (LDH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Louisiana Department of Health (LDH). LDH's measles page is currently an informational resource without an embedded case table (value is NA unless a numeric Louisiana case count is published on the page).",
+        "sources": [
+          {
+            "id": "louisiana_measles"
+          }
+        ]
+      },
+      "ma": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ma",
+        "short_name": "Massachusetts Department of Public Health (MDPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Massachusetts Department of Public Health (MDPH).",
+        "sources": [
+          {
+            "id": "massachusetts_measles"
+          }
+        ]
+      },
+      "md": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=md",
+        "short_name": "Maryland Department of Health (MDH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Maryland Department of Health (MDH).",
+        "sources": [
+          {
+            "id": "maryland_measles"
+          }
+        ]
+      },
+      "me": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=me",
+        "short_name": "Maine Center for Disease Control and Prevention",
+        "short_description": "Official measles surveillance and outbreak reporting published by Maine Center for Disease Control and Prevention.",
+        "sources": [
+          {
+            "id": "maine_measles"
+          }
+        ]
+      },
+      "mi": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=mi",
+        "short_name": "Michigan Department of Health and Human Services (MDHHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+        "sources": [
+          {
+            "id": "michigan_measles"
+          }
+        ]
+      },
+      "mn": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=mn",
+        "short_name": "Minnesota Department of Health (MDH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Minnesota Department of Health (MDH).",
+        "sources": [
+          {
+            "id": "minnesota_measles"
+          }
+        ]
+      },
+      "mo": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=mo",
+        "short_name": "Missouri Department of Health and Senior Services (DHSS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Missouri Department of Health and Senior Services (DHSS). Multi-jurisdiction municipal health departments (e.g., Kansas City, Columbia/Boone, Springfield/Greene) are mapped to their primary county FIPS (29095, 29019, 29077) and summed where both city and county report cases.",
+        "sources": [
+          {
+            "id": "missouri_measles"
+          }
+        ]
+      },
+      "mt": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=mt",
+        "short_name": "Montana Department of Public Health and Human Services (DPHHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+        "sources": [
+          {
+            "id": "montana_measles"
+          }
+        ]
+      },
+      "nc": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=nc",
+        "short_name": "North Carolina Department of Health and Human Services (NCDHHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by North Carolina Department of Health and Human Services (NCDHHS).",
+        "sources": [
+          {
+            "id": "north_carolina_measles"
+          }
+        ]
+      },
+      "nd": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=nd",
+        "short_name": "North Dakota Health and Human Services (NDHHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by North Dakota Health and Human Services (NDHHS). NDHHS retired its 2025 Power BI Publish-to-Web key (UnableToFindKeyInDBorCacheException) and currently reports update dates and active exposure status on hhs.nd.gov/immunizations/measles.",
+        "sources": [
+          {
+            "id": "north_dakota_measles"
+          }
+        ]
+      },
+      "ne": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ne",
+        "short_name": "Nebraska Department of Health and Human Services (DHHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Nebraska Department of Health and Human Services (DHHS).",
+        "sources": [
+          {
+            "id": "nebraska_measles"
+          }
+        ]
+      },
+      "nj": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=nj",
+        "short_name": "New Jersey Department of Health (NJDOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by New Jersey Department of Health (NJDOH).",
+        "sources": [
+          {
+            "id": "new_jersey_measles"
+          }
+        ]
+      },
+      "nm": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=nm",
+        "short_name": "New Mexico Department of Health (NMDOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by New Mexico Department of Health (NMDOH).",
+        "sources": [
+          {
+            "id": "new_mexico_measles"
+          }
+        ]
+      },
+      "nv": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=nv",
+        "short_name": "Nevada Department of Health and Human Services",
+        "short_description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+        "sources": [
+          {
+            "id": "nevada_measles"
+          }
+        ]
+      },
+      "ny": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ny",
+        "short_name": "New York State Department of Health (NYSDOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by New York State Department of Health (NYSDOH).",
+        "sources": [
+          {
+            "id": "new_york_measles"
+          }
+        ]
+      },
+      "nyc": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=nyc",
+        "short_name": "New York City Department of Health and Mental Hygiene (NYC DOHMH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+        "sources": [
+          {
+            "id": "new_york_city_measles"
+          }
+        ]
+      },
+      "oh": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=oh",
+        "short_name": "Ohio Department of Health (ODH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Ohio Department of Health (ODH).",
+        "sources": [
+          {
+            "id": "ohio_measles"
+          }
+        ]
+      },
+      "or": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=or",
+        "short_name": "Oregon Health Authority (OHA)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Oregon Health Authority (OHA).",
+        "sources": [
+          {
+            "id": "oregon_measles"
+          }
+        ]
+      },
+      "pa": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=pa",
+        "short_name": "Pennsylvania Department of Health (PA DOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+        "sources": [
+          {
+            "id": "pennsylvania_measles"
+          }
+        ]
+      },
+      "ri": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ri",
+        "short_name": "Rhode Island Department of Health (RIDOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Rhode Island Department of Health (RIDOH).",
+        "sources": [
+          {
+            "id": "rhode_island_measles"
+          }
+        ]
+      },
+      "sc": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=sc",
+        "short_name": "South Carolina Department of Public Health (SCDPH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by South Carolina Department of Public Health (SCDPH).",
+        "sources": [
+          {
+            "id": "south_carolina_measles"
+          }
+        ]
+      },
+      "sd": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=sd",
+        "short_name": "South Dakota Department of Health (SD DOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+        "sources": [
+          {
+            "id": "south_dakota_measles"
+          }
+        ]
+      },
+      "tn": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=tn",
+        "short_name": "Tennessee Department of Health (TDH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Tennessee Department of Health (TDH). TDH reports substate cases across 12 Tennessee Public Health Regions, which are mapped to their primary county FIPS following PopHIVE's multi-county health district convention.",
+        "sources": [
+          {
+            "id": "tennessee_measles"
+          }
+        ]
+      },
+      "tx": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=tx",
+        "short_name": "Texas Department of State Health Services (TX DSHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Texas Department of State Health Services (TX DSHS).",
+        "sources": [
+          {
+            "id": "texas_measles"
+          }
+        ]
+      },
+      "ut": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=ut",
+        "short_name": "Utah Department of Health and Human Services (Utah DHHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Utah Department of Health and Human Services (Utah DHHS). Utah reports substate cases across 13 Local Health Departments; multi-county health districts are mapped to their primary county FIPS following PopHIVE's measles_jhu convention.",
+        "sources": [
+          {
+            "id": "utah_measles"
+          }
+        ]
+      },
+      "va": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=va",
+        "short_name": "Virginia Department of Health (VDH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Virginia Department of Health (VDH).",
+        "sources": [
+          {
+            "id": "virginia_measles"
+          }
+        ]
+      },
+      "vt": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=vt",
+        "short_name": "Vermont Department of Health",
+        "short_description": "Official measles surveillance and outbreak reporting published by Vermont Department of Health.",
+        "sources": [
+          {
+            "id": "vermont_measles"
+          }
+        ]
+      },
+      "wa": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=wa",
+        "short_name": "Washington State Department of Health (WA DOH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Washington State Department of Health (WA DOH). WA DOH migrated /measles-cases-washington-state-2025 to /measles-cases-washington-state.",
+        "sources": [
+          {
+            "id": "washington_measles"
+          }
+        ]
+      },
+      "wi": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=wi",
+        "short_name": "Wisconsin Department of Health Services (WI DHS)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+        "sources": [
+          {
+            "id": "wisconsin_measles"
+          }
+        ]
+      },
+      "wv": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=wv",
+        "short_name": "West Virginia Department of Health",
+        "short_description": "Official measles surveillance and outbreak reporting published by West Virginia Department of Health. Registry URL points to the WV Department of Health homepage (https://health.wv.gov/), which does not currently host a dedicated measles case table (value is NA unless a measles count is posted).",
+        "sources": [
+          {
+            "id": "west_virginia_measles"
+          }
+        ]
+      },
+      "wy": {
+        "id": "bundle_measles/dist/measles_direct.parquet|source=wy",
+        "short_name": "Wyoming Department of Health (WDH)",
+        "short_description": "Official measles surveillance and outbreak reporting published by Wyoming Department of Health (WDH).",
+        "sources": [
+          {
+            "id": "wyoming_measles"
+          }
+        ]
+      }
+    }
+  },
+  "_bundle": {
+    "name": "bundle_measles",
+    "sources": [
+      "ak",
+      "al",
+      "ar",
+      "az",
+      "ca",
+      "co",
+      "ct",
+      "de",
+      "fl",
+      "ga",
+      "hi",
+      "ia",
+      "id",
+      "il",
+      "in",
+      "ks",
+      "ky",
+      "la",
+      "ma",
+      "md",
+      "me",
+      "mi",
+      "mn",
+      "mo",
+      "mt",
+      "nc",
+      "nd",
+      "ne",
+      "nj",
+      "nm",
+      "nv",
+      "ny",
+      "nyc",
+      "oh",
+      "or",
+      "pa",
+      "ri",
+      "sc",
+      "sd",
+      "tn",
+      "tx",
+      "ut",
+      "va",
+      "vt",
+      "wa",
+      "wi",
+      "wv",
+      "wy"
+    ],
+    "dist_files": {
+      "measles_direct.parquet": {
+        "sources": [
+          "ak",
+          "al",
+          "ar",
+          "az",
+          "ca",
+          "co",
+          "ct",
+          "de",
+          "fl",
+          "ga",
+          "hi",
+          "ia",
+          "id",
+          "il",
+          "in",
+          "ks",
+          "ky",
+          "la",
+          "ma",
+          "md",
+          "me",
+          "mi",
+          "mn",
+          "mo",
+          "mt",
+          "nc",
+          "nd",
+          "ne",
+          "nj",
+          "nm",
+          "nv",
+          "ny",
+          "nyc",
+          "oh",
+          "or",
+          "pa",
+          "ri",
+          "sc",
+          "sd",
+          "tn",
+          "tx",
+          "ut",
+          "va",
+          "vt",
+          "wa",
+          "wi",
+          "wv",
+          "wy"
+        ],
+        "source_files": [
+          "ak/standard/data_age.csv.gz",
+          "ak/standard/data_county.csv.gz",
+          "ak/standard/data_state.csv.gz",
+          "al/standard/data_age.csv.gz",
+          "al/standard/data_state.csv.gz",
+          "ar/standard/data_state.csv.gz",
+          "az/standard/data_age.csv.gz",
+          "az/standard/data_state.csv.gz",
+          "ca/standard/data_age.csv.gz",
+          "ca/standard/data_state.csv.gz",
+          "co/standard/data_age.csv.gz",
+          "co/standard/data_county.csv.gz",
+          "co/standard/data_state.csv.gz",
+          "ct/standard/data_state.csv.gz",
+          "de/standard/data_age.csv.gz",
+          "de/standard/data_county.csv.gz",
+          "de/standard/data_state.csv.gz",
+          "fl/standard/data_age.csv.gz",
+          "fl/standard/data_county.csv.gz",
+          "fl/standard/data_state.csv.gz",
+          "ga/standard/data_state.csv.gz",
+          "hi/standard/data_state.csv.gz",
+          "ia/standard/data_age.csv.gz",
+          "ia/standard/data_state.csv.gz",
+          "id/standard/data_age.csv.gz",
+          "id/standard/data_county.csv.gz",
+          "id/standard/data_state.csv.gz",
+          "il/standard/data_age.csv.gz",
+          "il/standard/data_county.csv.gz",
+          "il/standard/data_state.csv.gz",
+          "in/standard/data_age.csv.gz",
+          "in/standard/data_county.csv.gz",
+          "in/standard/data_state.csv.gz",
+          "ks/standard/data_age.csv.gz",
+          "ks/standard/data_county.csv.gz",
+          "ks/standard/data_state.csv.gz",
+          "ky/standard/data_age.csv.gz",
+          "ky/standard/data_county.csv.gz",
+          "ky/standard/data_state.csv.gz",
+          "la/standard/data_state.csv.gz",
+          "ma/standard/data_age.csv.gz",
+          "ma/standard/data_state.csv.gz",
+          "md/standard/data_state.csv.gz",
+          "me/standard/data_county.csv.gz",
+          "me/standard/data_state.csv.gz",
+          "mi/standard/data_age.csv.gz",
+          "mi/standard/data_county.csv.gz",
+          "mi/standard/data_state.csv.gz",
+          "mn/standard/data_county.csv.gz",
+          "mn/standard/data_state.csv.gz",
+          "mo/standard/data_county.csv.gz",
+          "mo/standard/data_state.csv.gz",
+          "mt/standard/data_age.csv.gz",
+          "mt/standard/data_county.csv.gz",
+          "mt/standard/data_state.csv.gz",
+          "nc/standard/data_age.csv.gz",
+          "nc/standard/data_county.csv.gz",
+          "nc/standard/data_state.csv.gz",
+          "nd/standard/data_state.csv.gz",
+          "ne/standard/data_state.csv.gz",
+          "nj/standard/data_state.csv.gz",
+          "nm/standard/data_age.csv.gz",
+          "nm/standard/data_county.csv.gz",
+          "nm/standard/data_state.csv.gz",
+          "nv/standard/data_age.csv.gz",
+          "nv/standard/data_county.csv.gz",
+          "nv/standard/data_state.csv.gz",
+          "ny/standard/data_county.csv.gz",
+          "ny/standard/data_state.csv.gz",
+          "nyc/standard/data_age.csv.gz",
+          "nyc/standard/data_county.csv.gz",
+          "nyc/standard/data_state.csv.gz",
+          "oh/standard/data_county.csv.gz",
+          "oh/standard/data_state.csv.gz",
+          "or/standard/data_state.csv.gz",
+          "pa/standard/data_age.csv.gz",
+          "pa/standard/data_county.csv.gz",
+          "pa/standard/data_state.csv.gz",
+          "ri/standard/data_age.csv.gz",
+          "ri/standard/data_state.csv.gz",
+          "sc/standard/data_age.csv.gz",
+          "sc/standard/data_county.csv.gz",
+          "sc/standard/data_state.csv.gz",
+          "sd/standard/data_age.csv.gz",
+          "sd/standard/data_county.csv.gz",
+          "sd/standard/data_state.csv.gz",
+          "tn/standard/data_age.csv.gz",
+          "tn/standard/data_county.csv.gz",
+          "tn/standard/data_state.csv.gz",
+          "tx/standard/data_age.csv.gz",
+          "tx/standard/data_county.csv.gz",
+          "tx/standard/data_state.csv.gz",
+          "ut/standard/data_age.csv.gz",
+          "ut/standard/data_county.csv.gz",
+          "ut/standard/data_state.csv.gz",
+          "va/standard/data_age.csv.gz",
+          "va/standard/data_county.csv.gz",
+          "va/standard/data_state.csv.gz",
+          "vt/standard/data_county.csv.gz",
+          "vt/standard/data_state.csv.gz",
+          "wa/standard/data_age.csv.gz",
+          "wa/standard/data_county.csv.gz",
+          "wa/standard/data_state.csv.gz",
+          "wi/standard/data_county.csv.gz",
+          "wi/standard/data_state.csv.gz",
+          "wv/standard/data_state.csv.gz",
+          "wy/standard/data_county.csv.gz",
+          "wy/standard/data_state.csv.gz"
+        ]
+      }
+    }
+  },
+  "_sources": {
+    "alaska_measles": {
+      "name": "Alaska Department of Health / Bristol Bay Area Health Corporation \u2014 Measles Surveillance",
+      "url": "https://bbahc.org/index.asp?SEC=8A76256B-9F25-49CE-9907-4F2256459D71&DE=D5F67A87-7811-4E5A-AFB6-B842E843FD6B",
+      "organization": "Alaska Department of Health / Bristol Bay Area Health Corporation",
+      "organization_url": "https://bbahc.org/",
+      "description": "Official measles surveillance and outbreak reporting published by Alaska Department of Health / Bristol Bay Area Health Corporation.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "alabama_measles": {
+      "name": "Alabama Department of Public Health (ADPH) \u2014 Measles Surveillance",
+      "url": "https://www.alabamapublichealth.gov/blog/2025/08/nr-25.html",
+      "organization": "Alabama Department of Public Health (ADPH)",
+      "organization_url": "https://www.alabamapublichealth.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Alabama Department of Public Health (ADPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "arkansas_measles": {
+      "name": "Arkansas Department of Health (ADH) \u2014 Measles Surveillance",
+      "url": "https://healthy.arkansas.gov/programs-services/diseases-conditions/communicable-diseases/measles-rubeola/arkansas-measles-exposure-locations/",
+      "organization": "Arkansas Department of Health (ADH)",
+      "organization_url": "https://healthy.arkansas.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Arkansas Department of Health (ADH). ADH moved its measles case count table from /arkansas-measles-exposure-locations/ to /measles-case-information/.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "arizona_measles": {
+      "name": "Arizona Department of Health Services (AZDHS) \u2014 Measles Surveillance",
+      "url": "https://www.azdhs.gov/preparedness/epidemiology-disease-control/measles/index.php",
+      "organization": "Arizona Department of Health Services (AZDHS)",
+      "organization_url": "https://www.azdhs.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Arizona Department of Health Services (AZDHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "california_measles": {
+      "name": "California Department of Public Health (CDPH) \u2014 Measles Surveillance",
+      "url": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/measles.aspx",
+      "organization": "California Department of Public Health (CDPH)",
+      "organization_url": "https://www.cdph.ca.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by California Department of Public Health (CDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "cdphe_measles": {
+      "name": "Colorado Department of Public Health and Environment \u2014 2026 Measles Case Information",
+      "url": "https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information",
+      "organization": "Colorado Department of Public Health and Environment (CDPHE)",
+      "organization_url": "https://cdphe.colorado.gov/",
+      "description": "Official Colorado measles surveillance tables reporting cumulative 2026 measles cases among Colorado residents statewide, by county, by age group, and by vaccination status.",
+      "restrictions": "Public domain. State public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "connecticut_measles": {
+      "name": "Connecticut Department of Public Health (CT DPH) \u2014 Measles Surveillance",
+      "url": "https://portal.ct.gov/dph/individuals-and-families/immunizations/measles?language=en_US",
+      "organization": "Connecticut Department of Public Health (CT DPH)",
+      "organization_url": "https://portal.ct.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Connecticut Department of Public Health (CT DPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "delaware_measles": {
+      "name": "Delaware Division of Public Health \u2014 Measles Surveillance",
+      "url": "https://publichealthalerts.delaware.gov/measles/",
+      "organization": "Delaware Division of Public Health",
+      "organization_url": "https://publichealthalerts.delaware.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Delaware Division of Public Health.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "florida_measles": {
+      "name": "Florida Department of Health (FLHealthCHARTS / Merlin) \u2014 Measles Surveillance",
+      "url": "https://www.flhealthcharts.gov/ChartsReports/rdPage.aspx?rdReport=FrequencyMerlin.Frequency&FirstTime=True",
+      "organization": "Florida Department of Health (FLHealthCHARTS / Merlin)",
+      "organization_url": "https://www.flhealthcharts.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Florida Department of Health (FLHealthCHARTS / Merlin).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "georgia_measles": {
+      "name": "Georgia Department of Public Health (GDPH) \u2014 Measles Surveillance",
+      "url": "https://dph.georgia.gov/epidemiology/acute-disease-epidemiology/vaccine-preventable-diseases/measles",
+      "organization": "Georgia Department of Public Health (GDPH)",
+      "organization_url": "https://dph.georgia.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Georgia Department of Public Health (GDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "hawaii_measles": {
+      "name": "Hawaii State Department of Health \u2014 Measles Surveillance",
+      "url": "https://health.hawaii.gov/docd/disease_listing/measles/",
+      "organization": "Hawaii State Department of Health",
+      "organization_url": "https://health.hawaii.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Hawaii State Department of Health. Hawaii DOH's measles listing currently provides national situation updates without publishing a statewide Hawaii case count table (recorded as NA unless a Hawaii-specific count is posted).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "iowa_measles": {
+      "name": "Iowa Department of Health and Human Services (Iowa HHS) \u2014 Measles Surveillance",
+      "url": "https://hhs.iowa.gov/center-acute-disease-epidemiology/disease-information",
+      "organization": "Iowa Department of Health and Human Services (Iowa HHS)",
+      "organization_url": "https://hhs.iowa.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Iowa Department of Health and Human Services (Iowa HHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "idaho_measles": {
+      "name": "Idaho Department of Health and Welfare \u2014 Measles Surveillance",
+      "url": "https://public.tableau.com/app/profile/idaho.division.of.public.health/viz/TrackingIdahoMeasles/StatewideSummary?publish=yes",
+      "organization": "Idaho Department of Health and Welfare",
+      "organization_url": "https://healthandwelfare.idaho.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Idaho Department of Health and Welfare.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "illinois_measles": {
+      "name": "Illinois Department of Public Health (IDPH) \u2014 Measles Surveillance",
+      "url": "https://dph.illinois.gov/topics-services/diseases-and-conditions/measles.html",
+      "organization": "Illinois Department of Public Health (IDPH)",
+      "organization_url": "https://dph.illinois.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Illinois Department of Public Health (IDPH). IDPH reports total cases and percentage by age group; age counts are computed as round(total * pct / 100), matching PopHIVE measles_age_cdc2 conventions.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "indiana_measles": {
+      "name": "Indiana Department of Health (IDOH) \u2014 Measles Surveillance",
+      "url": "https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/",
+      "organization": "Indiana Department of Health (IDOH)",
+      "organization_url": "https://www.in.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Indiana Department of Health (IDOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "kansas_measles": {
+      "name": "Kansas Department of Health and Environment (KDHE) \u2014 Measles Surveillance",
+      "url": "https://www.kdhe.ks.gov/2314/Measles-Data",
+      "organization": "Kansas Department of Health and Environment (KDHE)",
+      "organization_url": "https://www.kdhe.ks.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "kentucky_measles": {
+      "name": "Kentucky Department for Public Health (KDPH) \u2014 Measles Surveillance",
+      "url": "https://dashboard.chfs.ky.gov/views/MeaslesDashboard/MeaslesDashboard?%3Aembed=y&%3AisGuestRedirectFromVizportal=y",
+      "organization": "Kentucky Department for Public Health (KDPH)",
+      "organization_url": "https://www.chfs.ky.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "louisiana_measles": {
+      "name": "Louisiana Department of Health (LDH) \u2014 Measles Surveillance",
+      "url": "https://ldh.la.gov/page/measles",
+      "organization": "Louisiana Department of Health (LDH)",
+      "organization_url": "https://ldh.la.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Louisiana Department of Health (LDH). LDH's measles page is currently an informational resource without an embedded case table (value is NA unless a numeric Louisiana case count is published on the page).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "massachusetts_measles": {
+      "name": "Massachusetts Department of Public Health (MDPH) \u2014 Measles Surveillance",
+      "url": "https://www.mass.gov/news/state-public-health-officials-announce-first-two-confirmed-measles-cases-in-massachusetts-this-year",
+      "organization": "Massachusetts Department of Public Health (MDPH)",
+      "organization_url": "https://www.mass.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Massachusetts Department of Public Health (MDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "maryland_measles": {
+      "name": "Maryland Department of Health (MDH) \u2014 Measles Surveillance",
+      "url": "https://health.maryland.gov/phpa/OIDEOR/IMMUN/Pages/Measles.aspx",
+      "organization": "Maryland Department of Health (MDH)",
+      "organization_url": "https://health.maryland.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Maryland Department of Health (MDH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "maine_measles": {
+      "name": "Maine Center for Disease Control and Prevention \u2014 Measles Surveillance",
+      "url": "https://www.maine.gov/dhhs/mecdc/diseases-conditions/infectious-diseases/rash-illness/measles",
+      "organization": "Maine Center for Disease Control and Prevention",
+      "organization_url": "https://www.maine.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Maine Center for Disease Control and Prevention.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "michigan_measles": {
+      "name": "Michigan Department of Health and Human Services (MDHHS) \u2014 Measles Surveillance",
+      "url": "https://www.michigan.gov/mdhhs/adult-child-serv/childrenfamilies/immunizations/measlesupdates",
+      "organization": "Michigan Department of Health and Human Services (MDHHS)",
+      "organization_url": "https://www.michigan.gov/mdhhs",
+      "description": "Official measles surveillance and outbreak reporting published by Michigan Department of Health and Human Services (MDHHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "minnesota_measles": {
+      "name": "Minnesota Department of Health (MDH) \u2014 Measles Surveillance",
+      "url": "https://www.health.state.mn.us/diseases/measles/stats.html",
+      "organization": "Minnesota Department of Health (MDH)",
+      "organization_url": "https://www.health.state.mn.us/",
+      "description": "Official measles surveillance and outbreak reporting published by Minnesota Department of Health (MDH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "missouri_measles": {
+      "name": "Missouri Department of Health and Senior Services (DHSS) \u2014 Measles Surveillance",
+      "url": "https://health.mo.gov/living/healthcondiseases/communicable/measles/",
+      "organization": "Missouri Department of Health and Senior Services (DHSS)",
+      "organization_url": "https://health.mo.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Missouri Department of Health and Senior Services (DHSS). Multi-jurisdiction municipal health departments (e.g., Kansas City, Columbia/Boone, Springfield/Greene) are mapped to their primary county FIPS (29095, 29019, 29077) and summed where both city and county report cases.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "montana_measles": {
+      "name": "Montana Department of Public Health and Human Services (DPHHS) \u2014 Measles Surveillance",
+      "url": "https://dphhs.mt.gov/InteractiveDashboards/Health/MeaslesCases",
+      "organization": "Montana Department of Public Health and Human Services (DPHHS)",
+      "organization_url": "https://dphhs.mt.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Montana Department of Public Health and Human Services (DPHHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "north_carolina_measles": {
+      "name": "North Carolina Department of Health and Human Services (NCDHHS) \u2014 Measles Surveillance",
+      "url": "https://www.dph.ncdhhs.gov/programs/epidemiology/communicable-disease/infectious-respiratory-diseases/measles-rubeola/measles-cases-and-outbreaks-north-carolina",
+      "organization": "North Carolina Department of Health and Human Services (NCDHHS)",
+      "organization_url": "https://www.dph.ncdhhs.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by North Carolina Department of Health and Human Services (NCDHHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "north_dakota_measles": {
+      "name": "North Dakota Health and Human Services (NDHHS) \u2014 Measles Surveillance",
+      "url": "https://www.hhs.nd.gov/immunizations/measles",
+      "organization": "North Dakota Health and Human Services (NDHHS)",
+      "organization_url": "https://www.hhs.nd.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by North Dakota Health and Human Services (NDHHS). NDHHS retired its 2025 Power BI Publish-to-Web key (UnableToFindKeyInDBorCacheException) and currently reports update dates and active exposure status on hhs.nd.gov/immunizations/measles.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "nebraska_measles": {
+      "name": "Nebraska Department of Health and Human Services (DHHS) \u2014 Measles Surveillance",
+      "url": "https://dhhs.ne.gov/Pages/Measles.aspx",
+      "organization": "Nebraska Department of Health and Human Services (DHHS)",
+      "organization_url": "https://dhhs.ne.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Nebraska Department of Health and Human Services (DHHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "new_jersey_measles": {
+      "name": "New Jersey Department of Health (NJDOH) \u2014 Measles Surveillance",
+      "url": "https://www.nj.gov/health/measles/",
+      "organization": "New Jersey Department of Health (NJDOH)",
+      "organization_url": "https://www.nj.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by New Jersey Department of Health (NJDOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "new_mexico_measles": {
+      "name": "New Mexico Department of Health (NMDOH) \u2014 Measles Surveillance",
+      "url": "https://www.nmhealth.org/about/erd/ideb/mog/",
+      "organization": "New Mexico Department of Health (NMDOH)",
+      "organization_url": "https://www.nmhealth.org/",
+      "description": "Official measles surveillance and outbreak reporting published by New Mexico Department of Health (NMDOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "nevada_measles": {
+      "name": "Nevada Department of Health and Human Services \u2014 Measles Surveillance",
+      "url": "https://nvose.org/data-statistics/",
+      "organization": "Nevada Department of Health and Human Services",
+      "organization_url": "https://nvose.org/",
+      "description": "Official measles surveillance and outbreak reporting published by Nevada Department of Health and Human Services.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "new_york_measles": {
+      "name": "New York State Department of Health (NYSDOH) \u2014 Measles Surveillance",
+      "url": "https://www.health.ny.gov/diseases/communicable/measles/data.htm",
+      "organization": "New York State Department of Health (NYSDOH)",
+      "organization_url": "https://www.health.ny.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by New York State Department of Health (NYSDOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "new_york_city_measles": {
+      "name": "New York City Department of Health and Mental Hygiene (NYC DOHMH) \u2014 Measles Surveillance",
+      "url": "https://www.nyc.gov/site/doh/health/health-topics/measles.page",
+      "organization": "New York City Department of Health and Mental Hygiene (NYC DOHMH)",
+      "organization_url": "https://www.nyc.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by New York City Department of Health and Mental Hygiene (NYC DOHMH). Citywide NYC rows use Census place FIPS 3651000; borough-level rows in data_county.csv.gz use 5-digit NY county FIPS (36005, 36047, 36061, 36081, 36085) aggregated from NYC DOHMH's embedded Datawrapper dataset.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "ohio_measles": {
+      "name": "Ohio Department of Health (ODH) \u2014 Measles Surveillance",
+      "url": "https://data.ohio.gov/wps/portal/gov/data/view/summary-of-infectious-diseases-in-ohio?visualize=true",
+      "organization": "Ohio Department of Health (ODH)",
+      "organization_url": "https://odh.ohio.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Ohio Department of Health (ODH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "oregon_measles": {
+      "name": "Oregon Health Authority (OHA) \u2014 Measles Surveillance",
+      "url": "https://www.oregon.gov/oha/PH/DISEASESCONDITIONS/DISEASESAZ/Pages/measles.aspx?utm_medium=email&utm_source=govdelivery",
+      "organization": "Oregon Health Authority (OHA)",
+      "organization_url": "https://www.oregon.gov/oha/",
+      "description": "Official measles surveillance and outbreak reporting published by Oregon Health Authority (OHA).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "pennsylvania_measles": {
+      "name": "Pennsylvania Department of Health (PA DOH) \u2014 Measles Surveillance",
+      "url": "https://www.pa.gov/agencies/health/diseases-conditions/infectious-disease/measles",
+      "organization": "Pennsylvania Department of Health (PA DOH)",
+      "organization_url": "https://www.pa.gov/agencies/health",
+      "description": "Official measles surveillance and outbreak reporting published by Pennsylvania Department of Health (PA DOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "rhode_island_measles": {
+      "name": "Rhode Island Department of Health (RIDOH) \u2014 Measles Surveillance",
+      "url": "https://www.ri.gov/press/view/48669",
+      "organization": "Rhode Island Department of Health (RIDOH)",
+      "organization_url": "https://www.ri.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Rhode Island Department of Health (RIDOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "south_carolina_measles": {
+      "name": "South Carolina Department of Public Health (SCDPH) \u2014 Measles Surveillance",
+      "url": "https://dph.sc.gov/diseases-conditions/infectious-diseases/measles-rubeola/2025-measles-outbreak",
+      "organization": "South Carolina Department of Public Health (SCDPH)",
+      "organization_url": "https://dph.sc.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by South Carolina Department of Public Health (SCDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "south_dakota_measles": {
+      "name": "South Dakota Department of Health (SD DOH) \u2014 Measles Surveillance",
+      "url": "https://doh.sd.gov/diseases/measles/",
+      "organization": "South Dakota Department of Health (SD DOH)",
+      "organization_url": "https://doh.sd.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by South Dakota Department of Health (SD DOH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "tennessee_measles": {
+      "name": "Tennessee Department of Health (TDH) \u2014 Measles Surveillance",
+      "url": "https://www.tn.gov/health/rpd/measles.html",
+      "organization": "Tennessee Department of Health (TDH)",
+      "organization_url": "https://www.tn.gov/health",
+      "description": "Official measles surveillance and outbreak reporting published by Tennessee Department of Health (TDH). TDH reports substate cases across 12 Tennessee Public Health Regions, which are mapped to their primary county FIPS following PopHIVE's multi-county health district convention.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "texas_measles": {
+      "name": "Texas Department of State Health Services (TX DSHS) \u2014 Measles Surveillance",
+      "url": "https://www.dshs.texas.gov/vaccine-preventable-diseases/vaccine-preventable-disease-conditions/measles-rubeola/measles-rubeola/measles-rubeola-data",
+      "organization": "Texas Department of State Health Services (TX DSHS)",
+      "organization_url": "https://www.dshs.texas.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Texas Department of State Health Services (TX DSHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "utah_measles": {
+      "name": "Utah Department of Health and Human Services (Utah DHHS) \u2014 Measles Surveillance",
+      "url": "https://epi.utah.gov/measles-response/",
+      "organization": "Utah Department of Health and Human Services (Utah DHHS)",
+      "organization_url": "https://epi.utah.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Utah Department of Health and Human Services (Utah DHHS). Utah reports substate cases across 13 Local Health Departments; multi-county health districts are mapped to their primary county FIPS following PopHIVE's measles_jhu convention.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "virginia_measles": {
+      "name": "Virginia Department of Health (VDH) \u2014 Measles Surveillance",
+      "url": "https://www.vdh.virginia.gov/measles/",
+      "organization": "Virginia Department of Health (VDH)",
+      "organization_url": "https://www.vdh.virginia.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Virginia Department of Health (VDH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "vermont_measles": {
+      "name": "Vermont Department of Health \u2014 Measles Surveillance",
+      "url": "https://www.healthvermont.gov/media/current-news-releases/vermont-department-health-confirms-measles-cases-orleans-county",
+      "organization": "Vermont Department of Health",
+      "organization_url": "https://www.healthvermont.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Vermont Department of Health.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "washington_measles": {
+      "name": "Washington State Department of Health (WA DOH) \u2014 Measles Surveillance",
+      "url": "https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state-2025",
+      "organization": "Washington State Department of Health (WA DOH)",
+      "organization_url": "https://doh.wa.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Washington State Department of Health (WA DOH). WA DOH migrated /measles-cases-washington-state-2025 to /measles-cases-washington-state.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "wisconsin_measles": {
+      "name": "Wisconsin Department of Health Services (WI DHS) \u2014 Measles Surveillance",
+      "url": "https://www.dhs.wisconsin.gov/immunization/measles.htm",
+      "organization": "Wisconsin Department of Health Services (WI DHS)",
+      "organization_url": "https://www.dhs.wisconsin.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "west_virginia_measles": {
+      "name": "West Virginia Department of Health \u2014 Measles Surveillance",
+      "url": "https://health.wv.gov/",
+      "organization": "West Virginia Department of Health",
+      "organization_url": "https://health.wv.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by West Virginia Department of Health. Registry URL points to the WV Department of Health homepage (https://health.wv.gov/), which does not currently host a dedicated measles case table (value is NA unless a measles count is posted).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    },
+    "wyoming_measles": {
+      "name": "Wyoming Department of Health (WDH) \u2014 Measles Surveillance",
+      "url": "https://health.wyo.gov/publichealth/infectious-disease-epidemiology-unit/disease/measles/",
+      "organization": "Wyoming Department of Health (WDH)",
+      "organization_url": "https://health.wyo.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Wyoming Department of Health (WDH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  }
+}

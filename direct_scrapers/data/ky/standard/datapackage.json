@@ -1,0 +1,467 @@
+{
+  "name": "ky",
+  "title": "Ky",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 110,
+      "encoding": "ISO-8859-1",
+      "md5": "170fb3c3d9f6a19eb4b5920854959f71",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.610018",
+      "last_modified": "2026-12-11 17:07:10.60902",
+      "vintage": {},
+      "row_count": 3,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 21,
+            "sd": 0,
+            "min": 21,
+            "max": 21
+          },
+          {
+            "name": "time",
+            "duplicates": 2,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 3
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Kentucky.",
+              "long_description": "Age group stratification as published by Kentucky Department for Public Health (KDPH).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "<5 years": 1,
+              "18+ years": 1,
+              "5-17 years": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Kentucky",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Kentucky from Kentucky Department for Public Health (KDPH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 100.666667,
+            "sd": 50.063293,
+            "min": 45,
+            "max": 142
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 2,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 162,
+      "encoding": "ISO-8859-1",
+      "md5": "81eb99e7bf1297c03b9d04dd1c1b7d01",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.61301",
+      "last_modified": "2026-12-11 17:07:10.612013",
+      "vintage": {},
+      "row_count": 17,
+      "entity_count": 17,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 21118.764706,
+            "sd": 82.464787,
+            "min": 21003,
+            "max": 21229
+          },
+          {
+            "name": "time",
+            "duplicates": 16,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 17
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 5,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Kentucky",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Kentucky from Kentucky Department for Public Health (KDPH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 17.764706,
+            "sd": 23.615486,
+            "min": 1,
+            "max": 81
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 16,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 17
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 136,
+      "encoding": "ISO-8859-1",
+      "md5": "6776f9c7482f01c399fbdd97c4ece35e",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.616001",
+      "last_modified": "2026-12-11 17:07:10.615005",
+      "vintage": {},
+      "row_count": 16,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 15,
+            "info": [],
+            "time_range": [0, 15],
+            "type": "integer",
+            "missing": 0,
+            "mean": 21,
+            "sd": 0,
+            "min": 21,
+            "max": 21
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 15],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2011-12-31": 1,
+              "2012-12-31": 1,
+              "2013-12-31": 1,
+              "2014-12-31": 1,
+              "2015-12-31": 1,
+              "2016-12-31": 1,
+              "2017-12-31": 1,
+              "2018-12-31": 1,
+              "2019-12-31": 1,
+              "2020-12-31": 1,
+              "2021-12-31": 1,
+              "2022-12-31": 1,
+              "2023-12-31": 1,
+              "2024-12-31": 1,
+              "2025-12-31": 1,
+              "2026-12-11": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 12,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Kentucky",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Kentucky from Kentucky Department for Public Health (KDPH).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "integer",
+            "missing": 0,
+            "mean": 19.9375,
+            "sd": 75.286536,
+            "min": 0,
+            "max": 302
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 15,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kentucky_measles"
+                }
+              ]
+            },
+            "time_range": [0, 15],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-11": 16
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Kentucky",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Kentucky from Kentucky Department for Public Health (KDPH).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "kentucky_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "kentucky_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Kentucky.",
+      "long_description": "Age group stratification as published by Kentucky Department for Public Health (KDPH).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "kentucky_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "kentucky_measles": {
+        "name": "Kentucky Department for Public Health (KDPH) — Measles Surveillance",
+        "url": "https://dashboard.chfs.ky.gov/views/MeaslesDashboard/MeaslesDashboard?%3Aembed=y&%3AisGuestRedirectFromVizportal=y",
+        "organization": "Kentucky Department for Public Health (KDPH)",
+        "organization_url": "https://www.chfs.ky.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Kentucky from Kentucky Department for Public Health (KDPH).",
+      "search_terms": [
+        "Measles",
+        "Kentucky"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Annual and current-year confirmed measles cases in Kentucky from KDPH Tableau dashboard",
+        "data_age.csv.gz": "Kentucky current-year confirmed measles cases by age group (<5, 5-17, 18+ years)",
+        "data_county.csv.gz": "Kentucky current-year confirmed measles cases by county"
+      },
+      "id": "_catalog"
+    }
+  }
+}

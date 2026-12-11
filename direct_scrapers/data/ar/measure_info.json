@@ -1,0 +1,61 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Arkansas",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Arkansas from Arkansas Department of Health (ADH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Arkansas Department of Health (ADH). ADH moved its measles case count table from /arkansas-measles-exposure-locations/ to /measles-case-information/.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "arkansas_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "arkansas_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "arkansas_measles": {
+      "name": "Arkansas Department of Health (ADH) \u2014 Measles Surveillance",
+      "url": "https://healthy.arkansas.gov/programs-services/diseases-conditions/communicable-diseases/measles-rubeola/arkansas-measles-exposure-locations/",
+      "organization": "Arkansas Department of Health (ADH)",
+      "organization_url": "https://healthy.arkansas.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Arkansas Department of Health (ADH). ADH moved its measles case count table from /arkansas-measles-exposure-locations/ to /measles-case-information/.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Arkansas from Arkansas Department of Health (ADH).",
+    "search_terms": [
+      "Measles",
+      "Arkansas"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Statewide measles cases in Arkansas (confirmed + probable total)"
+    }
+  }
+}

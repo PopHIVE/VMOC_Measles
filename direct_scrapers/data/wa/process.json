@@ -1,0 +1,33 @@
+{
+  "name": "wa",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:30:28",
+      "run_time": 2.75,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:30:28",
+  "check_results": {
+    "data/wa/standard/data_age.csv.gz": [],
+    "data/wa/standard/data_county.csv.gz": [],
+    "data/wa/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "3af955e1895dd99172a469338353311c"
+  },
+  "standard_state": {
+    "./data/wa/measure_info.json": "113b9c79b64aa3f92a235e80e4dad866",
+    "./data/wa/standard/data_age.csv.gz": "6619fc84e5bce8f936219208b18b7a6a",
+    "./data/wa/standard/data_county.csv.gz": "cddc56ae9edff70805bb87fba69771a1",
+    "./data/wa/standard/data_state.csv.gz": "15ed1b2c7cba02066e6779d448d79e0d"
+  }
+}

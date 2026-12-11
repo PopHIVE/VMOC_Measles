@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Alaska",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Alaska from Alaska Department of Health / Bristol Bay Area Health Corporation.",
+    "long_description": "Official measles surveillance and outbreak reporting published by Alaska Department of Health / Bristol Bay Area Health Corporation.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "alaska_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "alaska_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Alaska.",
+    "long_description": "Age group stratification as published by Alaska Department of Health / Bristol Bay Area Health Corporation.",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "alaska_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "alaska_measles": {
+      "name": "Alaska Department of Health / Bristol Bay Area Health Corporation \u2014 Measles Surveillance",
+      "url": "https://bbahc.org/index.asp?SEC=8A76256B-9F25-49CE-9907-4F2256459D71&DE=D5F67A87-7811-4E5A-AFB6-B842E843FD6B",
+      "organization": "Alaska Department of Health / Bristol Bay Area Health Corporation",
+      "organization_url": "https://bbahc.org/",
+      "description": "Official measles surveillance and outbreak reporting published by Alaska Department of Health / Bristol Bay Area Health Corporation.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Alaska from Alaska Department of Health / Bristol Bay Area Health Corporation.",
+    "search_terms": [
+      "Measles",
+      "Alaska"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Statewide measles cases in Alaska",
+      "data_age.csv.gz": "Alaska measles cases by age category",
+      "data_county.csv.gz": "Alaska measles cases by borough/municipality"
+    }
+  }
+}

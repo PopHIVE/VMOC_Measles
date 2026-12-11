@@ -1,0 +1,29 @@
+{
+  "name": "ne",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:30:11",
+      "run_time": 1,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:30:11",
+  "check_results": {
+    "data/ne/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "f04653a07ef0dc8c503a83a9b89e2905"
+  },
+  "standard_state": {
+    "./data/ne/measure_info.json": "e5a0d39f455ae25578a1c51525b2d0cf",
+    "./data/ne/standard/data_state.csv.gz": "c6c026dafaae4e5e394e398cb401dd11"
+  }
+}

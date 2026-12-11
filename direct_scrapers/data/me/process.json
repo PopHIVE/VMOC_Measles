@@ -1,0 +1,31 @@
+{
+  "name": "me",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:56",
+      "run_time": 0.58,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:29:57",
+  "check_results": {
+    "data/me/standard/data_county.csv.gz": [],
+    "data/me/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "75ee534171faf41d6f6ecf4530ff4988"
+  },
+  "standard_state": {
+    "./data/me/measure_info.json": "2701f72ef117ff22afa452b9bbc20b5a",
+    "./data/me/standard/data_county.csv.gz": "45801f3ad4a0d9210fb55eb76f138e79",
+    "./data/me/standard/data_state.csv.gz": "426b74a825f440915a91f44665db2761"
+  }
+}

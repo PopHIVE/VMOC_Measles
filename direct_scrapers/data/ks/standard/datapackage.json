@@ -1,0 +1,461 @@
+{
+  "name": "ks",
+  "title": "Ks",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 149,
+      "encoding": "ISO-8859-1",
+      "md5": "8b24d43d9bb79bfe140e805a5c19ab02",
+      "format": "csv",
+      "name": "data_age.csv",
+      "filename": "data_age.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.576555",
+      "last_modified": "2026-12-11 17:07:10.576555",
+      "vintage": {},
+      "row_count": 12,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 11,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 20,
+            "sd": 0,
+            "min": 20,
+            "max": 20
+          },
+          {
+            "name": "time",
+            "duplicates": 11,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-04-02": 12
+            }
+          },
+          {
+            "name": "age",
+            "duplicates": 0,
+            "info": {
+              "id": "age",
+              "short_name": "Age Group",
+              "long_name": "Age Group Stratification for Measles Cases",
+              "category": "infectious_disease",
+              "short_description": "Reported age group category for measles cases in Kansas.",
+              "long_description": "Age group stratification as published by Kansas Department of Health and Environment (KDHE).",
+              "measure_type": "Category",
+              "unit": "Category",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "0-4": 1,
+              "11-13": 1,
+              "14-17": 1,
+              "18-24": 1,
+              "25-34": 1,
+              "35-44": 1,
+              "45-54": 1,
+              "5-10": 1,
+              "55-64": 1,
+              "65-74": 1,
+              "75-84": 1,
+              "85+": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 3,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Kansas",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Kansas from Kansas Department of Health and Environment (KDHE).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 7.583333,
+            "sd": 11.236777,
+            "min": 0,
+            "max": 38
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 11,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-04-02": 12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 141,
+      "encoding": "ISO-8859-1",
+      "md5": "17ae4c348f3b3347e8e59ed9e70ebb35",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.582062",
+      "last_modified": "2026-12-11 17:07:10.581066",
+      "vintage": {},
+      "row_count": 13,
+      "entity_count": 13,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 20123.153846,
+            "sd": 54.750717,
+            "min": 20055,
+            "max": 20209
+          },
+          {
+            "name": "time",
+            "duplicates": 12,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-04-02": 13
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 7,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Kansas",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Kansas from Kansas Department of Health and Environment (KDHE).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 8,
+            "mean": 14.2,
+            "sd": 9.731393,
+            "min": 6,
+            "max": 29
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 12,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-04-02": 13
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 76,
+      "encoding": "ISO-8859-1",
+      "md5": "c89531e7c0fbb1ec6898767d367d01c7",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:10.585054",
+      "last_modified": "2026-12-11 17:07:10.584057",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 20,
+            "sd": "NA",
+            "min": 20,
+            "max": 20
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-04-02": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Kansas",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Kansas from Kansas Department of Health and Environment (KDHE).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 91,
+            "sd": "NA",
+            "min": 91,
+            "max": 91
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "kansas_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-04-02": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Kansas",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Kansas from Kansas Department of Health and Environment (KDHE).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "kansas_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "kansas_measles"
+        }
+      ],
+      "citations": []
+    },
+    "age": {
+      "id": "age",
+      "short_name": "Age Group",
+      "long_name": "Age Group Stratification for Measles Cases",
+      "category": "infectious_disease",
+      "short_description": "Reported age group category for measles cases in Kansas.",
+      "long_description": "Age group stratification as published by Kansas Department of Health and Environment (KDHE).",
+      "measure_type": "Category",
+      "unit": "Category",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "kansas_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "kansas_measles": {
+        "name": "Kansas Department of Health and Environment (KDHE) — Measles Surveillance",
+        "url": "https://www.kdhe.ks.gov/2314/Measles-Data",
+        "organization": "Kansas Department of Health and Environment (KDHE)",
+        "organization_url": "https://www.kdhe.ks.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Kansas Department of Health and Environment (KDHE). KDHE suppresses county-level counts between 1 and 5 ('1-5'); suppressed cells are stored as NA in data_county.csv.gz.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Kansas from Kansas Department of Health and Environment (KDHE).",
+      "search_terms": [
+        "Measles",
+        "Kansas"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide confirmed measles cases in Kansas from KDHE Tableau dashboard",
+        "data_age.csv.gz": "Kansas confirmed measles cases by age group",
+        "data_county.csv.gz": "Kansas confirmed measles cases by county (counts of 1-5 are suppressed by KDHE as NA)"
+      },
+      "id": "_catalog"
+    }
+  }
+}

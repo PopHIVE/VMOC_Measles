@@ -1,0 +1,33 @@
+{
+  "name": "nv",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 13:01:03",
+      "run_time": 6.35,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 13:07:42",
+  "check_results": {
+    "data/nv/standard/data_age.csv.gz": [],
+    "data/nv/standard/data_county.csv.gz": [],
+    "data/nv/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "a83f8e6161f0d65119bcf806a42e9efd"
+  },
+  "standard_state": {
+    "./data/nv/measure_info.json": "9853fed9bc3135ac9966c52a0f81721b",
+    "./data/nv/standard/data_age.csv.gz": "28aca76948ee787589c7077752c4477d",
+    "./data/nv/standard/data_county.csv.gz": "e092a91acb2a5bc97adc65a3a33ce684",
+    "./data/nv/standard/data_state.csv.gz": "450cdc45d4fcfee94a641f162d1969a7"
+  }
+}

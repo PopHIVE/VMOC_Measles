@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Tennessee",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Tennessee from Tennessee Department of Health (TDH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Tennessee Department of Health (TDH). TDH reports substate cases across 12 Tennessee Public Health Regions, which are mapped to their primary county FIPS following PopHIVE's multi-county health district convention.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "tennessee_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "tennessee_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Tennessee.",
+    "long_description": "Age group stratification as published by Tennessee Department of Health (TDH).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "tennessee_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "tennessee_measles": {
+      "name": "Tennessee Department of Health (TDH) \u2014 Measles Surveillance",
+      "url": "https://www.tn.gov/health/rpd/measles.html",
+      "organization": "Tennessee Department of Health (TDH)",
+      "organization_url": "https://www.tn.gov/health",
+      "description": "Official measles surveillance and outbreak reporting published by Tennessee Department of Health (TDH). TDH reports substate cases across 12 Tennessee Public Health Regions, which are mapped to their primary county FIPS following PopHIVE's multi-county health district convention.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Tennessee from Tennessee Department of Health (TDH).",
+    "search_terms": [
+      "Measles",
+      "Tennessee"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Current-year confirmed measles cases in Tennessee",
+      "data_age.csv.gz": "Tennessee confirmed measles cases by age group",
+      "data_county.csv.gz": "Tennessee confirmed measles cases by Public Health Region (mapped to primary county FIPS)"
+    }
+  }
+}

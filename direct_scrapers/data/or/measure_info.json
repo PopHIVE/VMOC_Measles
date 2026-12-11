@@ -1,0 +1,61 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Oregon",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Oregon from Oregon Health Authority (OHA).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Oregon Health Authority (OHA).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "oregon_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "oregon_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "oregon_measles": {
+      "name": "Oregon Health Authority (OHA) \u2014 Measles Surveillance",
+      "url": "https://www.oregon.gov/oha/PH/DISEASESCONDITIONS/DISEASESAZ/Pages/measles.aspx?utm_medium=email&utm_source=govdelivery",
+      "organization": "Oregon Health Authority (OHA)",
+      "organization_url": "https://www.oregon.gov/oha/",
+      "description": "Official measles surveillance and outbreak reporting published by Oregon Health Authority (OHA).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Oregon from Oregon Health Authority (OHA).",
+    "search_terms": [
+      "Measles",
+      "Oregon"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Confirmed measles cases in Oregon from OHA weekly Tableau Public dashboard"
+    }
+  }
+}

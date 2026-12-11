@@ -1,0 +1,61 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in West Virginia",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in West Virginia from West Virginia Department of Health.",
+    "long_description": "Official measles surveillance and outbreak reporting published by West Virginia Department of Health. Registry URL points to the WV Department of Health homepage (https://health.wv.gov/), which does not currently host a dedicated measles case table (value is NA unless a measles count is posted).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "west_virginia_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "west_virginia_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "west_virginia_measles": {
+      "name": "West Virginia Department of Health \u2014 Measles Surveillance",
+      "url": "https://health.wv.gov/",
+      "organization": "West Virginia Department of Health",
+      "organization_url": "https://health.wv.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by West Virginia Department of Health. Registry URL points to the WV Department of Health homepage (https://health.wv.gov/), which does not currently host a dedicated measles case table (value is NA unless a measles count is posted).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in West Virginia from West Virginia Department of Health.",
+    "search_terms": [
+      "Measles",
+      "West Virginia"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "West Virginia Department of Health measles surveillance status"
+    }
+  }
+}

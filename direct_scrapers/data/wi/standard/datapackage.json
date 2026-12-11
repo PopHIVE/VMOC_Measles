@@ -1,0 +1,296 @@
+{
+  "name": "wi",
+  "title": "Wi",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 329,
+      "encoding": "ISO-8859-1",
+      "md5": "3c129830450793a2ba916429bacd9567",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.56958",
+      "last_modified": "2026-12-11 13:01:59.905479",
+      "vintage": {},
+      "row_count": 72,
+      "entity_count": 72,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 55071.097222,
+            "sd": 40.996104,
+            "min": 55001,
+            "max": 55141
+          },
+          {
+            "name": "time",
+            "duplicates": 71,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 72
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 46,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Wisconsin",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Wisconsin from Wisconsin Department of Health Services (WI DHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wisconsin_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 23.166667,
+            "sd": 53.989827,
+            "min": 0,
+            "max": 275
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 71,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wisconsin_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 72
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 78,
+      "encoding": "ISO-8859-1",
+      "md5": "7733317e7469cc974bf5240e262f8ee2",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {
+        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 17:07:11.572573",
+      "last_modified": "2026-12-11 13:01:59.657692",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 55,
+            "sd": "NA",
+            "min": 55,
+            "max": 55
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Wisconsin",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Wisconsin from Wisconsin Department of Health Services (WI DHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wisconsin_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 1668,
+            "sd": "NA",
+            "min": 1668,
+            "max": 1668
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "wisconsin_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-08": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Wisconsin",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Wisconsin from Wisconsin Department of Health Services (WI DHS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "wisconsin_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "wisconsin_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "wisconsin_measles": {
+        "name": "Wisconsin Department of Health Services (WI DHS) — Measles Surveillance",
+        "url": "https://www.dhs.wisconsin.gov/immunization/measles.htm",
+        "organization": "Wisconsin Department of Health Services (WI DHS)",
+        "organization_url": "https://www.dhs.wisconsin.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Wisconsin from Wisconsin Department of Health Services (WI DHS).",
+      "search_terms": [
+        "Measles",
+        "Wisconsin"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Year-to-date confirmed measles cases in Wisconsin from WI DHS Tableau dashboard",
+        "data_county.csv.gz": "Wisconsin year-to-date confirmed measles cases across all 72 counties"
+      },
+      "id": "_catalog"
+    }
+  }
+}

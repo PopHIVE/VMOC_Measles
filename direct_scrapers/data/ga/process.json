@@ -1,0 +1,29 @@
+{
+  "name": "ga",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:29",
+      "run_time": 0.7,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:29:30",
+  "check_results": {
+    "data/ga/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "a3bc501220608798954f341907f427c0"
+  },
+  "standard_state": {
+    "./data/ga/measure_info.json": "1ba74d7a417d7947830dc8c5f25b8c64",
+    "./data/ga/standard/data_state.csv.gz": "df7380647952a30049db0ab7c79bb84d"
+  }
+}

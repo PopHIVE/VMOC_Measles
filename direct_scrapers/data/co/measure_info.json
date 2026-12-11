@@ -1,0 +1,63 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Confirmed Measles Cases in Colorado",
+    "category": "infectious_disease",
+    "short_description": "Cumulative confirmed measles cases reported by the Colorado Department of Public Health and Environment (CDPHE).",
+    "long_description": "Cumulative confirmed measles cases among Colorado residents reported by the Colorado Department of Public Health and Environment (CDPHE), available statewide, by age group, and by county of residence.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [{ "id": "cdphe_measles" }],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases.",
+    "long_description": "Age group stratification as published by the Colorado Department of Public Health and Environment (0-4 years, 5-17 years, 18+ years).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [{ "id": "cdphe_measles" }],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted directly from the upstream state health department page or dashboard indicating when the measles case data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [{ "id": "cdphe_measles" }],
+    "citations": []
+  },
+  "_sources": {
+    "cdphe_measles": {
+      "name": "Colorado Department of Public Health and Environment — 2026 Measles Case Information",
+      "url": "https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information",
+      "organization": "Colorado Department of Public Health and Environment (CDPHE)",
+      "organization_url": "https://cdphe.colorado.gov/",
+      "description": "Official Colorado measles surveillance tables reporting cumulative 2026 measles cases among Colorado residents statewide, by county, by age group, and by vaccination status.",
+      "restrictions": "Public domain. State public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Confirmed measles cases in Colorado statewide, by age group, and by county from CDPHE.",
+    "search_terms": ["Measles", "Colorado", "CDPHE"],
+    "bucket": ["Infectious disease"],
+    "files": {
+      "data_state.csv.gz": "Statewide total measles cases in Colorado",
+      "data_age.csv.gz": "Colorado measles cases stratified by age group",
+      "data_county.csv.gz": "Colorado measles cases stratified by county"
+    }
+  }
+}

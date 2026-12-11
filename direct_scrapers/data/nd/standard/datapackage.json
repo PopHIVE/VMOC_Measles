@@ -1,0 +1,176 @@
+{
+  "name": "nd",
+  "title": "Nd",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 76,
+      "encoding": "ISO-8859-1",
+      "md5": "98ef25de4f18e44c07501ac9fe9bbea0",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:09.522633",
+      "last_modified": "2026-12-11 12:30:09.518642",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 38,
+            "sd": "NA",
+            "min": 38,
+            "max": 38
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-10-16": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in North Dakota",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in North Dakota from North Dakota Health and Human Services (NDHHS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by North Dakota Health and Human Services (NDHHS). NDHHS retired its 2025 Power BI Publish-to-Web key (UnableToFindKeyInDBorCacheException) and currently reports update dates and active exposure status on hhs.nd.gov/immunizations/measles.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "north_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 1
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "north_dakota_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-10-16": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in North Dakota",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in North Dakota from North Dakota Health and Human Services (NDHHS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by North Dakota Health and Human Services (NDHHS). NDHHS retired its 2025 Power BI Publish-to-Web key (UnableToFindKeyInDBorCacheException) and currently reports update dates and active exposure status on hhs.nd.gov/immunizations/measles.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "north_dakota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "north_dakota_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "north_dakota_measles": {
+        "name": "North Dakota Health and Human Services (NDHHS) — Measles Surveillance",
+        "url": "https://www.hhs.nd.gov/immunizations/measles",
+        "organization": "North Dakota Health and Human Services (NDHHS)",
+        "organization_url": "https://www.hhs.nd.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by North Dakota Health and Human Services (NDHHS). NDHHS retired its 2025 Power BI Publish-to-Web key (UnableToFindKeyInDBorCacheException) and currently reports update dates and active exposure status on hhs.nd.gov/immunizations/measles.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in North Dakota from North Dakota Health and Human Services (NDHHS).",
+      "search_terms": [
+        "Measles",
+        "North Dakota"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "North Dakota Health and Human Services measles surveillance status"
+      },
+      "id": "_catalog"
+    }
+  }
+}

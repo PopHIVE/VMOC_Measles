@@ -1,0 +1,286 @@
+{
+  "name": "mo",
+  "title": "Mo",
+  "licence": {
+    "url": "http://opendatacommons.org/licenses/pddl",
+    "name": "Open Data Commons Public Domain",
+    "version": "1.0",
+    "id": "odc-pddl"
+  },
+  "resources": [
+    {
+      "bytes": 142,
+      "encoding": "ISO-8859-1",
+      "md5": "06640c3482b0cd2f397b80e71afe5b3c",
+      "format": "csv",
+      "name": "data_county.csv",
+      "filename": "data_county.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 5,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:00.335962",
+      "last_modified": "2026-12-11 12:30:00.300982",
+      "vintage": {},
+      "row_count": 15,
+      "entity_count": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 29117.8,
+            "sd": 80.330745,
+            "min": 29001,
+            "max": 29229
+          },
+          {
+            "name": "time",
+            "duplicates": 14,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 15
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 9,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Missouri",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Missouri from Missouri Department of Health and Senior Services (DHSS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Missouri Department of Health and Senior Services (DHSS). Multi-jurisdiction municipal health departments (e.g., Kansas City, Columbia/Boone, Springfield/Greene) are mapped to their primary county FIPS (29095, 29019, 29077) and summed where both city and county report cases.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "missouri_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 2.933333,
+            "sd": 2.46306,
+            "min": 1,
+            "max": 9
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 14,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "missouri_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 15
+            }
+          }
+        ]
+      }
+    },
+    {
+      "bytes": 76,
+      "encoding": "ISO-8859-1",
+      "md5": "7af2f21eb7032694fbf2909abe054aaa",
+      "format": "csv",
+      "name": "data_state.csv",
+      "filename": "data_state.csv.gz",
+      "versions": {},
+      "source": [],
+      "data_format": "wide",
+      "ids": [
+        {
+          "variable": "geography"
+        }
+      ],
+      "id_length": 2,
+      "time": "time",
+      "profile": "data-resource",
+      "created": "2026-12-11 12:30:00.28702",
+      "last_modified": "2026-12-11 12:30:00.280039",
+      "vintage": {},
+      "row_count": 1,
+      "entity_count": 1,
+      "schema": {
+        "fields": [
+          {
+            "name": "geography",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 29,
+            "sd": "NA",
+            "min": 29,
+            "max": 29
+          },
+          {
+            "name": "time",
+            "duplicates": 0,
+            "info": [],
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 1
+            }
+          },
+          {
+            "name": "value",
+            "duplicates": 0,
+            "info": {
+              "id": "value",
+              "short_name": "Measles Cases",
+              "long_name": "Reported Measles Cases in Missouri",
+              "category": "infectious_disease",
+              "short_description": "Reported measles case count in Missouri from Missouri Department of Health and Senior Services (DHSS).",
+              "long_description": "Official measles surveillance and outbreak reporting published by Missouri Department of Health and Senior Services (DHSS). Multi-jurisdiction municipal health departments (e.g., Kansas City, Columbia/Boone, Springfield/Greene) are mapped to their primary county FIPS (29095, 29019, 29077) and summed where both city and county report cases.",
+              "statement": "In {location}, {value} measles cases were reported as of {time}.",
+              "measure_type": "Count",
+              "unit": "Cases",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "missouri_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "integer",
+            "missing": 0,
+            "mean": 44,
+            "sd": "NA",
+            "min": 44,
+            "max": 44
+          },
+          {
+            "name": "source_update_date",
+            "duplicates": 0,
+            "info": {
+              "id": "source_update_date",
+              "short_name": "Source Data Update Date",
+              "long_name": "Upstream Public Health Source Data Update Date",
+              "category": "infectious_disease",
+              "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "missouri_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 0,
+            "table": {
+              "2026-12-10": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "measure_info": {
+    "value": {
+      "id": "value",
+      "short_name": "Measles Cases",
+      "long_name": "Reported Measles Cases in Missouri",
+      "category": "infectious_disease",
+      "short_description": "Reported measles case count in Missouri from Missouri Department of Health and Senior Services (DHSS).",
+      "long_description": "Official measles surveillance and outbreak reporting published by Missouri Department of Health and Senior Services (DHSS). Multi-jurisdiction municipal health departments (e.g., Kansas City, Columbia/Boone, Springfield/Greene) are mapped to their primary county FIPS (29095, 29019, 29077) and summed where both city and county report cases.",
+      "statement": "In {location}, {value} measles cases were reported as of {time}.",
+      "measure_type": "Count",
+      "unit": "Cases",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "missouri_measles"
+        }
+      ],
+      "citations": []
+    },
+    "source_update_date": {
+      "id": "source_update_date",
+      "short_name": "Source Data Update Date",
+      "long_name": "Upstream Public Health Source Data Update Date",
+      "category": "infectious_disease",
+      "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "missouri_measles"
+        }
+      ],
+      "citations": []
+    },
+    "_sources": {
+      "missouri_measles": {
+        "name": "Missouri Department of Health and Senior Services (DHSS) — Measles Surveillance",
+        "url": "https://health.mo.gov/living/healthcondiseases/communicable/measles/",
+        "organization": "Missouri Department of Health and Senior Services (DHSS)",
+        "organization_url": "https://health.mo.gov/",
+        "description": "Official measles surveillance and outbreak reporting published by Missouri Department of Health and Senior Services (DHSS). Multi-jurisdiction municipal health departments (e.g., Kansas City, Columbia/Boone, Springfield/Greene) are mapped to their primary county FIPS (29095, 29019, 29077) and summed where both city and county report cases.",
+        "restrictions": "Public domain. State/local public health surveillance data.",
+        "date_accessed": 2026
+      },
+      "id": "_sources"
+    },
+    "_catalog": {
+      "summary": "Reported measles cases in Missouri from Missouri Department of Health and Senior Services (DHSS).",
+      "search_terms": [
+        "Measles",
+        "Missouri"
+      ],
+      "bucket": [
+        "Infectious disease"
+      ],
+      "files": {
+        "data_state.csv.gz": "Statewide confirmed measles cases in Missouri",
+        "data_county.csv.gz": "Missouri confirmed measles cases by county / health jurisdiction"
+      },
+      "id": "_catalog"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Kentucky",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Kentucky from Kentucky Department for Public Health (KDPH).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "kentucky_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "kentucky_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Kentucky.",
+    "long_description": "Age group stratification as published by Kentucky Department for Public Health (KDPH).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "kentucky_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "kentucky_measles": {
+      "name": "Kentucky Department for Public Health (KDPH) \u2014 Measles Surveillance",
+      "url": "https://dashboard.chfs.ky.gov/views/MeaslesDashboard/MeaslesDashboard?%3Aembed=y&%3AisGuestRedirectFromVizportal=y",
+      "organization": "Kentucky Department for Public Health (KDPH)",
+      "organization_url": "https://www.chfs.ky.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Kentucky Department for Public Health (KDPH).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Kentucky from Kentucky Department for Public Health (KDPH).",
+    "search_terms": [
+      "Measles",
+      "Kentucky"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Annual and current-year confirmed measles cases in Kentucky from KDPH Tableau dashboard",
+      "data_age.csv.gz": "Kentucky current-year confirmed measles cases by age group (<5, 5-17, 18+ years)",
+      "data_county.csv.gz": "Kentucky current-year confirmed measles cases by county"
+    }
+  }
+}

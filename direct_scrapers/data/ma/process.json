@@ -1,0 +1,31 @@
+{
+  "name": "ma",
+  "type": "source",
+  "scripts": [
+    {
+      "path": "ingest.R",
+      "manual": false,
+      "frequency": 0,
+      "last_run": "2026-12-11 12:29:53",
+      "run_time": 13.26,
+      "last_status": {
+        "log": [],
+        "success": true
+      }
+    }
+  ],
+  "checked": "2026-12-11 12:29:54",
+  "check_results": {
+    "data/ma/standard/data_age.csv.gz": [],
+    "data/ma/standard/data_state.csv.gz": []
+  },
+  "standalone": false,
+  "raw_state": {
+    "hash": "b46e70615733071af3aef96d5a6d5503"
+  },
+  "standard_state": {
+    "./data/ma/measure_info.json": "fd3c3ef5aca18fb58aff1e00ca1e56a0",
+    "./data/ma/standard/data_age.csv.gz": "348a3fd0c8d9749d89d5ca7d764cbf62",
+    "./data/ma/standard/data_state.csv.gz": "255ecb19b0d48e2d0a75235763c6a11e"
+  }
+}

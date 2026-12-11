@@ -1,0 +1,80 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Utah",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Utah from Utah Department of Health and Human Services (Utah DHHS).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Utah Department of Health and Human Services (Utah DHHS). Utah reports substate cases across 13 Local Health Departments; multi-county health districts are mapped to their primary county FIPS following PopHIVE's measles_jhu convention.",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "utah_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "utah_measles"
+      }
+    ],
+    "citations": []
+  },
+  "age": {
+    "id": "age",
+    "short_name": "Age Group",
+    "long_name": "Age Group Stratification for Measles Cases",
+    "category": "infectious_disease",
+    "short_description": "Reported age group category for measles cases in Utah.",
+    "long_description": "Age group stratification as published by Utah Department of Health and Human Services (Utah DHHS).",
+    "measure_type": "Category",
+    "unit": "Category",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "utah_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "utah_measles": {
+      "name": "Utah Department of Health and Human Services (Utah DHHS) \u2014 Measles Surveillance",
+      "url": "https://epi.utah.gov/measles-response/",
+      "organization": "Utah Department of Health and Human Services (Utah DHHS)",
+      "organization_url": "https://epi.utah.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Utah Department of Health and Human Services (Utah DHHS). Utah reports substate cases across 13 Local Health Departments; multi-county health districts are mapped to their primary county FIPS following PopHIVE's measles_jhu convention.",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Utah from Utah Department of Health and Human Services (Utah DHHS).",
+    "search_terms": [
+      "Measles",
+      "Utah"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in Utah",
+      "data_age.csv.gz": "Utah cumulative outbreak measles cases by age group (<18 vs 18+)",
+      "data_county.csv.gz": "Utah cumulative outbreak measles cases by Local Health Department (mapped to primary county FIPS)"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "value": {
+    "id": "value",
+    "short_name": "Measles Cases",
+    "long_name": "Reported Measles Cases in Wisconsin",
+    "category": "infectious_disease",
+    "short_description": "Reported measles case count in Wisconsin from Wisconsin Department of Health Services (WI DHS).",
+    "long_description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+    "statement": "In {location}, {value} measles cases were reported as of {time}.",
+    "measure_type": "Count",
+    "unit": "Cases",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "wisconsin_measles"
+      }
+    ],
+    "citations": []
+  },
+  "source_update_date": {
+    "id": "source_update_date",
+    "short_name": "Source Data Update Date",
+    "long_name": "Upstream Public Health Source Data Update Date",
+    "category": "infectious_disease",
+    "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "wisconsin_measles"
+      }
+    ],
+    "citations": []
+  },
+  "_sources": {
+    "wisconsin_measles": {
+      "name": "Wisconsin Department of Health Services (WI DHS) \u2014 Measles Surveillance",
+      "url": "https://www.dhs.wisconsin.gov/immunization/measles.htm",
+      "organization": "Wisconsin Department of Health Services (WI DHS)",
+      "organization_url": "https://www.dhs.wisconsin.gov/",
+      "description": "Official measles surveillance and outbreak reporting published by Wisconsin Department of Health Services (WI DHS).",
+      "restrictions": "Public domain. State/local public health surveillance data.",
+      "date_accessed": 2026
+    }
+  },
+  "_catalog": {
+    "summary": "Reported measles cases in Wisconsin from Wisconsin Department of Health Services (WI DHS).",
+    "search_terms": [
+      "Measles",
+      "Wisconsin"
+    ],
+    "bucket": [
+      "Infectious disease"
+    ],
+    "files": {
+      "data_state.csv.gz": "Year-to-date confirmed measles cases in Wisconsin from WI DHS Tableau dashboard",
+      "data_county.csv.gz": "Wisconsin year-to-date confirmed measles cases across all 72 counties"
+    }
+  }
+}
