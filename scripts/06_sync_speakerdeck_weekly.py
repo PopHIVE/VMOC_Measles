@@ -580,6 +580,7 @@ def main():
 
         # Extract quantitative data from the new PDF and append to all 8 tables + data_point_sources.csv
         am, us, ca, mx, sb, ww, dm = ext_quant.extract_structured_email_deck(pdf_dest, report_id, rdate)
+        ext_quant.derive_mexico_cumulative(mx)
         master_rows = build_master_rows_for_report(am, us, ca, mx, sb)
 
         # Load canonical jurisdiction URL registry for fallback attribution & extract per-row/per-slide links

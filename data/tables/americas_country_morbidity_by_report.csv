@@ -216,7 +216,7 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,Central America,Guatemala,GTM,,,,,1,,0,,,1
 2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,North America,Canada,CAN,,,,,5556,,2,,,1
 2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,North America,Mexico,MEX,,,,,7909,,26,492,,1
-2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,North America,United States,USA,,,,,2935,,206,,,1
+2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,North America,United States,USA,,,,,2935,,3,206,,1
 2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,South America,Argentina,ARG,,,,,37,,0,,,1
 2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,South America,Bolivia,BOL,,,,,595,,0,,,1
 2026-02-01,2026-02-01,2026-02-01_slideshare_286085961,South America,Brazil,BRA,,,,,38,,0,,,1
@@ -226,15 +226,15 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,0,0,44,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,Central America,Belize,BLZ,44,0,0,0,44,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,Central America,Costa Rica,CRI,1,0,0,0,1,,0,,,1
-2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,Central America,El Salvador,SLV,,,,,1,,0,,,1
+2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,Central America,El Salvador,SLV,0,,1,0,1,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,Central America,Guatemala,GTM,1,0,41,0,42,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,North America,Canada,CAN,5450,2,149,0,5599,,2,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,North America,Mexico,MEX,6432,25,2027,2,8459,,27,550,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,North America,United States,USA,2278,3,803,0,3081,,3,148,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Argentina,ARG,36,0,0,0,36,,0,,,1
-2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Bolivia,BOL,,,,,10,,0,10,,1
+2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Bolivia,BOL,597,,10,0,607,,0,10,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Brazil,BRA,38,0,0,0,38,,0,,,1
-2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Chile,CHL,,,,,1,,0,,,1
+2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Chile,CHL,0,,1,0,1,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Paraguay,PRY,49,0,0,0,49,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Peru,PER,5,0,0,0,5,,0,,,1
 2026-02-08,2026-02-08,2026-02-08_slideshare_286086027,South America,Uruguay,URY,13,0,1,0,14,,0,1,,1
@@ -424,7 +424,7 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-05-03,2026-05-03,2026-05-03_slideshare_287336251,South America,Chile,CHL,0,0,1,0,1,,0,,,1
 2026-05-03,2026-05-03,2026-05-03_slideshare_287336251,South America,Colombia,COL,0,0,6,0,6,,0,1,,1
 2026-05-03,2026-05-03,2026-05-03_slideshare_287336251,South America,Paraguay,PRY,48,0,0,0,48,,0,,,1
-2026-05-03,2026-05-03,2026-05-03_slideshare_287336251,South America,Peru,PER,5,0,126,0,69,,0,71,,1
+2026-05-03,2026-05-03,2026-05-03_slideshare_287336251,South America,Peru,PER,5,0,126,0,131,,0,71,,1
 2026-05-03,2026-05-03,2026-05-03_slideshare_287336251,South America,Uruguay,URY,12,0,2,0,14,,0,,,1
 2026-05-10,2026-05-10,2026-05-10_slideshare_287459265,Caribbean,Caribbean (unspecified PAHO),CARIB,44,0,1,0,45,,0,,,1
 2026-05-10,2026-05-10,2026-05-10_slideshare_287459265,Central America,Belize,BLZ,44,0,1,0,45,,0,1,,1
@@ -497,7 +497,7 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
 2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,Central America,El Salvador,SLV,1,0,18,0,19,,0,,,1
 2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,Central America,Guatemala,GTM,9,0,6903,22,6912,,22,132,2,1
-2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,Central America,Honduras,HND,0,0,5,0,1,,0,4,,1
+2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,Central America,Honduras,HND,0,0,5,0,5,,0,4,,1
 2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,Central America,Panama,PAN,3,0,0,0,3,,0,,,1
 2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,North America,Canada,CAN,5461,2,1068,0,6529,,2,5,,1
 2026-06-14,2026-06-14,2026-06-14_slideshare_289149928,North America,Mexico,MEX,6614,27,11665,16,18279,,43,183,2,1
@@ -647,7 +647,7 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,North America,United States,USA,2289,3,2500,0,4789,,3,,,1
 2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
 2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Bolivia,BOL,595,0,88,1,683,,1,,,1
-2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Brazil,BRA,38,0,15,0,44,,0,,,1
+2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Brazil,BRA,38,0,15,0,53,,0,,,1
 2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Chile,CHL,1,0,1,0,2,,0,,,1
 2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Colombia,COL,0,0,14,0,12,,0,,,1
 2026-08-09,2026-08-09,2026-08-09_slideshare_289197295,South America,Paraguay,PRY,50,0,0,0,49,,0,,,1
@@ -827,7 +827,7 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,North America,United States,USA,2289,3,4779,5,7068,,8,,,1
 2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Argentina,ARG,36,0,1,0,37,,0,,,1
 2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Bolivia,BOL,599,0,120,1,719,,1,,,1
-2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Brazil,BRA,38,0,52,0,87,,0,,,1
+2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Brazil,BRA,38,0,52,0,90,,0,,,1
 2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Chile,CHL,1,0,1,0,2,,0,,,1
 2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Colombia,COL,1,0,16,0,16,,0,,,1
 2026-10-25,2026-10-25,2026-10-25_email_e43b44304fdb,South America,Paraguay,PRY,50,0,0,0,50,,0,,,1
@@ -891,7 +891,7 @@ report_date,data_as_of,report_id,subregion,country,iso3,cases_2025,deaths_2025,c
 2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Belize,BLZ,44,0,19,0,63,,0,,,1
 2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Costa Rica,CRI,1,0,5,0,6,,0,,,1
 2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,El Salvador,SLV,1,0,58,0,59,,0,,,1
-2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Guatemala,GTM,9,0,43906,53,34915,,53,,,1
+2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Guatemala,GTM,9,0,34906,53,34915,,53,,,1
 2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Honduras,HND,0,0,15,0,15,,0,,,1
 2026-11-22,2026-11-22,2026-11-22_email_353f545772de,Central America,Panama,PAN,3,0,9,0,12,,0,,,1
 2026-11-22,2026-11-22,2026-11-22_email_353f545772de,North America,Canada,CAN,5462,2,1127,0,6589,,2,,,1

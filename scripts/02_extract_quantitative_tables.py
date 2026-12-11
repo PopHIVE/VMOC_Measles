@@ -22,6 +22,7 @@ import os
 import re
 import xml.etree.ElementTree as ET
 import zipfile
+from datetime import datetime
 from typing import Optional
 
 import fitz  # PyMuPDF
@@ -312,6 +313,10 @@ def extract_nums_and_deltas(rest: str) -> tuple[list[Optional[int]], list[Option
     s = re.sub(r"\b(\d{1,3})\.(\d{3})\b", r"\1,\2", s)
     # Normalize "595(+36)" -> "595 (+36)"
     s = re.sub(r"(\d)\(", r"\1 (", s)
+    # Normalize padded deltas "(+206 )" / "( +5)" -> "(+206)" so they are not read as a value column
+    s = re.sub(r"\(\s*([+\-]?\d[\d,]*)\s*\)", r"(\1)", s)
+    # Close an unclosed delta like "677 (+3 358 1035" -> "677 (+3) 358 1035"
+    s = re.sub(r"\(([+\-]\d[\d,]*)(?=\s|$)", r"(\1)", s)
     # Remove trailing asterisks/pluses attached to numbers like "5,148*+"
     s = re.sub(r"(\d)[*+]+", r"\1", s)
 
@@ -332,15 +337,56 @@ def extract_nums_and_deltas(rest: str) -> tuple[list[Optional[int]], list[Option
     return nums, deltas
 
 
+AS_OF_RE = re.compile(
+    r"(?:AS OF|Data as of|DATA CURRENT:?|through)\s*(?:\d{3,4}\s*(?:hours|hrs\.?)\s*(?:EDT|EST)?\s*(?:on|,)?\s*)?([A-Za-z]+\s+\d{1,2},?\s+202\d|\d{1,2}\s+[A-Za-z]+\.?\s+202\d|\d{1,2}/\d{1,2}/202\d)",
+    re.I,
+)
+
+
+def _parse_as_of(s: str):
+    s = re.sub(r"\s+", " ", s.replace(",", " ").replace(".", " ")).strip()
+    s = re.sub(r"\bSept\b", "Sep", s, flags=re.I)
+    for fmt in ("%m/%d/%Y", "%B %d %Y", "%b %d %Y", "%d %B %Y", "%d %b %Y"):
+        try:
+            return datetime.strptime(s, fmt).date()
+        except ValueError:
+            pass
+    return None
+
+
 def extract_as_of_date(txt: str, default_date: str) -> str:
-    m = re.search(
-        r"(?:AS OF|Data as of|DATA CURRENT:?|through)\s*(?:\d{3,4}\s*(?:hours|hrs\.?)\s*(?:EDT|EST)?\s*(?:on|,)?\s*)?([A-Za-z]+\s+\d{1,2},?\s+202\d|\d{1,2}\s+[A-Za-z]+\.?\s+202\d|\d{1,2}/\d{1,2}/202\d)",
-        txt,
-        re.I,
-    )
-    if m:
-        return m.group(1).strip()
-    return default_date
+    """Pick the slide's data-currency date.
+
+    Slides often carry several "as of" dates, e.g. the Canada outlook prints the 2025-total
+    sentence ("... as of 25 April 2026") before the current one ("As of 19 July 2026").
+    Take the latest date that is plausible for the report (not after it, not > 120 days
+    before it), correcting a stale year typo ("As of 2/1/2025" in a 2026-02-01 deck).
+    Falls back to the first match's text if no date parses, then to default_date.
+    """
+    matches = [m.group(1).strip() for m in AS_OF_RE.finditer(txt)]
+    if not matches:
+        return default_date
+    try:
+        rdate = datetime.strptime(default_date, "%Y-%m-%d").date()
+    except ValueError:
+        return matches[0]
+    best = None
+    for raw in matches:
+        d = _parse_as_of(raw)
+        if d is None:
+            continue
+        if (rdate - d).days > 300:
+            try:
+                d1 = d.replace(year=d.year + 1)
+            except ValueError:
+                d1 = None
+            if d1 and 0 <= (rdate - d1).days <= 120:
+                d, raw = d1, raw.replace(str(d.year), str(d1.year))
+        if -7 <= (rdate - d).days <= 120 and (best is None or d > best[0]):
+            best = (d, raw)
+    if best:
+        return best[1]
+    return matches[0] if all(_parse_as_of(x) is None for x in matches) else default_date
 
 
 # ==============================================================================
@@ -446,6 +492,25 @@ def parse_americas_morbidity_slide(report_id: str, rdate: str, slide_num: int, t
                 rec["deaths_cumulative"] = rec["deaths_2026"] + rec["deaths_2025"]
             rec["new_cases_reported"] = deltas[0]
             rec["new_deaths_reported"] = deltas[1]
+        elif has_2026_2025 and len(nums) in (3, 4):
+            # Blank cell(s) in the 2025 columns, e.g. "BOLIVIA 10 (+10) 0 597 (+2) 607" (DEATHS 2025 blank)
+            # or "CHILE 1 (NEW) 0 0 1" (CASES 2025 blank) or "EL SALVADOR 1 (NEW) 0 1" (both 2025 blank).
+            c26, d26, cum = nums[0], nums[1], nums[-1]
+            rec["cases_2026"] = c26
+            rec["deaths_2026"] = d26
+            rec["cases_cumulative"] = cum
+            mid = nums[2] if len(nums) == 4 else None
+            if mid is not None and c26 is not None and cum is not None and c26 + mid == cum:
+                rec["cases_2025"] = mid
+            else:
+                if mid is not None:
+                    rec["deaths_2025"] = mid
+                if c26 is not None and cum is not None and cum >= c26:
+                    rec["cases_2025"] = cum - c26
+            if rec["deaths_2026"] is not None:
+                rec["deaths_cumulative"] = rec["deaths_2026"] + (rec["deaths_2025"] or 0)
+            rec["new_cases_reported"] = deltas[0]
+            rec["new_deaths_reported"] = deltas[1]
         elif has_hosp and len(nums) >= 3:
             rec["cases_2025"] = nums[0]
             rec["cases_cumulative"] = nums[0]
@@ -473,6 +538,32 @@ def parse_americas_morbidity_slide(report_id: str, rdate: str, slide_num: int, t
 # ==============================================================================
 # 2. US ALL-STATE CASES & DEATHS PARSER (ALL 77 REPORTS)
 # ==============================================================================
+# Errata in the *published* US state tables (checked against the slide images): the printed
+# 2025-2026 total disagrees with the same row's 2026 + 2025 columns and with the adjacent weeks.
+US_STATE_SOURCE_ERRATA = [
+    # (report_id, state_abbr, field, published, corrected)
+    # UTAH 3 709 502 197: 502 + 197 = 699; series 687, 699, 703.
+    ("2026-06-28_slideshare_289149992", "UT", "cases_cumulative", 709, 699),
+    # OHIO 42 154 99 45: 99 + 45 = 144; 2026 went 67 -> 99 (+32); next week 107 / 152.
+    ("2026-08-23_slideshare_289460530", "OH", "cases_cumulative", 154, 144),
+    ("2026-08-23_slideshare_289460530", "OH", "new_cases_since_prior", 42, 32),
+    # KENTUCKY 66 181 170 14: 170 + 14 = 184 = 118 + 66; next week 184 + 27 = 211.
+    ("2026-10-18_email_0e3a7580328b", "KY", "cases_cumulative", 181, 184),
+    # NEW YORK 24 134 126 28: 126 + 28 = 154 = 130 + 24; next week 154 + 36 = 190.
+    ("2026-10-18_email_0e3a7580328b", "NY", "cases_cumulative", 134, 154),
+]
+
+
+def apply_us_state_source_errata(rows: list[dict]) -> None:
+    for rid, abbr, fld, published, corrected in US_STATE_SOURCE_ERRATA:
+        m = [r for r in rows if r["report_id"] == rid and r["state_abbr"] == abbr]
+        if len(m) != 1:
+            raise RuntimeError(f"US state erratum {rid} {abbr}: expected 1 row, got {len(m)}")
+        if m[0][fld] != published:
+            raise RuntimeError(f"US state erratum {rid} {abbr} {fld}: expected published {published}, got {m[0][fld]}")
+        m[0][fld] = corrected
+
+
 def assign_2026_us_state_cols(nums: list[int], has_prob_2026: bool, has_deaths_2026: bool, state_abbr: str) -> dict:
     """
     Assigns numeric columns on the 2026 US State table where blank PowerPoint cells are omitted.
@@ -498,6 +589,15 @@ def assign_2026_us_state_cols(nums: list[int], has_prob_2026: bool, has_deaths_2
         out["cases_2025_confirmed"] = nums[1]
         return out
     if len(nums) == 3:
+        # [CONF_25_26, CONF_2025, PROB_2025] with NEW and CONF_2026 blank,
+        # e.g. 2026-01-11 "COLORADO 35 35 1" / "OKLAHOMA 17 17 3"
+        if nums[0] == nums[1] and 0 < nums[2] < nums[1]:
+            out["new_cases"] = 0
+            out["cases_2025_2026_confirmed"] = nums[0]
+            out["cases_2026_confirmed"] = 0
+            out["cases_2025_confirmed"] = nums[1]
+            out["cases_2025_probable"] = nums[2]
+            return out
         # Either [NEW, CONF_25_26, CONF_2026] or [CONF_25_26, CONF_2026, CONF_2025]
         if abs(nums[1] + nums[2] - nums[0]) <= 1:
             out["new_cases"] = 0
@@ -756,6 +856,9 @@ def parse_canada_provinces_from_report(report_id: str, rdate: str, slides: list[
         as_of = extract_as_of_date(txt, rdate)
         has_2026_2025 = ("2026" in ut and "2025" in ut and "PROVINCE" in ut and ("2026 +2025" in ut or "2026 + 2025" in ut or "2025-2026" in ut or rdate >= "2026-02-01"))
         has_conf_prob = ("CONFIRMED" in ut and "PROBABLE" in ut and "PROVINCE" in ut and not has_2026_2025)
+        # Jan 2026 decks: one "MEASLES 2025-2026" CONFIRMED | PROBABLE | TOTALS table (years combined)
+        combined_2025_2026 = rdate >= "2026-01-15" and bool(re.search(r"MEASLES\s+2025\s*-\s*2026", ut)) and "CONFIRMED" in ut and "PROBABLE" in ut \
+            and "2026 +2025" not in ut and "2026 + 2025" not in ut
 
         cand = []
         seen_p = set()
@@ -790,7 +893,14 @@ def parse_canada_provinces_from_report(report_id: str, rdate: str, slides: list[
                         "new_cases_reported": deltas[0],
                         "source_slide": k,
                     }
-                    if has_2026_2025 and len(nums_c) >= 3:
+                    if len(nums_c) == 7:
+                        # Feb 2026 decks: two CONFIRMED|PROBABLE|TOTAL year blocks + grand total.
+                        # Block order varies by deck; resolved after all rows are read.
+                        rec["_blocks"] = (nums_c[0:3], nums_c[3:6])
+                        rec["cases_cumulative"] = nums_c[6]
+                    elif combined_2025_2026 and len(nums_c) == 3:
+                        rec["cases_cumulative"] = nums_c[2]
+                    elif has_2026_2025 and len(nums_c) >= 3:
                         rec["cases_2026_total"] = nums_c[0]
                         rec["cases_2025_total"] = nums_c[1]
                         rec["cases_cumulative"] = nums_c[2]
@@ -801,9 +911,20 @@ def parse_canada_provinces_from_report(report_id: str, rdate: str, slides: list[
                         rec["cases_cumulative"] = nums_c[2]
                     else:
                         rec["cases_2025_total"] = nums_c[0] if rdate < "2026-01-15" else None
-                        rec["cases_cumulative"] = nums_c[-1]
+                        # Single CASES column in 2025 decks: a stray second number is a slide typo (e.g. "QUEBEC 40 3203")
+                        rec["cases_cumulative"] = nums_c[0] if rdate < "2026-01-15" else nums_c[-1]
                     cand.append(rec)
                     break
+
+        blocked = [r for r in cand if "_blocks" in r]
+        if blocked:
+            # The 2025 block is the one with the larger column sum (2025 had ~5,450 cases; 2026 far fewer).
+            sum_a = sum(r["_blocks"][0][2] for r in blocked)
+            sum_b = sum(r["_blocks"][1][2] for r in blocked)
+            for r in blocked:
+                b25, b26 = r.pop("_blocks") if sum_a >= sum_b else tuple(reversed(r.pop("_blocks")))
+                r["cases_2025_confirmed"], r["cases_2025_probable"], r["cases_2025_total"] = b25
+                r["cases_2026_total"] = b26[2]
 
         if len(cand) >= 4 and len(cand) > len(best_rows):
             best_rows = cand
@@ -888,6 +1009,61 @@ def parse_mexico_states_from_report(report_id: str, rdate: str, slides: list[tup
     return best_rows
 
 
+# Errata in the *published* Mexico state tables (checked against the slide images).
+# 2026-05-24: Quintana Roo 2026 confirmed printed 286; its own TOTAL cell is 227 (= 225 + 2
+#   from 2025) and the 2026 column sums to 61 more than the slide's TOTAL row (11,033).
+MEXICO_SOURCE_ERRATA = [
+    # (report_id, state, field, published, corrected)
+    ("2026-05-24_slideshare_287855404", "Quintana Roo", "cases_2026_confirmed", 286, 225),
+    # Campeche 2026 probable printed 701 and 711 (typed values, not footnotes) between 70 (09-13)
+    # and 73 (10-11): a stray trailing "1". On 09-20, 71 makes the probable column sum equal the
+    # slide's TOTAL row (30,415 - 630 = 29,785). On 09-27 the TOTAL row is itself inconsistent
+    # (confirmed off by 2), so 71 follows the same typo pattern rather than an exact reconciliation.
+    ("2026-09-20_email_596ebbde0b54", "Campeche", "cases_2026_probable", 701, 71),
+    ("2026-09-27_email_efb420d19e5f", "Campeche", "cases_2026_probable", 711, 71),
+]
+# 2026-11-01: the Morelos and Oaxaca rows carry each other's values (2025 counts are frozen
+#   at Morelos 26 / Oaxaca 6 in every 2026 deck; this deck prints Morelos 6 / Oaxaca 26).
+MEXICO_ROW_SWAPS = [
+    ("2026-11-01_email_6f54408635df", "Morelos", "Oaxaca"),
+]
+MEXICO_SWAP_FIELDS = (
+    "cases_2025_confirmed", "cases_2025_probable", "cases_2026_confirmed", "cases_2026_probable",
+    "cases_cumulative_confirmed", "new_cases_reported", "deaths_cumulative",
+)
+
+
+def fix_mexico_state_rows(rows: list[dict]) -> None:
+    def one(rid, st):
+        m = [r for r in rows if r["report_id"] == rid and r["state"] == st]
+        if len(m) != 1:
+            raise RuntimeError(f"Mexico erratum {rid} {st}: expected 1 row, got {len(m)}")
+        return m[0]
+
+    for rid, st, fld, published, corrected in MEXICO_SOURCE_ERRATA:
+        r = one(rid, st)
+        if r[fld] != published:
+            raise RuntimeError(f"Mexico erratum {rid} {st} {fld}: expected published {published}, got {r[fld]}")
+        r[fld] = corrected
+    for rid, a, b in MEXICO_ROW_SWAPS:
+        ra, rb = one(rid, a), one(rid, b)
+        for fld in MEXICO_SWAP_FIELDS:
+            ra[fld], rb[fld] = rb[fld], ra[fld]
+    derive_mexico_cumulative(rows)
+
+
+def derive_mexico_cumulative(rows: list[dict]) -> None:
+    """Also called by 06_sync_speakerdeck_weekly.py for newly ingested reports."""
+    # The per-state "TOTAL CONFIRMED 2025-2026" column on the published slides is unreliable:
+    # some weeks it is stale (equal to the prior week's value) or attached to the wrong row
+    # (e.g. 2026-02-22, 2026-07-05), while the 2026 and 2025 confirmed columns reconcile with
+    # the slide's TOTAL row. Derive the cumulative from those two columns whenever both exist.
+    for r in rows:
+        c25, c26 = r["cases_2025_confirmed"], r["cases_2026_confirmed"]
+        if c25 is not None and c26 is not None:
+            r["cases_cumulative_confirmed"] = c25 + c26
+
+
 # ==============================================================================
 # 5. SUBNATIONAL COUNTY & DEPARTMENT + UTAH WASTEWATER PARSER
 # ==============================================================================
@@ -901,6 +1077,63 @@ COUNTY_NAME_FIXES = {
     "HUNTINGTO": "Huntingdon",
     "TOOLE COUNTY": "Tooele County",
 }
+
+
+# Errata in the *published* VMoC slides (the scraper reads them faithfully).
+# Each entry swaps the case-count fields between two admin2 rows of one report.
+# Kindergarten MMR % is NOT swapped: it stays attached to the correct county name.
+#
+# NM slide 9 of the 2025-03-30 and 2025-04-06 Southwest US briefs prints
+# "Eddy 42 (+1) / Lea 2" and "Eddy 52 (+6) 96% / Lea 2 4%". Lea was the outbreak
+# county (40 on 03-22, 41 on 03-26, 53 (+1) on 04-08) and Eddy had 2 thereafter,
+# so the case cells were transposed between the two rows in those two decks.
+SUBNATIONAL_CASE_SWAP_FIELDS = ("cases_2025", "cases_cumulative", "new_cases_reported", "pct_of_admin1_cases")
+SUBNATIONAL_SOURCE_ERRATA = [
+    # (report_id, admin1, admin2_a, admin2_b)
+    ("2025-03-30_slideshare_277365991", "New Mexico", "Eddy", "Lea"),
+    ("2025-04-06_slideshare_277624117", "New Mexico", "Eddy", "Lea"),
+]
+
+
+# Arithmetic / typo errors on the published Americas "MORBIDITY AND MORTALITY" table.
+# (report_id, country, field, published_value, corrected_value) -- the published value is asserted.
+AMERICAS_SOURCE_ERRATA = [
+    # "PERU 126 (+71) 0 5 0 69": total should be 126 + 5 (04-26 total 60, 05-10 total 204)
+    ("2026-05-03_slideshare_287336251", "Peru", "cases_cumulative", 69, 131),
+    # "HONDURAS 5 (+4) 0 0 0 1": total should be 5 (06-21 slide repeats the row with total 5)
+    ("2026-06-14_slideshare_289149928", "Honduras", "cases_cumulative", 1, 5),
+    # "BRAZIL 15 0 38 0 44": total not updated from the prior week (6 + 38); 08-16 shows 15 + 38 = 53
+    ("2026-08-09_slideshare_289197295", "Brazil", "cases_cumulative", 44, 53),
+    # "BRAZIL 52 0 38 0 87": total not updated from the prior week (49 + 38); 52 + 38 = 90
+    ("2026-10-25_email_e43b44304fdb", "Brazil", "cases_cumulative", 87, 90),
+    # "GUATEMALA 43,906 53 9 0 34,915": digit transposition of 34,906 (34,906 + 9 = 34,915; 11-15 34,860, 11-29 34,949)
+    ("2026-11-22_email_353f545772de", "Guatemala", "cases_2026", 43906, 34906),
+]
+
+
+def apply_americas_source_errata(rows: list[dict]) -> None:
+    for report_id, country, fld, published, corrected in AMERICAS_SOURCE_ERRATA:
+        hit = [r for r in rows if r["report_id"] == report_id and r["country"] == country]
+        if len(hit) != 1 or hit[0][fld] != published:
+            raise RuntimeError(f"Americas erratum {report_id} {country} {fld}: expected 1 row with {published}, got {[r[fld] for r in hit]}")
+        hit[0][fld] = corrected
+
+
+def apply_subnational_source_errata(rows: list[dict]) -> None:
+    for report_id, admin1, a, b in SUBNATIONAL_SOURCE_ERRATA:
+        ra = [r for r in rows if r["report_id"] == report_id and r["admin1"] == admin1 and r["admin2"] == a]
+        rb = [r for r in rows if r["report_id"] == report_id and r["admin1"] == admin1 and r["admin2"] == b]
+        if len(ra) != 1 or len(rb) != 1:
+            raise RuntimeError(f"Source erratum {report_id} {admin1} {a}/{b}: expected 1 row each, got {len(ra)}/{len(rb)}")
+        for fld in SUBNATIONAL_CASE_SWAP_FIELDS:
+            ra[0][fld], rb[0][fld] = rb[0][fld], ra[0][fld]
+
+
+def is_header_label(name: str) -> bool:
+    """Slide titles / totals that look like 'Name <number>' rows, e.g. 'TEXAS - 2026',
+    'UNITED STATES -FLORIDA 2026', 'MEASLES OUTBREAK - SOUTHWEST U.S. - 2025', 'TOTAL CASES 402'."""
+    u = name.strip().upper()
+    return u.endswith("-") or u.startswith("TOTAL") or "UNITED STATES" in u or "OUTBREAK" in u
 
 
 def clean_county_name(raw_name: str) -> str:
@@ -999,16 +1232,16 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
         # C) KS / NM / OK 2025 EPI SUMMARY table
         if "EPI SUMMARY" in ut and ("KANSAS" in ut or "NEW MEXICO" in ut) and ("LEA" in ut or "KIOWA" in ut):
             cur_state = None
+            state_as_of = as_of
             for ln in txt.splitlines():
                 lns = ln.strip()
-                if re.match(r"^KANSAS\b", lns, re.I):
-                    cur_state = "Kansas"
-                    continue
-                if re.match(r"^NEW MEXICO\b", lns, re.I):
-                    cur_state = "New Mexico"
-                    continue
-                if re.match(r"^OKLAHOMA\b", lns, re.I):
-                    cur_state = "Oklahoma"
+                hdr = re.match(r"^(KANSAS|NEW MEXICO|OKLAHOMA)\b", lns, re.I)
+                if hdr:
+                    cur_state = hdr.group(1).title()
+                    # Each state header can carry its own date, e.g. 2025-04-23
+                    # "KANSAS (n=37) AS OF 4/16/2025" / "NEW MEXICO (n=65) AS OF 4/22/2025".
+                    m_asof = AS_OF_RE.search(lns)
+                    state_as_of = m_asof.group(1).strip() if m_asof else as_of
                     continue
                 if not cur_state or lns.lower().startswith("note:") or len(lns) > 95:
                     continue
@@ -1018,7 +1251,7 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                 if mr:
                     sub_rows.append({
                         "report_date": rdate,
-                        "data_as_of": as_of,
+                        "data_as_of": state_as_of,
                         "report_id": report_id,
                         "country": "United States",
                         "iso3": "USA",
@@ -1047,12 +1280,17 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                 )
                 if mn:
                     cname = clean_county_name(mn.group(1))
-                    if cname.upper() in ("COUNTY", "TOTAL"):
+                    if cname.upper() in ("COUNTY", "TOTAL") or is_header_label(cname):
                         continue
                     cval = int(mn.group(2).replace(",", ""))
+                    pct_total = float(mn.group(4)) if mn.group(4) else None
+                    pct_mmr = float(mn.group(5)) if mn.group(5) else None
+                    # Early decks (e.g. 2025-03-30) have no "% of TOTAL" column: the lone % is MMR coverage.
+                    if "% OF TOTAL" not in ut and pct_mmr is None:
+                        pct_total, pct_mmr = None, pct_total
                     sub_rows.append({
                         "report_date": rdate,
-                        "data_as_of": as_of,
+                        "data_as_of": state_as_of,
                         "report_id": report_id,
                         "country": "United States",
                         "iso3": "USA",
@@ -1064,10 +1302,10 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                         "cases_cumulative": cval,
                         "cases_range_text": "",
                         "new_cases_reported": int(mn.group(3).replace("+", "")) if mn.group(3) else None,
-                        "pct_of_admin1_cases": float(mn.group(4)) if mn.group(4) else None,
+                        "pct_of_admin1_cases": pct_total,
                         "deaths": None,
                         "incidence_per_100k": None,
-                        "mmr_kindergarten_coverage_pct": float(mn.group(5)) if mn.group(5) else None,
+                        "mmr_kindergarten_coverage_pct": pct_mmr,
                         "districts_below_95pct": None,
                         "source_slide": k,
                     })
@@ -1112,10 +1350,13 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                 seen_sc = set()
                 for ln in txt.splitlines():
                     lns = re.sub(r"^[•▪\-]\s*", "", ln.strip())
-                    m = re.match(r"^([A-Za-z][A-Za-z .'\-]+?)(?:\s+County)?\s*:?\s+(\d[\d,]*)\s*$", lns)
+                    # Space before the count is optional: 2026-03-15..04-05 Texas slides print "Bandera5".
+                    m = re.match(r"^([A-Za-z][A-Za-z .'\-]+?)(?:\s+County)?\s*:?\s*(\d[\d,]*)\s*$", lns)
                     if m:
                         cn = clean_county_name(m.group(1))
                         cnu = cn.upper()
+                        if is_header_label(cn):
+                            continue
                         if cnu in ("TOTAL", "TOTALS", "COUNTY", "STATE", "CASES", "DEATHS", "HOSPITALIZATIONS", "UNKNOWN", "FULLY VACCINATED", "UNVACCINATED", "VACCINATED", "MEDIAN AGE"):
                             continue
                         if any(w in cnu for w in ["YEAR", "AGE", "DOSE", "OUTBREAK", "HOSPITAL", "DEATH", "CASE", "SOURCE", "JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]):
@@ -1186,7 +1427,11 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
             seen_pe = set()
             for pkey, pstd in sorted(PERU_DEPTS.items(), key=lambda x: len(x[0]), reverse=True):
                 # Check explicit "Dept: N" or "Dept N" or "Dept (N)" or "Dept for N cases"
-                m = re.search(rf"\b{re.escape(pkey)}\b(?:\s+(?:is\s+accounting\s+for|for|:))?\s+\(?(\d[\d,]*)\)?(?:\s+cases)?", txt, re.I)
+                # Number must be on the same line as the department name: map labels split onto
+                # separate lines in the transcript come in arbitrary order (e.g. 2026-08-16 "CUSCO\n247"
+                # where 247 is Arequipa's label), so cross-line pairing assigns wrong values.
+                # Also reject percentages ("Cases in Puno (92%)") and "Puno 2-dose coverage".
+                m = re.search(rf"\b{re.escape(pkey)}\b(?:[ \t]+(?:is[ \t]+accounting[ \t]+for|for|:))?[ \t]+\(?(\d[\d,]*)(?![\d,]|\.\d|\s*%|-)\)?(?:\s+cases)?", txt, re.I)
                 if m and pstd not in seen_pe:
                     val = int(m.group(1).replace(",", ""))
                     if val > 0 and val < 2025:  # exclude year numbers like "2026"
@@ -1268,7 +1513,17 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                         "source_slide": k,
                     })
 
-    return sub_rows, ww_rows
+    # The same geography can be emitted from two slides of one deck when both quote the same
+    # source line (e.g. 2026-07-12 Peru slides 17 and 18 both cite "Arequipa 19, Cusco 3, ...").
+    # Keep the first occurrence of an identical (geography, counts) row.
+    deduped, seen_rows = [], set()
+    for r in sub_rows:
+        key = tuple(v for f, v in r.items() if f not in ("data_as_of", "source_slide"))
+        if key in seen_rows:
+            continue
+        seen_rows.add(key)
+        deduped.append(r)
+    return deduped, ww_rows
 
 
 # ==============================================================================
@@ -1501,10 +1756,19 @@ def extract_speakerdeck_2026_12_06(pdf_path: str, report_id: str, rdate: str):
         pu = row[0].strip().upper()
         if pu in CANADA_PROVINCES:
             std_p, pcode = CANADA_PROVINCES[pu]
-            # Strip superscripts like "1,2,3\n311" -> last line
-            c26 = parse_int_token((row[1] or "").splitlines()[-1])
-            c25 = parse_int_token((row[2] or "").splitlines()[-1])
-            ctot = parse_int_token((row[3] or "").splitlines()[-1])
+            # Cells may carry footnote superscripts before or after the value ("1,2,3\n311", "34\n4").
+            # Default to the last line; otherwise pick the line combination where 2026 + 2025 == total.
+            def _cands(cell):
+                ls = [ln.strip() for ln in (cell or "").splitlines() if ln.strip()]
+                return [parse_int_token(ln) for ln in ls] or [None]
+            o26, o25, otot = _cands(row[1]), _cands(row[2]), _cands(row[3])
+            c26, c25, ctot = o26[-1], o25[-1], otot[-1]
+            if None in (c26, c25, ctot) or c26 + c25 != ctot:
+                for a in o26:
+                    for b in o25:
+                        for t in otot:
+                            if None not in (a, b, t) and a + b == t:
+                                c26, c25, ctot = a, b, t
             canada_rows.append({
                 "report_date": rdate,
                 "data_as_of": "2026-11-30",
@@ -1557,7 +1821,7 @@ def extract_speakerdeck_2026_12_06(pdf_path: str, report_id: str, rdate: str):
     # Note from slide 29 caption: "Notifications: Puno (1,484), Arequipa (592) and Loreto (370) lead."
     pe_dec3 = [
         ("Puno", 1484), ("Arequipa", 592), ("Loreto", 370), ("Madre de Dios", 245),
-        ("Cusco", 183), ("Amazonas", 151), ("Callao", 59), ("Ucayali", 48), ("Junín", 41), ("Lima", 39),
+        ("Lima", 183), ("Cusco", 151), ("Amazonas", 59), ("Callao", 48), ("Ucayali", 41), ("Junín", 39),
     ]
     for dept, cv in pe_dec3:
         sub_rows.append({
@@ -2324,6 +2588,11 @@ def main():
             subnational_all.extend(sb_rows)
             wastewater_all.extend(ww_rows)
             demographics_all.extend(parse_demographics_from_report(report_id, rdate, slides))
+
+    apply_subnational_source_errata(subnational_all)
+    apply_americas_source_errata(americas_all)
+    fix_mexico_state_rows(mexico_all)
+    apply_us_state_source_errata(us_states_all)
 
     # Sort all tables chronologically by report_date, then geography
     americas_all.sort(key=lambda r: (r["report_date"], r["subregion"], r["country"]))
