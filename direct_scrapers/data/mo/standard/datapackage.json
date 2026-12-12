@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 142,
-      "encoding": "ISO-8859-1",
+      "encoding": "ISO-8859-6",
       "md5": "06640c3482b0cd2f397b80e71afe5b3c",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:00.335962",
-      "last_modified": "2026-12-11 12:30:00.300982",
+      "created": "2026-12-11 17:07:10.824877",
+      "last_modified": "2026-12-11 17:07:10.825874",
       "vintage": {},
       "row_count": 15,
       "entity_count": 15,
@@ -38,12 +43,25 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 29117.8,
-            "sd": 80.330745,
-            "min": 29001,
-            "max": 29229
+            "table": {
+              "29001": 1,
+              "29015": 1,
+              "29019": 1,
+              "29043": 1,
+              "29071": 1,
+              "29077": 1,
+              "29095": 1,
+              "29111": 1,
+              "29121": 1,
+              "29159": 1,
+              "29189": 1,
+              "29197": 1,
+              "29215": 1,
+              "29225": 1,
+              "29229": 1
+            }
           },
           {
             "name": "time",
@@ -115,12 +133,17 @@
     },
     {
       "bytes": 76,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "7af2f21eb7032694fbf2909abe054aaa",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -131,8 +154,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:00.28702",
-      "last_modified": "2026-12-11 12:30:00.280039",
+      "created": "2026-12-11 17:07:10.827869",
+      "last_modified": "2026-12-11 17:07:10.828865",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -143,12 +166,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 29,
-            "sd": "NA",
-            "min": 29,
-            "max": 29
+            "table": {
+              "29": 1
+            }
           },
           {
             "name": "time",
@@ -281,6 +303,14 @@
         "data_county.csv.gz": "Missouri confirmed measles cases by county / health jurisdiction"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_county.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

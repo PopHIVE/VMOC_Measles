@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 76,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "bb9786948a98d64db3cfc5184f6c00cc",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:40.24206",
-      "last_modified": "2026-12-11 12:29:40.239471",
+      "created": "2026-12-11 17:07:10.640448",
+      "last_modified": "2026-12-11 17:07:10.640448",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 22,
-            "sd": "NA",
-            "min": 22,
-            "max": 22
+            "table": {
+              "22": 1
+            }
           },
           {
             "name": "time",
@@ -168,6 +172,11 @@
         "data_state.csv.gz": "Louisiana Department of Health measles surveillance status"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

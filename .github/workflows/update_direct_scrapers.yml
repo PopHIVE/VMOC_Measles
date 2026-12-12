@@ -95,8 +95,13 @@ jobs:
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
           cache-version: 1
+          # dcf is pinned: the committed datapackage.json files record column
+          # types as inferred by this dcf version, and build.R rejects a
+          # source's update when a column type changes. When bumping the pin,
+          # regenerate the baseline with the new version
+          # (dcf_process(..., run_scripts = FALSE)) and commit it.
           packages: |
-            dissc-yale/dcf
+            dissc-yale/dcf@83cb3f44936dfc0baabcd885f6c491e4e9186c97
             any::arrow
             any::chromote
             any::dplyr
@@ -112,11 +117,17 @@ jobs:
             any::xml2
 
       - name: Recheck and update all dcf source packages and bundle
+        id: build
         if: steps.tz_guard.outputs.should_run == 'true'
         working-directory: direct_scrapers
         env:
           DCF_SOURCE: ${{ inputs.source }}
           DCF_CLEAR_STATE: ${{ inputs.clear_state }}
+          # A source that fails (scrape error, timeout, or blocking dcf_check
+          # issue) is put back to its last committed state so the others still
+          # update; failures are listed in the run summary and annotations.
+          DCF_RESTORE_FAILED: "true"
+          DCF_SOURCE_TIME_LIMIT: "600"
         run: |
           CHROME_BIN="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium-browser || command -v chromium || true)"
           if [ -n "${CHROME_BIN}" ]; then
@@ -127,6 +138,8 @@ jobs:
 
       - name: Commit and push updated dcf packages
         if: steps.tz_guard.outputs.should_run == 'true' && inputs.dry_run != true
+        env:
+          FAILED_SOURCES: ${{ steps.build.outputs.failed_sources }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -137,6 +150,16 @@ jobs:
           fi
           DATA_CHANGED_COUNT="$(git diff --cached --name-only -- 'direct_scrapers/data/*/standard/*.csv.gz' 'direct_scrapers/data/bundle_measles/dist/*' | wc -l | tr -d ' ')"
           RUN_DATE="$(TZ=America/New_York date +%Y-%m-%d)"
-          git commit -m "chore(direct-scrapers): weekly dcf source update (${RUN_DATE}, ${DATA_CHANGED_COUNT} data file(s) updated)"
+          COMMIT_MSG="chore(direct-scrapers): weekly dcf source update (${RUN_DATE}, ${DATA_CHANGED_COUNT} data file(s) updated)"
+          if [ -n "${FAILED_SOURCES}" ]; then
+            COMMIT_MSG="${COMMIT_MSG}; not updated: ${FAILED_SOURCES//,/, }"
+          fi
+          git commit -m "${COMMIT_MSG}"
           git pull --rebase origin main
           git push origin HEAD:main
+
+      - name: Fail if the bundle could not be rebuilt
+        if: steps.tz_guard.outputs.should_run == 'true' && steps.build.outputs.bundle_failed == 'true'
+        run: |
+          echo "::error::The bundle was not rebuilt (see the run summary); any source updates were still committed."
+          exit 1

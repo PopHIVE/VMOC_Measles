@@ -10,16 +10,28 @@
   "resources": [
     {
       "bytes": 102,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "d9bfd34791c910eb265bf8c1bba5ee89",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
       "versions": {
-        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd",
+          "ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>",
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500",
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow",
+          "add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -28,11 +40,11 @@
           "variable": "geography"
         }
       ],
-      "id_length": 1,
+      "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.122217",
-      "last_modified": "2026-12-11 17:07:10.121222",
+      "created": "2026-12-11 17:07:10.121222",
+      "last_modified": "2026-12-11 17:07:10.122217",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -43,12 +55,11 @@
             "duplicates": 1,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 4,
-            "sd": 0,
-            "min": 4,
-            "max": 4
+            "table": {
+              "04": 2
+            }
           },
           {
             "name": "time",
@@ -147,16 +158,28 @@
     },
     {
       "bytes": 77,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "9a1eb66c2bc49a9a9780538db8555902",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
-        "hash": ["ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd",
+          "ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>",
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500",
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow",
+          "add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -165,11 +188,11 @@
           "variable": "geography"
         }
       ],
-      "id_length": 1,
+      "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.12521",
-      "last_modified": "2026-12-11 17:07:10.124212",
+      "created": "2026-12-11 17:07:10.124212",
+      "last_modified": "2026-12-11 17:07:10.12521",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -180,12 +203,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 4,
-            "sd": "NA",
-            "min": 4,
-            "max": 4
+            "table": {
+              "04": 1
+            }
           },
           {
             "name": "time",
@@ -335,6 +357,14 @@
         "data_age.csv.gz": "Arizona measles cases by age group (<18 vs 18+ years) derived from AZDHS KPI table"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_age.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

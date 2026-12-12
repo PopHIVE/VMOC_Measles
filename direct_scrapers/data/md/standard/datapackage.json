@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 120,
-      "encoding": "ISO-8859-1",
+      "encoding": "ISO-8859-5",
       "md5": "18aae18c62f66de9171083c1f523c48b",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:55.150438",
-      "last_modified": "2026-12-11 12:29:55.14286",
+      "created": "2026-12-11 17:07:10.700924",
+      "last_modified": "2026-12-11 17:07:10.700924",
       "vintage": {},
       "row_count": 10,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 9,
             "info": [],
             "time_range": [0, 9],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 24,
-            "sd": 0,
-            "min": 24,
-            "max": 24
+            "table": {
+              "24": 10
+            }
           },
           {
             "name": "time",
@@ -184,6 +188,11 @@
         "data_state.csv.gz": "Annual and year-to-date confirmed measles cases in Maryland"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 79,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "f58a3fedc75f4ce4019c772e453066f1",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:24.540466",
-      "last_modified": "2026-12-11 12:30:24.537474",
+      "created": "2026-12-11 12:30:24.537474",
+      "last_modified": "2026-12-11 17:07:11.499222",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 50019,
-            "sd": "NA",
-            "min": 50019,
-            "max": 50019
+            "table": {
+              "50019": 1
+            }
           },
           {
             "name": "time",
@@ -115,12 +119,17 @@
     },
     {
       "bytes": 87,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "67ca4752479c1861288c4d5c2ce42394",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -131,8 +140,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:24.530493",
-      "last_modified": "2026-12-11 12:30:24.525503",
+      "created": "2026-12-11 12:30:24.525503",
+      "last_modified": "2026-12-11 17:07:11.502214",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -143,12 +152,11 @@
             "duplicates": 1,
             "info": [],
             "time_range": [0, 1],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 50,
-            "sd": 0,
-            "min": 50,
-            "max": 50
+            "table": {
+              "50": 2
+            }
           },
           {
             "name": "time",
@@ -282,6 +290,14 @@
         "data_county.csv.gz": "Vermont current outbreak measles cases by county"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_county.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 96,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "348a3fd0c8d9749d89d5ca7d764cbf62",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:53.919903",
-      "last_modified": "2026-12-11 12:29:53.916773",
+      "created": "2026-12-11 17:07:10.664896",
+      "last_modified": "2026-12-11 17:07:10.665894",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 1,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 25,
-            "sd": 0,
-            "min": 25,
-            "max": 25
+            "table": {
+              "25": 2
+            }
           },
           {
             "name": "time",
@@ -142,12 +146,17 @@
     },
     {
       "bytes": 75,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "255ecb19b0d48e2d0a75235763c6a11e",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -158,8 +167,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:53.903837",
-      "last_modified": "2026-12-11 12:29:53.901842",
+      "created": "2026-12-11 17:07:10.667889",
+      "last_modified": "2026-12-11 17:07:10.668886",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -170,12 +179,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 25,
-            "sd": "NA",
-            "min": 25,
-            "max": 25
+            "table": {
+              "25": 1
+            }
           },
           {
             "name": "time",
@@ -325,6 +333,14 @@
         "data_age.csv.gz": "Massachusetts measles cases by age group reported in MDPH release"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_age.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

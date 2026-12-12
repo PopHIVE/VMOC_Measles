@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 109,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "55adb884328f2630626eec8bb6f2e0b0",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:27.989388",
-      "last_modified": "2026-12-11 12:29:27.986305",
+      "created": "2026-12-11 17:07:10.276846",
+      "last_modified": "2026-12-11 17:07:10.277843",
       "vintage": {},
       "row_count": 3,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 2,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 10,
-            "sd": 0,
-            "min": 10,
-            "max": 10
+            "table": {
+              "10": 3
+            }
           },
           {
             "name": "time",
@@ -143,12 +147,17 @@
     },
     {
       "bytes": 79,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "a7814203b6c94df7f7cf4349008d8e07",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -159,8 +168,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:28.024513",
-      "last_modified": "2026-12-11 12:29:28.022493",
+      "created": "2026-12-11 17:07:10.279839",
+      "last_modified": "2026-12-11 17:07:10.280836",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -171,12 +180,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 10001,
-            "sd": "NA",
-            "min": 10001,
-            "max": 10001
+            "table": {
+              "10001": 1
+            }
           },
           {
             "name": "time",
@@ -248,12 +256,17 @@
     },
     {
       "bytes": 76,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "236c0f1887c5e0ca5d6c9a5b1aef28ae",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -264,8 +277,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:29:27.979811",
-      "last_modified": "2026-12-11 12:29:27.976816",
+      "created": "2026-12-11 17:07:10.282831",
+      "last_modified": "2026-12-11 17:07:10.282831",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -276,12 +289,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 10,
-            "sd": "NA",
-            "min": 10,
-            "max": 10
+            "table": {
+              "10": 1
+            }
           },
           {
             "name": "time",
@@ -432,6 +444,17 @@
         "data_county.csv.gz": "Delaware confirmed measles cases by county"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_age.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_county.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 93,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "6605707866b7076e50ea731e97ba1778",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:30.313482",
-      "last_modified": "2026-12-11 12:30:30.309216",
+      "created": "2026-12-11 12:30:30.309216",
+      "last_modified": "2026-12-11 17:07:11.62723",
       "vintage": {},
       "row_count": 3,
       "entity_count": 3,
@@ -38,12 +43,13 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 56032.333333,
-            "sd": 17.009801,
-            "min": 56013,
-            "max": 56045
+            "table": {
+              "56013": 1,
+              "56039": 1,
+              "56045": 1
+            }
           },
           {
             "name": "time",
@@ -115,12 +121,17 @@
     },
     {
       "bytes": 76,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "1ee4b106da7f177793fa41123191eaf2",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -131,8 +142,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:30.302137",
-      "last_modified": "2026-12-11 12:30:30.299036",
+      "created": "2026-12-11 12:30:30.299036",
+      "last_modified": "2026-12-11 17:07:11.629532",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -143,12 +154,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 56,
-            "sd": "NA",
-            "min": 56,
-            "max": 56
+            "table": {
+              "56": 1
+            }
           },
           {
             "name": "time",
@@ -281,6 +291,14 @@
         "data_county.csv.gz": "Wyoming detected measles cases by county"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_county.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

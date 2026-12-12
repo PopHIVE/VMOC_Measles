@@ -68,8 +68,8 @@ fetch_html_resilient <- function(url, dest) {
       "curl",
       c(
         "-fsSL", "--tlsv1.2", "--retry", "2", "--max-time", "45",
-        "-A", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-        "-o", dest, url
+        "-A", shQuote("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"),
+        "-o", shQuote(dest), shQuote(url)
       ),
       stdout = FALSE, stderr = FALSE
     )

@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 76,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "98ef25de4f18e44c07501ac9fe9bbea0",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:30:09.522633",
-      "last_modified": "2026-12-11 12:30:09.518642",
+      "created": "2026-12-11 12:30:09.518642",
+      "last_modified": "2026-12-11 17:07:10.933168",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 38,
-            "sd": "NA",
-            "min": 38,
-            "max": 38
+            "table": {
+              "38": 1
+            }
           },
           {
             "name": "time",
@@ -171,6 +175,11 @@
         "data_state.csv.gz": "North Dakota Health and Human Services measles surveillance status"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }

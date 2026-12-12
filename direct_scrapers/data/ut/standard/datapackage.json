@@ -10,12 +10,17 @@
   "resources": [
     {
       "bytes": 102,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "fc6b8a24e051d221c640e3b235e393e5",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -26,8 +31,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:48:52.238775",
-      "last_modified": "2026-12-11 12:48:52.226807",
+      "created": "2026-12-11 12:48:52.226807",
+      "last_modified": "2026-12-11 17:07:11.399014",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -38,12 +43,11 @@
             "duplicates": 1,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 49,
-            "sd": 0,
-            "min": 49,
-            "max": 49
+            "table": {
+              "49": 2
+            }
           },
           {
             "name": "time",
@@ -142,12 +146,17 @@
     },
     {
       "bytes": 144,
-      "encoding": "ISO-8859-1",
+      "encoding": "ISO-8859-6",
       "md5": "01b3eac0d6259583a1aab77084d3afdb",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -158,8 +167,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:48:52.396902",
-      "last_modified": "2026-12-11 12:30:22.25346",
+      "created": "2026-12-11 12:30:22.25346",
+      "last_modified": "2026-12-11 17:07:11.401674",
       "vintage": {},
       "row_count": 13,
       "entity_count": 13,
@@ -170,12 +179,23 @@
             "duplicates": 0,
             "info": [],
             "time_range": [0, 0],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 49037,
-            "sd": 17.832555,
-            "min": 49005,
-            "max": 49057
+            "table": {
+              "49005": 1,
+              "49007": 1,
+              "49011": 1,
+              "49035": 1,
+              "49037": 1,
+              "49041": 1,
+              "49043": 1,
+              "49045": 1,
+              "49047": 1,
+              "49049": 1,
+              "49051": 1,
+              "49053": 1,
+              "49057": 1
+            }
           },
           {
             "name": "time",
@@ -247,12 +267,17 @@
     },
     {
       "bytes": 90,
-      "encoding": "ISO-8859-1",
+      "encoding": "windows-1252",
       "md5": "6244ef7872bd1102c4b839924beb31c4",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
-      "versions": {},
+      "versions": {
+        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
+        "author": ["weinbergerlab <dweinber@gmail.com>"],
+        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
+        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+      },
       "source": [],
       "data_format": "wide",
       "ids": [
@@ -263,8 +288,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:48:52.159519",
-      "last_modified": "2026-12-11 12:30:22.229263",
+      "created": "2026-12-11 12:30:22.229263",
+      "last_modified": "2026-12-11 17:07:11.403669",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -275,12 +300,11 @@
             "duplicates": 1,
             "info": [],
             "time_range": [0, 1],
-            "type": "integer",
+            "type": "string",
             "missing": 0,
-            "mean": 49,
-            "sd": 0,
-            "min": 49,
-            "max": 49
+            "table": {
+              "49": 2
+            }
           },
           {
             "name": "time",
@@ -432,6 +456,17 @@
         "data_county.csv.gz": "Utah cumulative outbreak measles cases by Local Health Department (mapped to primary county FIPS)"
       },
       "id": "_catalog"
+    }
+  },
+  "change_report": {
+    "data_age.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_county.csv.gz": {
+      "state": "unchanged"
+    },
+    "data_state.csv.gz": {
+      "state": "unchanged"
     }
   }
 }
