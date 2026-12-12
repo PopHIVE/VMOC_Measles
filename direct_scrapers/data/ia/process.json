@@ -21,10 +21,7 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": [
-      "7ebc55deb249f3c39981bb81adac6f81",
-      "035407f33bbf55b05dafea2ff323bd09"
-    ]
+    "hash": ["7ebc55deb249f3c39981bb81adac6f81", "035407f33bbf55b05dafea2ff323bd09"]
   },
   "standard_state": {
     "./data/ia/measure_info.json": "05e72a002682b88f92d1b00297b3547a",

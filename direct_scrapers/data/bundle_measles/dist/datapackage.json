@@ -9,26 +9,30 @@
   },
   "resources": [
     {
-      "bytes": 25066,
+      "bytes": 25090,
       "encoding": "windows-1252",
-      "md5": "caf728e68c75ef474700253f881bb399",
+      "md5": "0ebb4309d68b09b2b209ba88cddad266",
       "format": "parquet",
       "name": "measles_direct",
       "filename": "measles_direct.parquet",
       "versions": {
         "hash": [
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd",
           "ec93e3998344fc6a101a6b3830a2e73d3b8c61fa"
         ],
         "author": [
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow",
           "add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
@@ -43,16 +47,16 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:34:27.528709",
-      "last_modified": "2026-12-12 20:34:27.528709",
+      "created": "2026-12-12 23:31:10.448518",
+      "last_modified": "2026-12-12 23:31:10.448518",
       "vintage": {},
-      "row_count": 2246,
-      "entity_count": 867,
+      "row_count": 2252,
+      "entity_count": 868,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 1379,
+            "duplicates": 1384,
             "info": {
               "id": "geography",
               "short_name": "Geography FIPS / Place Code",
@@ -329,7 +333,7 @@
               "30041": 1,
               "30049": 2,
               "30111": 1,
-              "31": 2,
+              "31": 3,
               "32": 135,
               "32001": 15,
               "32003": 15,
@@ -931,15 +935,16 @@
               "55137": 2,
               "55139": 2,
               "55141": 2,
-              "56": 2,
-              "56013": 2,
-              "56039": 2,
-              "56045": 2
+              "56": 3,
+              "56013": 3,
+              "56033": 1,
+              "56039": 3,
+              "56045": 3
             }
           },
           {
             "name": "geography_name",
-            "duplicates": 1522,
+            "duplicates": 1527,
             "info": {
               "id": "geography_name",
               "short_name": "Geography Name",
@@ -1197,7 +1202,7 @@
               "Franklin County": 8,
               "Frederick County": 1,
               "Fredericksburg city": 1,
-              "Fremont County": 2,
+              "Fremont County": 3,
               "Frio County": 1,
               "Gaines County": 1,
               "Galax city": 1,
@@ -1413,7 +1418,7 @@
               "Muskegon County": 1,
               "Nash County": 2,
               "Nassau County": 1,
-              "Nebraska": 2,
+              "Nebraska": 3,
               "Nelson County": 1,
               "Nevada": 135,
               "New Hanover County": 2,
@@ -1558,6 +1563,7 @@
               "Sheboygan County": 2,
               "Shelby County": 1,
               "Shenandoah County": 1,
+              "Sheridan County": 1,
               "Shiawassee County": 1,
               "Sierra County": 1,
               "Smyth County": 1,
@@ -1600,7 +1606,7 @@
               "Tazewell County": 1,
               "Tennessee": 6,
               "Terry County": 1,
-              "Teton County": 3,
+              "Teton County": 4,
               "Texas": 217,
               "Texas County": 1,
               "Tioga County": 1,
@@ -1654,7 +1660,7 @@
               "Weld County": 1,
               "West Virginia": 1,
               "Westmoreland County": 3,
-              "Weston County": 2,
+              "Weston County": 3,
               "Wexford County": 1,
               "White Pine County": 15,
               "Whitley County": 1,
@@ -1671,7 +1677,7 @@
               "Wood County": 3,
               "Wright County": 2,
               "Wyandotte County": 1,
-              "Wyoming": 2,
+              "Wyoming": 3,
               "Wythe County": 1,
               "Yadkin County": 2,
               "Yancey County": 2,
@@ -1683,7 +1689,7 @@
           },
           {
             "name": "state",
-            "duplicates": 2199,
+            "duplicates": 2205,
             "info": {
               "id": "state",
               "short_name": "State Postal Code",
@@ -1726,7 +1732,7 @@
               "MT": 19,
               "NC": 206,
               "ND": 1,
-              "NE": 2,
+              "NE": 3,
               "NJ": 2,
               "NM": 38,
               "NV": 390,
@@ -1745,12 +1751,12 @@
               "WA": 16,
               "WI": 146,
               "WV": 1,
-              "WY": 8
+              "WY": 13
             }
           },
           {
             "name": "geography_level",
-            "duplicates": 2243,
+            "duplicates": 2249,
             "info": {
               "id": "geography_level",
               "short_name": "Geographic Level",
@@ -1781,13 +1787,13 @@
             "missing": 0,
             "table": {
               "city": 3,
-              "county": 1644,
-              "state": 599
+              "county": 1648,
+              "state": 601
             }
           },
           {
             "name": "dataset",
-            "duplicates": 2243,
+            "duplicates": 2249,
             "info": {
               "id": "dataset",
               "short_name": "Standard Dataset Stratum",
@@ -1856,13 +1862,13 @@
             "missing": 0,
             "table": {
               "age": 449,
-              "county": 1644,
-              "state": 153
+              "county": 1648,
+              "state": 155
             }
           },
           {
             "name": "time",
-            "duplicates": 2193,
+            "duplicates": 2199,
             "info": [],
             "time_range": [30, 46],
             "type": "string",
@@ -1919,13 +1925,13 @@
               "2026-12-08": 230,
               "2026-12-09": 79,
               "2026-12-10": 193,
-              "2026-12-11": 292,
-              "2026-12-12": 104
+              "2026-12-11": 293,
+              "2026-12-12": 109
             }
           },
           {
             "name": "age",
-            "duplicates": 2143,
+            "duplicates": 2149,
             "info": {
               "id": "age",
               "short_name": "Age Group",
@@ -2040,7 +2046,7 @@
               "Adults": 2,
               "Children": 2,
               "Pending": 1,
-              "Total": 1797,
+              "Total": 1803,
               "Under 5 years": 3,
               "Under 5 years": 1,
               "Unknown": 2
@@ -2048,7 +2054,7 @@
           },
           {
             "name": "value",
-            "duplicates": 2106,
+            "duplicates": 2112,
             "info": {
               "id": "value",
               "short_name": "Reported Measles Cases",
@@ -2210,14 +2216,14 @@
             "time_range": [30, 46],
             "type": "integer",
             "missing": 13,
-            "mean": 16.257053,
-            "sd": 103.927977,
+            "mean": 16.246985,
+            "sd": 103.791411,
             "min": 0,
             "max": 2388
           },
           {
             "name": "source_update_date",
-            "duplicates": 2218,
+            "duplicates": 2224,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
@@ -2252,19 +2258,19 @@
               "2026-11-24": 5,
               "2026-12-02": 1,
               "2026-12-03": 1,
-              "2026-12-04": 2,
+              "2026-12-04": 1,
               "2026-12-05": 129,
               "2026-12-07": 17,
               "2026-12-08": 595,
               "2026-12-09": 86,
               "2026-12-10": 217,
-              "2026-12-11": 317,
-              "2026-12-12": 103
+              "2026-12-11": 319,
+              "2026-12-12": 108
             }
           },
           {
             "name": "source",
-            "duplicates": 2198,
+            "duplicates": 2204,
             "info": {
               "id": "source",
               "short_name": "Jurisdiction Scraper Source ID",
@@ -2789,7 +2795,7 @@
               "mt": 19,
               "nc": 206,
               "nd": 1,
-              "ne": 2,
+              "ne": 3,
               "nj": 2,
               "nm": 38,
               "nv": 390,
@@ -2809,12 +2815,12 @@
               "wa": 16,
               "wi": 146,
               "wv": 1,
-              "wy": 8
+              "wy": 13
             }
           }
         ]
       },
-      "sha512": "6b3d85fa345b36040159ca6b9e011310355129dd09bc1995af9ababdef53d50ebd4691dc8e0044bb64510ed4cd4915f021ab872f81c94ca13ed46aa0802901e3"
+      "sha512": "33b7cce8b69c827931035062ba32a438be26f69226954d8529cbfd0cba0257703444d3b8c4547e6d140ee9746d3f05f9a5d6961cbf3fa1327fbbbdf131905f89"
     }
   ],
   "measure_info": {
@@ -4273,13 +4279,13 @@
         "geography": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "56033",
           "dropped_levels": []
         },
         "geography_name": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "Sheridan County",
           "dropped_levels": []
         },
         "state": {
@@ -4303,7 +4309,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-12",
+          "added_levels": [],
           "dropped_levels": []
         },
         "age": {
@@ -4319,7 +4325,7 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-12",
+          "added_levels": [],
           "dropped_levels": []
         },
         "source": {

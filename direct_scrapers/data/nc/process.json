@@ -22,10 +22,7 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": [
-      "176c446ab1aee7edbc3d9a946a09ef40",
-      "7b482e7cda99364267a90fc5a3fe6491"
-    ]
+    "hash": ["176c446ab1aee7edbc3d9a946a09ef40", "7b482e7cda99364267a90fc5a3fe6491"]
   },
   "standard_state": {
     "./data/nc/measure_info.json": "b193ed2f29f7116c1ba9efcd305c13f5",
