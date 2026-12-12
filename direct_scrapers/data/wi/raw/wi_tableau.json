@@ -8,18 +8,40 @@
     ],
     "Hospitalizations": [
       {
-        "SUM(Hosp Cases)": "43",
-        "SUM(Percent Hosp)": "2.6",
+        "SUM(Hosp Cases)": "49",
+        "SUM(Percent Hosp)": "2.1",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       }
     ],
     "Map": [
       {
+        "County": "Monroe",
+        "Case Count Legend": "100+ reported cases",
+        "STATE (countyrates.sas7bdat)": "Wisconsin",
+        "SUM(CASES (countyrates.sas7bdat))": "261",
+        "SUM(Cases in County_White)": "261",
+        "SUM(Cases in County_Black)": "%null%",
+        "Latitude (generated)": "43.943",
+        "Longitude (generated)": "-90.612",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "County": "Marquette",
+        "Case Count Legend": "100+ reported cases",
+        "STATE (countyrates.sas7bdat)": "Wisconsin",
+        "SUM(CASES (countyrates.sas7bdat))": "103",
+        "SUM(Cases in County_White)": "103",
+        "SUM(Cases in County_Black)": "%null%",
+        "Latitude (generated)": "43.813",
+        "Longitude (generated)": "-89.398",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
         "County": "Lafayette",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "275",
-        "SUM(Cases in County_White)": "275",
+        "SUM(CASES (countyrates.sas7bdat))": "457",
+        "SUM(Cases in County_White)": "457",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "42.660",
         "Longitude (generated)": "-90.132",
@@ -29,8 +51,8 @@
         "County": "Jackson",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "196",
-        "SUM(Cases in County_White)": "196",
+        "SUM(CASES (countyrates.sas7bdat))": "198",
+        "SUM(Cases in County_White)": "198",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "44.331",
         "Longitude (generated)": "-90.742",
@@ -51,8 +73,8 @@
         "County": "Grant",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "254",
-        "SUM(Cases in County_White)": "254",
+        "SUM(CASES (countyrates.sas7bdat))": "503",
+        "SUM(Cases in County_White)": "503",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "42.862",
         "Longitude (generated)": "-90.763",
@@ -62,8 +84,8 @@
         "County": "Columbia",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "131",
-        "SUM(Cases in County_White)": "131",
+        "SUM(CASES (countyrates.sas7bdat))": "135",
+        "SUM(Cases in County_White)": "135",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "43.461",
         "Longitude (generated)": "-89.304",
@@ -73,8 +95,8 @@
         "County": "Waupaca",
         "Case Count Legend": "50-99 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "76",
-        "SUM(Cases in County_White)": "76",
+        "SUM(CASES (countyrates.sas7bdat))": "89",
+        "SUM(Cases in County_White)": "89",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "44.453",
         "Longitude (generated)": "-88.980",
@@ -92,44 +114,33 @@
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "County": "Monroe",
-        "Case Count Legend": "50-99 reported cases",
-        "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "78",
-        "SUM(Cases in County_White)": "78",
-        "SUM(Cases in County_Black)": "%null%",
-        "Latitude (generated)": "43.943",
-        "Longitude (generated)": "-90.612",
-        "ATTR(YEAR (casecount.sas7bdat))": "2026"
-      },
-      {
-        "County": "Marquette",
-        "Case Count Legend": "50-99 reported cases",
-        "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "98",
-        "SUM(Cases in County_White)": "98",
-        "SUM(Cases in County_Black)": "%null%",
-        "Latitude (generated)": "43.813",
-        "Longitude (generated)": "-89.398",
-        "ATTR(YEAR (casecount.sas7bdat))": "2026"
-      },
-      {
         "County": "Green Lake",
         "Case Count Legend": "50-99 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "80",
-        "SUM(Cases in County_White)": "80",
+        "SUM(CASES (countyrates.sas7bdat))": "82",
+        "SUM(Cases in County_White)": "82",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "43.808",
         "Longitude (generated)": "-89.027",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
+        "County": "Clark",
+        "Case Count Legend": "50-99 reported cases",
+        "STATE (countyrates.sas7bdat)": "Wisconsin",
+        "SUM(CASES (countyrates.sas7bdat))": "62",
+        "SUM(Cases in County_White)": "62",
+        "SUM(Cases in County_Black)": "%null%",
+        "Latitude (generated)": "44.732",
+        "Longitude (generated)": "-90.619",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
         "County": "Chippewa",
         "Case Count Legend": "50-99 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "53",
-        "SUM(Cases in County_White)": "53",
+        "SUM(CASES (countyrates.sas7bdat))": "57",
+        "SUM(Cases in County_White)": "57",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "45.077",
         "Longitude (generated)": "-91.288",
@@ -139,9 +150,9 @@
         "County": "Taylor",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "23",
+        "SUM(CASES (countyrates.sas7bdat))": "24",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "23",
+        "SUM(Cases in County_Black)": "24",
         "Latitude (generated)": "45.207",
         "Longitude (generated)": "-90.486",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -150,9 +161,9 @@
         "County": "Shawano",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "21",
+        "SUM(CASES (countyrates.sas7bdat))": "26",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "21",
+        "SUM(Cases in County_Black)": "26",
         "Latitude (generated)": "44.807",
         "Longitude (generated)": "-88.738",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -172,9 +183,9 @@
         "County": "Saint Croix",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "23",
+        "SUM(CASES (countyrates.sas7bdat))": "45",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "23",
+        "SUM(Cases in County_Black)": "45",
         "Latitude (generated)": "45.035",
         "Longitude (generated)": "-92.454",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -183,9 +194,9 @@
         "County": "Price",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "30",
+        "SUM(CASES (countyrates.sas7bdat))": "31",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "30",
+        "SUM(Cases in County_Black)": "31",
         "Latitude (generated)": "45.669",
         "Longitude (generated)": "-90.361",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -194,9 +205,9 @@
         "County": "Pepin",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "17",
+        "SUM(CASES (countyrates.sas7bdat))": "18",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "17",
+        "SUM(Cases in County_Black)": "18",
         "Latitude (generated)": "44.546",
         "Longitude (generated)": "-92.087",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -205,20 +216,31 @@
         "County": "Marathon",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "12",
+        "SUM(CASES (countyrates.sas7bdat))": "13",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "12",
+        "SUM(Cases in County_Black)": "13",
         "Latitude (generated)": "44.895",
         "Longitude (generated)": "-89.769",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "County": "Langlade",
+        "Case Count Legend": "10–49 reported cases",
+        "STATE (countyrates.sas7bdat)": "Wisconsin",
+        "SUM(CASES (countyrates.sas7bdat))": "11",
+        "SUM(Cases in County_White)": "%null%",
+        "SUM(Cases in County_Black)": "11",
+        "Latitude (generated)": "45.252",
+        "Longitude (generated)": "-89.052",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
         "County": "Eau Claire",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "13",
+        "SUM(CASES (countyrates.sas7bdat))": "19",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "13",
+        "SUM(Cases in County_Black)": "19",
         "Latitude (generated)": "44.731",
         "Longitude (generated)": "-91.286",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -235,23 +257,12 @@
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "County": "Clark",
-        "Case Count Legend": "10–49 reported cases",
-        "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "39",
-        "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "39",
-        "Latitude (generated)": "44.732",
-        "Longitude (generated)": "-90.619",
-        "ATTR(YEAR (casecount.sas7bdat))": "2026"
-      },
-      {
         "County": "Barron",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "18",
+        "SUM(CASES (countyrates.sas7bdat))": "22",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "18",
+        "SUM(Cases in County_Black)": "22",
         "Latitude (generated)": "45.427",
         "Longitude (generated)": "-91.849",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -260,9 +271,9 @@
         "County": "Wood",
         "Case Count Legend": "1–9 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "1",
+        "SUM(CASES (countyrates.sas7bdat))": "3",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "1",
+        "SUM(Cases in County_Black)": "3",
         "Latitude (generated)": "44.469",
         "Longitude (generated)": "-90.021",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -287,6 +298,17 @@
         "SUM(Cases in County_Black)": "1",
         "Latitude (generated)": "43.018",
         "Longitude (generated)": "-88.304",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "County": "Washburn",
+        "Case Count Legend": "1–9 reported cases",
+        "STATE (countyrates.sas7bdat)": "Wisconsin",
+        "SUM(CASES (countyrates.sas7bdat))": "1",
+        "SUM(Cases in County_White)": "%null%",
+        "SUM(Cases in County_Black)": "1",
+        "Latitude (generated)": "45.902",
+        "Longitude (generated)": "-91.787",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
@@ -315,9 +337,9 @@
         "County": "Richland",
         "Case Count Legend": "1–9 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "2",
+        "SUM(CASES (countyrates.sas7bdat))": "1",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "2",
+        "SUM(Cases in County_Black)": "1",
         "Latitude (generated)": "43.366",
         "Longitude (generated)": "-90.429",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -326,22 +348,11 @@
         "County": "Portage",
         "Case Count Legend": "1–9 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "2",
-        "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "2",
-        "Latitude (generated)": "44.475",
-        "Longitude (generated)": "-89.475",
-        "ATTR(YEAR (casecount.sas7bdat))": "2026"
-      },
-      {
-        "County": "Langlade",
-        "Case Count Legend": "1–9 reported cases",
-        "STATE (countyrates.sas7bdat)": "Wisconsin",
         "SUM(CASES (countyrates.sas7bdat))": "3",
         "SUM(Cases in County_White)": "%null%",
         "SUM(Cases in County_Black)": "3",
-        "Latitude (generated)": "45.252",
-        "Longitude (generated)": "-89.052",
+        "Latitude (generated)": "44.475",
+        "Longitude (generated)": "-89.475",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
@@ -381,9 +392,9 @@
         "County": "Burnett",
         "Case Count Legend": "1–9 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "1",
+        "SUM(CASES (countyrates.sas7bdat))": "2",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "1",
+        "SUM(Cases in County_Black)": "2",
         "Latitude (generated)": "45.899",
         "Longitude (generated)": "-92.363",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -419,17 +430,6 @@
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "43.369",
         "Longitude (generated)": "-88.229",
-        "ATTR(YEAR (casecount.sas7bdat))": "2026"
-      },
-      {
-        "County": "Washburn",
-        "Case Count Legend": "No reported cases",
-        "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "0",
-        "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "%null%",
-        "Latitude (generated)": "45.902",
-        "Longitude (generated)": "-91.787",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
@@ -809,21 +809,21 @@
     ],
     "Title": [
       {
-        "Date Updated": "12/8/2026",
+        "Date Updated": "12/11/2026",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       }
     ],
     "Total Cases": [
       {
-        "SUM(CASES (casecount.sas7bdat))": "1668",
+        "SUM(CASES (casecount.sas7bdat))": "2388",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       }
     ],
     "Vax_No": [
       {
-        "SUM(CASES (unvaccinated.sas7bdat))": "1655",
+        "SUM(CASES (unvaccinated.sas7bdat))": "2366",
         "ATTR(YEAR (casecount.sas7bdat))": "2026",
-        "AGG(Percent Deaths)": "0.99220623501199"
+        "AGG(Percent Deaths)": "0.990787269681742"
       }
     ]
   }

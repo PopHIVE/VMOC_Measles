@@ -16,10 +16,18 @@
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
       "versions": {
-        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -31,8 +39,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.793449",
-      "last_modified": "2026-12-11 17:07:10.793449",
+      "created": "2026-12-12 20:26:37.232843",
+      "last_modified": "2026-12-12 20:26:37.232843",
       "vintage": {},
       "row_count": 16,
       "entity_count": 16,
@@ -130,7 +138,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "01389cef6db2aeb8cdc2d78a368a0a4d20a12a1997518a8018ded3e80e35890672cc15d484bc4163d6803c74aca6ac27b7a742325603a58560329a113ee21e55"
     },
     {
       "bytes": 129,
@@ -140,10 +149,18 @@
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
-        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -155,8 +172,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.795444",
-      "last_modified": "2026-12-11 17:07:10.796442",
+      "created": "2026-12-12 20:26:37.233189",
+      "last_modified": "2026-12-12 20:26:37.233189",
       "vintage": {},
       "row_count": 11,
       "entity_count": 1,
@@ -249,7 +266,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "7aec83076d65e910f134045e84fe0800df45497a8881041aa411cba2af58d279fffa978fca8ea285ec610ac213d5e903ea5b7c9dae65983a967e643dc5a183cf"
     }
   ],
   "measure_info": {

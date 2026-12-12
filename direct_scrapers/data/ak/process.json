@@ -5,30 +5,11 @@
     {
       "path": "ingest.R",
       "manual": false,
+      "last_run": "2026-12-12 20:28:20",
       "frequency": 0,
-      "last_run": "2026-12-11 12:29:16",
-      "run_time": 1.86,
+      "run_time": 1.229,
       "last_status": {
-        "log": [
-          "",
-          "Attaching package: 'dplyr'",
-          "",
-          "The following objects are masked from 'package:stats':",
-          "",
-          "    filter, lag",
-          "",
-          "The following objects are masked from 'package:base':",
-          "",
-          "    intersect, setdiff, setequal, union",
-          "",
-          "",
-          "Attaching package: 'lubridate'",
-          "",
-          "The following objects are masked from 'package:base':",
-          "",
-          "    date, intersect, setdiff, union",
-          ""
-        ],
+        "log": ["", "Attaching package: ‘dplyr’", "", "The following objects are masked from ‘package:stats’:", "", "    filter, lag", "", "The following objects are masked from ‘package:base’:", "", "    intersect, setdiff, setequal, union", "", "", "Attaching package: ‘lubridate’", "", "The following objects are masked from ‘package:base’:", "", "    date, intersect, setdiff, union", ""],
         "success": true
       }
     }
@@ -41,12 +22,12 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "2001d01980b2459a882119792168cadc"
+    "hash": "8bbad7f037ed1419a178cc576463441b"
   },
   "standard_state": {
-    "./data/ak/measure_info.json": "956c7ae15f9bb47d13502fa7d7c4eda5",
-    "./data/ak/standard/data_age.csv.gz": "f14994e9281a72c7ddd3449affdf24ed",
-    "./data/ak/standard/data_county.csv.gz": "1f348cc30d83300a8f26af0e57c375dc",
-    "./data/ak/standard/data_state.csv.gz": "85b094f119c2c407b486731a6632fd06"
+    "./data/ak/measure_info.json": "4916920a92a25e0fa8f38622b56f10e5",
+    "./data/ak/standard/data_age.csv.gz": "2aaa0b4c8596c417698427b056df09de",
+    "./data/ak/standard/data_county.csv.gz": "6a7806f1a90eb33b1e9d63d66d9c796c",
+    "./data/ak/standard/data_state.csv.gz": "78941a20100f11d78682541cf95c9f3c"
   }
 }

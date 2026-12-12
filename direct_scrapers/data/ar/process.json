@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
+      "last_run": "2026-12-12 20:28:22",
       "frequency": 0,
-      "last_run": "2026-12-11 12:29:22",
-      "run_time": 3.13,
+      "run_time": 0.649,
       "last_status": {
         "log": [],
         "success": true
@@ -20,10 +20,10 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "07de5c53b29de0d48e3cc2eb29481393"
+    "hash": "ee16617800faa64db55ea2152559dbc1"
   },
   "standard_state": {
-    "./data/ar/measure_info.json": "8b14df04d26a325cd26d68148406c2d2",
-    "./data/ar/standard/data_state.csv.gz": "875090fb3aca401a7eaccf5dc9389cbb"
+    "./data/ar/measure_info.json": "705234ab8de17e40f57b25affc0faf93",
+    "./data/ar/standard/data_state.csv.gz": "19c945a3a27bb4fed989cddb4757814e"
   }
 }

@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
+      "last_run": "2026-12-12 20:31:12",
       "frequency": 0,
-      "last_run": "2026-12-11 12:29:56",
-      "run_time": 0.58,
+      "run_time": 0.292,
       "last_status": {
         "log": [],
         "success": true
@@ -21,11 +21,11 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "75ee534171faf41d6f6ecf4530ff4988"
+    "hash": "4a7aa1b96f3f0be07e2d57902ab7a4cd"
   },
   "standard_state": {
-    "./data/me/measure_info.json": "2701f72ef117ff22afa452b9bbc20b5a",
-    "./data/me/standard/data_county.csv.gz": "45801f3ad4a0d9210fb55eb76f138e79",
-    "./data/me/standard/data_state.csv.gz": "426b74a825f440915a91f44665db2761"
+    "./data/me/measure_info.json": "706b05730e16bae9bd0688eb7202e14f",
+    "./data/me/standard/data_county.csv.gz": "7ffda29dfe574572ab978cf63d956588",
+    "./data/me/standard/data_state.csv.gz": "9098469c805cc45946e0caedd199904b"
   }
 }

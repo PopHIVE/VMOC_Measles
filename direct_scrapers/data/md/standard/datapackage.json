@@ -11,15 +11,23 @@
     {
       "bytes": 120,
       "encoding": "ISO-8859-5",
-      "md5": "18aae18c62f66de9171083c1f523c48b",
+      "md5": "66c87167cd1055bfe92e123efebf0385",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
-        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -31,8 +39,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.700924",
-      "last_modified": "2026-12-11 17:07:10.700924",
+      "created": "2026-12-12 20:31:12.570659",
+      "last_modified": "2026-12-12 20:31:12.570659",
       "vintage": {},
       "row_count": 10,
       "entity_count": 1,
@@ -124,7 +132,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "9c140f9870cd5b4431a884b6b9f6385073a5d48703a9c19848ce31eccda16935bf17d98e8dda8e484794370d057248b8d080c46aadf031536770f2a963da457c"
     }
   ],
   "measure_info": {
@@ -192,7 +201,31 @@
   },
   "change_report": {
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     }
   }
 }

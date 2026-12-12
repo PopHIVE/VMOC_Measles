@@ -11,7 +11,7 @@
     {
       "bytes": 138,
       "encoding": "windows-1251",
-      "md5": "895090f1496653053bfdc5379ecb693c",
+      "md5": "5571b5e064f90730a6699bd60578e1b6",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
@@ -43,8 +43,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:57:32.147905",
-      "last_modified": "2026-12-11 17:07:11.254791",
+      "created": "2026-12-12 20:34:07.439487",
+      "last_modified": "2026-12-12 20:34:07.439487",
       "vintage": {},
       "row_count": 7,
       "entity_count": 1,
@@ -159,12 +159,13 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "3a6d46d973faa2d1ac00c713845453a0ebc5a868252b958aa44419de835ad4a148fc6926dfa742cb466973189ab9f4a1201c7a1a3968294781c784db21c45fb2"
     },
     {
       "bytes": 117,
       "encoding": "windows-1252",
-      "md5": "75640daad8b9cfdc276d6422bd32a4a9",
+      "md5": "1a1d36345ce55e2c5233ba313ff6f4d9",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
@@ -196,8 +197,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:57:32.006807",
-      "last_modified": "2026-12-11 17:07:11.257294",
+      "created": "2026-12-12 20:34:07.4296",
+      "last_modified": "2026-12-12 20:34:07.4296",
       "vintage": {},
       "row_count": 7,
       "entity_count": 7,
@@ -286,12 +287,13 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "98807fe84fb5542ac8c31b8ddded7086d9df2847e2992e62e2a286b096c5f6f00366531f83c1ad46b5971666e49272988200dbc6c444fa1da829024718606bfb"
     },
     {
       "bytes": 77,
       "encoding": "windows-1252",
-      "md5": "551f6711f0934b4e7b034e806abd2db8",
+      "md5": "ef479f476d0f72cfa7aabf119cd1c295",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -323,8 +325,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 12:57:31.734564",
-      "last_modified": "2026-12-11 17:07:11.260286",
+      "created": "2026-12-12 20:34:07.410748",
+      "last_modified": "2026-12-12 20:34:07.410748",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -407,7 +409,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "470df353e82b53c7376e17a02e514e214027aa54910f51b3dc384d37e33fa89e788e3467c400ba5110141252399b8af1cb23962c89dc9952bc1c68d851af0091"
     }
   ],
   "measure_info": {
@@ -494,13 +497,91 @@
   },
   "change_report": {
     "data_age.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     },
     "data_county.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     },
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     }
   }
 }

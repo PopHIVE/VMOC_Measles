@@ -16,10 +16,18 @@
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
       "versions": {
-        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -31,8 +39,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.276846",
-      "last_modified": "2026-12-11 17:07:10.277843",
+      "created": "2026-12-12 20:26:37.221012",
+      "last_modified": "2026-12-12 20:26:37.221012",
       "vintage": {},
       "row_count": 3,
       "entity_count": 1,
@@ -143,7 +151,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "105d4abf7773b0fd3d9c967efba01491f081ab405d116038a610157fb78094093865dbdbb0bc3542b7a178d781b3bee33b10b2ff6ecd67cd9f47a0752280940e"
     },
     {
       "bytes": 79,
@@ -153,10 +162,18 @@
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
       "versions": {
-        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -168,8 +185,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.279839",
-      "last_modified": "2026-12-11 17:07:10.280836",
+      "created": "2026-12-12 20:26:37.221285",
+      "last_modified": "2026-12-12 20:26:37.221285",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -252,7 +269,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "ea44b29f1635e82384671ede4920227652364432348066165ec8384f5daf9599cb55c2e5571d229e66bb84deaa9632acb9e87106de8220eb87bc8172f64f5486"
     },
     {
       "bytes": 76,
@@ -262,10 +280,18 @@
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
-        "hash": ["dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"],
-        "author": ["weinbergerlab <dweinber@gmail.com>"],
-        "date": ["Fri Dec 11 17:06:52 2026 -0500"],
-        "message": ["feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"]
+        "hash": [
+          "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
+        ],
+        "author": [
+          "weinbergerlab <dweinber@gmail.com>"
+        ],
+        "date": [
+          "Fri Dec 11 17:06:52 2026 -0500"
+        ],
+        "message": [
+          "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
+        ]
       },
       "source": [],
       "data_format": "wide",
@@ -277,8 +303,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 17:07:10.282831",
-      "last_modified": "2026-12-11 17:07:10.282831",
+      "created": "2026-12-12 20:26:37.221285",
+      "last_modified": "2026-12-12 20:26:37.221285",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -361,7 +387,8 @@
             }
           }
         ]
-      }
+      },
+      "sha512": "42afe3efad33a96a0226ce014c64265aa7403cb013b6f0e15311b0d74419f0f6302fd9aa8a10145d753bf2a709d99cccecf194c8859047bd87ec5812b3b5736f"
     }
   ],
   "measure_info": {

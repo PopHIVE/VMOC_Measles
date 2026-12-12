@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 76,
+      "bytes": 82,
       "encoding": "windows-1252",
-      "md5": "84ca0fb83e4c9a0c01d54b280c87ceda",
+      "md5": "41e97c3a09a174bf9a2d1ea60a7ca0d5",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -43,38 +43,39 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-11 13:01:19.713001",
-      "last_modified": "2026-12-11 17:07:11.171503",
+      "created": "2026-12-12 20:34:03.113438",
+      "last_modified": "2026-12-12 20:34:03.113438",
       "vintage": {},
-      "row_count": 1,
+      "row_count": 2,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 0,
+            "duplicates": 1,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "41": 1
+              "41": 2
             }
           },
           {
             "name": "time",
             "duplicates": 0,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-02": 1
+              "2026-12-02": 1,
+              "2026-12-09": 1
             }
           },
           {
             "name": "value",
-            "duplicates": 0,
+            "duplicates": 1,
             "info": {
               "id": "value",
               "short_name": "Measles Cases",
@@ -92,11 +93,11 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "integer",
             "missing": 0,
             "mean": 60,
-            "sd": "NA",
+            "sd": 0,
             "min": 60,
             "max": 60
           },
@@ -119,15 +120,17 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-02": 1
+              "2026-12-02": 1,
+              "2026-12-09": 1
             }
           }
         ]
-      }
+      },
+      "sha512": "5c1110efd7b4c063adaf47fd46ef2181eb8f6f3fdbd7c93d3c49b927df06d261409f7bdbd8367d57fae9b3c44379ccc7637b5910d79f4a24d6b4cf220889e5a1"
     }
   ],
   "measure_info": {
@@ -195,7 +198,31 @@
   },
   "change_report": {
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-09",
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-09",
+          "dropped_levels": []
+        }
+      }
     }
   }
 }

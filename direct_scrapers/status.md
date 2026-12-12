@@ -1,3 +1,5 @@
+## bundle_measles
+
 ```mermaid
 flowchart LR
     classDef pass stroke:#66bb6a
@@ -53,259 +55,259 @@ flowchart LR
     s47(("<strong><a href="https://health.wyo.gov/publichealth/infectious-disease-epidemiology-unit/disease/measles/" target="_blank" rel="noreferrer">Wyoming Department of Health (WDH) — Measles Surveillance</a></strong>"))
     subgraph ak["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ak" target="_blank" rel="noreferrer">ak</a></strong>`"]
         direction LR
-        n1["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ak/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n2["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ak/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n3["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ak/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n1["`data_age.csv.gz`"]:::pass
+        n2["`data_county.csv.gz`"]:::pass
+        n3["`data_state.csv.gz`"]:::pass
     end
     subgraph al["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/al" target="_blank" rel="noreferrer">al</a></strong>`"]
         direction LR
-        n4["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/al/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n5["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/al/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n4["`data_age.csv.gz`"]:::pass
+        n5["`data_state.csv.gz`"]:::pass
     end
     subgraph ar["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ar" target="_blank" rel="noreferrer">ar</a></strong>`"]
         direction LR
-        n6["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ar/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n6["`data_state.csv.gz`"]:::pass
     end
     subgraph az["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/az" target="_blank" rel="noreferrer">az</a></strong>`"]
         direction LR
-        n7["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/az/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n8["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/az/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n7["`data_age.csv.gz`"]:::pass
+        n8["`data_state.csv.gz`"]:::pass
     end
     subgraph ca["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ca" target="_blank" rel="noreferrer">ca</a></strong>`"]
         direction LR
-        n9["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ca/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n10["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ca/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n9["`data_age.csv.gz`"]:::pass
+        n10["`data_state.csv.gz`"]:::pass
     end
     subgraph co["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/co" target="_blank" rel="noreferrer">co</a></strong>`"]
         direction LR
-        n11["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/co/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n12["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/co/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n13["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/co/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n11["`data_age.csv.gz`"]:::pass
+        n12["`data_county.csv.gz`"]:::pass
+        n13["`data_state.csv.gz`"]:::pass
     end
     subgraph ct["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ct" target="_blank" rel="noreferrer">ct</a></strong>`"]
         direction LR
-        n14["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ct/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n14["`data_state.csv.gz`"]:::pass
     end
     subgraph de["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/de" target="_blank" rel="noreferrer">de</a></strong>`"]
         direction LR
-        n15["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/de/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n16["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/de/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n17["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/de/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n15["`data_age.csv.gz`"]:::pass
+        n16["`data_county.csv.gz`"]:::pass
+        n17["`data_state.csv.gz`"]:::pass
     end
     subgraph fl["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/fl" target="_blank" rel="noreferrer">fl</a></strong>`"]
         direction LR
-        n18["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/fl/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n19["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/fl/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n20["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/fl/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n18["`data_age.csv.gz`"]:::pass
+        n19["`data_county.csv.gz`"]:::pass
+        n20["`data_state.csv.gz`"]:::pass
     end
     subgraph ga["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ga" target="_blank" rel="noreferrer">ga</a></strong>`"]
         direction LR
-        n21["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ga/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n21["`data_state.csv.gz`"]:::pass
     end
     subgraph hi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/hi" target="_blank" rel="noreferrer">hi</a></strong>`"]
         direction LR
-        n22["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/hi/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n22["`data_state.csv.gz`"]:::pass
     end
     subgraph ia["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ia" target="_blank" rel="noreferrer">ia</a></strong>`"]
         direction LR
-        n23["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ia/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n24["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ia/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n23["`data_age.csv.gz`"]:::pass
+        n24["`data_state.csv.gz`"]:::pass
     end
     subgraph id["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/id" target="_blank" rel="noreferrer">id</a></strong>`"]
         direction LR
-        n25["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/id/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n26["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/id/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n27["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/id/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n25["`data_age.csv.gz`"]:::pass
+        n26["`data_county.csv.gz`"]:::pass
+        n27["`data_state.csv.gz`"]:::pass
     end
     subgraph il["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/il" target="_blank" rel="noreferrer">il</a></strong>`"]
         direction LR
-        n28["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/il/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n29["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/il/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n30["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/il/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n28["`data_age.csv.gz`"]:::pass
+        n29["`data_county.csv.gz`"]:::pass
+        n30["`data_state.csv.gz`"]:::pass
     end
     subgraph in["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/in" target="_blank" rel="noreferrer">in</a></strong>`"]
         direction LR
-        n31["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/in/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n32["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/in/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n33["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/in/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n31["`data_age.csv.gz`"]:::pass
+        n32["`data_county.csv.gz`"]:::pass
+        n33["`data_state.csv.gz`"]:::pass
     end
     subgraph ks["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ks" target="_blank" rel="noreferrer">ks</a></strong>`"]
         direction LR
-        n34["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ks/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n35["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ks/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n36["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ks/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n34["`data_age.csv.gz`"]:::pass
+        n35["`data_county.csv.gz`"]:::pass
+        n36["`data_state.csv.gz`"]:::pass
     end
     subgraph ky["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ky" target="_blank" rel="noreferrer">ky</a></strong>`"]
         direction LR
-        n37["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ky/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n38["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ky/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n39["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ky/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n37["`data_age.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
+        n38["`data_county.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
+        n39["`data_state.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
     end
     subgraph la["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/la" target="_blank" rel="noreferrer">la</a></strong>`"]
         direction LR
-        n40["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/la/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n40["`data_state.csv.gz`"]:::pass
     end
     subgraph ma["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ma" target="_blank" rel="noreferrer">ma</a></strong>`"]
         direction LR
-        n41["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ma/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n42["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ma/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n41["`data_age.csv.gz`"]:::pass
+        n42["`data_state.csv.gz`"]:::pass
     end
     subgraph md["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/md" target="_blank" rel="noreferrer">md</a></strong>`"]
         direction LR
-        n43["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/md/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n43["`data_state.csv.gz`"]:::pass
     end
     subgraph me["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/me" target="_blank" rel="noreferrer">me</a></strong>`"]
         direction LR
-        n44["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/me/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n45["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/me/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n44["`data_county.csv.gz`"]:::pass
+        n45["`data_state.csv.gz`"]:::pass
     end
     subgraph mi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/mi" target="_blank" rel="noreferrer">mi</a></strong>`"]
         direction LR
-        n46["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mi/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n47["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mi/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n48["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mi/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n46["`data_age.csv.gz`"]:::pass
+        n47["`data_county.csv.gz`"]:::pass
+        n48["`data_state.csv.gz`"]:::pass
     end
     subgraph mn["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/mn" target="_blank" rel="noreferrer">mn</a></strong>`"]
         direction LR
-        n49["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mn/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n50["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mn/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n49["`data_county.csv.gz`"]:::pass
+        n50["`data_state.csv.gz`"]:::pass
     end
     subgraph mo["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/mo" target="_blank" rel="noreferrer">mo</a></strong>`"]
         direction LR
-        n51["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mo/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n52["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mo/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n51["`data_county.csv.gz`"]:::pass
+        n52["`data_state.csv.gz`"]:::pass
     end
     subgraph mt["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/mt" target="_blank" rel="noreferrer">mt</a></strong>`"]
         direction LR
-        n53["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mt/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n54["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mt/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n55["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/mt/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n53["`data_age.csv.gz`"]:::pass
+        n54["`data_county.csv.gz`"]:::pass
+        n55["`data_state.csv.gz`"]:::pass
     end
     subgraph nc["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nc" target="_blank" rel="noreferrer">nc</a></strong>`"]
         direction LR
-        n56["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nc/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n57["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nc/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n58["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nc/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n56["`data_age.csv.gz`"]:::pass
+        n57["`data_county.csv.gz`"]:::pass
+        n58["`data_state.csv.gz`"]:::pass
     end
     subgraph nd["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nd" target="_blank" rel="noreferrer">nd</a></strong>`"]
         direction LR
-        n59["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nd/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n59["`data_state.csv.gz`"]:::pass
     end
     subgraph ne["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ne" target="_blank" rel="noreferrer">ne</a></strong>`"]
         direction LR
-        n60["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ne/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n60["`data_state.csv.gz`"]:::pass
     end
     subgraph nj["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nj" target="_blank" rel="noreferrer">nj</a></strong>`"]
         direction LR
-        n61["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nj/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n61["`data_state.csv.gz`"]:::pass
     end
     subgraph nm["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nm" target="_blank" rel="noreferrer">nm</a></strong>`"]
         direction LR
-        n62["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nm/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n63["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nm/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n64["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nm/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n62["`data_age.csv.gz`"]:::pass
+        n63["`data_county.csv.gz`"]:::pass
+        n64["`data_state.csv.gz`"]:::pass
     end
     subgraph nv["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nv" target="_blank" rel="noreferrer">nv</a></strong>`"]
         direction LR
-        n65["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nv/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n66["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nv/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n67["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nv/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n65["`data_age.csv.gz`"]:::pass
+        n66["`data_county.csv.gz`"]:::pass
+        n67["`data_state.csv.gz`"]:::pass
     end
     subgraph ny["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ny" target="_blank" rel="noreferrer">ny</a></strong>`"]
         direction LR
-        n68["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ny/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n69["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ny/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n68["`data_county.csv.gz`"]:::pass
+        n69["`data_state.csv.gz`"]:::pass
     end
     subgraph nyc["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nyc" target="_blank" rel="noreferrer">nyc</a></strong>`"]
         direction LR
-        n70["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nyc/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n71["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nyc/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n72["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/nyc/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n70["`data_age.csv.gz`"]:::pass
+        n71["`data_county.csv.gz`"]:::pass
+        n72["`data_state.csv.gz`"]:::pass
     end
     subgraph oh["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/oh" target="_blank" rel="noreferrer">oh</a></strong>`"]
         direction LR
-        n73["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/oh/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n74["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/oh/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n73["`data_county.csv.gz`"]:::pass
+        n74["`data_state.csv.gz`"]:::pass
     end
     subgraph or["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/or" target="_blank" rel="noreferrer">or</a></strong>`"]
         direction LR
-        n75["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/or/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n75["`data_state.csv.gz`"]:::pass
     end
     subgraph pa["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/pa" target="_blank" rel="noreferrer">pa</a></strong>`"]
         direction LR
-        n76["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/pa/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n77["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/pa/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n78["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/pa/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n76["`data_age.csv.gz`"]:::pass
+        n77["`data_county.csv.gz`"]:::pass
+        n78["`data_state.csv.gz`"]:::pass
     end
     subgraph ri["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ri" target="_blank" rel="noreferrer">ri</a></strong>`"]
         direction LR
-        n79["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ri/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n80["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ri/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n79["`data_age.csv.gz`"]:::pass
+        n80["`data_state.csv.gz`"]:::pass
     end
     subgraph sc["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/sc" target="_blank" rel="noreferrer">sc</a></strong>`"]
         direction LR
-        n81["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/sc/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n82["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/sc/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n83["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/sc/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n81["`data_age.csv.gz`"]:::pass
+        n82["`data_county.csv.gz`"]:::pass
+        n83["`data_state.csv.gz`"]:::pass
     end
     subgraph sd["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/sd" target="_blank" rel="noreferrer">sd</a></strong>`"]
         direction LR
-        n84["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/sd/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n85["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/sd/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n86["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/sd/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n84["`data_age.csv.gz`"]:::pass
+        n85["`data_county.csv.gz`"]:::pass
+        n86["`data_state.csv.gz`"]:::pass
     end
     subgraph tn["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/tn" target="_blank" rel="noreferrer">tn</a></strong>`"]
         direction LR
-        n87["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/tn/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n88["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/tn/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n89["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/tn/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n87["`data_age.csv.gz`"]:::pass
+        n88["`data_county.csv.gz`"]:::pass
+        n89["`data_state.csv.gz`"]:::pass
     end
     subgraph tx["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/tx" target="_blank" rel="noreferrer">tx</a></strong>`"]
         direction LR
-        n90["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/tx/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n91["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/tx/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n92["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/tx/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n90["`data_age.csv.gz`"]:::pass
+        n91["`data_county.csv.gz`"]:::pass
+        n92["`data_state.csv.gz`"]:::pass
     end
     subgraph ut["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ut" target="_blank" rel="noreferrer">ut</a></strong>`"]
         direction LR
-        n93["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ut/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n94["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ut/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n95["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/ut/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n93["`data_age.csv.gz`"]:::pass
+        n94["`data_county.csv.gz`"]:::pass
+        n95["`data_state.csv.gz`"]:::pass
     end
     subgraph va["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/va" target="_blank" rel="noreferrer">va</a></strong>`"]
         direction LR
-        n96["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/va/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n97["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/va/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n98["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/va/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n96["`data_age.csv.gz`"]:::pass
+        n97["`data_county.csv.gz`"]:::pass
+        n98["`data_state.csv.gz`"]:::pass
     end
     subgraph vt["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/vt" target="_blank" rel="noreferrer">vt</a></strong>`"]
         direction LR
-        n99["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/vt/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n100["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/vt/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n99["`data_county.csv.gz`"]:::pass
+        n100["`data_state.csv.gz`"]:::pass
     end
     subgraph wa["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wa" target="_blank" rel="noreferrer">wa</a></strong>`"]
         direction LR
-        n101["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wa/standard/data_age.csv.gz" target="_blank" rel="noreferrer">data_age.csv.gz</a></strong>`"]:::pass
-        n102["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wa/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n103["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wa/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n101["`data_age.csv.gz`"]:::pass
+        n102["`data_county.csv.gz`"]:::pass
+        n103["`data_state.csv.gz`"]:::pass
     end
     subgraph wi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wi" target="_blank" rel="noreferrer">wi</a></strong>`"]
         direction LR
-        n104["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wi/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n105["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wi/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n104["`data_county.csv.gz`"]:::pass
+        n105["`data_state.csv.gz`"]:::pass
     end
     subgraph wv["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wv" target="_blank" rel="noreferrer">wv</a></strong>`"]
         direction LR
-        n106["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wv/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n106["`data_state.csv.gz`"]:::pass
     end
     subgraph wy["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wy" target="_blank" rel="noreferrer">wy</a></strong>`"]
         direction LR
-        n107["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wy/standard/data_county.csv.gz" target="_blank" rel="noreferrer">data_county.csv.gz</a></strong>`"]:::pass
-        n108["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/wy/standard/data_state.csv.gz" target="_blank" rel="noreferrer">data_state.csv.gz</a></strong>`"]:::pass
+        n107["`data_county.csv.gz`"]:::pass
+        n108["`data_state.csv.gz`"]:::pass
     end
     subgraph bundle_measles["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/bundle_measles" target="_blank" rel="noreferrer">bundle_measles</a></strong>`"]
         direction LR
-        n109["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/blob/main/data/bundle_measles/dist/measles_direct.parquet" target="_blank" rel="noreferrer">measles_direct.parquet</a></strong>`"]
+        n109["`measles_direct.parquet`"]
     end
     s0 --> n1
     s0 --> n2
