@@ -1596,12 +1596,38 @@ def parse_demographics_from_report(report_id: str, rdate: str, slides: list[tupl
                         "source_slide": k,
                     })
 
+        # 3) Guatemala MSPAS "VACCINATION HISTORY AMONG CONFIRMED CASES" bar block
+        #    ("Unvaccinated\n67.7%\nUnknown\n25.0%\nVaccinated\n3.8%\nNot eligible\n3.4%\nNo data\n0.1%")
+        if "GUATEMALA" in ut and "VACCINATION HISTORY AMONG CONFIRMED CASES" in ut:
+            seg = txt[ut.index("VACCINATION HISTORY AMONG CONFIRMED CASES"):]
+            gt_vax = {}
+            for m in re.finditer(r"^\s*(Unvaccinated|Unknown|Vaccinated|Not eligible|No data)\s*\n\s*(\d+(?:\.\d+)?)\s*%", seg, re.I | re.M):
+                gt_vax.setdefault(m.group(1).capitalize(), float(m.group(2)))
+            # Guard against a scrambled or partial block: the strata must cover ~100% of cases.
+            if len(gt_vax) >= 3 and 98.0 <= sum(gt_vax.values()) <= 102.0:
+                for stratum, pct in gt_vax.items():
+                    rows.append({
+                        "report_date": rdate,
+                        "report_id": report_id,
+                        "country": "Guatemala",
+                        "admin1": "National",
+                        "reference_period": "2026",
+                        "metric_category": "case_vaccination_status",
+                        "stratum": stratum,
+                        "count": None,
+                        "percentage": pct,
+                        "source_slide": k,
+                    })
+
     return rows
 
 
 # ==============================================================================
 # 7. SPEAKERDECK 2026-12-06 NATIVE PDF EXTRACTION
 # ==============================================================================
+SPEAKERDECK_2026_12_06_REPORT_ID = "2026-12-06_speakerdeck_ac9ce4975475"
+
+
 def extract_speakerdeck_2026_12_06(pdf_path: str, report_id: str, rdate: str):
     doc = fitz.open(pdf_path)
     americas_rows = []
@@ -1981,6 +2007,51 @@ def load_deck_slides_and_tables(file_path: str) -> list[tuple[int, str, list[lis
     return out
 
 
+PDF_INT_RE = r"\d{1,3}(?:,\d{3})+|\d+"
+PDF_DEC_RE = r"\d+\.\d+"
+
+
+def pdf_row_label_values(page, name_map: dict, value_re: str, max_dy: float = 7.0) -> dict:
+    """Pairs geography labels with numeric values on the same visual row of a native PDF slide.
+
+    Bar charts and label/value grids in native PDF decks often have a text layer whose reading
+    order does not follow the layout (e.g. 2026-12-06 Peru slide: text order yields
+    "Lima 39, Cusco 183" while the bars read Lima 183, Cusco 151; 2026-12-13 Guatemala slide:
+    Sololá's 310.1 sits after "DATA CURRENT"). This pairs each text line whose full text is a
+    key of `name_map` with the closest line to its right, on the same row, whose full text
+    matches `value_re`. Returns {standardized_name: value_text}.
+    """
+    lines = {}
+    for x0, y0, x1, y1, word, block_no, line_no, _ in page.get_text("words"):
+        ln = lines.setdefault((block_no, line_no), [x0, y0, x1, y1, []])
+        ln[0], ln[1], ln[2], ln[3] = min(ln[0], x0), min(ln[1], y0), max(ln[2], x1), max(ln[3], y1)
+        ln[4].append(word)
+
+    labels, values = [], []
+    for x0, y0, x1, y1, words in lines.values():
+        text = " ".join(words).strip()
+        y_mid = (y0 + y1) / 2
+        if text.upper() in name_map:
+            labels.append((name_map[text.upper()], x1, y_mid))
+        elif re.fullmatch(value_re, text):
+            values.append((text, x0, y_mid))
+
+    candidates = sorted(
+        (abs(ly - vy), vx0 - lx1, li, vi)
+        for li, (_, lx1, ly) in enumerate(labels)
+        for vi, (_, vx0, vy) in enumerate(values)
+        if vx0 > lx1 and abs(ly - vy) <= max_dy
+    )
+    used_values, out = set(), {}
+    for _, _, li, vi in candidates:
+        name = labels[li][0]
+        if name in out or vi in used_values:
+            continue
+        used_values.add(vi)
+        out[name] = values[vi][0]
+    return out
+
+
 def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
     """
     Extracts all 6 domain tables from native .pptx and .pdf VMoC reports
@@ -1988,6 +2059,7 @@ def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
     """
     ext = os.path.splitext(file_path)[1].lower()
     deck = load_deck_slides_and_tables(file_path)
+    pdf_doc = fitz.open(file_path) if ext == ".pdf" else None
 
     americas_rows = []
     us_state_rows = []
@@ -2410,43 +2482,79 @@ def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
         # Fallback 5e: Guatemala departmental incidence & deaths pairs
         if "GUATEMALA" in ut and ("HIGHEST DEPARTMENTAL INCIDENCE" in ut or "DEATHS BY DEPARTMENT" in ut):
             is_deaths = "DEATHS BY DEPARTMENT" in ut
-            for i in range(len(lines) - 1):
-                gu = lines[i].upper()
-                if gu in GUATEMALA_DEPTS and re.match(r"^\d+(?:\.\d+)?$", lines[i + 1]):
-                    gstd = GUATEMALA_DEPTS[gu]
-                    num_v = float(lines[i + 1])
-                    existing = next((r for r in sub_rows if r["iso3"] == "GTM" and r["admin1"] == gstd), None)
-                    if not existing:
-                        existing = {
-                            "report_date": rdate,
-                            "data_as_of": as_of,
-                            "report_id": report_id,
-                            "country": "Guatemala",
-                            "iso3": "GTM",
-                            "admin1": gstd,
-                            "admin2": gstd,
-                            "admin2_type": "Department",
-                            "cases_2025": None,
-                            "cases_2026": None,
-                            "cases_cumulative": None,
-                            "cases_range_text": "",
-                            "new_cases_reported": None,
-                            "pct_of_admin1_cases": None,
-                            "deaths": None,
-                            "incidence_per_100k": None,
-                            "mmr_kindergarten_coverage_pct": None,
-                            "districts_below_95pct": None,
-                            "source_slide": k,
-                        }
-                        sub_rows.append(existing)
-                    if is_deaths and num_v <= 50:
-                        existing["deaths"] = int(num_v)
-                    elif not is_deaths and num_v >= 20:
-                        existing["incidence_per_100k"] = round(num_v, 2)
+            # Native PDFs: pair labels with values by row position (text order can be scrambled);
+            # .pptx (and PDFs where positional pairing finds nothing): consecutive text lines.
+            gt_pairs = []
+            if pdf_doc is not None:
+                pos = pdf_row_label_values(pdf_doc[k - 1], GUATEMALA_DEPTS, PDF_INT_RE if is_deaths else PDF_DEC_RE)
+                gt_pairs = [(gstd, float(v.replace(",", ""))) for gstd, v in pos.items()]
+            if not gt_pairs:
+                for i in range(len(lines) - 1):
+                    gu = lines[i].upper()
+                    if gu in GUATEMALA_DEPTS and re.match(r"^\d+(?:\.\d+)?$", lines[i + 1]):
+                        gt_pairs.append((GUATEMALA_DEPTS[gu], float(lines[i + 1])))
+            for gstd, num_v in gt_pairs:
+                existing = next((r for r in sub_rows if r["iso3"] == "GTM" and r["admin1"] == gstd), None)
+                if not existing:
+                    existing = {
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "Guatemala",
+                        "iso3": "GTM",
+                        "admin1": gstd,
+                        "admin2": gstd,
+                        "admin2_type": "Department",
+                        "cases_2025": None,
+                        "cases_2026": None,
+                        "cases_cumulative": None,
+                        "cases_range_text": "",
+                        "new_cases_reported": None,
+                        "pct_of_admin1_cases": None,
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": None,
+                        "districts_below_95pct": None,
+                        "source_slide": k,
+                    }
+                    sub_rows.append(existing)
+                if is_deaths and num_v <= 50:
+                    existing["deaths"] = int(num_v)
+                elif not is_deaths and num_v >= 20:
+                    existing["incidence_per_100k"] = round(num_v, 2)
 
         # Fallback 5f: Peru departmental incidence / cases
         if ("PERU" in ut or "PERÚ" in ut) and not any(r["iso3"] == "PER" for r in sub_rows):
-            if "LATEST DEPARTMENT INCIDENCE" in ut:
+            # "CONFIRMED CASES BY NOTIFICATION DEPARTMENT" bar chart (native PDF, 2026-12-06 onward):
+            # read every bar by row position; the text layer's order mismatches labels and values.
+            pe_bars = {}
+            if pdf_doc is not None and "NOTIFICATION DEPARTMENT" in ut:
+                pe_bars = pdf_row_label_values(pdf_doc[k - 1], PERU_DEPTS, PDF_INT_RE)
+            if pe_bars:
+                for pstd, v in pe_bars.items():
+                    cv = int(v.replace(",", ""))
+                    sub_rows.append({
+                        "report_date": rdate,
+                        "data_as_of": as_of,
+                        "report_id": report_id,
+                        "country": "Peru",
+                        "iso3": "PER",
+                        "admin1": pstd,
+                        "admin2": pstd,
+                        "admin2_type": "Department",
+                        "cases_2025": None,
+                        "cases_2026": cv,
+                        "cases_cumulative": cv,
+                        "cases_range_text": "",
+                        "new_cases_reported": None,
+                        "pct_of_admin1_cases": None,
+                        "deaths": None,
+                        "incidence_per_100k": None,
+                        "mmr_kindergarten_coverage_pct": None,
+                        "districts_below_95pct": None,
+                        "source_slide": k,
+                    })
+            elif "LATEST DEPARTMENT INCIDENCE" in ut:
                 seen_pe = set()
                 m_puno = re.search(r"(\d[\d,]*)\s*/\s*[\d.]+\s*\n\s*Puno Confirmed Cases", txt, re.I)
                 puno_cases = int(m_puno.group(1).replace(",", "")) if m_puno else None
@@ -2520,6 +2628,9 @@ def extract_structured_email_deck(file_path: str, report_id: str, rdate: str):
             if r["state"] in mx_deaths_by_state:
                 r["deaths_cumulative"] = mx_deaths_by_state[r["state"]]
 
+    if pdf_doc is not None:
+        pdf_doc.close()
+
     demo_rows = parse_demographics_from_report(report_id, rdate, [(k, txt) for k, txt, _ in deck])
     return americas_rows, us_state_rows, canada_rows, mexico_rows, sub_rows, ww_rows, demo_rows
 
@@ -2550,7 +2661,10 @@ def main():
         rdate = item["report_date"]
         platform = item["source_platform"]
 
-        if platform == "speakerdeck":
+        # The 2026-12-06 deck has its own hand-verified extractor (values pinned to that deck);
+        # every later SpeakerDeck PDF goes through the generic deck parser, exactly as
+        # 06_sync_speakerdeck_weekly.py ingests it.
+        if platform == "speakerdeck" and report_id == SPEAKERDECK_2026_12_06_REPORT_ID:
             pdf_path = os.path.join(RAW_DIR, item["pdf_filename"])
             am, us, ca, sb, dm = extract_speakerdeck_2026_12_06(pdf_path, report_id, rdate)
             americas_all.extend(am)
@@ -2558,7 +2672,7 @@ def main():
             canada_all.extend(ca)
             subnational_all.extend(sb)
             demographics_all.extend(dm)
-        elif platform == "email" or item["pdf_filename"].lower().endswith(".pptx"):
+        elif platform in ("email", "speakerdeck") or item["pdf_filename"].lower().endswith(".pptx"):
             deck_path = os.path.join(RAW_DIR, item["pdf_filename"])
             am, us, ca, mx, sb, ww, dm = extract_structured_email_deck(deck_path, report_id, rdate)
             americas_all.extend(am)
