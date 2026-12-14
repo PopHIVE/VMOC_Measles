@@ -1528,5 +1528,22 @@
     "file_size_bytes": 3360841,
     "sha256": "49f6620436023f515b9078509b59d58c9330391582d95e57e4f0a7c7517eabb9",
     "archive_method": "native_pdf_download"
+  },
+  {
+    "report_id": "2026-12-13_speakerdeck_b0579ba697ff",
+    "report_date": "2026-12-13",
+    "published_utc": "2026-12-14 00:00:00 UTC",
+    "source_platform": "speakerdeck",
+    "source_id": "b0579ba697ff4503a4e9fd2945e49069",
+    "title": "YSPH VMOC Special Report - Measles in the Americas - 13 DEC 2026",
+    "source_url": "https://speakerdeck.com/ysph_vmoc/ysph-vmoc-measles-americas-13-dec-2026-final",
+    "collection_url": "https://speakerdeck.com/ysph_vmoc/collections/yale-school-of-public-health-virtual-medical-operations-center-briefs",
+    "direct_asset_url": "https://files.speakerdeck.com/presentations/b0579ba697ff4503a4e9fd2945e49069/YSPH_VMOC_Measles_Americas_13_DEC_2026_FINAL.pdf",
+    "slide_count": 30,
+    "pdf_filename": "2026-12-13_speakerdeck_b0579ba697ff_vmoc-measles-americas.pdf",
+    "transcript_filename": "",
+    "file_size_bytes": 4406324,
+    "sha256": "2f04680daa1ee108d0900d4074a017ca5780a141ebe5dbc3a7b4fe24fcfc83e7",
+    "archive_method": "native_pdf_download"
   }
 ]

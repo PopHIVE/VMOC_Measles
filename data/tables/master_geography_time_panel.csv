@@ -9451,3 +9451,146 @@ report_date,data_as_of,admin_level,country,iso3,admin1,admin2,cases_2025,cases_2
 2026-12-06,2026-12-06,country,Peru,PER,,,5,3328,3333,,,0,1,1,,,2026-12-06_speakerdeck_ac9ce4975475,1
 2026-12-06,2026-12-06,country,United States,USA,,,2289,7535,9824,,,3,17,20,,,2026-12-06_speakerdeck_ac9ce4975475,1
 2026-12-06,2026-12-06,country,Uruguay,URY,,,13,2,15,,,0,0,0,,,2026-12-06_speakerdeck_ac9ce4975475,1
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Alberta,,2014,311,2325,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,British Columbia,,440,50,490,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Manitoba,,358,680,1038,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,New Brunswick,,16,1,17,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Northwest Territories,,1,0,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Nova Scotia,,62,10,72,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Ontario,,2397,38,2435,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Prince Edward Island,,3,0,3,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Quebec,,45,34,79,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Canada,CAN,Saskatchewan,,126,5,131,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,23
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Alta Verapaz,,,,,,,,,2,129.3,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Baja Verapaz,,,,,,,,,,22.7,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Chimaltenango,,,,,,,,,2,80.3,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Chiquimula,,,,,,,,,,136.2,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,El Progreso,,,,,,,,,1,54.9,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Escuintla,,,,,,,,,3,138.0,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Guatemala,,,,,,,,,6,333.9,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Huehuetenango,,,,,,,,,5,137.2,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Izabal,,,,,,,,,6,404.0,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Jalapa,,,,,,,,,1,204.6,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Jutiapa,,,,,,,,,,73.0,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Petén,,,,,,,,,,65.1,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Quetzaltenango,,,,,,,,,3,276.0,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Quiché,,,,,,,,,9,209.7,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Retalhuleu,,,,,,,,,3,188.2,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Sacatepéquez,,,,,,,,,1,178.7,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,San Marcos,,,,,,,,,,79.8,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Santa Rosa,,,,,,,,,,57.4,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Sololá,,,,,,,,,7,310.1,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Suchitepéquez,,,,,,,,,,135.2,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Totonicapán,,,,,,,,,4,211.3,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,7 DEC 2026,admin1,Guatemala,GTM,Zacapa,,,,,,,,,,144.5,,2026-12-13_speakerdeck_b0579ba697ff,26
+2026-12-13,2026-12-13,admin1,Peru,PER,Amazonas,,,74,74,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Arequipa,,,602,602,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Callao,,,48,48,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Cusco,,,151,151,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Junín,,,48,48,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Lima,,,194,194,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Loreto,,,414,414,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Madre de Dios,,,246,246,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Puno,,,1481,1481,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,2026-12-13,admin1,Peru,PER,Ucayali,,,42,42,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,29
+2026-12-13,11 DEC 2026,admin1,United States,USA,Alabama,,1,2,3,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Alaska,,4,1,5,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Arizona,,222,123,345,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Arkansas,,8,0,8,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,California,,26,60,86,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Colorado,,35,27,62,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Connecticut,,1,3,4,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Delaware,,0,26,26,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,District of Columbia,,0,1,1,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Florida,,7,150,157,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Georgia,,10,29,39,1,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Hawaii,,2,0,2,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Idaho,,14,10,24,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Illinois,,14,32,46,1,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Indiana,,11,412,423,62,86,,1,1,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Iowa,,9,89,98,-1,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Kansas,,91,40,131,10,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Kentucky,,14,302,316,40,40,,1,1,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Louisiana,,3,1,4,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Maine,,0,6,6,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Maryland,,3,80,83,6,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Massachusetts,,0,2,2,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Michigan,,30,54,84,5,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Minnesota,,26,310,336,65,7,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Missouri,,7,44,51,10,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Montana,,36,11,47,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Nebraska,,5,1,6,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Nevada,,2,0,2,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,New Jersey,,12,2,14,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,New Mexico,,100,18,118,-1,,1,,1,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,New York,,28,365,393,21,53,,2,2,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,New York City,,20,8,28,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,North Carolina,,2,23,25,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,North Dakota,,36,38,74,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Ohio,,45,495,540,38,50,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Oklahoma,,17,1,18,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Oregon,,1,60,61,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Pennsylvania,,16,1906,1922,102,395,,9,9,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Rhode Island,,1,2,3,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,South Carolina,,333,672,1005,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,South Dakota,,16,11,27,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Tennessee,,8,11,19,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Texas,,805,192,997,0,,2,,2,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Utah,,197,528,725,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Vermont,,2,16,18,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Virginia,,6,241,247,11,9,,1,1,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Washington,,12,58,70,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,West Virginia,,0,2,2,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Wisconsin,,36,2377,2413,925,49,,4,4,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,11 DEC 2026,admin1,United States,USA,Wyoming,,15,6,21,0,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,5
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Anoka,,6,6,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Clearwater,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Crow Wing,,7,7,5,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Dakota,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Fillmore,,6,6,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Hennepin,,4,4,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Kanabec,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Kittson,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Mille Lacs,,2,2,1,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Morrison,,4,4,3,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Polk,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Ramsey,,4,4,2,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Scott,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Todd,,259,259,48,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Unknown,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Winona,,5,5,4,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Minnesota,Wright,,3,3,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,20
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Augusta,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Bedford,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Buckingham,,138,138,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Campbell,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Charlotte,,39,39,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Cumberland,,25,25,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Fairfax,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Franklin,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Lunenburg,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Lynchburg,,3,3,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Manassas,,2,2,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Pittsylvania,,3,3,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Prince Edward,,10,10,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Prince William,,5,5,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Stafford,,6,6,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,10 DEC 2026,admin2,United States,USA,Virginia,Virginia Beach,,1,1,,,,,,,,2026-12-13_speakerdeck_b0579ba697ff,22
+2026-12-13,2026-12-13,country,Argentina,ARG,,,36,2,38,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Belize,BLZ,,,44,23,67,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Bolivia,BOL,,,444,76,520,,,0,1,1,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Brazil,BRA,,,38,70,108,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Canada,CAN,,,5462,1129,6591,,,2,0,2,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Caribbean (unspecified PAHO),CARIB,,,44,1,45,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Chile,CHL,,,1,2,3,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Colombia,COL,,,1,18,19,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Costa Rica,CRI,,,1,5,6,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,El Salvador,SLV,,,1,58,59,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Guatemala,GTM,,,9,35111,35120,,,0,53,53,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Honduras,HND,,,0,19,19,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Mexico,MEX,,,6614,14191,20805,,,27,23,50,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Panama,PAN,,,3,9,12,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Paraguay,PRY,,,50,0,50,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Peru,PER,,,5,3429,3434,,,0,1,1,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,United States,USA,,,2289,8848,11137,,,3,18,21,,,2026-12-13_speakerdeck_b0579ba697ff,1
+2026-12-13,2026-12-13,country,Uruguay,URY,,,13,2,15,,,0,0,0,,,2026-12-13_speakerdeck_b0579ba697ff,1

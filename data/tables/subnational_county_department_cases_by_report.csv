@@ -2390,3 +2390,68 @@ report_date,data_as_of,report_id,country,iso3,admin1,admin2,admin2_type,cases_20
 2026-12-06,2026-12-03,2026-12-06_speakerdeck_ac9ce4975475,United States,USA,Minnesota,Todd,County,,211,211,,,,0,,,,21
 2026-12-06,2026-12-03,2026-12-06_speakerdeck_ac9ce4975475,United States,USA,Minnesota,Winona,County,,1,1,,,,0,,,,21
 2026-12-06,2026-12-03,2026-12-06_speakerdeck_ac9ce4975475,United States,USA,Minnesota,Wright,County,,3,3,,,,0,,,,21
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Alta Verapaz,Alta Verapaz,Department,,,,,,,2,129.3,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Baja Verapaz,Baja Verapaz,Department,,,,,,,,22.7,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Chimaltenango,Chimaltenango,Department,,,,,,,2,80.3,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Chiquimula,Chiquimula,Department,,,,,,,,136.2,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,El Progreso,El Progreso,Department,,,,,,,1,54.9,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Escuintla,Escuintla,Department,,,,,,,3,138.0,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Guatemala,Guatemala,Department,,,,,,,6,333.9,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Huehuetenango,Huehuetenango,Department,,,,,,,5,137.2,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Izabal,Izabal,Department,,,,,,,6,404.0,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Jalapa,Jalapa,Department,,,,,,,1,204.6,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Jutiapa,Jutiapa,Department,,,,,,,,73.0,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Petén,Petén,Department,,,,,,,,65.1,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Quetzaltenango,Quetzaltenango,Department,,,,,,,3,276.0,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Quiché,Quiché,Department,,,,,,,9,209.7,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Retalhuleu,Retalhuleu,Department,,,,,,,3,188.2,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Sacatepéquez,Sacatepéquez,Department,,,,,,,1,178.7,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,San Marcos,San Marcos,Department,,,,,,,,79.8,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Santa Rosa,Santa Rosa,Department,,,,,,,,57.4,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Sololá,Sololá,Department,,,,,,,7,310.1,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Suchitepéquez,Suchitepéquez,Department,,,,,,,,135.2,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Totonicapán,Totonicapán,Department,,,,,,,4,211.3,,,26
+2026-12-13,7 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,Guatemala,GTM,Zacapa,Zacapa,Department,,,,,,,,144.5,,,26
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Amazonas,Amazonas,Department,,74,74,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Arequipa,Arequipa,Department,,602,602,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Callao,Callao,Department,,48,48,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Cusco,Cusco,Department,,151,151,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Junín,Junín,Department,,48,48,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Lima,Lima,Department,,194,194,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Loreto,Loreto,Department,,414,414,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Madre de Dios,Madre de Dios,Department,,246,246,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Puno,Puno,Department,,1481,1481,,,,,,,,29
+2026-12-13,2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,Peru,PER,Ucayali,Ucayali,Department,,42,42,,,,,,,,29
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Anoka,County,,6,6,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Clearwater,County,,1,1,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Crow Wing,County,,7,7,,5,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Dakota,County,,1,1,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Fillmore,County,,6,6,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Hennepin,County,,4,4,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Kanabec,County,,2,2,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Kittson,County,,1,1,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Mille Lacs,County,,2,2,,1,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Morrison,County,,4,4,,3,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Polk,County,,2,2,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Ramsey,County,,4,4,,2,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Scott,County,,2,2,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Todd,County,,259,259,,48,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Unknown,County,,1,1,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Winona,County,,5,5,,4,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Minnesota,Wright,County,,3,3,,,,,,,,20
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Augusta,County,,1,1,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Bedford,County,,2,2,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Buckingham,County,,138,138,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Campbell,County,,1,1,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Charlotte,County,,39,39,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Cumberland,County,,25,25,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Fairfax,County,,2,2,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Franklin,County,,2,2,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Lunenburg,County,,1,1,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Lynchburg,County,,3,3,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Manassas,County,,2,2,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Pittsylvania,County,,3,3,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Prince Edward,County,,10,10,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Prince William,County,,5,5,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Stafford,County,,6,6,,,,,,,,22
+2026-12-13,10 DEC 2026,2026-12-13_speakerdeck_b0579ba697ff,United States,USA,Virginia,Virginia Beach,County,,1,1,,,,,,,,22
