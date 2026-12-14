@@ -2,10 +2,13 @@ name: Sync SpeakerDeck VMoC Measles Reports
 
 on:
   schedule:
-    # Run daily at 5:00 AM Eastern Time (America/New_York):
+    # Target ~5:00 AM Eastern Time (America/New_York):
     # - 09:00 UTC = 5:00 AM EDT (March - November)
     # - 10:00 UTC = 5:00 AM EST (November - March)
-    # The script's `--check-et-hour 5` guard ensures only the active 5:00 AM ET slot executes.
+    # Both slots run. GitHub often starts scheduled jobs many hours late, so do NOT gate on
+    # the wall-clock hour (an exact-hour guard skipped every run in Dec 2026). The sync is
+    # idempotent (decks already in raw/manifest.json are skipped) and the concurrency group
+    # below serializes runs, so the second daily run is a harmless no-op.
     - cron: "0 9 * * *"
     - cron: "0 10 * * *"
   workflow_dispatch:
@@ -49,9 +52,6 @@ jobs:
         id: sync
         run: |
           ARGS=()
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            ARGS+=(--check-et-hour 5)
-          fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             ARGS+=(--dry-run)
           fi

@@ -523,21 +523,51 @@ report_date,report_id,country,admin1,reference_period,metric_category,stratum,co
 2026-10-18,2026-10-18_email_0e3a7580328b,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
 2026-10-18,2026-10-18_email_0e3a7580328b,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
 2026-10-18,2026-10-18_email_0e3a7580328b,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-10-25,2026-10-25_email_e43b44304fdb,Guatemala,National,2026,case_vaccination_status,No data,,0.1,23
+2026-10-25,2026-10-25_email_e43b44304fdb,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,23
+2026-10-25,2026-10-25_email_e43b44304fdb,Guatemala,National,2026,case_vaccination_status,Unknown,,25.1,23
+2026-10-25,2026-10-25_email_e43b44304fdb,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.6,23
+2026-10-25,2026-10-25_email_e43b44304fdb,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,23
 2026-10-25,2026-10-25_email_e43b44304fdb,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,4
 2026-10-25,2026-10-25_email_e43b44304fdb,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,4
 2026-10-25,2026-10-25_email_e43b44304fdb,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,4
+2026-11-01,2026-11-01_email_6f54408635df,Guatemala,National,2026,case_vaccination_status,No data,,0.1,23
+2026-11-01,2026-11-01_email_6f54408635df,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,23
+2026-11-01,2026-11-01_email_6f54408635df,Guatemala,National,2026,case_vaccination_status,Unknown,,25.1,23
+2026-11-01,2026-11-01_email_6f54408635df,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.6,23
+2026-11-01,2026-11-01_email_6f54408635df,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,23
 2026-11-01,2026-11-01_email_6f54408635df,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
 2026-11-01,2026-11-01_email_6f54408635df,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
 2026-11-01,2026-11-01_email_6f54408635df,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-11-08,2026-11-08_email_09466dc148ec,Guatemala,National,2026,case_vaccination_status,No data,,0.1,27
+2026-11-08,2026-11-08_email_09466dc148ec,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,27
+2026-11-08,2026-11-08_email_09466dc148ec,Guatemala,National,2026,case_vaccination_status,Unknown,,25.1,27
+2026-11-08,2026-11-08_email_09466dc148ec,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.6,27
+2026-11-08,2026-11-08_email_09466dc148ec,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,27
 2026-11-08,2026-11-08_email_09466dc148ec,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
 2026-11-08,2026-11-08_email_09466dc148ec,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
 2026-11-08,2026-11-08_email_09466dc148ec,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-11-15,2026-11-15_email_b60d6397378a,Guatemala,National,2026,case_vaccination_status,No data,,0.1,27
+2026-11-15,2026-11-15_email_b60d6397378a,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,27
+2026-11-15,2026-11-15_email_b60d6397378a,Guatemala,National,2026,case_vaccination_status,Unknown,,25.1,27
+2026-11-15,2026-11-15_email_b60d6397378a,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.6,27
+2026-11-15,2026-11-15_email_b60d6397378a,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,27
 2026-11-15,2026-11-15_email_b60d6397378a,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
 2026-11-15,2026-11-15_email_b60d6397378a,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
 2026-11-15,2026-11-15_email_b60d6397378a,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-11-22,2026-11-22_email_353f545772de,Guatemala,National,2026,case_vaccination_status,No data,,0.1,28
+2026-11-22,2026-11-22_email_353f545772de,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,28
+2026-11-22,2026-11-22_email_353f545772de,Guatemala,National,2026,case_vaccination_status,Unknown,,25.0,28
+2026-11-22,2026-11-22_email_353f545772de,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.6,28
+2026-11-22,2026-11-22_email_353f545772de,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,28
 2026-11-22,2026-11-22_email_353f545772de,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,6
 2026-11-22,2026-11-22_email_353f545772de,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,6
 2026-11-22,2026-11-22_email_353f545772de,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,6
+2026-11-29,2026-11-29_email_fab7f1efbbd2,Guatemala,National,2026,case_vaccination_status,No data,,0.1,26
+2026-11-29,2026-11-29_email_fab7f1efbbd2,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,26
+2026-11-29,2026-11-29_email_fab7f1efbbd2,Guatemala,National,2026,case_vaccination_status,Unknown,,25.0,26
+2026-11-29,2026-11-29_email_fab7f1efbbd2,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.6,26
+2026-11-29,2026-11-29_email_fab7f1efbbd2,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,26
 2026-11-29,2026-11-29_email_fab7f1efbbd2,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,4
 2026-11-29,2026-11-29_email_fab7f1efbbd2,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,4
 2026-11-29,2026-11-29_email_fab7f1efbbd2,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,4
