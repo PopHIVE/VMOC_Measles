@@ -1,0 +1,132 @@
+{
+  "source_file": "States with active outbreaks and Zero Dose recommendations (1).docx",
+  "n_states": 14,
+  "states": [
+    {
+      "state": "Indiana",
+      "guidance_level": "Conditional",
+      "when_to_offer_dose_zero": "In affected areas with sustained community spread, discuss early vaccination with the infant’s clinician.",
+      "guidance_url": "https://secure.in.gov/health/idepd/files/IDOH%20Measles%20Playbook%20-%20November%202026.pdf",
+      "guidance_link_text": "Indiana",
+      "supporting_url": "https://secure.in.gov/health/idepd/diseases-and-conditions-resource-page/measles",
+      "supporting_link_text": "affected areas"
+    },
+    {
+      "state": "Iowa",
+      "guidance_level": "Statewide",
+      "when_to_offer_dose_zero": "Offer one early dose to all eligible infants statewide.",
+      "guidance_url": "https://hhs.iowa.gov/media/19930/download?inline=",
+      "guidance_link_text": "Iowa",
+      "supporting_url": null,
+      "supporting_link_text": null
+    },
+    {
+      "state": "Kansas",
+      "guidance_level": "Limited",
+      "when_to_offer_dose_zero": "Osage and Dickinson counties have outbreaks. Residence alone does not qualify an infant.",
+      "guidance_url": "https://www.kdhe.ks.gov/m/newsflash/Home/Detail/2313",
+      "guidance_link_text": "Kansas",
+      "supporting_url": null,
+      "supporting_link_text": null
+    },
+    {
+      "state": "Kentucky",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for infants who live in or have frequent contact with outbreak communities.",
+      "guidance_url": "https://kyma.org/wp-content/uploads/2026/12/KDPH-Measles_HAN_08DEC2026.pdf",
+      "guidance_link_text": "Kentucky",
+      "supporting_url": null,
+      "supporting_link_text": null
+    },
+    {
+      "state": "Maryland",
+      "guidance_level": "Conditional",
+      "when_to_offer_dose_zero": "Consider for infants living in or visiting Baltimore City or the counties of Cecil, Charles and St. Mary’s.",
+      "guidance_url": "https://health.maryland.gov/newsroom/Pages/Maryland-issues-notification-of-possible-measles-exposure-from-person-who-visited-state-while-infectious.aspx",
+      "guidance_link_text": "Maryland",
+      "supporting_url": "https://health.maryland.gov/phpa/oideor/immun/pages/measles.aspx/",
+      "supporting_link_text": "Baltimore City or the counties of Cecil, Charles and St. Mary’s"
+    },
+    {
+      "state": "Michigan",
+      "guidance_level": "Conditional",
+      "when_to_offer_dose_zero": "Consider for infants at high risk of exposure. Branch County reported an outbreak on December 11.",
+      "guidance_url": "https://www.michigan.gov/mdhhs/-/media/Project/Websites/mdhhs/Adult-and-Childrens-Services/PDFs/MDHHS_Use-of-Vaccine-and-IG_November-2026_V2.pdf?hash=80093FC4EB0D07352EA6E04D8A1547FF&rev=05896565e6ff4c1f9a509fe8b7691dd0",
+      "guidance_link_text": "Michigan",
+      "supporting_url": "https://bhsj.org/wp-content/uploads/Measles-Outbreak-Designation-for-Branch-County.pdf",
+      "supporting_link_text": "Branch County"
+    },
+    {
+      "state": "Minnesota",
+      "guidance_level": "Conditional",
+      "when_to_offer_dose_zero": "Consider for infants living in or visiting areas with widespread transmission. Todd County has an outbreak.",
+      "guidance_url": "https://www.health.state.mn.us/diseases/measles/hcp/vaxrecs.html",
+      "guidance_link_text": "Minnesota",
+      "supporting_url": "https://www.toddcountymn.gov/Documents/Government/Departments/Health%20and%20Human%20Services/Community%20Health/TCHHS%20Press%20Release_12.9.26.pdf?t=202612091331050",
+      "supporting_link_text": "Todd County"
+    },
+    {
+      "state": "New York",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for infants living in an outbreak area.",
+      "guidance_url": "https://www.health.ny.gov/diseases/communicable/measles/providers/docs/2026-11-10_health_advisory.pdf",
+      "guidance_link_text": "New York",
+      "supporting_url": "https://healthweb-back.health.ny.gov/facilities/public_health_and_health_planning_council/meetings/2026-12-17/docs/full_council_agenda.pdf",
+      "supporting_link_text": "an outbreak area"
+    },
+    {
+      "state": "Ohio",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for infants living in or traveling to outbreak areas.",
+      "guidance_url": "https://odh.ohio.gov/wps/wcm/connect/gov/bad6c297-1101-4423-84d1-eba94ac64a0b/measles-in-ohio-guidance-for-healthcare-providers.pdf?MOD=AJPERES",
+      "guidance_link_text": "Ohio",
+      "supporting_url": "https://www.nmhealth.org/publication/view/general/9965/",
+      "supporting_link_text": "outbreak areas"
+    },
+    {
+      "state": "Pennsylvania",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for residents of or visitors to counties the state flags for sustained community transmission.",
+      "guidance_url": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out23",
+      "guidance_link_text": "Pennsylvania",
+      "supporting_url": null,
+      "supporting_link_text": null
+    },
+    {
+      "state": "Vermont",
+      "guidance_level": "Conditional",
+      "when_to_offer_dose_zero": "Orleans County residents may receive an early dose after discussion with a clinician.",
+      "guidance_url": "https://www.healthvermont.gov/disease-control/measles",
+      "guidance_link_text": "Vermont",
+      "supporting_url": null,
+      "supporting_link_text": null
+    },
+    {
+      "state": "Virginia",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for infants living in or visiting Buckingham, Charlotte, Cumberland, Franklin or Pittsylvania County.",
+      "guidance_url": "https://www.vdh.virginia.gov/clinicians/clinician-letters/measles-outbreak-and-early-measles-vaccination-recommendations/",
+      "guidance_link_text": "Virginia",
+      "supporting_url": null,
+      "supporting_link_text": null
+    },
+    {
+      "state": "Wisconsin",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for infants whose families or communities are likely to be exposed during the outbreak.",
+      "guidance_url": "https://content.govdelivery.com/accounts/WIDHS/bulletins/430f534",
+      "guidance_link_text": "Wisconsin",
+      "supporting_url": "https://content.govdelivery.com/accounts/WIDHS/bulletins/4359837",
+      "supporting_link_text": "outbreak"
+    },
+    {
+      "state": "Wyoming",
+      "guidance_level": "Targeted",
+      "when_to_offer_dose_zero": "Recommend for infants living in Weston County while the outbreak continues.",
+      "guidance_url": "https://health.wyo.gov/measles-outbreak-confirmed-in-weston-county/",
+      "guidance_link_text": "Wyoming",
+      "supporting_url": "https://health.wyo.gov/measles-confirmed-in-sheridan-county/",
+      "supporting_link_text": "Weston County"
+    }
+  ]
+}
