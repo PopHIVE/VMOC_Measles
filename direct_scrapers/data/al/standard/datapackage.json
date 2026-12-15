@@ -11,21 +11,25 @@
     {
       "bytes": 87,
       "encoding": "windows-1252",
-      "md5": "c80b9a2c2c27acf3a9da8a970fd1379f",
+      "md5": "f5ee38047b93162bc5424159a0f8c4b9",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
       "versions": {
         "hash": [
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
       },
@@ -39,8 +43,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:28:21.533315",
-      "last_modified": "2026-12-12 20:28:21.533315",
+      "created": "2026-12-15 10:49:32.723843",
+      "last_modified": "2026-12-15 11:03:13.321407",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -150,26 +154,30 @@
           }
         ]
       },
-      "sha512": "c62f697a35f86cb8d0796dbe154ddce0a63f2ecbb9ef85c5262c064afbacf36e4a01bb3525cc77cdcdccaa1824c0231cbd105b64d5c166ec4bf7cd7a3c366220"
+      "sha512": "d2dbe72b8f4336274230db4d0141bceceae43bdfff113964568cb73e18b18ccf58ce143cede675bce45f356547fa83afea793efd7365fe4fb5e8538c6ccc93e5"
     },
     {
-      "bytes": 87,
+      "bytes": 88,
       "encoding": "windows-1252",
-      "md5": "ec957c702241760022cc730d6dee8df6",
+      "md5": "dbb26417cfe2ef28a5c33622068ee333",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
         "hash": [
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
       },
@@ -183,8 +191,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:28:21.51586",
-      "last_modified": "2026-12-12 20:28:21.51586",
+      "created": "2026-12-15 10:49:32.725842",
+      "last_modified": "2026-12-15 11:03:13.197229",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -269,7 +277,7 @@
           }
         ]
       },
-      "sha512": "bbe4afe5916fd009d5804d4a661f7a8b0368e2c87fa2975fdff76eaa5ee21bf3abd78d7e85933a93c912f695b4d028888edb6ec02df769d4ebe409e96eba667e"
+      "sha512": "c69ba63437fa33a80413dbd4413c1ddf85a4c0a0520f943cec0a39587546a774fc1ec4a4fcd94472600c2c47046c8e930ce1ee3a60f05eaafa0f326ed7eb4248"
     }
   ],
   "measure_info": {
