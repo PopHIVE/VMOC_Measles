@@ -1,16 +1,7 @@
 {
   "source_file": "dose0_guidance_google_doc.docx",
-  "n_states": 15,
+  "n_states": 14,
   "states": [
-    {
-      "state": "Connecticut",
-      "guidance_level": "None",
-      "when_to_offer_dose_zero": "Early MMR vaccination is not routinely indicated for all Connecticut infants. CT DPH urges providers to discuss upcoming travel plans with families and assess individual exposure risk when considering early vaccination.",
-      "guidance_url": "https://portal.ct.gov/dph/-/media/dph/dph-2025/immunization/provider-page/pdfs/provider-communications/2026/aap-updated-recommendations-for-early-measles-vaccination-and-cdc-coca-call-for-measles-guidance.pdf?rev=5b3e0cb60fa3427a972ef99a0c2360e0&hash=4E79DAA005A36A466F3FE65529BBC685",
-      "guidance_link_text": "Connecticut",
-      "supporting_url": null,
-      "supporting_link_text": null
-    },
     {
       "state": "Indiana",
       "guidance_level": "Conditional",
@@ -67,12 +58,12 @@
     },
     {
       "state": "Minnesota",
-      "guidance_level": "None",
-      "when_to_offer_dose_zero": "",
+      "guidance_level": "Conditional",
+      "when_to_offer_dose_zero": "Consider for infants living in or visiting areas with widespread transmission. Todd County has an outbreak.",
       "guidance_url": "https://www.health.state.mn.us/diseases/measles/hcp/vaxrecs.html",
       "guidance_link_text": "Minnesota",
-      "supporting_url": null,
-      "supporting_link_text": null
+      "supporting_url": "https://www.toddcountymn.gov/Documents/Government/Departments/Health%20and%20Human%20Services/Community%20Health/TCHHS%20Press%20Release_12.9.26.pdf?t=202612091331050#page=1",
+      "supporting_link_text": "Todd County"
     },
     {
       "state": "New York",
