@@ -53,13 +53,18 @@ jobs:
           fi
           python scripts/06_sync_speakerdeck_weekly.py "${ARGS[@]}"
 
+      - name: Build dose-0 guidance summary table
+        if: inputs.dry_run != true
+        run: |
+          python scripts/09_fetch_dose0_guidance.py
+
       - name: Validate archive, tables, and JSON outputs
         if: steps.sync.outputs.new_count != '0' && inputs.dry_run != true
         run: |
           python scripts/04_validate_archive_and_data.py
 
-      - name: Commit and push newly ingested report(s)
-        if: steps.sync.outputs.new_count != '0' && inputs.dry_run != true
+      - name: Commit and push newly ingested report(s) and dose-0 guidance
+        if: inputs.dry_run != true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -68,6 +73,6 @@ jobs:
             echo "No staged changes to commit."
             exit 0
           fi
-          git commit -m "chore(data): ingest new VMoC SpeakerDeck report (${{ steps.sync.outputs.new_reports }})"
+          git commit -m "chore(data): sync VMoC SpeakerDeck reports and dose-0 guidance (${{ steps.sync.outputs.new_reports }})"
           git pull --rebase origin main
           git push origin HEAD:main
