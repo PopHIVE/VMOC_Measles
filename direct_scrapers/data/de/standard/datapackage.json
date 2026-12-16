@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 109,
+      "bytes": 123,
       "encoding": "windows-1252",
-      "md5": "55adb884328f2630626eec8bb6f2e0b0",
+      "md5": "24e025af24c5fd240f025f7e95cf3de2",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
@@ -39,8 +39,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.223713",
-      "last_modified": "2026-12-16 18:28:52.223713",
+      "created": "2026-12-16 21:37:29.935223",
+      "last_modified": "2026-12-16 21:37:29.935223",
       "vintage": {},
       "row_count": 3,
       "entity_count": 1,
@@ -149,15 +149,38 @@
             "table": {
               "2026-11-24": 3
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 2,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "delaware_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 3
           }
         ]
       },
-      "sha512": "105d4abf7773b0fd3d9c967efba01491f081ab405d116038a610157fb78094093865dbdbb0bc3542b7a178d781b3bee33b10b2ff6ecd67cd9f47a0752280940e"
+      "sha512": "3b959c3b403946fb696f6c7fff72a4f3c158dabecaccfd85eb5dca3a8d8640f4144ddb6f261375feb9a9f5e9260bca47c5eebe5d556731aef69c6555253e47d7"
     },
     {
-      "bytes": 79,
+      "bytes": 93,
       "encoding": "windows-1252",
-      "md5": "a7814203b6c94df7f7cf4349008d8e07",
+      "md5": "c2d5ab08c9767a6562a15cd9aabcfde4",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
@@ -185,8 +208,8 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.223954",
-      "last_modified": "2026-12-16 18:28:52.223954",
+      "created": "2026-12-16 21:37:29.950669",
+      "last_modified": "2026-12-16 21:37:29.950669",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -267,15 +290,38 @@
             "table": {
               "2026-11-24": 1
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 0,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "delaware_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 1
           }
         ]
       },
-      "sha512": "ea44b29f1635e82384671ede4920227652364432348066165ec8384f5daf9599cb55c2e5571d229e66bb84deaa9632acb9e87106de8220eb87bc8172f64f5486"
+      "sha512": "a42cdb67386e40daf47156050decb90301bf0e39073c1481895cce201612920a046ce4434bad79b5cd04e31a1d4ab1cef4c5ff04f2b82f0d308d9f63021437b1"
     },
     {
-      "bytes": 76,
+      "bytes": 90,
       "encoding": "windows-1252",
-      "md5": "236c0f1887c5e0ca5d6c9a5b1aef28ae",
+      "md5": "92e7b29534fddc9b7afe42c03427fce4",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -303,8 +349,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.223954",
-      "last_modified": "2026-12-16 18:28:52.223954",
+      "created": "2026-12-16 21:37:29.928974",
+      "last_modified": "2026-12-16 21:37:29.928974",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -385,10 +431,33 @@
             "table": {
               "2026-11-24": 1
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 0,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "delaware_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 1
           }
         ]
       },
-      "sha512": "42afe3efad33a96a0226ce014c64265aa7403cb013b6f0e15311b0d74419f0f6302fd9aa8a10145d753bf2a709d99cccecf194c8859047bd87ec5812b3b5736f"
+      "sha512": "602009bd280d86c0787d3d0531d9143a658c90efe9f4f21fe4ea9dc1742dfac76a8df776bc4fcf86808903292a69851fbaa3f8f8d914938ca540f1092547378d"
     }
   ],
   "measure_info": {
@@ -492,13 +561,100 @@
   },
   "change_report": {
     "data_age.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     },
     "data_county.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     },
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     }
   }
 }

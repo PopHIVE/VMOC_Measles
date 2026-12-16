@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 92,
+      "bytes": 107,
       "encoding": "windows-1252",
-      "md5": "1604f8b28616b7a317a77f7f1d6e10f5",
+      "md5": "a76d66b0d5392106564ff4a7dc08608b",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -47,8 +47,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.237524",
-      "last_modified": "2026-12-16 18:28:52.237524",
+      "created": "2026-12-16 21:37:55.085399",
+      "last_modified": "2026-12-16 21:37:55.085399",
       "vintage": {},
       "row_count": 3,
       "entity_count": 1,
@@ -132,10 +132,33 @@
               "2026-12-04": 1,
               "2026-12-11": 2
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 2,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "nebraska_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 3
           }
         ]
       },
-      "sha512": "c3c745143ad5979db7808a24dec7ff67bc1abfece267286a30ead8d3c08286e38dbea4b1c424b670adcf76f7df892d95949fffde822cd8b4473a79fbbf903601"
+      "sha512": "d9381cd02eb786ee0bde3ea3045688bb0b10bad0c9b43591cba53097085b8ad48025475bfcf9c60311f1a2372f63152d94ccc44b9b15ae0172f86593d32b5461"
     }
   ],
   "measure_info": {
@@ -220,7 +243,34 @@
   },
   "change_report": {
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     }
   }
 }

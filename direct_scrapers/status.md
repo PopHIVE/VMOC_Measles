@@ -252,9 +252,9 @@ flowchart LR
     end
     subgraph sd["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/sd" target="_blank" rel="noreferrer">sd</a></strong>`"]
         direction LR
-        n84["`data_age.csv.gz`"]:::pass
-        n85["`data_county.csv.gz`"]:::pass
-        n86["`data_state.csv.gz`"]:::pass
+        n84["`data_age.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n85["`data_county.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n86["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph tn["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/tn" target="_blank" rel="noreferrer">tn</a></strong>`"]
         direction LR
