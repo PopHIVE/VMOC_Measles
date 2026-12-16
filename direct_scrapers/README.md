@@ -2,7 +2,7 @@
 
 Standalone [DISSC / PopHIVE `dcf`](https://github.com/DISSC-yale/dcf) data collection project containing **48 direct jurisdiction scrapers** (47 US states + New York City) corresponding to every US state/city public health source in [`../data/tables/jurisdiction_source_registry.csv`](../data/tables/jurisdiction_source_registry.csv).
 
-Automated weekly updates run every **Saturday at 3:00 AM Eastern Time** via [`.github/workflows/update_direct_scrapers.yml`](../.github/workflows/update_direct_scrapers.yml), re-checking all 48 source packages, rebuilding `data/bundle_measles/dist/measles_direct.parquet`, validating with `dcf::dcf_check()`, and committing updated snapshots to `main`.
+Automated updates run **daily at 3:00 AM Eastern Time** via [`.github/workflows/update_direct_scrapers.yml`](../.github/workflows/update_direct_scrapers.yml), re-checking all 48 source packages, rebuilding `data/bundle_measles/dist/measles_direct.parquet`, validating with `dcf::dcf_check()`, and committing updated snapshots to `main`.
 
 ## Project Structure & `dcf` Conventions
 
@@ -35,15 +35,21 @@ direct_scrapers/
 
 ## Standardized Output Schema
 
-Every standardized output file is gzip-compressed CSV (`.csv.gz`) and includes the upstream source's reported data update date (`source_update_date`, `YYYY-MM-DD`):
+Every standardized output file is gzip-compressed CSV (`.csv.gz`) and records two dates for each row (both `YYYY-MM-DD`):
+
+- `source_update_date`: when the site posted the data, taken from the page itself (an "as of" / "last updated" line, dashboard refresh metadata, page metadata, or failing those the server's `Last-Modified` header). It is left blank when the site gives no date: the scrape date is never recorded in its place.
+- `retrieved_date`: the first scraper run that saw this value with this posting date. A row re-scraped unchanged keeps its first date, so with daily runs this is at most about a day after the data were posted. Blank for rows collected before December 2026.
 
 | Standard File | Columns | Geography Coding | Coverage |
 | :--- | :--- | :--- | :--- |
-| `standard/data_state.csv.gz` | `geography, time, value, source_update_date` | 2-digit state FIPS (`3651000` Census Place code for NYC) | **48 / 48** folders |
-| `standard/data_age.csv.gz` | `geography, time, age, value, source_update_date` | 2-digit state FIPS (`3651000` for NYC) | **29 / 48** folders |
-| `standard/data_county.csv.gz` | `geography, time, value, source_update_date` | 5-digit county FIPS (multi-county health districts mapped to primary county FIPS per PopHIVE convention) | **31 / 48** folders |
+| `standard/data_state.csv.gz` | `geography, time, value, source_update_date, retrieved_date` | 2-digit state FIPS (`3651000` Census Place code for NYC) | **48 / 48** folders |
+| `standard/data_age.csv.gz` | `geography, time, age, value, source_update_date, retrieved_date` | 2-digit state FIPS (`3651000` for NYC) | **29 / 48** folders |
+| `standard/data_county.csv.gz` | `geography, time, value, source_update_date, retrieved_date` | 5-digit county FIPS (multi-county health districts mapped to primary county FIPS per PopHIVE convention) | **31 / 48** folders |
 
-- **Snapshot accumulation**: Subsequent runs append new `(geography, time)` / `(geography, time, age)` snapshots rather than overwriting historical observations.
+- **Time convention**: `time = YYYY-12-31` is a completed-year confirmed total for year `YYYY`; any other `time` is the confirmed **calendar-year-to-date** count for that date's year, as of that date. Values that cannot follow this convention (cumulative 2025–2026 totals, outbreak totals, rolling windows, confirmed + probable) are recorded per source and dataset in [`vmoc_mapping.csv`](vmoc_mapping.csv) (`definition`, the VMoC column each maps to, and whether it may be appended to the VMoC tables) and in each source's `measure_info.json` `_catalog.files`.
+- **QC against the VMoC briefs**: [`../data/comparison/DIRECT_SCRAPER_QC.Rmd`](../data/comparison/DIRECT_SCRAPER_QC.Rmd) compares every source with `us_state_cases_by_report.csv` and `subnational_county_department_cases_by_report.csv`.
+- **Combined table**: [`scripts/build_combined_state_table.R`](scripts/build_combined_state_table.R) writes [`../data/tables/us_state_cases_combined.csv`](../data/tables/us_state_cases_combined.csv) after each scraper run. It has every row of `us_state_cases_by_report.csv` unchanged (`source = vmoc_brief`) plus one row per jurisdiction per upstream update date from the scrapers (`source = direct_scraper`). Scraper rows fill only `cases_YYYY_confirmed`, only for state datasets with `append = yes` in `vmoc_mapping.csv`; probable cases, deaths and the other VMoC columns stay blank. Added columns: `source`, `as_of_date` (ISO), `retrieved_date` and `source_url`.
+- **Snapshot accumulation**: Subsequent runs append new `(geography, time)` / `(geography, time, age)` snapshots rather than overwriting historical observations. When a page gives no posting date, the snapshot is dated by the run, and a run that finds the same value as the latest snapshot adds no row.
 - **Informational / retired upstream pages**: Four registry URLs (`hi`, `la`, `nd`, `wv`) currently publish general guidance, a homepage, or a retired embed key without numeric state case counts; their scrapers record `value = NA` with the detected page metadata update date and passing `dcf_check()` schemas.
 
 ## Running & Validating Scrapers
@@ -69,21 +75,21 @@ dcf::dcf_check(project_dir = 'direct_scrapers')
 | Folder | Jurisdiction | Upstream Agency | Mechanism | `data_state` | `data_age` | `data_county` | Latest `source_update_date` |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | `ak` | [Alaska](https://bbahc.org/index.asp?SEC=8A76256B-9F25-49CE-9907-4F2256459D71&DE=D5F67A87-7811-4E5A-AFB6-B842E843FD6B) | Alaska Department of Health | HTML / Narrative & Table Parser | Yes (`2`) | Yes (2 rows) | Yes (2 rows) | `2025-05-31` |
-| `al` | [Alabama](https://www.alabamapublichealth.gov/blog/2025/08/nr-25.html) | Alabama Department of Public Health (ADPH) | HTML / Narrative & Table Parser | Yes (`1`) | Yes (1 rows) | — | `2026-10-13` |
-| `ar` | [Arkansas](https://healthy.arkansas.gov/programs-services/diseases-conditions/communicable-diseases/measles-rubeola/arkansas-measles-exposure-locations/) | Arkansas Department of Health (ADH) | HTML / Narrative & Table Parser | Yes (`5`) | — | — | `2026-11-20` |
-| `az` | [Arizona](https://www.azdhs.gov/preparedness/epidemiology-disease-control/measles/index.php) | Arizona Department of Health Services (AZDHS) | Power BI Gov (`querydata` DSR API) | Yes (`345`) | Yes (2 rows) | — | `2026-12-08` |
+| `al` | [Alabama](https://www.alabamapublichealth.gov/blog/2025/08/nr-25.html) | Alabama Department of Public Health (ADPH) | HTML / Narrative & Table Parser | Yes (`2025: 1`, `2026: 2`) | Yes (1 rows) | — | `2026-10-13` |
+| `ar` | [Arkansas](https://healthy.arkansas.gov/programs-services/diseases-conditions/communicable-diseases/measles-rubeola/arkansas-measles-exposure-locations/) | Arkansas Department of Health (ADH) | HTML / Narrative & Table Parser | Yes (`0` confirmed; 5 probable) | — | — | `2026-11-20` |
+| `az` | [Arizona](https://www.azdhs.gov/preparedness/epidemiology-disease-control/measles/index.php) | Arizona Department of Health Services (AZDHS) | Power BI Gov (`querydata` DSR API) | Yes (`2025: 216`, `2026: 129`) | Yes (2 rows, derived, cumulative) | — | `2026-12-08` |
 | `ca` | [California](https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/measles.aspx) | California Department of Public Health (CDPH) | HTML / Narrative & Table Parser | Yes (`60`) | Yes (3 rows) | — | `2026-12-07` |
 | `co` | [Colorado](https://cdphe.colorado.gov/diseases-a-to-z/measles/2026-case-information) | Colorado Department of Public Health and Environment (CDPHE) | HTML / Narrative & Table Parser | Yes (`27`) | Yes (3 rows) | Yes (9 rows) | `2026-11-04` |
 | `ct` | [Connecticut](https://portal.ct.gov/dph/individuals-and-families/immunizations/measles?language=en_US) | Connecticut Department of Public Health (CT DPH) | HTML / Narrative & Table Parser | Yes (`3`) | — | — | `2026-08-24` |
 | `de` | [Delaware](https://publichealthalerts.delaware.gov/measles/) | Delaware Division of Public Health | HTML / Narrative & Table Parser | Yes (`26`) | Yes (3 rows) | Yes (1 rows) | `2026-11-24` |
-| `fl` | [Florida](https://www.flhealthcharts.gov/ChartsReports/rdPage.aspx?rdReport=FrequencyMerlin.Frequency&FirstTime=True) | Florida Department of Health (FLHealthCHARTS / Merlin) | FLHealthCHARTS / Merlin OLAP HTTP Grid | Yes (`164`) | Yes (18 rows) | Yes (21 rows) | `2026-12-05` |
+| `fl` | [Florida](https://www.flhealthcharts.gov/ChartsReports/rdPage.aspx?rdReport=FrequencyMerlin.Frequency&FirstTime=True) | Florida Department of Health (FLHealthCHARTS / Merlin) | FLHealthCHARTS / Merlin OLAP HTTP Grid | Yes (`150` confirmed) | Yes (18 rows) | Yes (21 rows) | `2026-12-05` |
 | `ga` | [Georgia](https://dph.georgia.gov/epidemiology/acute-disease-epidemiology/vaccine-preventable-diseases/measles) | Georgia Department of Public Health (GDPH) | HTML / Narrative & Table Parser | Yes (`29`) | — | — | `2026-12-07` |
 | `hi` | [Hawaii](https://health.hawaii.gov/docd/disease_listing/measles/) | Hawaii State Department of Health | HTML / Narrative & Table Parser | Yes (`NA`) | — | — | `2026-11-16` |
 | `ia` | [Iowa](https://hhs.iowa.gov/center-acute-disease-epidemiology/disease-information) | Iowa Department of Health and Human Services (Iowa HHS) | HTML / Narrative & Table Parser | Yes (`89`) | Yes (6 rows) | — | `2026-12-10` |
-| `id` | [Idaho](https://public.tableau.com/app/profile/idaho.division.of.public.health/viz/TrackingIdahoMeasles/StatewideSummary?publish=yes) | Idaho Department of Health and Welfare | Tableau Public (`VizQL` bootstrap API) | Yes (`24`) | Yes (5 rows) | Yes (7 rows) | `2026-12-09` |
+| `id` | [Idaho](https://public.tableau.com/app/profile/idaho.division.of.public.health/viz/TrackingIdahoMeasles/StatewideSummary?publish=yes) | Idaho Department of Health and Welfare | Tableau Public (`VizQL` bootstrap API) | Yes (`2025: 14`, `2026: 10`) | Yes (5 rows, cumulative) | Yes (7 rows, cumulative) | `2026-12-09` |
 | `il` | [Illinois](https://dph.illinois.gov/topics-services/diseases-and-conditions/measles.html) | Illinois Department of Public Health (IDPH) | AEM JSON Model + IDPH HTML | Yes (`32`) | Yes (3 rows) | Yes (9 rows) | `2026-12-10` |
-| `in` | [Indiana](https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/) | Indiana Department of Health (IDOH) | HTML / Narrative & Table Parser | Yes (`399`) | Yes (14 rows) | Yes (34 rows) | `2026-12-10` |
-| `ks` | [Kansas](https://www.kdhe.ks.gov/2314/Measles-Data) | Kansas Department of Health and Environment (KDHE) | Tableau Server (`VizQL` bootstrap API) | Yes (`91`) | Yes (12 rows) | Yes (13 rows) | `2026-04-02` |
+| `in` | [Indiana](https://www.in.gov/health/idepd/diseases-and-conditions-resource-page/measles/) | Indiana Department of Health (IDOH) | HTML / Narrative & Table Parser | Yes (`435`) | Yes (14 rows) | Yes (33 rows) | `2026-12-14` |
+| `ks` | [Kansas](https://www.kdhe.ks.gov/2314/Measles-Data) | Kansas Department of Health and Environment (KDHE) | Tableau Server (`VizQL` bootstrap API) | Yes (`2025: 91`; no 2026 source) | Yes (12 rows, 2025) | Yes (13 rows, 2025) | `2026-04-02` |
 | `ky` | [Kentucky](https://dashboard.chfs.ky.gov/views/MeaslesDashboard/MeaslesDashboard?%3Aembed=y&%3AisGuestRedirectFromVizportal=y) | Kentucky Department for Public Health (KDPH) | Tableau Server (`VizQL` bootstrap API) | Yes (`302`) | Yes (3 rows) | Yes (17 rows) | `2026-12-11` |
 | `la` | [Louisiana](https://ldh.la.gov/page/measles) | Louisiana Department of Health (LDH) | HTML / Narrative & Table Parser | Yes (`NA`) | — | — | `—` |
 | `ma` | [Massachusetts](https://www.mass.gov/news/state-public-health-officials-announce-first-two-confirmed-measles-cases-in-massachusetts-this-year) | Massachusetts Department of Public Health (MDPH) | HTML / Narrative & Table Parser | Yes (`2`) | Yes (2 rows) | — | `2026-02-27` |
@@ -110,7 +116,7 @@ dcf::dcf_check(project_dir = 'direct_scrapers')
 | `tn` | [Tennessee](https://www.tn.gov/health/rpd/measles.html) | Tennessee Department of Health (TDH) | Tableau Server (`VizQL` bootstrap API) | Yes (`11`) | Yes (5 rows) | Yes (12 rows) | `2026-12-11` |
 | `tx` | [Texas](https://www.dshs.texas.gov/vaccine-preventable-diseases/vaccine-preventable-disease-conditions/measles-rubeola/measles-rubeola/measles-rubeola-data) | Texas Department of State Health Services (TX DSHS) | ArcGIS FeatureServer REST API + DSHS PDF | Yes (`192`) | Yes (190 rows) | Yes (426 rows) | `2026-09-16` |
 | `ut` | [Utah](https://epi.utah.gov/measles-response/) | Utah Department of Health and Human Services (Utah DHHS) | Quarto `htmlwidgets` JSON + Utah DHHS HTML | Yes (`528`) | Yes (2 rows) | Yes (13 rows) | `2026-12-08` |
-| `va` | [Virginia](https://www.vdh.virginia.gov/measles/) | Virginia Department of Health (VDH) | Tableau Public (`VizQL` bootstrap API) | Yes (`241`) | Yes (4 rows) | Yes (133 rows) | `2026-12-10` |
+| `va` | [Virginia](https://www.vdh.virginia.gov/measles/) | Virginia Department of Health (VDH) | Tableau Public (`VizQL` bootstrap API) | Yes (`241`) | Yes (4 rows) | — (28-day map, skipped) | `2026-12-10` |
 | `vt` | [Vermont](https://www.healthvermont.gov/media/current-news-releases/vermont-department-health-confirms-measles-cases-orleans-county) | Vermont Department of Health | HTML / Narrative & Table Parser | Yes (`16`) | — | Yes (1 rows) | `2026-12-10` |
 | `wa` | [Washington](https://doh.wa.gov/you-and-your-family/illness-and-disease-z/measles/measles-cases-washington-state-2025) | Washington State Department of Health (WA DOH) | HTML / Narrative & Table Parser | Yes (`58`) | Yes (6 rows) | Yes (8 rows) | `2026-11-10` |
 | `wi` | [Wisconsin](https://www.dhs.wisconsin.gov/immunization/measles.htm) | Wisconsin Department of Health Services (WI DHS) | Tableau Server (`VizQL` bootstrap API) | Yes (`1668`) | — | Yes (72 rows) | `2026-12-08` |

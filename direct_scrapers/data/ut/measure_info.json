@@ -23,7 +23,24 @@
     "long_name": "Upstream Public Health Source Data Update Date",
     "category": "infectious_disease",
     "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
-    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated. NA when the source page gives no posting date; the scrape date is never recorded in its place.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "utah_measles"
+      }
+    ],
+    "citations": []
+  },
+  "retrieved_date": {
+    "id": "retrieved_date",
+    "short_name": "Date First Retrieved",
+    "long_name": "Date the Scraper First Retrieved This Value",
+    "category": "infectious_disease",
+    "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
     "measure_type": "Date",
     "unit": "Date",
     "time_resolution": "Day",
@@ -74,7 +91,7 @@
     "files": {
       "data_state.csv.gz": "Annual (2025 and 2026 YTD) confirmed measles cases in Utah",
       "data_age.csv.gz": "Utah cumulative outbreak measles cases by age group (<18 vs 18+)",
-      "data_county.csv.gz": "Utah cumulative outbreak measles cases by Local Health Department (mapped to primary county FIPS)"
+      "data_county.csv.gz": "Cumulative confirmed cases since the 2025 outbreak began (spans 2025-2026), dated by update date. LHD counts are cumulative since 2025 (sum 725 = 197 + 528); multi-county LHDs mapped to primary county FIPS."
     }
   }
 }

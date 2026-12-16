@@ -2,12 +2,12 @@ name: Update Direct Measles Scrapers (dcf)
 
 on:
   schedule:
-    # Run weekly on Saturday at 3:00 AM Eastern Time (America/New_York):
-    # - 07:00 UTC Saturday = 3:00 AM EDT (March - November)
-    # - 08:00 UTC Saturday = 3:00 AM EST (November - March)
+    # Run daily at 3:00 AM Eastern Time (America/New_York):
+    # - 07:00 UTC = 3:00 AM EDT (March - November)
+    # - 08:00 UTC = 3:00 AM EST (November - March)
     # The DST guard step ensures only the active 3:00 AM ET slot executes.
-    - cron: "0 7 * * 6"
-    - cron: "0 8 * * 6"
+    - cron: "0 7 * * *"
+    - cron: "0 8 * * *"
   workflow_dispatch:
     inputs:
       source:
@@ -49,9 +49,9 @@ jobs:
           ET_OFFSET="$(TZ=America/New_York date +%z)"
           CRON_EXPR="${{ github.event.schedule }}"
           echo "Triggered by schedule '${CRON_EXPR}' with America/New_York offset ${ET_OFFSET}"
-          if [ "${ET_OFFSET}" = "-0400" ] && [ "${CRON_EXPR}" = "0 7 * * 6" ]; then
+          if [ "${ET_OFFSET}" = "-0400" ] && [ "${CRON_EXPR}" = "0 7 * * *" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
-          elif [ "${ET_OFFSET}" = "-0500" ] && [ "${CRON_EXPR}" = "0 8 * * 6" ]; then
+          elif [ "${ET_OFFSET}" = "-0500" ] && [ "${CRON_EXPR}" = "0 8 * * *" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
           else
             echo "Skipping inactive DST cron slot (${CRON_EXPR} while ET is ${ET_OFFSET})."
@@ -136,6 +136,13 @@ jobs:
           fi
           Rscript scripts/build.R
 
+      # Rebuild data/tables/us_state_cases_combined.csv: the VMoC brief table
+      # (unchanged) plus the scrapers' confirmed counts for sources marked
+      # append = yes in direct_scrapers/vmoc_mapping.csv.
+      - name: Rebuild combined VMoC + direct scraper state table
+        if: steps.tz_guard.outputs.should_run == 'true'
+        run: Rscript direct_scrapers/scripts/build_combined_state_table.R
+
       - name: Commit and push updated dcf packages
         if: steps.tz_guard.outputs.should_run == 'true' && inputs.dry_run != true
         env:
@@ -143,14 +150,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add direct_scrapers/
+          git add direct_scrapers/ data/tables/us_state_cases_combined.csv
           if git diff --cached --quiet; then
-            echo "No changes in direct_scrapers/ to commit."
+            echo "No changes in direct_scrapers/ or the combined table to commit."
             exit 0
           fi
           DATA_CHANGED_COUNT="$(git diff --cached --name-only -- 'direct_scrapers/data/*/standard/*.csv.gz' 'direct_scrapers/data/bundle_measles/dist/*' | wc -l | tr -d ' ')"
           RUN_DATE="$(TZ=America/New_York date +%Y-%m-%d)"
-          COMMIT_MSG="chore(direct-scrapers): weekly dcf source update (${RUN_DATE}, ${DATA_CHANGED_COUNT} data file(s) updated)"
+          COMMIT_MSG="chore(direct-scrapers): daily dcf source update (${RUN_DATE}, ${DATA_CHANGED_COUNT} data file(s) updated)"
           if [ -n "${FAILED_SOURCES}" ]; then
             COMMIT_MSG="${COMMIT_MSG}; not updated: ${FAILED_SOURCES//,/, }"
           fi

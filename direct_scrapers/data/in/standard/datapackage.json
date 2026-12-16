@@ -9,23 +9,31 @@
   },
   "resources": [
     {
-      "bytes": 188,
+      "bytes": 200,
       "encoding": "windows-1252",
-      "md5": "a19dddeebf40d2d5d427d019e8831dc5",
+      "md5": "f0f8c842eb3c8a6575d0d8e6a50b5921",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
       "versions": {
         "hash": [
+          "50494cd8493affb9a46876dda238d030d86ae122",
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
+          "anshap32 <ashapiro32@gmail.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:46:11 2026 -0500",
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "make scrapers run daily, make new combined dataset",
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
       },
@@ -39,8 +47,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:31:04.279438",
-      "last_modified": "2026-12-12 20:31:04.279438",
+      "created": "2026-12-16 18:33:04.240578",
+      "last_modified": "2026-12-16 18:33:04.240578",
       "vintage": {},
       "row_count": 14,
       "entity_count": 1,
@@ -144,7 +152,7 @@
               "long_name": "Upstream Public Health Source Data Update Date",
               "category": "infectious_disease",
               "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
-              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated. NA when the source page gives no posting date; the scrape date is never recorded in its place.",
               "measure_type": "Date",
               "unit": "Date",
               "time_resolution": "Day",
@@ -160,29 +168,60 @@
             "table": {
               "2026-12-08": 14
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 13,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 14
           }
         ]
       },
-      "sha512": "3066fa0a66c8fabb5f56126babca799f6b7dd97ebf9d075b414e1282f65fa389c1f1788ca60ce8640fcfbae5b3c71a9d5cb916e4d3e21bd8c5f01f8495cc3429"
+      "sha512": "247f5f9d82b43be6bc5cdae0da24c3bbd173ba6f1a608ef3cd2d2535f613ddc44aa3e2554ee113bbac220c80f28aefe10487e5f7e56b8b3642e3b1ca4c8a4bf1"
     },
     {
-      "bytes": 209,
+      "bytes": 389,
       "encoding": "windows-1252",
-      "md5": "f148ca09d19ec28c71ba0089b1b4de95",
+      "md5": "b245a767b1dda85f31cba60aa1f5cdf8",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
       "versions": {
         "hash": [
+          "50494cd8493affb9a46876dda238d030d86ae122",
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
+          "anshap32 <ashapiro32@gmail.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:46:11 2026 -0500",
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "make scrapers run daily, make new combined dataset",
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
       },
@@ -196,71 +235,71 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:31:04.289438",
-      "last_modified": "2026-12-12 20:31:04.289438",
+      "created": "2026-12-16 18:33:04.251578",
+      "last_modified": "2026-12-16 18:33:04.251578",
       "vintage": {},
-      "row_count": 34,
-      "entity_count": 34,
+      "row_count": 66,
+      "entity_count": 33,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 0,
+            "duplicates": 33,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "18001": 1,
-              "18003": 1,
-              "18019": 1,
-              "18027": 1,
-              "18033": 1,
-              "18035": 1,
-              "18039": 1,
-              "18041": 1,
-              "18045": 1,
-              "18047": 1,
-              "18065": 1,
-              "18075": 1,
-              "18077": 1,
-              "18079": 1,
-              "18085": 1,
-              "18087": 1,
-              "18095": 1,
-              "18103": 1,
-              "18107": 1,
-              "18113": 1,
-              "18115": 1,
-              "18121": 1,
-              "18127": 1,
-              "18133": 1,
-              "18135": 1,
-              "18137": 1,
-              "18143": 1,
-              "18149": 1,
-              "18151": 1,
-              "18155": 1,
-              "18169": 1,
-              "18175": 1,
-              "18177": 1,
-              "18183": 1
+              "18001": 2,
+              "18003": 2,
+              "18019": 2,
+              "18027": 2,
+              "18033": 2,
+              "18039": 2,
+              "18041": 2,
+              "18045": 2,
+              "18047": 2,
+              "18065": 2,
+              "18075": 2,
+              "18077": 2,
+              "18079": 2,
+              "18085": 2,
+              "18087": 2,
+              "18095": 2,
+              "18103": 2,
+              "18107": 2,
+              "18113": 2,
+              "18115": 2,
+              "18121": 2,
+              "18127": 2,
+              "18133": 2,
+              "18135": 2,
+              "18137": 2,
+              "18143": 2,
+              "18149": 2,
+              "18151": 2,
+              "18155": 2,
+              "18169": 2,
+              "18175": 2,
+              "18177": 2,
+              "18183": 2
             }
           },
           {
             "name": "time",
-            "duplicates": 33,
+            "duplicates": 64,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-08": 34
+              "2026-12-14": 33,
+              "2026-12-15": 33
             }
           },
           {
             "name": "value",
-            "duplicates": 18,
+            "duplicates": 47,
             "info": {
               "id": "value",
               "short_name": "Measles Cases",
@@ -278,24 +317,24 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "integer",
             "missing": 0,
-            "mean": 12.147059,
-            "sd": 21.280425,
+            "mean": 13.333333,
+            "sd": 22.631043,
             "min": 1,
-            "max": 86
+            "max": 88
           },
           {
             "name": "source_update_date",
-            "duplicates": 33,
+            "duplicates": 64,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
               "long_name": "Upstream Public Health Source Data Update Date",
               "category": "infectious_disease",
               "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
-              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated. NA when the source page gives no posting date; the scrape date is never recorded in its place.",
               "measure_type": "Date",
               "unit": "Date",
               "time_resolution": "Day",
@@ -305,35 +344,70 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-08": 34
+              "2026-12-14": 33,
+              "2026-12-15": 33
+            }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 64,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [1, 1],
+            "type": "string",
+            "missing": 33,
+            "table": {
+              "2026-12-16": 33
             }
           }
         ]
       },
-      "sha512": "22c0ece9152c2f8eac218ef2d52dbccffe3c2d0959cc829e9074d249fa264efb7e7d23213cd0a09905f25abd6295bb918f10fa7fd0d5a6abf7fb65b9169a1705"
+      "sha512": "21904d32257d7333528f71a2d3f6aabe1e50698b82daf0feb4c2588489d73df0ced19163ecbaa9ad1f9aac01494281ab7abb6eff52a57817964b773f61227f2c"
     },
     {
-      "bytes": 96,
+      "bytes": 126,
       "encoding": "windows-1252",
-      "md5": "58949f27a20935bcc6dae0f5461deb16",
+      "md5": "9c7148ddae637f1a5be09ebe41be7db8",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
         "hash": [
+          "50494cd8493affb9a46876dda238d030d86ae122",
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
+          "anshap32 <ashapiro32@gmail.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Tue Dec 15 18:46:11 2026 -0500",
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "make scrapers run daily, make new combined dataset",
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
       },
@@ -347,35 +421,37 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:31:04.275696",
-      "last_modified": "2026-12-12 20:31:04.275696",
+      "created": "2026-12-16 18:33:04.237007",
+      "last_modified": "2026-12-16 18:33:04.237007",
       "vintage": {},
-      "row_count": 3,
+      "row_count": 5,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 2,
+            "duplicates": 4,
             "info": [],
-            "time_range": [0, 2],
+            "time_range": [0, 4],
             "type": "string",
             "missing": 0,
             "table": {
-              "18": 3
+              "18": 5
             }
           },
           {
             "name": "time",
             "duplicates": 0,
             "info": [],
-            "time_range": [0, 2],
+            "time_range": [0, 4],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-08": 1,
               "2026-12-10": 1,
-              "2026-12-11": 1
+              "2026-12-11": 1,
+              "2026-12-14": 1,
+              "2026-12-15": 1
             }
           },
           {
@@ -398,13 +474,13 @@
                 }
               ]
             },
-            "time_range": [0, 2],
+            "time_range": [0, 4],
             "type": "integer",
             "missing": 0,
-            "mean": 392.666667,
-            "sd": 23.158872,
+            "mean": 411.6,
+            "sd": 30.867459,
             "min": 367,
-            "max": 412
+            "max": 445
           },
           {
             "name": "source_update_date",
@@ -415,7 +491,7 @@
               "long_name": "Upstream Public Health Source Data Update Date",
               "category": "infectious_disease",
               "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
-              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated. NA when the source page gives no posting date; the scrape date is never recorded in its place.",
               "measure_type": "Date",
               "unit": "Date",
               "time_resolution": "Day",
@@ -425,18 +501,46 @@
                 }
               ]
             },
-            "time_range": [0, 2],
+            "time_range": [0, 4],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-08": 1,
               "2026-12-10": 1,
-              "2026-12-11": 1
+              "2026-12-11": 1,
+              "2026-12-14": 1,
+              "2026-12-15": 1
+            }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 3,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "indiana_measles"
+                }
+              ]
+            },
+            "time_range": [4, 4],
+            "type": "string",
+            "missing": 4,
+            "table": {
+              "2026-12-16": 1
             }
           }
         ]
       },
-      "sha512": "c5daa1e6172d16bc697c53458b1234b9e441280d48f42bfbd14f4b8359ffd401a8843fa56a0d23f251fdc06ca95856b8c1411882acccbffa9391fb104695d407"
+      "sha512": "2ac95861bea160a133aafa90b1b3cdf2545aaa585635a7a8f2b3d554a1ae0ff4e0cb207bedb6c4a773625600afc4406c6cac4f569252b859e7ff2e9407968694"
     }
   ],
   "measure_info": {
@@ -464,7 +568,24 @@
       "long_name": "Upstream Public Health Source Data Update Date",
       "category": "infectious_disease",
       "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
-      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated. NA when the source page gives no posting date; the scrape date is never recorded in its place.",
+      "measure_type": "Date",
+      "unit": "Date",
+      "time_resolution": "Day",
+      "sources": [
+        {
+          "id": "indiana_measles"
+        }
+      ],
+      "citations": []
+    },
+    "retrieved_date": {
+      "id": "retrieved_date",
+      "short_name": "Date First Retrieved",
+      "long_name": "Date the Scraper First Retrieved This Value",
+      "category": "infectious_disease",
+      "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+      "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
       "measure_type": "Date",
       "unit": "Date",
       "time_resolution": "Day",
@@ -516,7 +637,7 @@
       "files": {
         "data_state.csv.gz": "Statewide measles cases in Indiana",
         "data_age.csv.gz": "Indiana measles cases stratified by 5-year age group",
-        "data_county.csv.gz": "Indiana measles cases stratified by county of residence"
+        "data_county.csv.gz": "Confirmed cases; time = YYYY-12-31 is the completed-year total, other dates are calendar-year-to-date as of that date. Fixed 2026-12-15: county rows dated with the daily headline date (were labelled with the weekly table date)."
       },
       "id": "_catalog"
     }
@@ -552,6 +673,9 @@
           "same_type": true,
           "added_levels": [],
           "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
         }
       }
     },
@@ -567,7 +691,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-15",
           "dropped_levels": []
         },
         "value": {
@@ -577,8 +701,11 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-15",
           "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
         }
       }
     },
@@ -594,7 +721,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-11",
+          "added_levels": "2026-12-15",
           "dropped_levels": []
         },
         "value": {
@@ -604,8 +731,11 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-11",
+          "added_levels": "2026-12-15",
           "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
         }
       }
     }
