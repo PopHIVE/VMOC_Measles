@@ -5,11 +5,11 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-15 11:04:44",
+      "last_run": "2026-12-16 18:36:30",
       "frequency": 0,
-      "run_time": 18.29,
+      "run_time": 11.92,
       "last_status": {
-        "log": "VA county map sums to 13 vs YTD KPI 241: window-filtered map, county rows not written",
+        "log": "VA county map sums to 20 vs YTD KPI 249: window-filtered map, county rows not written",
         "success": true
       }
     }
@@ -21,11 +21,11 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "20ebac90f161d1c3ccab7193e2732cfc"
+    "hash": "90e604ce86429242aef5fe2c305163ae"
   },
   "standard_state": {
-    "direct_scrapers/data/va/measure_info.json": "c0b9e3d9f7babe41ded1e1ef5e739855",
-    "direct_scrapers/data/va/standard/data_age.csv.gz": "d74a0ce4bd5b5ded0728085c75e2913d",
-    "direct_scrapers/data/va/standard/data_state.csv.gz": "49c107282604f7d3ce642c7d8cf758e8"
+    "./data/va/measure_info.json": "587bcc620d15441f1c6159a502b4ce70",
+    "./data/va/standard/data_age.csv.gz": "dba0e6a669d5fbb6e9cb6112e0abb02d",
+    "./data/va/standard/data_state.csv.gz": "3c1c773ee731550767fbfb7001d4dcb2"
   }
 }

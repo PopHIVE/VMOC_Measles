@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-12 23:30:43",
+      "last_run": "2026-12-16 18:36:00",
       "frequency": 0,
-      "run_time": 0.416,
+      "run_time": 0.59,
       "last_status": {
         "log": [],
         "success": true
@@ -23,14 +23,14 @@
   "standalone": false,
   "raw_state": {
     "hash": [
-      "2c2b13eec1bfbd8b2a95a9250e110e55",
+      "a699bd8e48e1aa6e3012a16538f81689",
       "e4660b92fa486b341f7d03e4f2a7f562"
     ]
   },
   "standard_state": {
-    "./data/nyc/measure_info.json": "c4b1d6affa8a9f186c6f0b7e5c4140de",
-    "./data/nyc/standard/data_age.csv.gz": "f366c199f8d1fd8df8970449a82ad605",
-    "./data/nyc/standard/data_county.csv.gz": "cf22f1231dd5afe6ff102e7ed6f05a99",
-    "./data/nyc/standard/data_state.csv.gz": "3ef16cdf01781ba607ee8c18ee3b2860"
+    "./data/nyc/measure_info.json": "4f74c48c1952cdf46ae5535e10a30eec",
+    "./data/nyc/standard/data_age.csv.gz": "95641b9f8b85f679e8478030f28404ef",
+    "./data/nyc/standard/data_county.csv.gz": "4294c816ce4bf19cac7184a9945997c9",
+    "./data/nyc/standard/data_state.csv.gz": "b5b407b566a1f7466ce4e9f8627b4f96"
   }
 }

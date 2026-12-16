@@ -5,57 +5,29 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-15 11:04:13",
+      "last_run": "2026-12-16 18:33:12",
       "frequency": 0,
-      "run_time": 6.88,
+      "run_time": 8.134,
       "last_status": {
-        "log": [
-          "",
-          "Attaching package: 'dplyr'",
-          "",
-          "The following objects are masked from 'package:stats':",
-          "",
-          "    filter, lag",
-          "",
-          "The following objects are masked from 'package:base':",
-          "",
-          "    intersect, setdiff, setequal, union",
-          "",
-          "",
-          "Attaching package: 'lubridate'",
-          "",
-          "The following objects are masked from 'package:base':",
-          "",
-          "    date, intersect, setdiff, union",
-          ""
-        ],
+        "log": [],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-15 11:07:55",
+  "checked": "2026-12-16 18:33:12",
   "check_results": {
-    "data/ks/standard/data_age.csv.gz": {
-      "data": "geography_dropped",
-      "measures": ["levels_changed: geography", "levels_changed: time", "type_changed: age", "type_changed: value", "type_changed: source_update_date"]
-    },
-    "data/ks/standard/data_county.csv.gz": {
-      "data": "geography_dropped",
-      "measures": ["levels_changed: geography", "levels_changed: time", "type_changed: value", "type_changed: source_update_date"]
-    },
-    "data/ks/standard/data_state.csv.gz": {
-      "data": "geography_dropped",
-      "measures": ["levels_changed: geography", "levels_changed: time", "type_changed: value", "type_changed: source_update_date"]
-    }
+    "data/ks/standard/data_age.csv.gz": [],
+    "data/ks/standard/data_county.csv.gz": [],
+    "data/ks/standard/data_state.csv.gz": []
   },
   "standalone": false,
   "raw_state": {
-    "hash": "ef04081d664addfa8ca3513e92ab5227"
+    "hash": "de7ebc7bc22f9f45bd95af193a639370"
   },
   "standard_state": {
-    "direct_scrapers/data/ks/measure_info.json": "2a0bcf92150a84f49123d615a2cf2274",
-    "direct_scrapers/data/ks/standard/data_age.csv.gz": "9f2ac617275898c028711289710c717d",
-    "direct_scrapers/data/ks/standard/data_county.csv.gz": "bbe9f88bf8dddb9f29a5db84e57105bd",
-    "direct_scrapers/data/ks/standard/data_state.csv.gz": "efc272c415458f2198690143ec19e66b"
+    "./data/ks/measure_info.json": "e6f0920de1c5fd0b16d15b3c3b00cd58",
+    "./data/ks/standard/data_age.csv.gz": "7015209f1982de760733c2b79e0d148e",
+    "./data/ks/standard/data_county.csv.gz": "ae0d5bb9076a1171bb073d5d0c3a467c",
+    "./data/ks/standard/data_state.csv.gz": "0e2d4ac61bfcde54939c9189fe8935a4"
   }
 }

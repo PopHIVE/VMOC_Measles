@@ -5,32 +5,29 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-15 11:04:18",
+      "last_run": "2026-12-16 18:33:02",
       "frequency": 0,
-      "run_time": 2.49,
+      "run_time": 1.436,
       "last_status": {
         "log": [],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-15 11:07:54",
+  "checked": "2026-12-16 18:33:02",
   "check_results": {
     "data/id/standard/data_age.csv.gz": [],
     "data/id/standard/data_county.csv.gz": [],
-    "data/id/standard/data_state.csv.gz": {
-      "data": "geography_dropped",
-      "measures": ["levels_changed: geography", "levels_changed: time", "type_changed: value", "type_changed: source_update_date"]
-    }
+    "data/id/standard/data_state.csv.gz": []
   },
   "standalone": false,
   "raw_state": {
-    "hash": "8d1425dc178ead2fe39f568db900bf65"
+    "hash": "64fd09b573deef1bce1d9cc4c5b6b0f8"
   },
   "standard_state": {
-    "direct_scrapers/data/id/measure_info.json": "9ba3e0b6209ba6a632cc4e3a92638196",
-    "direct_scrapers/data/id/standard/data_age.csv.gz": "f1d8a456d53975abb846127d0aba9a84",
-    "direct_scrapers/data/id/standard/data_county.csv.gz": "b840b39a44671cb4f92cab61b9b4fbe3",
-    "direct_scrapers/data/id/standard/data_state.csv.gz": "27f4217aa75c8f42606f3ad95a55d8a0"
+    "./data/id/measure_info.json": "e51d079a998f20f55f9510122a30ddc3",
+    "./data/id/standard/data_age.csv.gz": "6c258587ce4d4b3553e1ab2f31d26bd8",
+    "./data/id/standard/data_county.csv.gz": "c5b090918b86e5675a1889e9121330a8",
+    "./data/id/standard/data_state.csv.gz": "de1a26a9bc89751bbeec07e245684d36"
   }
 }

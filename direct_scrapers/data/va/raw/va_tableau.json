@@ -2,13 +2,13 @@
   "kpi": {
     "Case KPI": [
       {
-        "SUM(Case_Count)": "241",
+        "SUM(Case_Count)": "249",
         "ATTR(CASE_RPT_MMWR_YR)": "2026"
       }
     ],
     "Update Date": [
       {
-        "Update Date": "12/10/2026"
+        "Update Date": "12/15/2026"
       }
     ]
   },
@@ -18,31 +18,31 @@
         " .": "Age Group",
         "Age Group": "18+ Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "33%"
+        "Measure Values": "34%"
       },
       {
         " .": "Age Group",
         "Age Group": "13-17 Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "15%"
+        "Measure Values": "14%"
       },
       {
         " .": "Age Group",
         "Age Group": "5-12 Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "33%"
+        "Measure Values": "32%"
       },
       {
         " .": "Age Group",
         "Age Group": "0-4 Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "19%"
+        "Measure Values": "20%"
       },
       {
         " .": "Age Group",
         "Age Group": "18+ Years",
         "Measure Names": "Number of Cases",
-        "Measure Values": "80"
+        "Measure Values": "85"
       },
       {
         " .": "Age Group",
@@ -60,7 +60,7 @@
         " .": "Age Group",
         "Age Group": "0-4 Years",
         "Measure Names": "Number of Cases",
-        "Measure Values": "46"
+        "Measure Values": "49"
       }
     ],
     "Region Tables": [
@@ -74,7 +74,7 @@
         " .  ": "Region",
         "Region": "Northwest",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "3%"
+        "Measure Values": "4%"
       },
       {
         " .  ": "Region",
@@ -86,25 +86,25 @@
         " .  ": "Region",
         "Region": "Eastern",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "0%"
+        "Measure Values": "1%"
       },
       {
         " .  ": "Region",
         "Region": "Central",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "88%"
+        "Measure Values": "86%"
       },
       {
         " .  ": "Region",
         "Region": "Southwest",
         "Measure Names": "Number of Cases",
-        "Measure Values": "11"
+        "Measure Values": "13"
       },
       {
         " .  ": "Region",
         "Region": "Northwest",
         "Measure Names": "Number of Cases",
-        "Measure Values": "7"
+        "Measure Values": "10"
       },
       {
         " .  ": "Region",
@@ -116,13 +116,13 @@
         " .  ": "Region",
         "Region": "Eastern",
         "Measure Names": "Number of Cases",
-        "Measure Values": "1"
+        "Measure Values": "2"
       },
       {
         " .  ": "Region",
         "Region": "Central",
         "Measure Names": "Number of Cases",
-        "Measure Values": "213"
+        "Measure Values": "215"
       }
     ]
   },
@@ -549,14 +549,14 @@
       {
         "FIPS": "51660",
         "Locality": "Harrisonburg",
-        "SUM(Number of Cases)": "0",
-        "SUM(Case Count text)": "%null%",
+        "SUM(Number of Cases)": "1",
+        "SUM(Case Count text)": "1",
         "Latitude (generated)": "38.434",
         "Longitude (generated)": "-78.875",
         "ATTR(citycounty)": "Harrisonburg",
-        "AGG(Cases buckets)": "0 Cases",
-        "AGG(case/cases Text)": "cases",
-        "AGG(Number of Cases Removing 0s black)": "%null%",
+        "AGG(Cases buckets)": "1-5 Cases",
+        "AGG(case/cases Text)": "case",
+        "AGG(Number of Cases Removing 0s black)": "1",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51660",
         "ATTR(Locality 2)": "Harrisonburg city",
@@ -910,14 +910,14 @@
       {
         "FIPS": "51193",
         "Locality": "Westmoreland",
-        "SUM(Number of Cases)": "0",
-        "SUM(Case Count text)": "%null%",
+        "SUM(Number of Cases)": "1",
+        "SUM(Case Count text)": "1",
         "Latitude (generated)": "38.125",
         "Longitude (generated)": "-76.861",
         "ATTR(citycounty)": "Westmoreland",
-        "AGG(Cases buckets)": "0 Cases",
-        "AGG(case/cases Text)": "cases",
-        "AGG(Number of Cases Removing 0s black)": "%null%",
+        "AGG(Cases buckets)": "1-5 Cases",
+        "AGG(case/cases Text)": "case",
+        "AGG(Number of Cases Removing 0s black)": "1",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51193",
         "ATTR(Locality 2)": "Westmoreland County",
@@ -1347,14 +1347,14 @@
       {
         "FIPS": "51143",
         "Locality": "Pittsylvania",
-        "SUM(Number of Cases)": "1",
-        "SUM(Case Count text)": "1",
+        "SUM(Number of Cases)": "3",
+        "SUM(Case Count text)": "3",
         "Latitude (generated)": "36.827",
         "Longitude (generated)": "-79.383",
         "ATTR(citycounty)": "Pittsylvania",
         "AGG(Cases buckets)": "1-5 Cases",
-        "AGG(case/cases Text)": "case",
-        "AGG(Number of Cases Removing 0s black)": "1",
+        "AGG(case/cases Text)": "cases",
+        "AGG(Number of Cases Removing 0s black)": "3",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51143",
         "ATTR(Locality 2)": "Pittsylvania County",
@@ -2088,14 +2088,14 @@
       {
         "FIPS": "51061",
         "Locality": "Fauquier",
-        "SUM(Number of Cases)": "0",
-        "SUM(Case Count text)": "%null%",
+        "SUM(Number of Cases)": "1",
+        "SUM(Case Count text)": "1",
         "Latitude (generated)": "38.710",
         "Longitude (generated)": "-77.854",
         "ATTR(citycounty)": "Fauquier",
-        "AGG(Cases buckets)": "0 Cases",
-        "AGG(case/cases Text)": "cases",
-        "AGG(Number of Cases Removing 0s black)": "%null%",
+        "AGG(Cases buckets)": "1-5 Cases",
+        "AGG(case/cases Text)": "case",
+        "AGG(Number of Cases Removing 0s black)": "1",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51061",
         "ATTR(Locality 2)": "Fauquier County",
@@ -2202,14 +2202,14 @@
       {
         "FIPS": "51047",
         "Locality": "Culpeper",
-        "SUM(Number of Cases)": "0",
-        "SUM(Case Count text)": "%null%",
+        "SUM(Number of Cases)": "1",
+        "SUM(Case Count text)": "1",
         "Latitude (generated)": "38.450",
         "Longitude (generated)": "-77.946",
         "ATTR(citycounty)": "Culpeper",
-        "AGG(Cases buckets)": "0 Cases",
-        "AGG(case/cases Text)": "cases",
-        "AGG(Number of Cases Removing 0s black)": "%null%",
+        "AGG(Cases buckets)": "1-5 Cases",
+        "AGG(case/cases Text)": "case",
+        "AGG(Number of Cases Removing 0s black)": "1",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51047",
         "ATTR(Locality 2)": "Culpeper County",
@@ -2373,14 +2373,14 @@
       {
         "FIPS": "51029",
         "Locality": "Buckingham",
-        "SUM(Number of Cases)": "5",
-        "SUM(Case Count text)": "5",
+        "SUM(Number of Cases)": "6",
+        "SUM(Case Count text)": "6",
         "Latitude (generated)": "37.581",
         "Longitude (generated)": "-78.575",
         "ATTR(citycounty)": "Buckingham",
-        "AGG(Cases buckets)": "1-5 Cases",
+        "AGG(Cases buckets)": "6-10 Cases",
         "AGG(case/cases Text)": "cases",
-        "AGG(Number of Cases Removing 0s black)": "5",
+        "AGG(Number of Cases Removing 0s black)": "6",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51029",
         "ATTR(Locality 2)": "Buckingham County",
@@ -2658,7 +2658,7 @@
     ],
     "Update Date_Titles": [
       {
-        "Update Date": "12/10/2026"
+        "Update Date": "12/15/2026"
       }
     ]
   }
