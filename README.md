@@ -11,6 +11,7 @@ This repository pulls together several key measles resources
 
 (3) An additional script combines the recent scraper data with the historical VMOC data
  
+(4) Vetted table of guidance information is drawn from a Google doc, which is updated regularly and scraped via 09_fetch_dose0_guidance.py. The url for the doc is saved as a Github secret
 
 ## Repository Structure
 
