@@ -55,6 +55,8 @@ jobs:
 
       - name: Build dose-0 guidance summary table
         if: inputs.dry_run != true
+        env:
+          DOSE0_GDOC_ID: ${{ secrets.DOSE0_GDOC_ID }}
         run: |
           python scripts/09_fetch_dose0_guidance.py
 
