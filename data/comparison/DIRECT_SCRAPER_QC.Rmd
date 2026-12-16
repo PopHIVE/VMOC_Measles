@@ -1,0 +1,407 @@
+---
+title: "Direct scrapers vs Yale VMoC briefs: measles case counts"
+subtitle: "QC of the 48 jurisdiction scrapers before appending their data"
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+params:
+  repo: "../.."
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 9, fig.height = 5, dpi = 110)
+```
+
+```{r load}
+library(dplyr); library(tidyr); library(ggplot2); library(vroom); library(knitr)
+library(lubridate); library(stringr); library(sf); library(usmap)
+
+rd <- function(p) vroom::vroom(file.path(params$repo, p), col_types = vroom::cols(.default = "c"), show_col_types = FALSE)
+
+# Colors: blue = agrees / scraper, orange = differs / VMoC brief, aqua = newer than the briefs,
+# gray = not comparable. Validated as a 3-hue set for maps (all pairs, colorblind-safe).
+# Log axes with zeros: plot n + 1 and label the ticks with the case count.
+log_breaks <- c(0, 1, 10, 100, 1000)
+scale_x_cases <- function(...) scale_x_log10(breaks = log_breaks + 1, labels = scales::comma(log_breaks), ...)
+scale_y_cases <- function(...) scale_y_log10(breaks = log_breaks + 1, labels = scales::comma(log_breaks), ...)
+COL_SRC <- c("Direct scraper" = "#257de0", "Yale VMoC brief" = "#f47230")
+COL_STATUS <- c("Agrees (within 2 cases)" = "#257de0", "Differs" = "#f47230", "Newer than the latest brief" = "#00b894",
+                "Not comparable (definition)" = "#c2c2c2", "No value" = "#e7e7e7")
+theme_set(theme_minimal(base_size = 12) + theme(panel.grid.minor = element_blank(), legend.position = "top",
+  plot.title.position = "plot", plot.caption = element_text(colour = "#666666", hjust = 0)))
+theme_map <- theme_void(base_size = 12) + theme(legend.position = "top", plot.title.position = "plot",
+  plot.caption = element_text(colour = "#666666", hjust = 0))
+
+# --- Direct scrapers: every standard file of the 48 sources -----------------------------
+sd <- file.path(params$repo, "direct_scrapers", "data")
+sources <- setdiff(list.dirs(sd, recursive = FALSE, full.names = FALSE), "bundle_measles")
+scr <- bind_rows(lapply(sources, function(s) bind_rows(lapply(c("state", "county", "age"), function(ds) {
+  f <- file.path("direct_scrapers", "data", s, "standard", paste0("data_", ds, ".csv.gz"))
+  if (file.exists(file.path(params$repo, f))) rd(f) %>% mutate(source = s, dataset = ds)
+})))) %>%
+  mutate(time = as.Date(time), value = as.numeric(value), year = year(time),
+         year_end = format(time, "%m-%d") == "12-31", source_update_date = as.Date(source_update_date))
+
+# What each source/dataset counts (see direct_scrapers/vmoc_mapping.csv)
+mapping <- rd("direct_scrapers/vmoc_mapping.csv")
+NOT_COMPARABLE <- c("rolling_365d_onset", "outbreak_cumulative", "no_numeric_value", "derived_cumulative_2025_2026")
+
+# --- VMoC briefs: state table ----------------------------------------------------------
+vm <- rd("data/tables/us_state_cases_by_report.csv") %>%
+  transmute(source = tolower(state_abbr), state = state, report_date = as.Date(report_date),
+            asof = as.Date(parse_date_time(data_as_of, orders = c("Ymd", "dbY", "dBY"))),
+            c25 = as.numeric(cases_2025_confirmed), c26 = as.numeric(cases_2026_confirmed),
+            c26p = as.numeric(cases_2026_probable), cum = as.numeric(cases_cumulative))
+latest_brief <- max(vm$report_date)
+latest_asof <- max(vm$asof[vm$report_date == latest_brief])
+
+fips <- rd("direct_scrapers/resources/all_fips.csv.gz")
+```
+
+Data: the output files of all `r length(sources)` scrapers (in direct_scrapers/data) and the VMoC tables extracted from the briefs (in data/tables). The newest brief is dated **`r latest_brief`** with data as of **`r latest_asof`**.
+
+Each scraper value is compared with the VMoC brief whose "data as of" date is closest to the scraper's date. Completed-year totals (dated December 31) are compared with the newest brief. Briefs come out weekly and the scrapers run on other days, so a value also **agrees** when it is within 2 cases of any brief from the 7 days around it, or lies between the briefs just before and just after it. A value dated after every brief and higher than the newest one is **newer than the latest brief**: it may be new data, not an error. Which VMoC column a value is compared with depends on what the source counts, as recorded in the scraper-to-VMoC mapping file (direct_scrapers/vmoc_mapping.csv, summarized in section 2). For example, Wisconsin's total includes probable cases, so it is compared with VMoC confirmed + probable. Sources whose numbers count something else (a rolling 365-day window, a single outbreak, a percentage-based estimate) are shown as *not comparable*.
+
+**Scraper fixes made before this report (2026-12-15).** Alabama had its 2025 and 2026 counts swapped. Kansas's 2025 workbook was dated as 2026 data. Idaho and Arizona reported 2025–2026 cumulative totals, which are now split by year. Florida and Arkansas included probable cases and now report confirmed only. Indiana's county rows carried the wrong date. Virginia's county map, which shows only the last 28 days, is no longer saved as county totals.
+
+# 1. Do the state totals agree?
+
+```{r state-compare}
+st <- scr %>% filter(dataset == "state", year >= 2025) %>%
+  left_join(mapping %>% filter(dataset == "state") %>% select(source, definition, note), by = "source") %>%
+  mutate(rid = row_number())
+
+# Every brief for the scraper's jurisdiction, with the VMoC value that matches the
+# scraper's definition and year.
+pairs <- st %>% select(rid, source, time, year, year_end, value, definition) %>%
+  inner_join(vm, by = "source", relationship = "many-to-many") %>%
+  mutate(vval = case_when(
+           definition == "cumulative_2025_2026" ~ cum,
+           definition == "ytd_confirmed_plus_probable" ~ c26 + coalesce(c26p, 0),
+           year == 2025 ~ c25,
+           TRUE ~ c26),
+         days = as.numeric(time - asof))
+
+# Reference brief: the newest one for completed-year rows, otherwise the one whose
+# data-as-of date is closest to the scraper date.
+ref <- pairs %>% mutate(dist = if_else(year_end, -as.numeric(report_date), abs(days))) %>%
+  group_by(rid) %>% slice_min(dist, n = 1, with_ties = FALSE) %>% ungroup() %>%
+  mutate(days = if_else(year_end, NA_real_, days)) %>%
+  select(rid, report_date, asof, vmoc = vval, state, days)
+
+# Timing checks: briefs come out weekly and scrapers run on other days, so a value
+# is also consistent when it matches a brief within 7 days, or lies between the
+# briefs just before and just after it.
+timing <- pairs %>% filter(!year_end, !is.na(vval)) %>% group_by(rid) %>%
+  summarize(value = first(value),
+            near_match = any(abs(days) <= 7 & abs(value - vval) <= 2),
+            v_before = vval[days >= 0][which.min(days[days >= 0])][1],
+            d_before = suppressWarnings(min(days[days >= 0])),
+            v_after = vval[days <= 0][which.max(days[days <= 0])][1], .groups = "drop") %>%
+  mutate(between = !is.na(v_before) & !is.na(v_after) &
+           value >= pmin(v_before, v_after) - 2 & value <= pmax(v_before, v_after) + 2,
+         newer = is.na(v_after) & d_before > 1 & value > v_before)
+
+sc <- st %>% left_join(ref, by = "rid") %>% left_join(timing %>% select(-value), by = "rid") %>%
+  mutate(diff = value - vmoc,
+         status = case_when(
+           is.na(value) ~ "No value",
+           definition %in% NOT_COMPARABLE | is.na(vmoc) ~ "Not comparable (definition)",
+           abs(diff) <= 2 | coalesce(near_match, FALSE) | coalesce(between, FALSE) ~ "Agrees (within 2 cases)",
+           coalesce(newer, FALSE) ~ "Newer than the latest brief",
+           TRUE ~ "Differs"),
+         status = factor(status, names(COL_STATUS)),
+         period = if_else(year_end, paste(year, "final"), paste(year, "to date")))
+
+# One headline row per source: its latest current-year value.
+head_rows <- sc %>% group_by(source) %>% arrange(year_end, desc(time)) %>% slice(1) %>% ungroup()
+
+head_rows %>% count(status, name = "Scrapers", .drop = FALSE) %>%
+  mutate(`Share` = paste0(round(100 * Scrapers / sum(Scrapers)), "%")) %>%
+  kable(col.names = c("Latest scraper value vs VMoC brief", "Scrapers", "Share"))
+```
+
+```{r state-exact, results = "asis"}
+n_exact <- sum(head_rows$diff == 0, na.rm = TRUE)
+cat(sprintf("%d of %d scrapers have exactly the same latest count as the matching VMoC brief. Across all %d scraper values from 2025 on, %d of %d comparable values match exactly.\n",
+            n_exact, nrow(head_rows), nrow(sc), sum(sc$diff == 0 & sc$status != "Not comparable (definition)", na.rm = TRUE),
+            sum(!is.na(sc$diff) & sc$status != "Not comparable (definition)")))
+```
+
+```{r state-map, fig.height = 6}
+states_sf <- usmap::us_map(regions = "states")
+map_df <- states_sf %>% left_join(head_rows %>% mutate(abbr = toupper(source)) %>% select(abbr, status), by = "abbr") %>%
+  mutate(status = coalesce(as.character(status), "No scraper"))
+lab <- sf::st_point_on_surface(map_df)
+
+ggplot(map_df) +
+  geom_sf(aes(fill = status), colour = "#c2c2c2", linewidth = .3) +
+  geom_sf_text(data = lab, aes(label = abbr), size = 2.6, colour = "#191919") +
+  scale_fill_manual(values = c(COL_STATUS, "No scraper" = "#ffffff"), name = NULL, drop = TRUE) +
+  labs(title = "Latest scraper value vs the matching VMoC brief",
+       caption = "New York City (scraper 'nyc') is compared separately; New York State excludes NYC. MS, NH, OK and DC have no scraper.") +
+  theme_map
+```
+
+New York City: `r with(filter(head_rows, source == "nyc"), sprintf("scraper %s vs VMoC %s on %s (%s)", value, vmoc, time, status))`.
+
+```{r state-dots, fig.height = 9}
+dots <- head_rows %>% filter(status %in% c("Agrees (within 2 cases)", "Differs", "Newer than the latest brief")) %>%
+  mutate(label = paste0(toupper(source), " (", period, ")"), label = reorder(label, pmax(value, vmoc)))
+ggplot(dots) +
+  geom_segment(aes(y = label, yend = label, x = value + 1, xend = vmoc + 1), colour = "#c2c2c2", linewidth = .6) +
+  geom_point(aes(y = label, x = vmoc + 1, colour = "Yale VMoC brief"), size = 2.8) +
+  geom_point(aes(y = label, x = value + 1, colour = "Direct scraper"), size = 2.8) +
+  scale_x_cases() +
+  scale_colour_manual(values = COL_SRC, name = NULL) +
+  labs(x = "Cases (log scale)", y = NULL, title = "Latest scraper count and the matching VMoC brief, by jurisdiction",
+       caption = "Only sources with a comparable definition. A gray bar marks a gap between the two.")
+```
+
+## Where they differ, and why
+
+```{r state-differs}
+sc %>% filter(status %in% c("Differs", "Newer than the latest brief")) %>%
+  transmute(Source = toupper(source), Period = period, Status = status, `Scraper date` = time, Scraper = value,
+            `VMoC brief` = report_date, `VMoC data as of` = asof, `Days apart` = days, VMoC = vmoc, Difference = diff, Note = note) %>%
+  arrange(Source, `Scraper date`) %>% kable()
+```
+
+Rows marked *newer than the latest brief* are scraper values from after the newest brief's data date; they are candidates for appending (section 5), not errors. The rows that disagree with a brief from the same days are the ones to check:
+
+* **Wyoming**: the WDH page reports **36** cases in 2026 (updated 12/12, including 29 in the Weston County outbreak), while the brief still says 6. The brief is behind.
+* **Arizona**: the 2025/2026 split is by AZDHS outbreak month (216 / 129), while the brief uses 222 / 123. The 2025–2026 total of 345 is the same in both.
+* **Nebraska** is within the 2-case tolerance in both years, so it is not marked here, but it disagrees in both: the DHHS page says "3 cases of measles in 2025 and 3 cases of measles in 2026" while the brief has 5 and 1.
+* Differences of 1–2 cases (KY, SD and TX 2025 finals; NC; NM) look like small revisions made after the brief.
+
+# 2. What does each scraper count?
+
+All `r length(sources)` scrapers are listed, one row each. A scraper writes up to three files: a state total, county counts and age-group counts. The file columns say what each one counts; "—" means the scraper doesn't produce that file. Most count **confirmed cases so far this calendar year**, which is what the VMoC briefs report.
+
+**Can be added to the VMoC tables** says which of a scraper's files count the same thing as a VMoC column, so their values could be added once they pass the checks in section 5. "As 2025–26 cumulative" or "as confirmed + probable" means the values fit only VMoC's cumulative or confirmed + probable column, not its confirmed column. Age-group counts are never added for now, because each state uses different age groups; they need converting to 0–4, 5–17 and 18+ first.
+
+Scrapers marked **None** are not broken: they run, but the page they read has no case count, is out of date, or counts something else (see the notes).
+
+```{r definitions}
+DEF_LABEL <- c(
+  ytd_confirmed = "Confirmed, year to date",
+  year_final_confirmed = "Confirmed, 2025 final",
+  ytd_confirmed_plus_probable = "Confirmed + probable, year to date",
+  cumulative_2025_2026 = "Confirmed, 2025–26 combined",
+  derived_cumulative_2025_2026 = "Estimated from a percentage, 2025–26 combined",
+  rolling_365d_onset = "Last 365 days",
+  outbreak_cumulative = "One outbreak only",
+  stale_snapshot = "Out of date (2025 bulletin)",
+  no_numeric_value = "No case count on the page")
+FILE_LABEL <- c(state = "State total", county = "County", age = "Age")
+AGE_NOTE <- "Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending."
+st_names <- c(setNames(state.name, tolower(state.abb)), nyc = "New York City")
+
+addable <- function(ds, ap, col, def) {
+  lab <- FILE_LABEL[ds]
+  out <- case_when(ap == "yes" ~ lab,
+                   ap == "mapped" & def == "cumulative_2025_2026" ~ paste(lab, "(as 2025–26 cumulative)"),
+                   ap == "mapped" ~ paste(lab, "(as confirmed + probable)"),
+                   TRUE ~ NA_character_)
+  if (all(is.na(out))) "None" else paste(out[!is.na(out)], collapse = ", ")
+}
+
+mapping %>%
+  mutate(def = DEF_LABEL[definition],
+         note = str_trim(str_remove(coalesce(note, ""), fixed(AGE_NOTE)))) %>%
+  group_by(source) %>%
+  summarize(`State total` = coalesce(def[dataset == "state"][1], "—"),
+            County = coalesce(def[dataset == "county"][1], "—"),
+            Age = coalesce(def[dataset == "age"][1], "—"),
+            `Can be added to the VMoC tables` = addable(dataset, append, vmoc_column, definition),
+            Notes = paste(unique(note[note != ""]), collapse = " "), .groups = "drop") %>%
+  mutate(Scraper = st_names[source]) %>%
+  select(Scraper, everything(), -source) %>%
+  arrange(Scraper) %>% kable()
+```
+
+# 3. Do the county counts agree?
+
+VMoC lists counties only for the outbreak states featured in its briefs. Each scraper county is compared with the newest VMoC slide for the same county and year.
+
+```{r county-compare}
+norm <- function(x) {
+  x <- tolower(str_trim(x))
+  x <- str_remove(x, "\\s+(county|parish|borough|census area|municipality|city and borough|city)$")
+  x <- str_replace(x, "^st\\.?\\s+", "saint ")
+  str_replace_all(x, "[^a-z0-9]", "")
+}
+# Two county names in the VMoC table are misspelled on the slides.
+VMOC_NAME_FIX <- c("Miani-Dade" = "Miami-Dade", "Andrew" = "Andrews")
+st_abbr <- setNames(state.abb, state.name)
+
+cty_lk <- fips %>% filter(nchar(geography) == 5) %>%
+  mutate(key = norm(geography_name), is_city = grepl(" city$", geography_name)) %>%
+  arrange(is_city) %>% distinct(state, key, .keep_all = TRUE) %>% select(state, key, geography, geography_name)
+
+vsub <- rd("data/tables/subnational_county_department_cases_by_report.csv") %>% filter(iso3 == "USA") %>%
+  mutate(admin2 = coalesce(VMOC_NAME_FIX[admin2], admin2), state = st_abbr[admin1], key = norm(admin2),
+         report_date = as.Date(report_date),
+         across(c(cases_2025, cases_2026, cases_cumulative), as.numeric)) %>%
+  left_join(cty_lk, by = c("state", "key"))
+
+vsub_long <- bind_rows(
+  vsub %>% filter(!is.na(cases_2025)) %>% transmute(geography, state, admin2, report_date, year = 2025, vmoc = cases_2025),
+  vsub %>% filter(!is.na(cases_2026)) %>% transmute(geography, state, admin2, report_date, year = 2026, vmoc = cases_2026),
+  vsub %>% filter(is.na(cases_2025), is.na(cases_2026), !is.na(cases_cumulative)) %>%
+    transmute(geography, state, admin2, report_date, year = year(report_date), vmoc = cases_cumulative)) %>%
+  filter(!is.na(geography)) %>%
+  group_by(geography, year) %>% slice_max(report_date, n = 1, with_ties = FALSE) %>% ungroup()
+
+unmatched <- vsub %>% filter(is.na(geography)) %>% distinct(admin1, admin2)
+
+cty <- scr %>% filter(dataset == "county", year >= 2025) %>%
+  left_join(mapping %>% filter(dataset == "county") %>% select(source, definition), by = "source") %>%
+  group_by(geography, year) %>% slice_max(time, n = 1, with_ties = FALSE) %>% ungroup()
+
+cm <- cty %>% inner_join(vsub_long, by = c("geography", "year")) %>%
+  filter(!is.na(value)) %>%
+  mutate(diff = value - vmoc, gap_days = as.numeric(time - report_date),
+         timing = if_else(abs(gap_days) <= 14, "Same fortnight (14 days or less apart)", "VMoC slide more than 14 days older"),
+         st = toupper(source))
+
+cm %>% group_by(State = st, Year = year) %>%
+  summarize(Counties = n(), `Exact` = sum(diff == 0), `Within 2` = sum(abs(diff) <= 2),
+            `Mean abs. difference` = round(mean(abs(diff)), 2),
+            `Scraper date` = max(time), `Latest VMoC slide` = max(report_date),
+            `Scraper total` = sum(value), `VMoC total` = sum(vmoc), .groups = "drop") %>%
+  kable()
+```
+
+`r sum(cm$diff == 0)` of `r nrow(cm)` matched county values (`r round(100 * mean(cm$diff == 0))`%) are identical, and `r round(100 * mean(abs(cm$diff) <= 2))`% are within 2 cases. Among pairs where the scraper and the VMoC slide are no more than 14 days apart, `r with(filter(cm, abs(gap_days) <= 14), sprintf("%d of %d (%d%%)", sum(diff == 0), length(diff), round(100 * mean(diff == 0))))` are identical. Most of the larger gaps are Ohio counties: VMoC published one Ohio county table, on Aug 23, and those counties have kept growing since. VMoC county names that could not be matched to a FIPS code: `r paste(paste(unmatched$admin2, unmatched$admin1, sep = ", "), collapse = "; ")`.
+
+```{r county-scatter, fig.height = 5.5}
+ggplot(cm, aes(vmoc + 1, value + 1, colour = timing)) +
+  geom_abline(slope = 1, intercept = 0, colour = "#c2c2c2") +
+  geom_point(size = 2.4, alpha = .85) +
+  scale_x_cases() + scale_y_cases() +
+  scale_colour_manual(values = c("#257de0", "#f47230"), name = NULL) +
+  labs(x = "VMoC slide (log scale)", y = "Direct scraper (log scale)",
+       title = "County counts: scraper vs the newest VMoC slide for the same county and year",
+       caption = "Points on the gray line are identical.")
+```
+
+## County maps: scraper minus VMoC
+
+Blue counties have more cases in the scraper than in the VMoC slide, red counties have fewer, gray counties match, and white counties have no matched pair.
+
+```{r county-maps, fig.height = 4.2, results = "asis"}
+for (k in unique(paste(cm$st, cm$year))) {
+  s <- word(k, 1); y <- as.integer(word(k, 2))
+  d <- cm %>% filter(st == s, year == y)
+  shp <- usmap::us_map(regions = "counties", include = s) %>% left_join(d %>% select(fips = geography, diff), by = "fips")
+  lim <- max(1, abs(d$diff))
+  p <- ggplot(shp) +
+    geom_sf(aes(fill = diff), colour = "#c2c2c2", linewidth = .2) +
+    scale_fill_gradient2(low = "#ec4647", mid = "#efefef", high = "#257de0", midpoint = 0, limits = c(-lim, lim),
+                         trans = scales::pseudo_log_trans(sigma = 1), na.value = "#ffffff",
+                         breaks = unique(round(c(-lim, -lim / 4, 0, lim / 4, lim))), name = "Scraper − VMoC") +
+    labs(title = sprintf("%s, %d cases: %d of %d counties identical", s, y, sum(d$diff == 0), nrow(d)),
+         caption = sprintf("Scraper %s vs VMoC slide %s", max(d$time), max(d$report_date))) +
+    theme_map + theme(legend.key.width = unit(1.6, "cm"))
+  print(p)
+}
+```
+
+## Where the scrapers add county data
+
+```{r county-coverage, fig.height = 6.5}
+cov <- scr %>% filter(dataset == "county", year == 2026 | source == "ks") %>%
+  group_by(geography) %>% slice_max(time, n = 1, with_ties = FALSE) %>% ungroup() %>%
+  filter(!is.na(value), value > 0)
+cshp <- usmap::us_map(regions = "counties") %>% left_join(cov %>% select(fips = geography, value), by = "fips")
+vm_states <- states_sf %>% filter(abbr %in% unique(vsub$state))
+
+ggplot() +
+  geom_sf(data = cshp, aes(fill = value), colour = NA) +
+  geom_sf(data = states_sf, fill = NA, colour = "#c2c2c2", linewidth = .2) +
+  geom_sf(data = vm_states, fill = NA, colour = "#191919", linewidth = .6) +
+  scale_fill_gradient(low = "#cce3fd", high = "#0e3d7e", trans = "log10", na.value = "#ffffff",
+                      name = "Cases (latest scraper value)", labels = scales::comma) +
+  labs(title = sprintf("Counties with cases in the scraper data: %d counties in %d jurisdictions",
+                       nrow(cov), n_distinct(cov$source)),
+       caption = "Dark outline: states where VMoC briefs also list counties. 2026 to date; Kansas shows its 2025 final counts.\nUtah and Idaho county values are cumulative since 2025; Wisconsin includes probable cases; Ohio counts the last 365 days.") +
+  theme_map + theme(legend.key.width = unit(1.6, "cm"))
+```
+
+# 4. Age groups
+
+The VMoC briefs give age groups only for the 2025 outbreaks in Kansas, New Mexico, Texas and Oklahoma. The scrapers mostly cover 2026, so Kansas 2025 is the only overlap. The Texas age bands (15–19 years) cross the 18+ boundary and cannot be regrouped.
+
+```{r age}
+grp <- function(a) {
+  lo <- as.numeric(str_extract(a, "^\\d+"))
+  case_when(lo < 5 ~ "0-4 years", lo < 18 ~ "5-17 years", !is.na(lo) ~ "18+ years", TRUE ~ "Unknown")
+}
+ks_scr <- scr %>% filter(dataset == "age", source == "ks") %>% mutate(stratum = grp(age)) %>%
+  group_by(stratum) %>% summarize(scraper = sum(value), .groups = "drop")
+ks_vm <- rd("data/tables/demographics_and_vaccination_by_report.csv") %>%
+  filter(admin1 == "Kansas", metric_category == "age_group") %>% filter(report_date == max(report_date)) %>%
+  transmute(stratum, vmoc = as.numeric(count), brief = report_date)
+ks_scr %>% full_join(ks_vm, by = "stratum") %>% filter(!is.na(scraper) | vmoc > 0) %>%
+  transmute(`Age group` = stratum, `Scraper (2025 final)` = scraper, `VMoC brief` = vmoc, Brief = brief,
+            Difference = scraper - vmoc) %>% kable()
+```
+
+The scraper's numbers are slightly higher because they are KDHE's 2025 final counts (91 cases); the brief is from August 2025, when Kansas had 87 cases with age data.
+
+# 5. What can be appended now
+
+A scraper value is a candidate for the new direct-source table when all of these hold:
+
+1. its file can be added to the VMoC tables (section 2);
+2. it is newer than the newest brief's data date for that jurisdiction;
+3. it has a value;
+4. it is not more than 2 cases below the newest brief's value for the same period. A count that went down needs review before it is appended.
+
+```{r append-state}
+newest <- vm %>% filter(report_date == latest_brief)
+cand <- sc %>% filter(!year_end) %>% group_by(source) %>% slice_max(time, n = 1, with_ties = FALSE) %>% ungroup() %>%
+  left_join(mapping %>% filter(dataset == "state") %>% select(source, append), by = "source") %>%
+  left_join(newest %>% select(source, n_asof = asof, n25 = c25, n26 = c26, n26p = c26p, ncum = cum), by = "source") %>%
+  mutate(n_val = case_when(definition == "cumulative_2025_2026" ~ ncum,
+                           definition == "ytd_confirmed_plus_probable" ~ n26 + coalesce(n26p, 0),
+                           year == 2025 ~ n25, TRUE ~ n26),
+         newer = source_update_date > n_asof,
+         decision = case_when(
+           append == "no" ~ "No: counts something else (section 2)",
+           is.na(value) ~ "No: no value",
+           !newer ~ "No: brief is as new or newer",
+           value < n_val - 2 ~ "Review: lower than the newest brief",
+           TRUE ~ "Append"))
+
+cand %>% count(decision, name = "Scrapers") %>% kable(col.names = c("State total", "Scrapers"))
+
+cand %>% filter(decision %in% c("Append", "Review: lower than the newest brief")) %>%
+  transmute(Source = toupper(source), `Scraper date` = time, `Source updated` = source_update_date, Scraper = value,
+            `Newest brief data as of` = n_asof, `Newest brief` = n_val, Change = value - n_val, Decision = decision) %>%
+  arrange(desc(Change)) %>% kable()
+```
+
+```{r append-county}
+cty_cand <- cty %>% left_join(mapping %>% filter(dataset == "county") %>% select(source, append), by = "source") %>%
+  left_join(vsub_long %>% group_by(geography) %>% slice_max(report_date, n = 1, with_ties = FALSE) %>% ungroup() %>%
+              select(geography, vm_date = report_date), by = "geography") %>%
+  filter(year == max(year)) %>%
+  mutate(decision = case_when(append == "no" ~ "No: counts something else (section 2)",
+                              is.na(value) ~ "No: no value (suppressed)",
+                              is.na(vm_date) ~ "Append: county not in any brief",
+                              time > vm_date ~ "Append: newer than the brief",
+                              TRUE ~ "No: brief is as new or newer"))
+cty_cand %>% count(decision, name = "Counties") %>% kable(col.names = c("County value (latest year)", "Counties"))
+```
+
+Most appendable county values cover counties that no VMoC brief has ever listed. They come from `r n_distinct(cty_cand$source[cty_cand$decision == "Append: county not in any brief"])` jurisdictions.
+
+# 6. Still open
+
+* **Need a new source:** Hawaii, Louisiana, North Dakota and West Virginia publish no case count at the registered URL. Alaska and Rhode Island scrape 2025 bulletins. Kansas has no 2026 KDHE dashboard, while the VMoC briefs report 40 Kansas cases in 2026.
+* **Need a source with a different definition:** Ohio's dashboard counts the last 365 days, South Carolina's counts the Upstate outbreak, and Wisconsin's includes probable cases. None of the three publishes a confirmed calendar-year count.
+* **VMoC-side errata to review:** Nebraska 2025/2026; the county names "Miani-Dade" and "Andrew" (Andrews, TX); the mixed formats of the "data as of" dates in the latest briefs ("11 DEC 2026", "27 NOVEMBER 2026").

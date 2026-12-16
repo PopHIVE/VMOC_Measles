@@ -23,7 +23,24 @@
     "long_name": "Upstream Public Health Source Data Update Date",
     "category": "infectious_disease",
     "short_description": "Date on which the upstream source reported the dataset was last updated (YYYY-MM-DD).",
-    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated.",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) extracted from the upstream public health agency page, metadata, or dashboard indicating when the reported measles data were last updated. NA when the source page gives no posting date; the scrape date is never recorded in its place.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day",
+    "sources": [
+      {
+        "id": "idaho_measles"
+      }
+    ],
+    "citations": []
+  },
+  "retrieved_date": {
+    "id": "retrieved_date",
+    "short_name": "Date First Retrieved",
+    "long_name": "Date the Scraper First Retrieved This Value",
+    "category": "infectious_disease",
+    "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
     "measure_type": "Date",
     "unit": "Date",
     "time_resolution": "Day",
@@ -72,9 +89,9 @@
       "Infectious disease"
     ],
     "files": {
-      "data_state.csv.gz": "Statewide confirmed measles cases in Idaho",
-      "data_age.csv.gz": "Idaho confirmed measles cases by age group",
-      "data_county.csv.gz": "Idaho confirmed measles cases by county"
+      "data_state.csv.gz": "Confirmed cases; time = YYYY-12-31 is the completed-year total, other dates are calendar-year-to-date as of that date. Fixed 2026-12-15: cumulative dashboard total split by illness-onset year from the epi curve.",
+      "data_age.csv.gz": "Cumulative confirmed cases since the 2025 outbreak began (spans 2025-2026), dated by update date. Cumulative since 2025. Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.",
+      "data_county.csv.gz": "Cumulative confirmed cases since the 2025 outbreak began (spans 2025-2026), dated by update date. County table has no dates: cumulative since the 2025 outbreak began."
     }
   }
 }

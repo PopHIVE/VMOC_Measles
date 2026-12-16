@@ -251,7 +251,18 @@
     "long_name": "Upstream Public Health Source Data Update Date",
     "category": "infectious_disease",
     "short_description": "ISO 8601 date (YYYY-MM-DD) when the upstream public health source last updated the data.",
-    "long_description": "Date on which the upstream state or city health department reported that its dashboard, surveillance table, or feed was last updated or refreshed (YYYY-MM-DD).",
+    "long_description": "Date on which the upstream state or city health department reported that its dashboard, surveillance table, or feed was last updated or refreshed (YYYY-MM-DD). NA when the source page gives no posting date; the scrape date is never recorded in its place.",
+    "measure_type": "Date",
+    "unit": "Date",
+    "time_resolution": "Day"
+  },
+  "bundle_measles/dist/measles_direct.parquet|retrieved_date": {
+    "id": "bundle_measles/dist/measles_direct.parquet|retrieved_date",
+    "short_name": "Date First Retrieved",
+    "long_name": "Date the Scraper First Retrieved This Value",
+    "category": "infectious_disease",
+    "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+    "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
     "measure_type": "Date",
     "unit": "Date",
     "time_resolution": "Day"

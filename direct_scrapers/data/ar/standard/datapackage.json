@@ -9,23 +9,27 @@
   },
   "resources": [
     {
-      "bytes": 74,
+      "bytes": 75,
       "encoding": "windows-1252",
-      "md5": "19c945a3a27bb4fed989cddb4757814e",
+      "md5": "e455b016f0aa8fc7b41c48cf8dc65b70",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
         "hash": [
+          "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
       },
@@ -39,8 +43,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-12 20:28:22.291384",
-      "last_modified": "2026-12-12 20:28:22.291384",
+      "created": "2026-12-15 10:49:32.738855",
+      "last_modified": "2026-12-15 11:03:29.41003",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -91,10 +95,10 @@
             "time_range": [0, 0],
             "type": "integer",
             "missing": 0,
-            "mean": 5,
+            "mean": 0,
             "sd": "NA",
-            "min": 5,
-            "max": 5
+            "min": 0,
+            "max": 0
           },
           {
             "name": "source_update_date",
@@ -124,7 +128,7 @@
           }
         ]
       },
-      "sha512": "6e5f37024a23a0494d10abfdadf575ab4c47ca29a04ba32934f678443bc80d6a3af2a84f7b73e4a65246cb6ef90cd0ea9dc75e0c37b4b580b185e038c644c5b9"
+      "sha512": "f2fd8a2e709d4a65c626852c93a5b1c4ec0000be059cb48246341ea60448aceec40690143fd73da2d04e25c149e04a38bd17e0028e5b187f243b3538b04d6a14"
     }
   ],
   "measure_info": {

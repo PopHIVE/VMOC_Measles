@@ -72,6 +72,9 @@ for (i in seq_along(discovered_files)) {
   if (!("source_update_date" %in% names(df))) {
     df$source_update_date <- NA_character_
   }
+  if (!("retrieved_date" %in% names(df))) {
+    df$retrieved_date <- NA_character_
+  }
 
   rows_list[[i]] <- df %>%
     transmute(
@@ -81,6 +84,7 @@ for (i in seq_along(discovered_files)) {
       age = if_else(is.na(age) | !nzchar(trimws(age)), "Total", trimws(as.character(age))),
       value = suppressWarnings(as.numeric(value)),
       source_update_date = as.character(source_update_date),
+      retrieved_date = as.character(retrieved_date),
       source = src_abbr
     )
 }
@@ -108,6 +112,7 @@ combined <- bind_rows(rows_list) %>%
     age,
     value,
     source_update_date,
+    retrieved_date,
     source
   ) %>%
   arrange(source, dataset, geography, time, age)

@@ -11,6 +11,24 @@ library(lubridate)
 
 process <- dcf::dcf_process_record()
 
+# Dates recorded with every row:
+#   source_update_date  the date the source page says the data were posted or
+#                       last updated; NA when the page gives no date (the
+#                       scrape date is never recorded in its place)
+#   retrieved_date      the first scraper run that saw this value with this
+#                       posting date; the scrapers run daily, so this is at
+#                       most about a day after the data were posted
+retrieved_date <- as.character(Sys.Date())
+posting_date_missing <- FALSE
+posting_date_fallback <- function() {
+  # The page has no posting date: the scrape date stands in for the snapshot
+  # `time`, and append_snapshot() leaves source_update_date blank
+  posting_date_missing <<- TRUE
+  retrieved_date
+}
+
+same_or_both_na <- function(a, b) (is.na(a) & is.na(b)) | (!is.na(a) & !is.na(b) & a == b)
+
 append_snapshot <- function(new_df, path, key_cols) {
   new_df <- new_df %>%
     mutate(
@@ -19,19 +37,48 @@ append_snapshot <- function(new_df, path, key_cols) {
       value = as.numeric(value),
       source_update_date = as.character(source_update_date)
     )
+  if (posting_date_missing) {
+    new_df$source_update_date[new_df$source_update_date %in% retrieved_date] <- NA_character_
+  }
+  new_df$retrieved_date <- retrieved_date
+  old_df <- NULL
   if (file.exists(path)) {
     old_df <- tryCatch(
       vroom::vroom(path, show_col_types = FALSE, col_types = vroom::cols(.default = "c")),
       error = function(e) NULL
     )
-    if (!is.null(old_df) && nrow(old_df) > 0) {
-      old_df$value <- as.numeric(old_df$value)
-      combined <- bind_rows(old_df, new_df)
-      combined <- combined[!duplicated(combined[key_cols], fromLast = TRUE), , drop = FALSE]
-      return(combined[do.call(order, combined[key_cols]), , drop = FALSE])
-    }
   }
-  new_df[do.call(order, new_df[key_cols]), , drop = FALSE]
+  if (is.null(old_df) || nrow(old_df) == 0) {
+    return(new_df[do.call(order, new_df[key_cols]), , drop = FALSE])
+  }
+  old_df$value <- as.numeric(old_df$value)
+  if (!"retrieved_date" %in% names(old_df)) old_df$retrieved_date <- NA_character_
+  key_of <- function(df, cols) do.call(paste, c(lapply(df[cols], as.character), sep = "\r"))
+  # A row already on file with the same value and posting date keeps the date
+  # it was first retrieved
+  m <- match(key_of(new_df, key_cols), key_of(old_df, key_cols))
+  seen <- !is.na(m) &
+    same_or_both_na(old_df$value[m], new_df$value) &
+    same_or_both_na(old_df$source_update_date[m], new_df$source_update_date)
+  new_df$retrieved_date[seen] <- old_df$retrieved_date[m[seen]]
+  # Without a posting date, every change to the page would add a row dated by
+  # the scrape. Skip it when its value matches the latest row on file for the
+  # same series and year.
+  if (posting_date_missing && "time" %in% key_cols) {
+    grp <- setdiff(key_cols, "time")
+    series_of <- function(df) paste(key_of(df, grp), substr(df$time, 1, 4), sep = "\r")
+    latest <- old_df[!grepl("-12-31$", old_df$time), , drop = FALSE]
+    latest <- latest[order(latest$time), , drop = FALSE]
+    latest <- latest[!duplicated(series_of(latest), fromLast = TRUE), , drop = FALSE]
+    j <- match(series_of(new_df), series_of(latest))
+    repeat_row <- is.na(m) & is.na(new_df$source_update_date) &
+      !grepl("-12-31$", new_df$time) & !is.na(j) &
+      same_or_both_na(latest$value[j], new_df$value)
+    new_df <- new_df[!repeat_row, , drop = FALSE]
+  }
+  combined <- bind_rows(old_df, new_df)
+  combined <- combined[!duplicated(combined[key_cols], fromLast = TRUE), , drop = FALSE]
+  combined[do.call(order, combined[key_cols]), , drop = FALSE]
 }
 
 fetch_html_resilient <- function(url, dest) {
@@ -194,14 +241,21 @@ if (!identical(process$raw_state, raw_state)) {
     if (!is.na(d26)) src_date <- format(mdy(d26), "%Y-%m-%d")
   }
 
-  # Count confirmed cases described on ADPH measles page & news releases
-  # 2025: August 2025 case + 1 attributed resident case = 2 (or 1 on nr-25)
-  cases_2025 <- if (grepl("Since the case in 2025,\\s+one case has been attributed", txt_main, ignore.case = TRUE)) 2 else 1
-  cases_2026 <- if (grepl("reporting a case in [A-Za-z]+ 2026", txt_main, ignore.case = TRUE)) 1 else 0
+  # Count confirmed cases described on ADPH measles page & news releases.
+  # 2025: the single August 2025 case (nr-25).
+  # 2026: "Since the case in 2025, one case has been attributed to Alabama" is a case
+  # AFTER the 2025 case (out-of-state exposure, counted by CDC in mid-2026), plus the
+  # October 2026 Huntsville case. QC against VMoC briefs (AL 2026 went 0 -> 1 on
+  # 2026-07-19 and 1 -> 2 on 2026-10-18) confirms 2025 = 1, 2026 = 2.
+  cases_2025 <- 1
+  cases_2026 <- 0
+  if (grepl("Since the case in 2025,\\s+one case has been attributed", txt_main, ignore.case = TRUE)) cases_2026 <- cases_2026 + 1
+  if (grepl("reporting a case in [A-Za-z]+ 2026", txt_main, ignore.case = TRUE)) cases_2026 <- cases_2026 + 1
 
   state_rows <- bind_rows(
     tibble(geography = "01", time = "2025-12-31", value = as.numeric(cases_2025), source_update_date = src_date),
     if (cases_2026 > 0 || substr(src_date, 1, 4) == "2026")
+      # as-of row = 2026 year-to-date count
       tibble(geography = "01", time = src_date, value = as.numeric(cases_2026), source_update_date = src_date)
     else NULL
   )
