@@ -1195,7 +1195,7 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
             seen_c = set()
             for ln in txt.splitlines():
                 m = re.match(
-                    r"^([A-Za-z][A-Za-z .'\-]+?)\*?\s+(\d[\d,]*)\*?(?:\s*\(([+\-]?\d+|NEW)\))?\s+(\d+(?:\.\d+)?)%\s+(\d+(?:\.\d+)?)%?(?:\s+(\d+))?\s*$",
+                    r"^([A-Za-z][A-Za-z .'\-]+?)\*?\s+(\d[\d,]*)\*?(?:\s*\(([+\-]?\d+|NEW)\))?\s+(\d+(?:\.\d+)?)%\s+(\d+(?:\.\d+)?)(%?)(?:\s+(\d+))?\s*$",
                     ln.strip(),
                     re.I,
                 )
@@ -1207,6 +1207,14 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                     cval = int(m.group(2).replace(",", ""))
                     delta_raw = m.group(3)
                     new_c = cval if (delta_raw and delta_raw.upper() == "NEW") else (int(delta_raw.replace("+", "")) if delta_raw else None)
+                    pct_total = float(m.group(4))
+                    pct_mmr = float(m.group(5))
+                    districts = int(m.group(7)) if m.group(7) else None
+                    if not m.group(6) and m.group(7) is None:
+                        # Early decks (2025-03-04 .. 2025-03-30) have no "% of total" column:
+                        # County | Cases | % kindergarteners vaccinated | # districts <95%,
+                        # e.g. "Gaines 107 82.97% 3". The lone % is MMR coverage, the bare integer the district count.
+                        pct_total, pct_mmr, districts = None, pct_total, int(m.group(5))
                     sub_rows.append({
                         "report_date": rdate,
                         "data_as_of": as_of,
@@ -1221,11 +1229,11 @@ def parse_subnational_and_wastewater(report_id: str, rdate: str, slides: list[tu
                         "cases_cumulative": cval,
                         "cases_range_text": "",
                         "new_cases_reported": new_c,
-                        "pct_of_admin1_cases": float(m.group(4)),
+                        "pct_of_admin1_cases": pct_total,
                         "deaths": None,
                         "incidence_per_100k": None,
-                        "mmr_kindergarten_coverage_pct": float(m.group(5)),
-                        "districts_below_95pct": int(m.group(6)) if m.group(6) else None,
+                        "mmr_kindergarten_coverage_pct": pct_mmr,
+                        "districts_below_95pct": districts,
                         "source_slide": k,
                     })
 
