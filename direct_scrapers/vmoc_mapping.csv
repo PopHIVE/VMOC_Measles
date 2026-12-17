@@ -71,8 +71,8 @@ ny,county,ytd_confirmed,cases_YYYY,yes,
 nyc,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 nyc,county,ytd_confirmed,cases_YYYY,yes,
 nyc,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-oh,state,rolling_365d_onset,,no,"ODH dashboard counts the trailing 365 days of onset, not calendar-year YTD (496 vs VMoC 2026 = 495)."
-oh,county,rolling_365d_onset,,no,Trailing 365-day onset window.
+oh,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-17: the ODH dashboard opens on a trailing 365-day window; the scraper now sets it to calendar years. 2026 to date = 495 and 2025 = 45, both equal to VMoC."
+oh,county,ytd_confirmed,cases_YYYY,yes,Fixed 2026-12-17: calendar-year windows (see state); written only when the county map sums to the dashboard total.
 or,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 pa,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 pa,county,ytd_confirmed,cases_YYYY,yes,
@@ -95,7 +95,7 @@ ut,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 ut,county,cumulative_2025_2026,cases_cumulative,mapped,LHD counts are cumulative since 2025 (sum 725 = 197 + 528); multi-county LHDs mapped to primary county FIPS.
 ut,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 va,state,ytd_confirmed,cases_YYYY_confirmed,yes,
-va,county,ytd_confirmed,cases_2026,yes,Written only when the VDH county map sums to the YTD KPI; the default view is a trailing 28-day window and is skipped (fixed 2026-12-15).
+va,county,ytd_confirmed,cases_2026,yes,The VDH county map opens on 'Past Month'; the scraper switches it to 'Year to Date' (2026-12-17) and writes county rows only when they sum to the YTD KPI.
 va,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 vt,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 vt,county,ytd_confirmed,cases_YYYY,yes,
