@@ -1,14 +1,14 @@
 {
-  "source_update_date": "2026-12-11",
+  "source_update_date": "2026-12-17",
   "worksheets": {
     "# Confirmed cases": [
       {
-        "SUM(#Confirmed cases)": "302"
+        "SUM(#Confirmed cases)": "309"
       }
     ],
     "# Hospitalizations": [
       {
-        "SUM(Hospitalization_Yes (copy))": "40"
+        "SUM(Hospitalization_Yes (copy))": "42"
       }
     ],
     "# deaths": [
@@ -20,7 +20,7 @@
       {
         "blank": "",
         "Case Rpt Mmwr Yr (copy)": "2026",
-        "SUM(#Confirmed cases)": "302"
+        "SUM(#Confirmed cases)": "309"
       },
       {
         "blank": "",
@@ -101,15 +101,15 @@
     "Confirmed cases by Age (2)": [
       {
         "Measure Names": ">=18",
-        "Measure Values": "142"
+        "Measure Values": "146"
       },
       {
         "Measure Names": "<5 years _t (copy)",
-        "Measure Values": "115"
+        "Measure Values": "116"
       },
       {
         "Measure Names": "<5 years _t",
-        "Measure Values": "45"
+        "Measure Values": "47"
       }
     ],
     "Confirmed cases by Age (3)": [
@@ -135,12 +135,12 @@
       {
         "blank": "",
         "JURISDICTION_NM": "Barren County",
-        "AGG(Confirmed)": "5"
+        "AGG(Confirmed)": "6"
       },
       {
         "blank": "",
         "JURISDICTION_NM": "Bath County",
-        "AGG(Confirmed)": "41"
+        "AGG(Confirmed)": "42"
       },
       {
         "blank": "",
@@ -156,6 +156,11 @@
         "blank": "",
         "JURISDICTION_NM": "Christian County",
         "AGG(Confirmed)": "81"
+      },
+      {
+        "blank": "",
+        "JURISDICTION_NM": "Cumberland County",
+        "AGG(Confirmed)": "3"
       },
       {
         "blank": "",
@@ -185,7 +190,7 @@
       {
         "blank": "",
         "JURISDICTION_NM": "Nicholas County",
-        "AGG(Confirmed)": "8"
+        "AGG(Confirmed)": "10"
       },
       {
         "blank": "",
@@ -1058,7 +1063,7 @@
     "Counties with Cases (2)__pane2": [
       {
         "County Name": "Washington County",
-        "Latitude (generated)": "36.8007",
+        "Latitude (generated)": "36.9834",
         "Longitude (generated)": "37.774",
         "County.": "Washington County",
         "AGG(# Cases_f)": "5",
@@ -1066,7 +1071,7 @@
       },
       {
         "County Name": "Trimble County",
-        "Latitude (generated)": "38.6152",
+        "Latitude (generated)": "36.8204",
         "Longitude (generated)": "38.615",
         "County.": "Trimble County",
         "AGG(# Cases_f)": "1",
@@ -1074,7 +1079,7 @@
       },
       {
         "County Name": "Trigg County",
-        "Latitude (generated)": "38.1963",
+        "Latitude (generated)": "37.7403",
         "Longitude (generated)": "36.820",
         "County.": "Trigg County",
         "AGG(# Cases_f)": "42",
@@ -1082,7 +1087,7 @@
       },
       {
         "County Name": "Todd County",
-        "Latitude (generated)": "36.7631",
+        "Latitude (generated)": "38.1963",
         "Longitude (generated)": "36.859",
         "County.": "Todd County",
         "AGG(# Cases_f)": "12",
@@ -1098,15 +1103,15 @@
       },
       {
         "County Name": "Nicholas County",
-        "Latitude (generated)": "38.0446",
+        "Latitude (generated)": "36.7631",
         "Longitude (generated)": "38.327",
         "County.": "Nicholas County",
-        "AGG(# Cases_f)": "8",
+        "AGG(# Cases_f)": "10",
         "AGG(Case category (copy))": "6+ Cases"
       },
       {
         "County Name": "Logan County",
-        "Latitude (generated)": "37.338",
+        "Latitude (generated)": "38.0446",
         "Longitude (generated)": "36.859",
         "County.": "Logan County",
         "AGG(# Cases_f)": "28",
@@ -1122,7 +1127,7 @@
       },
       {
         "County Name": "Laurel County",
-        "Latitude (generated)": "36.8587",
+        "Latitude (generated)": "37.338",
         "Longitude (generated)": "37.138",
         "County.": "Laurel County",
         "AGG(# Cases_f)": "56",
@@ -1130,7 +1135,7 @@
       },
       {
         "County Name": "Jessamine County",
-        "Latitude (generated)": "36.8204",
+        "Latitude (generated)": "36.8587",
         "Longitude (generated)": "37.866",
         "County.": "Jessamine County",
         "AGG(# Cases_f)": "4",
@@ -1138,11 +1143,19 @@
       },
       {
         "County Name": "Henderson County",
-        "Latitude (generated)": "38.6152",
+        "Latitude (generated)": "36.8204",
         "Longitude (generated)": "37.807",
         "County.": "Henderson County",
         "AGG(# Cases_f)": "1",
         "AGG(Case category (copy))": "1 Case"
+      },
+      {
+        "County Name": "Cumberland County",
+        "Latitude (generated)": "38.6152",
+        "Longitude (generated)": "36.778",
+        "County.": "Cumberland County",
+        "AGG(# Cases_f)": "3",
+        "AGG(Case category (copy))": "2-5 Cases"
       },
       {
         "County Name": "Christian County",
@@ -1154,7 +1167,7 @@
       },
       {
         "County Name": "Carroll County",
-        "Latitude (generated)": "36.8007",
+        "Latitude (generated)": "36.9834",
         "Longitude (generated)": "38.669",
         "County.": "Carroll County",
         "AGG(# Cases_f)": "5",
@@ -1162,7 +1175,7 @@
       },
       {
         "County Name": "Caldwell County",
-        "Latitude (generated)": "36.9834",
+        "Latitude (generated)": "37.7743",
         "Longitude (generated)": "37.165",
         "County.": "Caldwell County",
         "AGG(# Cases_f)": "7",
@@ -1170,10 +1183,10 @@
       },
       {
         "County Name": "Bath County",
-        "Latitude (generated)": "37.7743",
+        "Latitude (generated)": "37.7403",
         "Longitude (generated)": "38.148",
         "County.": "Bath County",
-        "AGG(# Cases_f)": "41",
+        "AGG(# Cases_f)": "42",
         "AGG(Case category (copy))": "6+ Cases"
       },
       {
@@ -1181,8 +1194,8 @@
         "Latitude (generated)": "36.8007",
         "Longitude (generated)": "36.956",
         "County.": "Barren County",
-        "AGG(# Cases_f)": "5",
-        "AGG(Case category (copy))": "2-5 Cases"
+        "AGG(# Cases_f)": "6",
+        "AGG(Case category (copy))": "6+ Cases"
       },
       {
         "County Name": "Allen County",
@@ -1195,11 +1208,11 @@
     ],
     "Epi Curve": [
       {
-        "CNTD(INV_LOCAL_ID)": "3",
+        "CNTD(INV_LOCAL_ID)": "8",
         "MONTH(MMWR WY)": "Dec"
       },
       {
-        "CNTD(INV_LOCAL_ID)": "83",
+        "CNTD(INV_LOCAL_ID)": "85",
         "MONTH(MMWR WY)": "Nov"
       },
       {
@@ -1234,7 +1247,7 @@
       },
       {
         "Measure Names": "Unknown/unvaccinated",
-        "Measure Values": "300"
+        "Measure Values": "307"
       }
     ],
     "today": [

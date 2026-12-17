@@ -5,33 +5,39 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-16 21:37:33",
+      "last_run": "2026-12-17 14:43:32",
       "frequency": 0,
-      "run_time": 3.575,
+      "run_time": 6.123,
       "last_status": {
         "log": [],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-16 18:32:58",
+  "checked": "2026-12-17 14:43:32",
   "check_results": {
-    "data/fl/standard/data_age.csv.gz": [],
-    "data/fl/standard/data_county.csv.gz": [],
-    "data/fl/standard/data_state.csv.gz": []
+    "data/fl/standard/data_age.csv.gz": {
+      "measures": "type_changed: retrieved_date"
+    },
+    "data/fl/standard/data_county.csv.gz": {
+      "measures": "type_changed: retrieved_date"
+    },
+    "data/fl/standard/data_state.csv.gz": {
+      "measures": "type_changed: retrieved_date"
+    }
   },
   "standalone": false,
   "raw_state": {
-    "cutoff": "2026-12-05",
+    "cutoff": "2026-12-12",
     "hash": [
-      "712d208230f6dcda232a30999c776f21",
-      "5361018c8c51289ae6c07ab778c9baa5"
+      "c98a7358ba5bec9bf1209a32e9132400",
+      "40fb893d9537a8b0ff2b6d84bc207aa3"
     ]
   },
   "standard_state": {
     "./data/fl/measure_info.json": "34e193ec2793dfe4c61dc331fe373302",
-    "./data/fl/standard/data_age.csv.gz": "1b02ed8ef6c946e3c3cf6d7a6cc3009c",
-    "./data/fl/standard/data_county.csv.gz": "0c6ecdfbf5b35b5772e8cdd42c9a479b",
-    "./data/fl/standard/data_state.csv.gz": "6247fbc59e9147784238307a6bc7c949"
+    "./data/fl/standard/data_age.csv.gz": "cbf37c7c9120c4cda639e8eb48022ba0",
+    "./data/fl/standard/data_county.csv.gz": "866a1fcbb78c30c00fa4d8f9685c08ab",
+    "./data/fl/standard/data_state.csv.gz": "991ee29dbc0c5d71b1ba7d8d324614e2"
   }
 }

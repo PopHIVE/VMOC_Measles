@@ -96,9 +96,9 @@ flowchart LR
     end
     subgraph fl["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/fl" target="_blank" rel="noreferrer">fl</a></strong>`"]
         direction LR
-        n18["`data_age.csv.gz`"]:::pass
-        n19["`data_county.csv.gz`"]:::pass
-        n20["`data_state.csv.gz`"]:::pass
+        n18["`data_age.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n19["`data_county.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n20["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph ga["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ga" target="_blank" rel="noreferrer">ga</a></strong>`"]
         direction LR
@@ -127,7 +127,7 @@ flowchart LR
     end
     subgraph in["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/in" target="_blank" rel="noreferrer">in</a></strong>`"]
         direction LR
-        n31["`data_age.csv.gz`"]:::pass
+        n31["`data_age.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
         n32["`data_county.csv.gz`"]:::pass
         n33["`data_state.csv.gz`"]:::pass
     end
@@ -139,9 +139,9 @@ flowchart LR
     end
     subgraph ky["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ky" target="_blank" rel="noreferrer">ky</a></strong>`"]
         direction LR
-        n37["`data_age.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
-        n38["`data_county.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
-        n39["`data_state.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
+        n37["`data_age.csv.gz`"]:::pass
+        n38["`data_county.csv.gz`"]:::pass
+        n39["`data_state.csv.gz`"]:::pass
     end
     subgraph la["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/la" target="_blank" rel="noreferrer">la</a></strong>`"]
         direction LR
@@ -277,36 +277,37 @@ flowchart LR
     subgraph va["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/va" target="_blank" rel="noreferrer">va</a></strong>`"]
         direction LR
         n96["`data_age.csv.gz`"]:::pass
-        n97["`data_state.csv.gz`"]:::pass
+        n97["`data_county.csv.gz`"]:::pass
+        n98["`data_state.csv.gz`"]:::pass
     end
     subgraph vt["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/vt" target="_blank" rel="noreferrer">vt</a></strong>`"]
         direction LR
-        n98["`data_county.csv.gz`"]:::pass
-        n99["`data_state.csv.gz`"]:::pass
+        n99["`data_county.csv.gz`"]:::pass
+        n100["`data_state.csv.gz`"]:::pass
     end
     subgraph wa["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wa" target="_blank" rel="noreferrer">wa</a></strong>`"]
         direction LR
-        n100["`data_age.csv.gz`"]:::pass
-        n101["`data_county.csv.gz`"]:::pass
-        n102["`data_state.csv.gz`"]:::pass
+        n101["`data_age.csv.gz`"]:::pass
+        n102["`data_county.csv.gz`"]:::pass
+        n103["`data_state.csv.gz`"]:::pass
     end
     subgraph wi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wi" target="_blank" rel="noreferrer">wi</a></strong>`"]
         direction LR
-        n103["`data_county.csv.gz`"]:::pass
-        n104["`data_state.csv.gz`"]:::pass
+        n104["`data_county.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.`"]:::fail
+        n105["`data_state.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.`"]:::fail
     end
     subgraph wv["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wv" target="_blank" rel="noreferrer">wv</a></strong>`"]
         direction LR
-        n105["`data_state.csv.gz`"]:::pass
+        n106["`data_state.csv.gz`"]:::pass
     end
     subgraph wy["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wy" target="_blank" rel="noreferrer">wy</a></strong>`"]
         direction LR
-        n106["`data_county.csv.gz`"]:::pass
-        n107["`data_state.csv.gz`"]:::pass
+        n107["`data_county.csv.gz`"]:::pass
+        n108["`data_state.csv.gz`"]:::pass
     end
     subgraph bundle_measles["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/bundle_measles" target="_blank" rel="noreferrer">bundle_measles</a></strong>`"]
         direction LR
-        n108["`measles_direct.parquet`"]
+        n109["`measles_direct.parquet`"]
     end
     s0 --> n1
     s0 --> n2
@@ -405,16 +406,17 @@ flowchart LR
     s41 --> n95
     s42 --> n96
     s42 --> n97
-    s43 --> n98
+    s42 --> n98
     s43 --> n99
-    s44 --> n100
+    s43 --> n100
     s44 --> n101
     s44 --> n102
-    s45 --> n103
+    s44 --> n103
     s45 --> n104
-    s46 --> n105
-    s47 --> n106
+    s45 --> n105
+    s46 --> n106
     s47 --> n107
+    s47 --> n108
     n1 --> bundle_measles
     n2 --> bundle_measles
     n3 --> bundle_measles
@@ -522,4 +524,5 @@ flowchart LR
     n105 --> bundle_measles
     n106 --> bundle_measles
     n107 --> bundle_measles
+    n108 --> bundle_measles
 ```
