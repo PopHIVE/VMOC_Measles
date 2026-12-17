@@ -150,6 +150,7 @@ jobs:
         run: Rscript direct_scrapers/scripts/build_combined_county_table.R
 
       - name: Commit and push updated dcf packages
+        id: commit
         if: steps.tz_guard.outputs.should_run == 'true' && inputs.dry_run != true
         env:
           FAILED_SOURCES: ${{ steps.build.outputs.failed_sources }}
@@ -161,6 +162,8 @@ jobs:
             echo "No changes in direct_scrapers/ or the combined tables to commit."
             exit 0
           fi
+          TABLES_CHANGED=false
+          git diff --cached --quiet -- data/tables || TABLES_CHANGED=true
           DATA_CHANGED_COUNT="$(git diff --cached --name-only -- 'direct_scrapers/data/*/standard/*.csv.gz' 'direct_scrapers/data/bundle_measles/dist/*' | wc -l | tr -d ' ')"
           RUN_DATE="$(TZ=America/New_York date +%Y-%m-%d)"
           COMMIT_MSG="chore(direct-scrapers): daily dcf source update (${RUN_DATE}, ${DATA_CHANGED_COUNT} data file(s) updated)"
@@ -170,9 +173,34 @@ jobs:
           git commit -m "${COMMIT_MSG}"
           git pull --rebase origin main
           git push origin HEAD:main
+          echo "tables_changed=${TABLES_CHANGED}" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      # PopHIVE/Ingest (.github/workflows/update_measles.yaml) re-ingests the
+      # tables and rebuilds its measles bundle when it receives this event.
+      # The pushed commit is sent with it, and Ingest reads the tables at that
+      # commit: raw.githubusercontent.com can serve main's old copy for minutes.
+      # INGEST_DISPATCH_TOKEN: token with Contents: write on PopHIVE/Ingest.
+      - name: Tell PopHIVE/Ingest the tables changed
+        if: steps.commit.outputs.tables_changed == 'true'
+        env:
+          TOKEN: ${{ secrets.INGEST_DISPATCH_TOKEN }}
+          SHA: ${{ steps.commit.outputs.sha }}
+        run: |
+          if [ -z "${TOKEN}" ]; then
+            echo "::error::INGEST_DISPATCH_TOKEN is not set, so PopHIVE/Ingest was not told about this update."
+            exit 1
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer ${TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/PopHIVE/Ingest/dispatches \
+            -d "{\"event_type\":\"vmoc-tables-updated\",\"client_payload\":{\"sha\":\"${SHA}\"}}"
+
+      # !cancelled(): still report a bundle failure when an earlier step (such as
+      # the dispatch to Ingest) failed.
       - name: Fail if the bundle could not be rebuilt
-        if: steps.tz_guard.outputs.should_run == 'true' && steps.build.outputs.bundle_failed == 'true'
+        if: ${{ !cancelled() && steps.tz_guard.outputs.should_run == 'true' && steps.build.outputs.bundle_failed == 'true' }}
         run: |
           echo "::error::The bundle was not rebuilt (see the run summary); any source updates were still committed."
           exit 1
