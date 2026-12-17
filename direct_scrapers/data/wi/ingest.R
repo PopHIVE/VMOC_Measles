@@ -307,7 +307,28 @@ if (!identical(process$raw_state, raw_state)) {
     if (!is.na(vcol)) tot_val <- suppressWarnings(as.numeric(gsub(",", "", tc[[vcol]][1])))
   }
 
-  state_df <- tibble(geography = "55", time = src_date, value = tot_val, source_update_date = src_date)
+  # "Total Cases" counts confirmed AND probable cases. Save confirmed only, to
+  # match the other scrapers and the VMoC confirmed column: the "Week" chart
+  # gives each week's cases by RESOLUTION_STATUS (confirmed / probable). Stop if
+  # the weekly counts do not add up to the total, rather than save a mix (the
+  # run then reports "not updated: wi" and the last good data are kept).
+  wk <- ws[["Week"]]
+  if (is.null(wk) || !all(c("RESOLUTION_STATUS", "SUM(Case Count)") %in% names(wk))) {
+    stop("WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.")
+  }
+  yr_col <- names(wk)[grepl("^ATTR\\(YEAR", names(wk))][1]
+  wk <- wk %>%
+    mutate(status = tolower(str_trim(RESOLUTION_STATUS)),
+           n = suppressWarnings(as.numeric(gsub(",", "", `SUM(Case Count)`))),
+           yr = if (!is.na(yr_col)) str_trim(.data[[yr_col]]) else substr(src_date, 1, 4)) %>%
+    filter(yr == substr(src_date, 1, 4), !is.na(n))
+  n_conf <- sum(wk$n[wk$status == "confirmed"])
+  n_prob <- sum(wk$n[wk$status == "probable"])
+  if (is.na(tot_val) || n_conf + n_prob != tot_val) {
+    stop(sprintf("WI weekly counts (%s confirmed + %s probable) do not add up to Total Cases (%s).", n_conf, n_prob, tot_val))
+  }
+
+  state_df <- tibble(geography = "55", time = src_date, value = n_conf, source_update_date = src_date)
   vroom::vroom_write(append_snapshot(state_df, "standard/data_state.csv.gz", c("geography", "time")), "standard/data_state.csv.gz", delim = ",")
 
   if (!is.null(ws[["Map"]])) {

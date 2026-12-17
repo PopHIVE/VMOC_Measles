@@ -262,7 +262,30 @@ if (!identical(process$raw_state, raw_state)) {
     tot_val <- as.numeric(str_match(txt, "(?i)(\\d+)\\s+cases\\s+of\\s+measles\\s+reported\\s+in\\s+\\d+\\s+NC\\s+counties")[, 2])
   }
 
-  state_df <- tibble(geography = "37", time = src_date, value = as.numeric(tot_val), source_update_date = src_date)
+  # The dashboard's case count is not a calendar-year count: it covers the
+  # "increase in measles cases seen from December 2025 through February 2026"
+  # (24 cases, by date of symptom onset). One of those cases is from 2025: the
+  # Polk County child whose symptoms began before Christmas 2025, which NCDHHS
+  # called "the state's second case of 2025" (press release, 2025-12-31,
+  # https://www.ncdhhs.gov/news/press-releases/2025/12/31/child-presumed-positive-measles-north-carolina).
+  # So: 2025 = 2 (final), 2026 = dashboard total - 1, and Polk County's 2026
+  # count = its dashboard count - 1. This split holds only while the dashboard
+  # shows that window and no newly reported cases; if the page changes, stop
+  # rather than write a count that may span two years (the run then reports
+  # "not updated: nc" and the last good data are kept).
+  WINDOW_RE <- "(?i)cases\\s+of\\s+measles\\s+reported\\s+in\\s+\\d+\\s+NC\\s+counties\\s+during\\s+the\\s+increase\\s+in\\s+measles\\s+cases\\s+seen\\s+from\\s+December\\s+2025\\s+through\\s+February\\s+2026"
+  NC_2025_FINAL <- 2
+  DEC2025_IN_WINDOW <- c("37149" = 1)  # Polk County
+  n_new <- as.numeric(str_match(txt, "(?i)(\\d+)\\s+Newly\\s+Reported\\s+Cases?")[, 2])
+  if (!grepl(WINDOW_RE, txt, perl = TRUE) || is.na(n_new) || n_new > 0 || is.na(tot_val)) {
+    stop("NC page no longer shows only the Dec 2025 - Feb 2026 case window with 0 newly reported cases ",
+         "(newly reported: ", n_new, ", window total: ", tot_val, "). Check how to split the count by year before updating.")
+  }
+
+  state_df <- bind_rows(
+    tibble(geography = "37", time = "2025-12-31", value = NC_2025_FINAL, source_update_date = src_date),
+    tibble(geography = "37", time = src_date, value = as.numeric(tot_val) - sum(DEC2025_IN_WINDOW), source_update_date = src_date)
+  )
   vroom::vroom_write(append_snapshot(state_df, "standard/data_state.csv.gz", c("geography", "time")), "standard/data_state.csv.gz", delim = ",")
 
   if (!is.null(age_df) && nrow(age_df) > 0) {
@@ -286,6 +309,8 @@ if (!identical(process$raw_state, raw_state)) {
         filter(!is.na(value)) %>%
         left_join(nc_lk, by = "county_clean") %>%
         filter(!is.na(geography)) %>%
+        # 2026 only: take out the Dec 2025 case(s) included in the dashboard window
+        mutate(value = value - coalesce(unname(DEC2025_IN_WINDOW[geography]), 0)) %>%
         transmute(geography = geography, time = src_date, value = value, source_update_date = src_date)
       vroom::vroom_write(append_snapshot(county_df, "standard/data_county.csv.gz", c("geography", "time")), "standard/data_county.csv.gz", delim = ",")
     }

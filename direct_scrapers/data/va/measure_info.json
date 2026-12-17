@@ -91,7 +91,7 @@
     "files": {
       "data_state.csv.gz": "Year-to-date confirmed measles cases in Virginia",
       "data_age.csv.gz": "Virginia confirmed measles cases by age group",
-      "data_county.csv.gz": "Confirmed cases; time = YYYY-12-31 is the completed-year total, other dates are calendar-year-to-date as of that date. Written only when the VDH county map sums to the YTD KPI; the default view is a trailing 28-day window and is skipped (fixed 2026-12-15)."
+      "data_county.csv.gz": "Confirmed cases; time = YYYY-12-31 is the completed-year total, other dates are calendar-year-to-date as of that date. The VDH county map opens on 'Past Month'; the scraper switches its date-range parameter to 'Year to Date' (2026-12-17) and writes county rows only when they sum to the YTD KPI."
     }
   }
 }

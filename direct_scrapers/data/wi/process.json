@@ -24,8 +24,8 @@
     "hash": "b5e92db8377eed4d60e851a72b44e1de"
   },
   "standard_state": {
-    "./data/wi/measure_info.json": "ee88515fd0be9cd416e8d06eb553ecc7",
-    "./data/wi/standard/data_county.csv.gz": "8565d2c40f679621c8ae027d56c91085",
-    "./data/wi/standard/data_state.csv.gz": "e419b21cd783fb0d819622978e881fd0"
+    "direct_scrapers/data/wi/measure_info.json": "e7a076cafaa943dfa5a7a2b42e5eadb4",
+    "direct_scrapers/data/wi/standard/data_county.csv.gz": "8565d2c40f679621c8ae027d56c91085",
+    "direct_scrapers/data/wi/standard/data_state.csv.gz": "3bd6d0ee50fee4877afac4e616e7b324"
   }
 }

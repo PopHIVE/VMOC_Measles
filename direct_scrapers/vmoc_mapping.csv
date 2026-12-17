@@ -5,7 +5,7 @@ ak,age,stale_snapshot,,no,Regional bulletin as of 2025-05-31.
 al,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-15: 2025 = 1 (Aug 2025), 2026 = attributed out-of-state case + Oct 2026 Huntsville case."
 al,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 ar,state,ytd_confirmed,cases_YYYY_confirmed,yes,Fixed 2026-12-15: CONFIRMED column of the ADH table (Total includes probable cases).
-az,state,ytd_confirmed,cases_YYYY_confirmed,yes,Fixed 2026-12-15: dashboard KPI is cumulative since Jun 2025; split by calendar year with the monthly outbreak series. Month-based split can differ from MMWR-year counts by a few cases (216/129 vs VMoC 222/123).
+az,state,vmoc_year_split,cases_YYYY_confirmed,no,"Defer to VMoC (decided 2026-12-16): VMoC uses the AZDHS website split, 2025 = 222 / 2026 = 123, as does Johns Hopkins. The scraper splits the dashboard's cumulative total (345, same as VMoC) by outbreak month (216 / 129), so its year split is not used."
 az,age,derived_cumulative_2025_2026,,no,Derived: KPI '% under 18' x cumulative 2025-2026 total; not published counts.
 ca,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 ca,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
@@ -35,7 +35,7 @@ in,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-1
 ks,state,year_final_confirmed,cases_2025_confirmed,yes,Fixed 2026-12-15: KDHE 'Measles2025' workbook = 2025 final (time 2025-12-31). No 2026 KDHE dashboard found (VMoC KS 2026 = 40): needs a new 2026 source.
 ks,county,year_final_confirmed,cases_2025,yes,2025 final; 8 counties suppressed as '1-5' (NA).
 ks,age,year_final_confirmed,,no,2025 final. Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-ky,state,ytd_confirmed,cases_YYYY_confirmed,yes,
+ky,state,ytd_confirmed,cases_YYYY_confirmed,yes,"2025 = 13 (dashboard, MMWR reporting year) vs VMoC 14: minor, accepted (2026-12-16). Scraper failed 12/11-12/16 (missing intermediate certificate); fixed 2026-12-16."
 ky,county,ytd_confirmed,cases_YYYY,yes,
 ky,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 la,state,no_numeric_value,,no,Page has no case count; value is NA. Needs a new source.
@@ -54,11 +54,11 @@ mo,county,ytd_confirmed,cases_YYYY,yes,
 mt,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 mt,county,ytd_confirmed,cases_YYYY,yes,
 mt,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-nc,state,ytd_confirmed,cases_YYYY_confirmed,yes,
-nc,county,ytd_confirmed,cases_YYYY,yes,
-nc,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
+nc,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-16: the dashboard's 24 covers Dec 2025 - Feb 2026, not 2026 to date. Split by year: 2025 = 2 and 2026 = 24 - 1, using NCDHHS's 2025-12-31 press release (the Polk County Dec 2025 case was NC's second case of 2025). The scraper stops if the page shows a different window or new cases."
+nc,county,ytd_confirmed,cases_YYYY,yes,"Fixed 2026-12-16: 2026 only; Polk County's Dec 2025 case taken out of the Dec 2025 - Feb 2026 window counts."
+nc,age,ytd_confirmed,,no,"Covers Dec 2025 - Feb 2026 (includes one 2025 case). Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending."
 nd,state,no_numeric_value,,no,Retired Power BI embed; value is NA. Needs a new source.
-ne,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Source says 2025 = 3, 2026 = 3; VMoC 5 / 1. Source is authoritative: review VMoC errata."
+ne,state,vmoc_year_split,cases_YYYY_confirmed,no,"Defer to VMoC (decided 2026-12-16): the cases fell in late Dec 2025 and the first week of Jan 2026. The state page counts by calendar date (3 / 3); VMoC counts by epi (MMWR) week, as CDC and the other states do (2025 = 5 / 2026 = 1). Same total of 6."
 nj,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 nm,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 nm,county,ytd_confirmed,cases_YYYY,yes,
@@ -71,8 +71,8 @@ ny,county,ytd_confirmed,cases_YYYY,yes,
 nyc,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 nyc,county,ytd_confirmed,cases_YYYY,yes,
 nyc,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-oh,state,rolling_365d_onset,,no,"ODH dashboard counts the trailing 365 days of onset, not calendar-year YTD (496 vs VMoC 2026 = 495)."
-oh,county,rolling_365d_onset,,no,Trailing 365-day onset window.
+oh,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-17: the ODH dashboard opens on a trailing 365-day window; the scraper now sets it to calendar years. 2026 to date = 495 and 2025 = 45, both equal to VMoC."
+oh,county,ytd_confirmed,cases_YYYY,yes,Fixed 2026-12-17: calendar-year windows (see state); written only when the county map sums to the dashboard total.
 or,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 pa,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 pa,county,ytd_confirmed,cases_YYYY,yes,
@@ -82,28 +82,28 @@ ri,age,stale_snapshot,,no,Jan 2025 press release.
 sc,state,outbreak_cumulative,,no,"Upstate outbreak confirmed total (Oct 2025 - Jul 2026), spans two years and excludes non-outbreak cases (997 vs VMoC 1005)."
 sc,county,outbreak_cumulative,,no,Upstate outbreak only.
 sc,age,outbreak_cumulative,,no,Upstate outbreak only.
-sd,state,ytd_confirmed,cases_YYYY_confirmed,yes,
-sd,county,ytd_confirmed,cases_YYYY,yes,
+sd,state,vmoc_year_split,cases_YYYY_confirmed,no,"Defer to VMoC (decided 2026-12-16): VMoC uses the state website, 2025 = 16 / 2026 = 11. The scraper reads 17 / 11 from the state's dashboard. Same 2026."
+sd,county,ytd_confirmed,cases_YYYY,yes,"2026 matches VMoC's state count (11). The 2025 county counts add up to the dashboard's 17; VMoC's 2025 state count is 16 and VMoC has no South Dakota counties."
 sd,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 tn,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 tn,county,ytd_confirmed,cases_YYYY,yes,
 tn,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-tx,state,ytd_confirmed,cases_YYYY_confirmed,yes,
+tx,state,ytd_confirmed,cases_YYYY_confirmed,yes,"2025 = 803 (DSHS 2025 report, Texas residents, as of 1/12/26) vs VMoC 805: minor, accepted (2026-12-16)."
 tx,county,ytd_confirmed,cases_YYYY,yes,
 tx,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 ut,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 ut,county,cumulative_2025_2026,cases_cumulative,mapped,LHD counts are cumulative since 2025 (sum 725 = 197 + 528); multi-county LHDs mapped to primary county FIPS.
 ut,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 va,state,ytd_confirmed,cases_YYYY_confirmed,yes,
-va,county,ytd_confirmed,cases_2026,yes,Written only when the VDH county map sums to the YTD KPI; the default view is a trailing 28-day window and is skipped (fixed 2026-12-15).
+va,county,ytd_confirmed,cases_2026,yes,The VDH county map opens on 'Past Month'; the scraper switches it to 'Year to Date' (2026-12-17) and writes county rows only when they sum to the YTD KPI.
 va,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 vt,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 vt,county,ytd_confirmed,cases_YYYY,yes,
 wa,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 wa,county,ytd_confirmed,cases_YYYY,yes,
 wa,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-wi,state,ytd_confirmed_plus_probable,cases_2026_total,mapped,WI DHS total includes probable cases (2388 = 2377 confirmed + 11 probable); no split published.
+wi,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-16: the dashboard total includes probable cases (2625 = 2614 confirmed + 11 probable on Dec 15); the scraper now saves the confirmed count from the weekly chart, which splits each week by confirmed / probable. Dec 8 snapshot dropped (split unknown)."
 wi,county,ytd_confirmed_plus_probable,,mapped,Includes probable cases.
 wv,state,no_numeric_value,,no,Homepage URL with no case count; value is NA. Needs a new source.
-wy,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Source 2026 = 36 (12/12, Weston outbreak 29) vs VMoC 6: VMoC lagging."
-wy,county,ytd_confirmed,cases_YYYY,yes,
+wy,state,ytd_confirmed,cases_YYYY_confirmed,yes,"State page is accurate; keep the scraper values (decided 2026-12-16). 2026 = 31 on 12/14 (Weston 29) vs VMoC 6: VMoC lagging. The drop from 36 (12/12) is the state reclassifying 4 Teton County cases as out-of-state residents."
+wy,county,ytd_confirmed,cases_YYYY,yes,"State page is accurate (decided 2026-12-16). Teton 5 -> 1 on 12/14: 4 cases reclassified as out-of-state residents."

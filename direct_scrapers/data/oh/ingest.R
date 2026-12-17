@@ -283,46 +283,58 @@ parse_any_date <- function(x) {
 }
 
 
-cj <- tempfile(fileext = ".cookies")
-on.exit(unlink(cj), add = TRUE)
+tableau_command <- function(boot, cj, path, ...) {
+  req <- httr2::request(paste0(boot$vpre, "/sessions/", boot$sid, "/commands/tabdoc/", path)) %>%
+    httr2::req_method("POST") %>%
+    httr2::req_user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36") %>%
+    httr2::req_cookie_preserve(cj) %>%
+    httr2::req_body_multipart(...) %>%
+    httr2::req_timeout(90)
+  if (!is.null(boot$gsh) && !is.na(boot$gsh) && nzchar(boot$gsh)) {
+    req <- req %>% httr2::req_headers(`global-session-header` = boot$gsh)
+  }
+  httr2::resp_body_string(httr2::req_perform(req))
+}
 
-boot <- fetch_tableau_bootstrap(
-  "https://analytics.das.ohio.gov", "/t/ODHDPPUB",
-  "GeneralCaseCountPublicPROD", "GeographicalDistribution", cj = cj
-)
+MEASLES_VALUES <- '["Measles - imported from outside Ohio","Measles - indigenous to Ohio","Measles - indigenous/imported Status Not Determined"]'
 
-# Dynamically discover REPORTABLECONDITION field name if proxy ID ever rotates
-m_fn <- str_match(boot$raw, "\\[sqlproxy\\.[^\\]]+\\]\\.\\[none:REPORTABLECONDITION:nk\\]")[1, 1]
-g_field <- if (!is.na(m_fn) && nzchar(m_fn)) m_fn else "[sqlproxy.0ah47ck07dnblo1adilre19gt70y].[none:REPORTABLECONDITION:nk]"
+# The dashboard's "Event Start Date" ([Parameter 1]) defaults to one year before
+# its "Event End Date" ([Parameter 2]), i.e. a trailing 365-day window. Each call
+# opens a fresh session, filters to measles, sets the window and returns the
+# total tile and the county map for it. Added 2026-12-17: a 1/1/2026 start gave
+# 495 (= VMoC 2026) and 1/1-12/31/2025 gave 45 (= VMoC 2025), both with county
+# maps summing to the total.
+oh_window <- function(start, end = NULL) {
+  cj <- tempfile(fileext = ".cookies")
+  on.exit(unlink(cj), add = TRUE)
+  boot <- fetch_tableau_bootstrap(
+    "https://analytics.das.ohio.gov", "/t/ODHDPPUB",
+    "GeneralCaseCountPublicPROD", "GeographicalDistribution", cj = cj
+  )
+  # Dynamically discover REPORTABLECONDITION field name if proxy ID ever rotates
+  m_fn <- str_match(boot$raw, "\\[sqlproxy\\.[^\\]]+\\]\\.\\[none:REPORTABLECONDITION:nk\\]")[1, 1]
+  g_field <- if (!is.na(m_fn) && nzchar(m_fn)) m_fn else "[sqlproxy.0ah47ck07dnblo1adilre19gt70y].[none:REPORTABLECONDITION:nk]"
 
-r_filt <- httr2::request(paste0(boot$vpre, "/sessions/", boot$sid, "/commands/tabdoc/categorical-filter")) %>%
-  httr2::req_method("POST") %>%
-  httr2::req_user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36") %>%
-  httr2::req_cookie_preserve(cj) %>%
-  httr2::req_body_multipart(
+  resp <- list(tableau_command(
+    boot, cj, "categorical-filter",
     visualIdPresModel = '{"worksheet":"County Map","dashboard":"Geographical Distribution"}',
     globalFieldName = g_field,
     membershipTarget = "filter",
-    filterValues = '["Measles - imported from outside Ohio","Measles - indigenous to Ohio","Measles - indigenous/imported Status Not Determined"]',
+    filterValues = MEASLES_VALUES,
     filterUpdateType = "filter-replace"
-  ) %>%
-  httr2::req_timeout(60) %>%
-  httr2::req_perform()
+  ))
+  resp[[length(resp) + 1]] <- tableau_command(boot, cj, "set-parameter-value",
+    globalFieldName = "[Parameters].[Parameter 1]", valueString = start, useUsLocale = "true")
+  if (!is.null(end)) {
+    resp[[length(resp) + 1]] <- tableau_command(boot, cj, "set-parameter-value",
+      globalFieldName = "[Parameters].[Parameter 2]", valueString = end, useUsLocale = "true")
+  }
+  # Value dictionaries arrive spread over the responses: decode them together
+  ws <- extract_tableau_worksheets(
+    parse_tableau_chunks(boot$raw),
+    unlist(lapply(resp, parse_tableau_chunks), recursive = FALSE)
+  )
 
-filt_raw <- httr2::resp_body_string(r_filt)
-ws <- extract_tableau_worksheets(parse_tableau_chunks(boot$raw), parse_tableau_chunks(filt_raw))
-
-m_dates <- str_extract_all(boot$raw, "\\b\\d{1,2}/\\d{1,2}/202\\d\\b")[[1]]
-parsed_dates <- suppressWarnings(lubridate::mdy(m_dates))
-parsed_dates <- parsed_dates[!is.na(parsed_dates) & parsed_dates <= (Sys.Date() + 1)]
-src_date <- if (length(parsed_dates) > 0) format(max(parsed_dates), "%Y-%m-%d") else posting_date_fallback()
-
-f_raw <- "raw/oh_tableau.json"
-jsonlite::write_json(list(source_update_date = src_date, worksheets = ws), f_raw, auto_unbox = TRUE, pretty = TRUE)
-
-raw_state <- list(hash = unname(tools::md5sum(f_raw)))
-
-if (!identical(process$raw_state, raw_state)) {
   tot_val <- NA_real_
   cty_src <- NULL
   for (wn in names(ws)) {
@@ -334,32 +346,90 @@ if (!identical(process$raw_state, raw_state)) {
       if (is.null(cty_src) || nrow(wdf) > nrow(cty_src)) cty_src <- wdf
     }
   }
+  list(raw = boot$raw, ws = ws, tot = tot_val, cty_src = cty_src)
+}
 
-  cty_df <- NULL
-  if (!is.null(cty_src)) {
-    ccol <- names(cty_src)[grepl("County", names(cty_src), ignore.case = TRUE)][1]
-    vcol <- names(cty_src)[grepl("Case Count", names(cty_src), ignore.case = TRUE)][1]
-    if (!is.na(ccol) && !is.na(vcol)) {
-      lk <- load_county_lookup("39")
-      cty_df <- cty_src %>%
-        mutate(
-          county_clean = clean_county_key(.data[[ccol]]),
-          val = suppressWarnings(as.numeric(gsub(",", "", .data[[vcol]])))
-        ) %>%
-        filter(!is.na(val), county_clean != "unknown") %>%
-        inner_join(lk, by = "county_clean") %>%
-        group_by(geography) %>%
-        summarize(value = sum(val, na.rm = TRUE), .groups = "drop") %>%
-        transmute(geography = geography, time = src_date, value = value, source_update_date = src_date)
+county_rows <- function(cty_src, time_val, src_date) {
+  if (is.null(cty_src)) return(NULL)
+  ccol <- names(cty_src)[grepl("County", names(cty_src), ignore.case = TRUE)][1]
+  vcol <- names(cty_src)[grepl("Case Count", names(cty_src), ignore.case = TRUE)][1]
+  if (is.na(ccol) || is.na(vcol)) return(NULL)
+  cty_src %>%
+    mutate(
+      county_clean = clean_county_key(.data[[ccol]]),
+      val = suppressWarnings(as.numeric(gsub(",", "", .data[[vcol]])))
+    ) %>%
+    filter(!is.na(val), county_clean != "unknown") %>%
+    inner_join(lk, by = "county_clean") %>%
+    group_by(geography) %>%
+    summarize(value = sum(val, na.rm = TRUE), .groups = "drop") %>%
+    transmute(geography = geography, time = time_val, value = value, source_update_date = src_date)
+}
+
+# A snapshot replaces every row on file for the same date, so a county that
+# drops out of the map does not keep an earlier value for that date
+replace_snapshot <- function(new_df, path) {
+  if (file.exists(path)) {
+    old <- vroom::vroom(path, show_col_types = FALSE, col_types = vroom::cols(.default = "c"))
+    # Unchanged rows stay so append_snapshot keeps their first retrieved_date
+    stale <- old$time %in% unique(new_df$time) &
+      !paste(old$geography, old$time) %in% paste(new_df$geography, new_df$time)
+    old <- old[!stale, , drop = FALSE]
+    vroom::vroom_write(old, path, delim = ",")
+  }
+  vroom::vroom_write(append_snapshot(new_df, path, c("geography", "time")), path, delim = ",")
+}
+
+lk <- load_county_lookup("39")
+
+# Date of the latest data: the dashboard's end date (the latest date on the page)
+cj0 <- tempfile(fileext = ".cookies")
+first <- fetch_tableau_bootstrap(
+  "https://analytics.das.ohio.gov", "/t/ODHDPPUB",
+  "GeneralCaseCountPublicPROD", "GeographicalDistribution", cj = cj0
+)
+unlink(cj0)
+m_dates <- str_extract_all(first$raw, "\\b\\d{1,2}/\\d{1,2}/202\\d\\b")[[1]]
+parsed_dates <- suppressWarnings(lubridate::mdy(m_dates))
+parsed_dates <- parsed_dates[!is.na(parsed_dates) & parsed_dates <= (Sys.Date() + 1)]
+src_date <- if (length(parsed_dates) > 0) format(max(parsed_dates), "%Y-%m-%d") else posting_date_fallback()
+cur_yr <- lubridate::year(as.Date(src_date))
+
+ytd <- oh_window(sprintf("1/1/%d", cur_yr))
+prev <- oh_window(sprintf("1/1/%d", cur_yr - 1), sprintf("12/31/%d", cur_yr - 1))
+
+f_raw <- "raw/oh_tableau.json"
+jsonlite::write_json(
+  list(
+    source_update_date = src_date,
+    ytd = list(window = sprintf("1/1/%d - %s", cur_yr, src_date), worksheets = ytd$ws),
+    prev_year = list(window = sprintf("1/1/%d - 12/31/%d", cur_yr - 1, cur_yr - 1), worksheets = prev$ws)
+  ),
+  f_raw, auto_unbox = TRUE, pretty = TRUE
+)
+
+raw_state <- list(hash = unname(tools::md5sum(f_raw)))
+
+if (!identical(process$raw_state, raw_state)) {
+  state_rows <- list()
+  cty_rows <- list()
+  for (w in list(
+    list(res = prev, time = sprintf("%d-12-31", cur_yr - 1), label = as.character(cur_yr - 1)),
+    list(res = ytd, time = src_date, label = sprintf("%d YTD", cur_yr))
+  )) {
+    cdf <- county_rows(w$res$cty_src, w$time, src_date)
+    csum <- if (is.null(cdf)) NA_real_ else sum(cdf$value, na.rm = TRUE)
+    if (is.na(w$res$tot) || is.na(csum) || csum != w$res$tot) {
+      message(sprintf("OH %s: county map sums to %s vs total %s; rows not written", w$label, csum, w$res$tot))
+      next
     }
+    state_rows[[length(state_rows) + 1]] <- tibble(geography = "39", time = w$time, value = w$res$tot, source_update_date = src_date)
+    cty_rows[[length(cty_rows) + 1]] <- cdf
   }
 
-  if (is.na(tot_val) && !is.null(cty_df)) tot_val <- sum(cty_df$value, na.rm = TRUE)
-  state_df <- tibble(geography = "39", time = src_date, value = tot_val, source_update_date = src_date)
-  vroom::vroom_write(append_snapshot(state_df, "standard/data_state.csv.gz", c("geography", "time")), "standard/data_state.csv.gz", delim = ",")
-
-  if (!is.null(cty_df) && nrow(cty_df) > 0) {
-    vroom::vroom_write(append_snapshot(cty_df, "standard/data_county.csv.gz", c("geography", "time")), "standard/data_county.csv.gz", delim = ",")
+  if (length(state_rows) > 0) {
+    replace_snapshot(bind_rows(state_rows), "standard/data_state.csv.gz")
+    replace_snapshot(bind_rows(cty_rows), "standard/data_county.csv.gz")
   }
 
   process$raw_state <- raw_state
