@@ -1,0 +1,451 @@
+---
+title: "Combined county table: VMoC briefs + direct scrapers"
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output:
+  html_document:
+    toc: false
+params:
+  repo: "../.."
+knit: (function(input, ...) { out <- file.path(Sys.getenv("USERPROFILE", Sys.getenv("HOME")), "Desktop", "PopHIVE", "VMOC Measles reports"); rmarkdown::render(input, output_dir = if (dir.exists(out)) out else dirname(input), envir = globalenv()) })
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 9, fig.height = 5, dpi = 110)
+options(knitr.kable.NA = "—")
+```
+
+```{r load}
+library(dplyr); library(tidyr); library(ggplot2); library(vroom); library(knitr)
+library(lubridate); library(stringr); library(sf); library(usmap)
+
+rd <- function(p) vroom::vroom(file.path(params$repo, p), col_types = vroom::cols(.default = "c"), show_col_types = FALSE)
+
+# Same palette as DIRECT_SCRAPER_QC.Rmd: blue = scraper / agrees, orange = brief / differs,
+# aqua = newer than the briefs (here also "both sources"), gray = no comparison.
+log_breaks <- c(0, 1, 10, 100, 1000)
+scale_x_cases <- function(...) scale_x_log10(breaks = log_breaks + 1, labels = scales::comma(log_breaks), ...)
+scale_y_cases <- function(...) scale_y_log10(breaks = log_breaks + 1, labels = scales::comma(log_breaks), ...)
+COL_SRC <- c("Direct scraper" = "#257de0", "Yale VMoC brief" = "#f47230")
+COL_STATUS <- c("Agrees (within 2 cases)" = "#257de0", "Differs" = "#f47230", "Newer than the latest brief" = "#00b894",
+                "Not comparable: brief includes probable cases" = "#c2c2c2")
+COL_COVER <- c("Scraper only" = "#257de0", "VMoC brief only" = "#f47230", "Both" = "#00b894")
+theme_set(theme_minimal(base_size = 12) + theme(panel.grid.minor = element_blank(), legend.position = "top",
+  plot.title.position = "plot", plot.caption = element_text(colour = "#666666", hjust = 0)))
+theme_map <- theme_void(base_size = 12) + theme(legend.position = "top", plot.title.position = "plot",
+  plot.caption = element_text(colour = "#666666", hjust = 0))
+
+st_abbr <- c(setNames(state.abb, state.name), "District of Columbia" = "DC")
+SRC_LABEL <- c(vmoc_brief = "Yale VMoC brief", direct_scraper = "Direct scraper")
+
+ct <- rd("data/tables/us_county_cases_combined.csv") %>%
+  mutate(across(c(cases_2025, cases_2026, cases_cumulative), as.numeric),
+         as_of_date = as.Date(as_of_date), report_date = as.Date(report_date),
+         Source = SRC_LABEL[source], state = st_abbr[admin1],
+         # scraper jurisdiction: New York City is its own scraper
+         scraper = if_else(source == "direct_scraper", str_match(report_id, "^direct_([a-z]+)_")[, 2], NA_character_))
+
+# One row per county value: measure = 2025, 2026 or "2025–26 combined"
+long <- ct %>%
+  pivot_longer(c(cases_2025, cases_2026, cases_cumulative), names_to = "measure", values_to = "value") %>%
+  filter(!is.na(value)) %>%
+  mutate(measure = recode(measure, cases_2025 = "2025", cases_2026 = "2026", cases_cumulative = "2025–26 combined"))
+# The briefs fill "2025–26 combined" next to the yearly columns; scrapers fill it only for Idaho
+# and Utah. Compare like with like: a county's yearly value with the same year, combined with combined.
+
+br <- long %>% filter(source == "vmoc_brief")
+sc <- long %>% filter(source == "direct_scraper")
+latest_brief <- max(ct$report_date[ct$source == "vmoc_brief"])
+latest_scraper <- max(ct$as_of_date[ct$source == "direct_scraper"])
+```
+
+# Results {.tabset}
+
+
+Of the 50 jurisdictions in the spreadsheet, 39 have a scraper. After the checks, fixes and decisions below, no open questions remain: Wyoming's state page is used, and the two small 2025 differences (Kentucky, Texas) are accepted.
+
+### 1. The spreadsheet / briefs count probable cases as confirmed (2): fixed in our tables
+
+The scrapers keep confirmed cases only.
+
+* **Wisconsin.** The spreadsheet's "confirmed 2026" of 2,625 is Wisconsin's confirmed *and* probable total: the dashboard's weekly chart splits it into **2,614 confirmed and 11 probable** (Dec 15). The spreadsheet also lists 10 probable cases next to the 2,625. **Fix:** the Wisconsin scraper now saves the confirmed count from that chart (2,377 on Dec 11 and 2,614 on Dec 15; the Dec 8 snapshot was dropped because its split is unknown), and Wisconsin is back in the combined state table.
+* **Collier County, Florida** (county table). The briefs' Florida county slides (Feb–Jun 2026) include Collier's probable cases; the footnote reads "136 confirmed cases throughout Florida and 14 probable cases in Collier County". Florida's case database gives Collier **99 confirmed + 14 probable**; the scraper has 99. **Fix:** every row in the combined county table now has a **case definition** column, and Collier's 17 brief rows are marked **"Confirmed + probable"**, with a note saying why. No other brief county counts probable cases.
+
+### 2. Cases allocated differently between 2025 and 2026 (3): VMoC's counts used
+
+The VMoC team explained each difference; the combined state table now uses VMoC's counts for these states, and their scraper values are not added. Arizona and Nebraska have the same 2025–26 total in both; South Dakota's differs by one 2025 case.
+
+| State | Scraper 2025 / 2026 | VMoC 2025 / 2026 | Why VMoC differs |
+|---|---|---|---|
+| Arizona | 216 / 129 | 222 / 123 | VMoC (and Johns Hopkins) use the split on the AZDHS website; the scraper splits the dashboard's total of 345 by outbreak month. |
+| Nebraska | 3 / 3 | 5 / 1 | The cases fell in late Dec 2025 and the first week of Jan 2026. The state page counts by calendar date; VMoC counts by epi week, as CDC and the other states do. |
+| South Dakota | 17 / 11 | 16 / 11 | VMoC uses the state website; the scraper reads the state's dashboard. (The spreadsheet's 2026 figure of 12 was a typo, now corrected to 11.) |
+
+### 3. The numbers differ (5 states)
+
+Each was checked for timing: whether the scraper's value was older than the spreadsheet, and what the source's page showed on Dec 16.
+
+**Timing or scraper problems, now fixed:**
+
+* **Pennsylvania.** Timing. The state posted **1,961** on Dec 16 after the spreadsheet; the 4:39 PM run picked it up and it matches.
+* **North Carolina.** A scraper problem. The state's "24" counts cases "during the increase in measles cases seen from December 2025 through February 2026", not 2026 to date. One of them is the Polk County child whose symptoms began before Christmas 2025, which NCDHHS called "the state's second case of 2025" (press release, Dec 31, 2025). **Fix:** the scraper now reports **2025 = 2 and 2026 = 23**, as the spreadsheet does, takes that case out of Polk County's 2026 count, and stops with an error if the page changes, rather than saving a count that spans two years.
+* **Kentucky, 2026.** Timing caused by a broken scraper. The Kentucky scraper had failed on every run since Dec 11: Kentucky's server does not send part of its security certificate, which GitHub's Linux servers then reject. The dashboard checked by hand on Dec 16 shows **306**, matching the spreadsheet. **Fix:** the scraper now supplies the missing certificate (tested); the table updates from 302 to 306 on the next daily run.
+
+**Real differences (the state's own page disagrees with the spreadsheet on Dec 16), and what was decided:**
+
+* **Wyoming: 31 vs 6.** The state's page (updated Dec 14) lists 31 cases in 2026, 29 in Weston County. The spreadsheet still has the briefs' 6. The page had 36 on Dec 12; it now counts 4 Teton County cases separately as "out-of-state residents temporarily residing in Wyoming", which explains the drop to 31 (and Teton County's drop from 5 to 1 in the county table). **Decision: the state page is accurate; the combined tables keep the scraper's Wyoming values.**
+* **Kentucky, 2025: 13 vs 14.** The dashboard's 2025 count (by MMWR reporting year) is 13. **Minor; accepted as is.**
+* **Texas, 2025: 803 vs 805.** Texas's 2025 report (preliminary data as of Jan 12, 2026, still the current report) counts 803 confirmed cases *in Texas residents*. The spreadsheet's 805 may include non-residents or a later revision; the report does not say. **Minor; accepted as is.**
+
+### Also found
+
+* **The spreadsheet's own totals don't add up** for Wisconsin (2,646) and Pennsylvania (1,946): confirmed 2025 + confirmed 2026 is not its 2025–26 total.
+* **The spreadsheet's 2026 column is the Dec 13 brief plus its "new cases" column** for every state with new cases.
+* **Utah and Idaho county counts** cover 2025–26 combined (the sources publish no county counts by year); they are marked "Confirmed, 2025-26 combined" in the case definition column and fill only the 2025–26 combined column.
+
+## County table
+
+### 1. What is in the table
+
+```{r overview}
+ct %>% count(Source, name = "Rows") %>%
+  left_join(ct %>% group_by(Source) %>%
+              summarize(Counties = n_distinct(county_fips[county_fips != "" & !is.na(county_fips)]),
+                        States = n_distinct(admin1), From = min(as_of_date), To = max(as_of_date)), by = "Source") %>%
+  kable(col.names = c("Source", "Rows", "Counties", "States", "Earliest data date", "Latest data date"))
+```
+
+A row is one county on one date. A brief row is one county on one VMoC slide; a scraper row is one county on one date its source posted an update. Every state with county data in either source is listed below.
+
+```{r by-state}
+filled <- function(src, m) paste(sort(unique(m[!is.na(m)])), collapse = ", ")
+ct %>% group_by(State = admin1) %>%
+  summarize(`Brief rows` = sum(source == "vmoc_brief"),
+            `Brief counties` = n_distinct(county_fips[source == "vmoc_brief"]),
+            `Brief dates` = if (any(source == "vmoc_brief")) paste(min(as_of_date[source == "vmoc_brief"]), "to", max(as_of_date[source == "vmoc_brief"])) else "—",
+            `Scraper rows` = sum(source == "direct_scraper"),
+            `Scraper counties` = n_distinct(county_fips[source == "direct_scraper"]),
+            `Scraper dates` = if (any(source == "direct_scraper")) paste(min(as_of_date[source == "direct_scraper"]), "to", max(as_of_date[source == "direct_scraper"])) else "—",
+            .groups = "drop") %>%
+  left_join(sc %>% group_by(State = admin1) %>% summarize(`Scraper counts` = paste(sort(unique(measure)), collapse = ", ")), by = "State") %>%
+  mutate(`Scraper counts` = coalesce(`Scraper counts`, "—"),
+         Coverage = case_when(`Brief rows` > 0 & `Scraper rows` > 0 ~ "Both",
+                              `Brief rows` > 0 ~ "VMoC brief only", TRUE ~ "Scraper only")) %>%
+  arrange(Coverage, State) %>% kable()
+```
+
+New York's scraper rows come from two scrapers: New York State (outside New York City) and New York City (its five boroughs). Brief rows with no county code: `r u <- ct %>% filter(source == "vmoc_brief", is.na(county_fips) | county_fips == "") %>% distinct(admin1, admin2); paste(paste(u$admin2, u$admin1, sep = ", "), collapse = "; ")`. These are not real counties ("Unknown", "Not specified", a combined area) and are kept in the table but cannot be mapped or compared.
+
+**What the rows count.** The table's case definition column says what each row's counts are. Almost every row counts confirmed cases. The rows that do not are listed here; filter to "Confirmed" before comparing the two sources or adding counties up.
+
+```{r case-def}
+ct %>% count(`Case definition` = case_definition, Source, State = admin1, name = "Rows") %>%
+  group_by(`Case definition`, Source) %>%
+  summarize(Rows = sum(Rows), States = if (first(`Case definition`) == "Confirmed") sprintf("%d states", n()) else paste(State, collapse = ", "),
+            .groups = "drop") %>%
+  left_join(ct %>% filter(case_definition_note != "") %>% distinct(`Case definition` = case_definition, Source, Why = case_definition_note),
+            by = c("Case definition", "Source")) %>%
+  mutate(Why = coalesce(Why, "")) %>%
+  arrange(`Case definition` != "Confirmed", `Case definition`) %>% kable()
+```
+
+```{r cover-map, fig.height = 6.5}
+cover <- ct %>% filter(!is.na(county_fips), county_fips != "") %>% group_by(fips = county_fips) %>%
+  summarize(cover = case_when(all(source == "vmoc_brief") ~ "VMoC brief only",
+                              all(source == "direct_scraper") ~ "Scraper only", TRUE ~ "Both"))
+cshp <- usmap::us_map(regions = "counties") %>% left_join(cover, by = "fips")
+states_sf <- usmap::us_map(regions = "states")
+ggplot() +
+  geom_sf(data = cshp, aes(fill = cover), colour = NA) +
+  geom_sf(data = states_sf, fill = NA, colour = "#c2c2c2", linewidth = .25) +
+  scale_fill_manual(values = COL_COVER, na.value = "#ffffff", name = NULL, na.translate = FALSE) +
+  labs(title = sprintf("Counties in the combined table: %s", paste(sprintf("%d %s", table(cover$cover)[names(COL_COVER)], tolower(names(COL_COVER))), collapse = ", ")),
+       caption = "A county is shown if it has at least one row from that source, including rows with zero cases. White: no rows.") +
+  theme_map
+```
+
+```{r cases-map, fig.height = 6.5}
+latest_vals <- long %>% filter(measure %in% c("2026", "2025–26 combined"), !is.na(county_fips), county_fips != "") %>%
+  group_by(fips = county_fips) %>% slice_max(as_of_date, n = 1, with_ties = FALSE) %>% ungroup() %>%
+  filter(value > 0)
+cshp2 <- usmap::us_map(regions = "counties") %>% left_join(latest_vals %>% select(fips, value), by = "fips")
+ggplot() +
+  geom_sf(data = cshp2, aes(fill = value), colour = NA) +
+  geom_sf(data = states_sf, fill = NA, colour = "#c2c2c2", linewidth = .25) +
+  scale_fill_gradient(low = "#cce3fd", high = "#0e3d7e", trans = "log10", na.value = "#ffffff",
+                      name = "Cases, latest value", labels = scales::comma) +
+  labs(title = sprintf("Counties with 2026 cases in the combined table: %d", nrow(latest_vals)),
+       caption = "Latest 2026 value from either source; Idaho and Utah show 2025–26 combined. White: no 2026 cases or no data.") +
+  theme_map + theme(legend.key.width = unit(1.6, "cm"))
+```
+
+### 2. Where both sources have a county, do they agree?
+
+Each scraper value is compared with the VMoC brief for the same county and year whose data date is closest to it, using the same rules as the state report. Briefs come out weekly and the scrapers run on other days, so a value also **agrees** when it is within 2 cases of any brief from the 7 days around it, or lies between the briefs just before and just after it. A value dated after every brief for that county and higher than the newest one is **newer than the latest brief**.
+
+```{r compare}
+sc_id <- sc %>% filter(!is.na(county_fips), county_fips != "") %>% mutate(rid = row_number())
+pairs <- sc_id %>% select(rid, county_fips, measure, time = as_of_date, value) %>%
+  inner_join(br %>% select(county_fips, measure, b_asof = as_of_date, b_report = report_date, vval = value, b_def = case_definition),
+             by = c("county_fips", "measure"), relationship = "many-to-many") %>%
+  mutate(days = as.numeric(time - b_asof))
+
+ref <- pairs %>% group_by(rid) %>% slice_min(abs(days), n = 1, with_ties = FALSE) %>% ungroup() %>%
+  select(rid, b_report, b_asof, vmoc = vval, days, b_def)
+timing <- pairs %>% group_by(rid) %>%
+  summarize(value = first(value),
+            near_match = any(abs(days) <= 7 & abs(value - vval) <= 2),
+            v_before = vval[days >= 0][which.min(days[days >= 0])][1],
+            d_before = suppressWarnings(min(days[days >= 0])),
+            v_after = vval[days <= 0][which.max(days[days <= 0])][1], .groups = "drop") %>%
+  mutate(between = !is.na(v_before) & !is.na(v_after) &
+           value >= pmin(v_before, v_after) - 2 & value <= pmax(v_before, v_after) + 2,
+         newer = is.na(v_after) & d_before > 1 & value > v_before)
+
+cmp <- sc_id %>% inner_join(ref, by = "rid") %>% left_join(timing %>% select(-value), by = "rid") %>%
+  mutate(diff = value - vmoc,
+         status = case_when(b_def != "Confirmed" ~ "Not comparable: brief includes probable cases",
+                            abs(diff) <= 2 | near_match | between ~ "Agrees (within 2 cases)",
+                            coalesce(newer, FALSE) ~ "Newer than the latest brief",
+                            TRUE ~ "Differs"),
+         status = factor(status, names(COL_STATUS)))
+
+# Headline: each county's latest scraper value per year
+head_c <- cmp %>% group_by(county_fips, measure) %>% slice_max(as_of_date, n = 1, with_ties = FALSE) %>% ungroup()
+```
+
+`r n_distinct(cmp$county_fips)` counties in `r n_distinct(cmp$admin1)` states (`r paste(sort(unique(cmp$admin1)), collapse = ", ")`) have values from both sources for the same year. Every other scraper county has no brief to compare with: most of the scraper's counties are in states the briefs never broke down by county.
+
+```{r compare-summary}
+bind_rows(
+  head_c %>% count(status, .drop = FALSE) %>% mutate(what = "Latest scraper value per county and year"),
+  cmp %>% count(status, .drop = FALSE) %>% mutate(what = "Every scraper value")) %>%
+  group_by(what) %>% mutate(share = paste0(round(100 * n / sum(n)), "%")) %>% ungroup() %>%
+  pivot_wider(names_from = what, values_from = c(n, share)) %>%
+  select(Status = status, `Latest values` = `n_Latest scraper value per county and year`,
+         `Share (latest)` = `share_Latest scraper value per county and year`,
+         `All values` = `n_Every scraper value`, `Share (all)` = `share_Every scraper value`) %>%
+  kable()
+```
+
+```{r compare-state}
+head_c %>% group_by(State = admin1, Year = measure) %>%
+  summarize(Counties = n(), Exact = sum(diff == 0), `Within 2` = sum(abs(diff) <= 2),
+            Differs = sum(status == "Differs"), `Newer than the latest brief` = sum(status == "Newer than the latest brief"),
+            `Scraper date` = max(as_of_date), `Brief compared with` = max(b_report),
+            `Scraper total` = sum(value), `Brief total` = sum(vmoc), .groups = "drop") %>% kable()
+```
+
+```{r compare-scatter, fig.height = 5.5}
+ggplot(head_c, aes(vmoc + 1, value + 1, colour = status)) +
+  geom_abline(slope = 1, intercept = 0, colour = "#c2c2c2") +
+  geom_point(size = 2.4, alpha = .85) +
+  scale_x_cases() + scale_y_cases() +
+  scale_colour_manual(values = COL_STATUS, name = NULL, drop = FALSE) +
+  labs(x = "VMoC brief (log scale)", y = "Direct scraper (log scale)",
+       title = "Latest scraper value vs the closest VMoC brief, one point per county and year",
+       caption = "Points on the gray line are identical.")
+```
+
+#### Every county that differs
+
+All latest values that are not marked *agrees* are listed. "Days apart" is the scraper's data date minus the brief's data date.
+
+```{r differs}
+head_c %>% filter(status != "Agrees (within 2 cases)") %>%
+  transmute(State = admin1, County = admin2, Year = measure, Status = as.character(status),
+            `Scraper date` = as_of_date, Scraper = value, `Brief data as of` = b_asof, `Days apart` = days,
+            `VMoC` = vmoc, Difference = diff) %>%
+  arrange(Status, State, desc(abs(Difference))) %>% kable()
+```
+
+**Collier County, Florida** is marked *not comparable*: its brief rows are marked **"Confirmed + probable"** in the table's case definition column, and the scraper counts confirmed cases only. Florida's case query (FLHealthCHARTS, data through Dec 5, 2026) gives Collier 99 confirmed and 14 probable cases in 2026; all 14 of Florida's probable cases are in Collier. The brief's 107 (May 31) falls between the two. The briefs' Florida county slides (Feb–Jun 2026) footnote this: "136 confirmed cases throughout Florida and 14 probable cases in Collier County". No other county in the briefs includes probable cases. Indiana's counties marked *newer than the latest brief* are growing outbreak counties reported after the newest brief.
+
+### 3. Checks on the scraper rows
+
+#### Do the county counts add up to the state total?
+
+For each scraper date, the sum of the scraper's county values is compared with the same source's state total in the combined state table (data/tables/us_state_cases_combined.csv) for the same date. A county sum below the state total is expected when the source does not list every case by county (cases with no county, or hidden small counts). A county sum above the state total would be a problem.
+
+```{r sums}
+stt <- rd("data/tables/us_state_cases_combined.csv") %>% filter(source == "direct_scraper") %>%
+  transmute(scraper = tolower(state_abbr), as_of_date = as.Date(as_of_date),
+            `2025` = as.numeric(cases_2025_confirmed), `2026` = as.numeric(cases_2026_confirmed)) %>%
+  pivot_longer(c(`2025`, `2026`), names_to = "measure", values_to = "state_total") %>% filter(!is.na(state_total))
+sums <- sc %>% filter(measure != "2025–26 combined") %>%
+  group_by(scraper, State = admin1, measure, as_of_date) %>% summarize(counties = n(), county_sum = sum(value), .groups = "drop") %>%
+  left_join(stt, by = c("scraper", "measure", "as_of_date")) %>%
+  group_by(scraper, measure) %>% slice_max(as_of_date, n = 1, with_ties = FALSE) %>% ungroup() %>%
+  mutate(Check = case_when(is.na(state_total) ~ "No state total on that date",
+                           county_sum == state_total ~ "Equal",
+                           county_sum < state_total ~ "County sum lower",
+                           TRUE ~ "County sum higher"))
+sums %>% transmute(Scraper = if_else(scraper == "nyc", "New York City", State), `Cases in year` = measure, `Date the source posted it` = as_of_date,
+                   Counties = counties, `Sum of counties` = county_sum, `State total` = state_total,
+                   Difference = county_sum - state_total, Check) %>%
+  arrange(Check, Scraper) %>% kable()
+```
+
+
+## State totals vs the Dec 16 spreadsheet
+
+```{r xl-load}
+library(readxl)
+XL_FILE <- "data/comparison/inputs/state_totals_2026-12-16_1552.xlsx"
+XL_TIME <- as.POSIXct("2026-12-16 15:52", tz = "America/New_York")
+num <- function(v) suppressWarnings(as.numeric(gsub(",", "", v)))
+st_ab <- c(setNames(state.abb, toupper(state.name)), "NEW YORK CITY" = "NYC", "NYC" = "NYC", "DISTRICT OF COLUMBIA" = "DC")
+st_nm <- c(setNames(state.name, state.abb), NYC = "New York City", DC = "District of Columbia")
+
+xl <- read_excel(file.path(params$repo, XL_FILE), col_types = "text", .name_repair = "minimal")[, 1:7]
+names(xl) <- c("state", "new", "c2526", "c26", "p26", "c25", "p25")
+xl <- xl %>% mutate(state = trimws(toupper(state)), abbr = st_ab[state], across(c(new, c2526, c26, p26, c25), num)) %>%
+  filter(!is.na(abbr))
+
+cb <- rd("data/tables/us_state_cases_combined.csv")
+scs <- cb %>% filter(source == "direct_scraper") %>%
+  mutate(c25 = as.numeric(cases_2025_confirmed), c26 = as.numeric(cases_2026_confirmed), d = as.Date(as_of_date))
+s25 <- scs %>% filter(!is.na(c25)) %>% group_by(abbr = state_abbr) %>% slice_max(d, n = 1, with_ties = FALSE) %>% ungroup() %>% select(abbr, s25 = c25, s25_date = d)
+s26 <- scs %>% filter(!is.na(c26)) %>% group_by(abbr = state_abbr) %>% slice_max(d, n = 1, with_ties = FALSE) %>% ungroup() %>% select(abbr, s26 = c26, s26_date = d)
+brief_date <- max(cb$report_date[cb$source == "vmoc_brief"])
+vb <- cb %>% filter(source == "vmoc_brief", report_date == brief_date) %>%
+  transmute(abbr = state_abbr, b25 = as.numeric(cases_2025_confirmed), b26 = as.numeric(cases_2026_confirmed))
+
+# When each scraper last ran successfully (process.json; times are UTC)
+runs <- bind_rows(lapply(names(st_nm), function(a) {
+  f <- file.path(params$repo, "direct_scrapers", "data", tolower(a), "process.json")
+  if (!file.exists(f)) return(NULL)
+  sc <- jsonlite::read_json(f)$scripts[[1]]
+  tibble(abbr = a, last_run = as.POSIXct(sc$last_run, tz = "UTC"), ok = isTRUE(sc$last_status$success))
+}))
+latest_run <- max(runs$last_run)
+
+SPLIT_METHOD <- c(ID = "Statewide illness-onset curve, split by year", UT = "The page gives each year",
+                  AL = "Years were swapped; fixed", KS = "KDHE workbook = 2025 final; no 2026 source",
+                  AZ = "Outbreak month, split by year; not used (VMoC's split used)")
+# Checked by hand against each source's own page on Dec 16, 2026, and with the VMoC team
+WHY <- c(
+  AZ = "VMoC used. VMoC (and Johns Hopkins) use the AZDHS website's split, 222 / 123. The scraper splits the dashboard's total of 345 by outbreak month.",
+  NE = "VMoC used. The cases fell in late Dec 2025 and the first week of Jan 2026: the state page counts by calendar date (3 / 3); VMoC counts by epi week, as CDC and the other states do (5 / 1).",
+  SD = "VMoC used. VMoC uses the state website (16 / 11); the scraper reads 17 / 11 from the state's dashboard. The spreadsheet's 2026 figure of 12 was a typo, now 11.",
+  WI = "The spreadsheet's 'confirmed' 2,625 is Wisconsin's confirmed + probable total (2,614 + 11, dashboard Dec 15). The scraper now saves the 2,614 confirmed.",
+  KY = "2026 is timing: the scraper had failed since Dec 11 (fixed Dec 16); the dashboard on Dec 16 shows 306, as in the spreadsheet. 2025 is real: the dashboard shows 13 (minor; accepted).",
+  TX = "Real: Texas's 2025 report (as of Jan 12, 2026, still current) counts 803 confirmed cases in Texas residents (minor; accepted).",
+  WY = "Real: the state's page (updated Dec 14) lists 31; the spreadsheet still has the briefs' 6. 4 Teton cases were moved to 'out-of-state residents', so 36 fell to 31. Decision: the state page is accurate; scraper values kept.",
+  NC = "Fixed Dec 16: the state's 24 covers Dec 2025 – Feb 2026; one of those cases is from Dec 2025 (NCDHHS, Dec 31, 2025), so 2025 = 2 and 2026 = 23.",
+  PA = "Timing: the state posted 1,961 on Dec 16, after the spreadsheet; it now matches.")
+PROB_IN_SHEET <- c("WI")
+
+# Scraper values for states whose year split is not used (VMoC's split used instead)
+mp_state <- rd("direct_scrapers/vmoc_mapping.csv") %>% filter(dataset == "state")
+deferred <- toupper(mp_state$source[mp_state$definition == "vmoc_year_split"])
+raw_years <- function(a) {
+  d <- vroom::vroom(file.path(params$repo, "direct_scrapers", "data", tolower(a), "standard", "data_state.csv.gz"),
+                    col_types = vroom::cols(.default = "c"), show_col_types = FALSE) %>%
+    filter(!is.na(value), value != "NA") %>% arrange(source_update_date, time)
+  y25 <- d %>% filter(time == "2025-12-31") %>% tail(1)
+  y26 <- d %>% filter(substr(time, 1, 4) == "2026") %>% tail(1)
+  tibble(abbr = a, r25 = as.numeric(y25$value[1]), r26 = as.numeric(y26$value[1]),
+         r_date = as.Date(max(c(y25$source_update_date, y26$source_update_date))))
+}
+raw_def <- bind_rows(lapply(deferred, raw_years))
+
+STATUS_ORDER <- c("Matches", "Year counts differ; VMoC's counts used", "Spreadsheet counts probable cases as confirmed",
+                  "Differs", "No scraper value in the combined table")
+xc <- xl %>% select(abbr, x25 = c25, x26 = c26, x2526 = c2526, xp26 = p26, new) %>%
+  left_join(s25, by = "abbr") %>% left_join(s26, by = "abbr") %>% left_join(vb, by = "abbr") %>%
+  left_join(runs, by = "abbr") %>% left_join(raw_def, by = "abbr") %>%
+  mutate(s25 = coalesce(s25, r25), s26 = coalesce(s26, r26),
+         s25_date = if_else(is.na(s25_date) & !is.na(r25), r_date, s25_date),
+         s26_date = if_else(is.na(s26_date) & !is.na(r26), r_date, s26_date),
+         d25 = s25 - x25, d26 = s26 - x26,
+         status = case_when(
+           abbr %in% deferred ~ "Year counts differ; VMoC's counts used",
+           is.na(s25) & is.na(s26) ~ "No scraper value in the combined table",
+           coalesce(d25, 0) == 0 & coalesce(d26, 0) == 0 ~ "Matches",
+           abbr %in% PROB_IN_SHEET ~ "Spreadsheet counts probable cases as confirmed",
+           TRUE ~ "Differs"),
+         posted = pmax(s25_date, s26_date, na.rm = TRUE),
+         current = case_when(is.na(last_run) ~ "No scraper",
+                             as.Date(last_run) < as.Date(latest_run) ~ sprintf("No: scraper last ran %s", format(as.Date(last_run), "%b %d")),
+                             TRUE ~ sprintf("Yes: checked %s, source last posted %s", format(as.Date(latest_run), "%b %d"), format(posted, "%b %d"))),
+         name = st_nm[abbr])
+```
+
+
+```{r xl-brief-check, results = "asis"}
+chk <- xc %>% filter(!is.na(new), new > 0)
+ok <- with(chk, sum(b26 + new == x26, na.rm = TRUE))
+cat(sprintf("The spreadsheet's 2026 column is the %s brief plus its new cases for %d of the %d states with new cases (for example %s).\n",
+            format(as.Date(brief_date), "%b %d"), ok, nrow(chk),
+            paste(head(with(chk %>% filter(b26 + new == x26) %>% arrange(desc(new)), sprintf("%s %s + %s = %s", name, b26, new, x26)), 3), collapse = "; ")))
+```
+
+### Summary
+
+```{r xl-summary}
+xc %>% count(status) %>% mutate(status = factor(status, STATUS_ORDER)) %>% arrange(status) %>%
+  mutate(States = sapply(as.character(status), function(s) paste(sort(xc$abbr[xc$status == s]), collapse = ", "))) %>%
+  kable(col.names = c("Scraper vs spreadsheet", "Jurisdictions", "Which"))
+```
+
+### Is a difference just timing?
+
+The spreadsheet is from 3:52 PM ET on Dec 16. For every state that does not match, the table shows whether its scraper ran successfully in the latest run (so its value is what the source's page shows now) and when the source last posted the value. Each difference was then checked against the source's own page; the explanation column gives the result.
+
+```{r xl-differs}
+xc %>% filter(!status %in% c("Matches", "No scraper value in the combined table") | abbr %in% c("PA", "NC")) %>%
+  transmute(State = name, Result = status,
+            `Scraper 2025` = s25, `Spreadsheet 2025` = x25, `Scraper 2026` = s26, `Spreadsheet 2026` = x26,
+            `Scraper value current?` = current, Explanation = coalesce(WHY[abbr], "")) %>%
+  arrange(factor(Result, STATUS_ORDER), State) %>% kable()
+```
+
+Pennsylvania and North Carolina are listed although they now match: at 3:52 PM Pennsylvania's scraper still had 1,930 (Dec 14), and North Carolina's scraper was fixed afterwards. For Arizona, Nebraska and South Dakota the scraper values are shown for reference only: the combined table uses VMoC's counts for them.
+
+### States whose counts we split by year
+
+Some sources give one total spanning 2025 and 2026, or had their years wrong; the scrapers split or fixed them (see the state QC report). A dash means the scraper does not report that year.
+
+```{r xl-split}
+xc %>% filter(abbr %in% names(SPLIT_METHOD)) %>%
+  transmute(State = name, `How the scraper splits` = SPLIT_METHOD[abbr],
+            `Scraper 2025` = s25, `Spreadsheet 2025` = x25, `Scraper 2026` = s26, `Spreadsheet 2026` = x26,
+            `Scraper 2025–26` = s25 + s26, `Spreadsheet 2025–26` = x2526, Result = status) %>%
+  arrange(Result, State) %>% kable()
+```
+
+### States with no scraper value in the combined table
+
+These scrapers run, but their numbers are not added to the combined table because their source has no usable count or counts something else. The newest value each scraper saw is shown for reference.
+
+```{r xl-none}
+DEF_LABEL <- c(stale_snapshot = "Out of date (2025 bulletin)", no_numeric_value = "No case count on the page",
+               rolling_365d_onset = "Last 365 days", outbreak_cumulative = "One outbreak only",
+               ytd_confirmed_plus_probable = "Confirmed + probable, year to date",
+               vmoc_year_split = "Year split differs from VMoC (VMoC's counts used)")
+mp <- rd("direct_scrapers/vmoc_mapping.csv") %>% filter(dataset == "state") %>% transmute(abbr = toupper(source), definition)
+raw_latest <- function(a) {
+  f <- file.path(params$repo, "direct_scrapers", "data", tolower(a), "standard", "data_state.csv.gz")
+  if (!file.exists(f)) return(tibble(abbr = a, raw = NA_real_, raw_date = as.Date(NA)))
+  d <- vroom::vroom(f, col_types = vroom::cols(.default = "c"), show_col_types = FALSE) %>%
+    filter(!grepl("-12-31$", time), !is.na(value), value != "NA") %>% arrange(time)
+  if (!nrow(d)) return(tibble(abbr = a, raw = NA_real_, raw_date = as.Date(NA)))
+  tibble(abbr = a, raw = as.numeric(tail(d$value, 1)), raw_date = as.Date(tail(d$time, 1)))
+}
+none <- xc %>% filter(status == "No scraper value in the combined table")
+none %>% left_join(mp, by = "abbr") %>% left_join(bind_rows(lapply(none$abbr, raw_latest)), by = "abbr") %>%
+  transmute(State = name, `What the source counts` = coalesce(DEF_LABEL[definition], "No scraper"),
+            `Scraper's newest value` = raw, `Its date` = raw_date,
+            `Spreadsheet confirmed 2026` = x26, `Spreadsheet probable 2026` = xp26) %>%
+  arrange(State) %>% kable()
+```
+
+**Wisconsin** is no longer in this list: its scraper now saves the confirmed count (2,614 on Dec 15) instead of the confirmed + probable total (2,625), so it is in the combined table again.
+
+### Every state
+
+```{r xl-all}
+xc %>% transmute(State = name, Result = status, `Scraper 2025` = s25, `Spreadsheet 2025` = x25,
+                 `Scraper 2026` = s26, `Spreadsheet 2026` = x26, `Source last posted` = posted) %>%
+  arrange(State) %>% kable()
+```

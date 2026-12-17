@@ -110,6 +110,25 @@ load_county_lookup <- function(state_fips) {
     mutate(county_clean = clean_county_key(geography_name))
 }
 
+# dashboard.chfs.ky.gov does not send its intermediate certificate (DigiCert
+# Global G2 TLS RSA SHA256 2020 CA1). Windows fetches it on its own; OpenSSL,
+# which curl uses on Linux (GitHub Actions), does not, so every request failed
+# there with "unable to get local issuer certificate" ("Failed to perform HTTP
+# request"; no update since 2026-12-11). Verify against the system CA bundle
+# plus that intermediate, which is kept in resources/certs (valid to 2031-03-29).
+ky_ca_bundle <- function() {
+  inter <- "../../resources/certs/digicert_global_g2_tls_rsa_sha256_2020_ca1.pem"
+  sys_ca <- c(Sys.getenv("CURL_CA_BUNDLE"), "/etc/ssl/certs/ca-certificates.crt",
+              "/etc/pki/tls/certs/ca-bundle.crt", system.file("cacert.pem", package = "openssl"))
+  sys_ca <- sys_ca[nzchar(sys_ca) & file.exists(sys_ca)][1]
+  if (.Platform$OS.type == "windows" || is.na(sys_ca) || !file.exists(inter)) return(NULL)
+  f <- tempfile(fileext = ".pem")
+  writeLines(c(readLines(sys_ca, warn = FALSE), readLines(inter, warn = FALSE)), f)
+  f
+}
+ky_cainfo <- ky_ca_bundle()
+with_ky_ca <- function(req) if (is.null(ky_cainfo)) req else httr2::req_options(req, cainfo = ky_cainfo)
+
 fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL) {
   own_cj <- is.null(cj)
   if (own_cj) {
@@ -124,6 +143,7 @@ fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL) {
     httr2::req_user_agent(ua_str) %>%
     httr2::req_cookie_preserve(cj) %>%
     httr2::req_timeout(60) %>%
+    with_ky_ca() %>%
     httr2::req_perform()
 
   sid <- httr2::resp_header(r1, "x-session-id")
@@ -135,7 +155,8 @@ fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL) {
     httr2::req_user_agent(ua_str) %>%
     httr2::req_cookie_preserve(cj) %>%
     httr2::req_body_form(sheet_id = view) %>%
-    httr2::req_timeout(90)
+    httr2::req_timeout(90) %>%
+    with_ky_ca()
 
   if (!is.null(gsh) && !is.na(gsh) && nzchar(gsh)) {
     req2 <- req2 %>% httr2::req_headers(`global-session-header` = gsh)

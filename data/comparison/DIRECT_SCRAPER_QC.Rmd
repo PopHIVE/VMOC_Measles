@@ -8,6 +8,7 @@ output:
     toc_float: true
 params:
   repo: "../.."
+knit: (function(input, ...) { out <- file.path(Sys.getenv("USERPROFILE", Sys.getenv("HOME")), "Desktop", "PopHIVE", "VMOC Measles reports"); rmarkdown::render(input, output_dir = if (dir.exists(out)) out else dirname(input), envir = globalenv()) })
 ---
 
 ```{r setup, include = FALSE}
@@ -194,7 +195,8 @@ DEF_LABEL <- c(
   rolling_365d_onset = "Last 365 days",
   outbreak_cumulative = "One outbreak only",
   stale_snapshot = "Out of date (2025 bulletin)",
-  no_numeric_value = "No case count on the page")
+  no_numeric_value = "No case count on the page",
+  vmoc_year_split = "Year split differs from VMoC (VMoC's counts used)")
 FILE_LABEL <- c(state = "State total", county = "County", age = "Age")
 AGE_NOTE <- "Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending."
 st_names <- c(setNames(state.name, tolower(state.abb)), nyc = "New York City")
