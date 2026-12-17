@@ -63,7 +63,7 @@ fips <- rd("direct_scrapers/resources/all_fips.csv.gz")
 
 Data: the output files of all `r length(sources)` scrapers (in direct_scrapers/data) and the VMoC tables extracted from the briefs (in data/tables). The newest brief is dated **`r latest_brief`** with data as of **`r latest_asof`**.
 
-Each scraper value is compared with the VMoC brief whose "data as of" date is closest to the scraper's date. Completed-year totals (dated December 31) are compared with the newest brief. Briefs come out weekly and the scrapers run on other days, so a value also **agrees** when it is within 2 cases of any brief from the 7 days around it, or lies between the briefs just before and just after it. A value dated after every brief and higher than the newest one is **newer than the latest brief**: it may be new data, not an error. Which VMoC column a value is compared with depends on what the source counts, as recorded in the scraper-to-VMoC mapping file (direct_scrapers/vmoc_mapping.csv, summarized in section 2). For example, Wisconsin's total includes probable cases, so it is compared with VMoC confirmed + probable. Sources whose numbers count something else (a rolling 365-day window, a single outbreak, a percentage-based estimate) are shown as *not comparable*.
+Each scraper value is compared with the VMoC brief whose "data as of" date is closest to the scraper's date. Completed-year totals (dated December 31) are compared with the newest brief. Briefs come out weekly and the scrapers run on other days, so a value also **agrees** when it is within 2 cases of any brief from the 7 days around it, or lies between the briefs just before and just after it. A value dated after every brief and higher than the newest one is **newer than the latest brief**: it may be new data, not an error. Which VMoC column a value is compared with depends on what the source counts, as recorded in the scraper-to-VMoC mapping file (direct_scrapers/vmoc_mapping.csv, summarized in section 2). For example, Wisconsin's county counts include probable cases, so they are compared with VMoC confirmed + probable. Sources whose numbers count something else (a single outbreak, a percentage-based estimate) are shown as *not comparable*.
 
 **Scraper fixes made before this report (2026-12-15).** Alabama had its 2025 and 2026 counts swapped. Kansas's 2025 workbook was dated as 2026 data. Idaho and Arizona reported 2025–2026 cumulative totals, which are now split by year. Florida and Arkansas included probable cases and now report confirmed only. Indiana's county rows carried the wrong date. Virginia's county map, which shows only the last 28 days, is no longer saved as county totals.
 
@@ -329,7 +329,7 @@ ggplot() +
                       name = "Cases (latest scraper value)", labels = scales::comma) +
   labs(title = sprintf("Counties with cases in the scraper data: %d counties in %d jurisdictions",
                        nrow(cov), n_distinct(cov$source)),
-       caption = "Dark outline: states where VMoC briefs also list counties. 2026 to date; Kansas shows its 2025 final counts.\nUtah and Idaho county values are cumulative since 2025; Wisconsin includes probable cases; Ohio counts the last 365 days.") +
+       caption = "Dark outline: states where VMoC briefs also list counties. 2026 to date; Kansas shows its 2025 final counts.\nUtah and Idaho county values are cumulative since 2025; Wisconsin includes probable cases.") +
   theme_map + theme(legend.key.width = unit(1.6, "cm"))
 ```
 
@@ -405,5 +405,5 @@ Most appendable county values cover counties that no VMoC brief has ever listed.
 # 6. Still open
 
 * **Need a new source:** Hawaii, Louisiana, North Dakota and West Virginia publish no case count at the registered URL. Alaska and Rhode Island scrape 2025 bulletins. Kansas has no 2026 KDHE dashboard, while the VMoC briefs report 40 Kansas cases in 2026.
-* **Need a source with a different definition:** Ohio's dashboard counts the last 365 days, South Carolina's counts the Upstate outbreak, and Wisconsin's includes probable cases. None of the three publishes a confirmed calendar-year count.
+* **Need a source with a different definition:** South Carolina's dashboard counts the Upstate outbreak only and does not publish a statewide calendar-year count. (Ohio's 365-day window and Wisconsin's probable cases were fixed in the scrapers on 2026-12-17 and 2026-12-16.)
 * **VMoC-side errata to review:** Nebraska 2025/2026; the county names "Miani-Dade" and "Andrew" (Andrews, TX); the mixed formats of the "data as of" dates in the latest briefs ("11 DEC 2026", "27 NOVEMBER 2026").

@@ -72,8 +72,8 @@
       "Infectious disease"
     ],
     "files": {
-      "data_state.csv.gz": "Cases with onset in the trailing 365 days (not calendar-year-to-date). ODH dashboard counts the trailing 365 days of onset, not calendar-year YTD (496 vs VMoC 2026 = 495).",
-      "data_county.csv.gz": "Cases with onset in the trailing 365 days (not calendar-year-to-date). Trailing 365-day onset window."
+      "data_state.csv.gz": "Measles cases; time = YYYY-12-31 is the completed-year total, other dates are calendar-year-to-date as of the dashboard's end date. The ODH dashboard opens on a trailing 365-day event-date window; since 2026-12-17 the scraper sets its Event Start/End Date to calendar years (2026 to date = 495 and 2025 = 45 on 2026-12-17, both equal to VMoC).",
+      "data_county.csv.gz": "Measles cases by county; same calendar-year windows as data_state. Written only when the county map sums to the dashboard total for that window."
     }
   }
 }

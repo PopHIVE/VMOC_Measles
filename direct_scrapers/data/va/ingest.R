@@ -144,6 +144,39 @@ fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL) {
   list(raw = httr2::resp_body_string(r2), sid = sid, cj = cj, vpre = vpre, gsh = gsh, hdr_date = hdr_dt)
 }
 
+# Change a dashboard parameter in an open session (from fetch_tableau_bootstrap)
+# and return the parsed response, which carries the re-drawn worksheets.
+tableau_set_parameter <- function(b, field, value) {
+  req <- httr2::request(paste0(b$vpre, "/sessions/", b$sid, "/commands/tabdoc/set-parameter-value")) %>%
+    httr2::req_method("POST") %>%
+    httr2::req_user_agent("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36") %>%
+    httr2::req_cookie_preserve(b$cj) %>%
+    httr2::req_body_multipart(globalFieldName = field, valueString = value, useUsLocale = "false") %>%
+    httr2::req_timeout(90)
+  if (!is.null(b$gsh) && !is.na(b$gsh) && nzchar(b$gsh)) {
+    req <- req %>% httr2::req_headers(`global-session-header` = b$gsh)
+  }
+  jsonlite::fromJSON(httr2::resp_body_string(httr2::req_perform(req)), simplifyVector = FALSE)
+}
+
+# Worksheet name for each dashboard zone id, read from the bootstrap; command
+# responses identify re-drawn worksheets only by zone id ("zone_413").
+tableau_zone_names <- function(objs) {
+  out <- character()
+  walk <- function(x) {
+    if (!is.list(x)) return()
+    if (!is.null(x$zones) && is.list(x$zones)) {
+      for (zn in names(x$zones)) {
+        w <- x$zones[[zn]]$worksheet
+        if (is.character(w) && length(w) == 1 && nzchar(w)) out[[paste0("zone_", zn)]] <<- w
+      }
+    }
+    for (el in x) if (is.list(el)) walk(el)
+  }
+  walk(objs)
+  out
+}
+
 parse_tableau_chunks <- function(raw_txt) {
   raw_trim <- sub("^\\s+", "", raw_txt)
   if (startsWith(raw_trim, "{")) {
@@ -289,15 +322,41 @@ ws_kpi <- extract_tableau_worksheets(parse_tableau_chunks(b_kpi$raw))
 b_t1 <- fetch_tableau_bootstrap("https://public.tableau.com", "", "MeaslesDashboardDraft_Hide", "Table1")
 ws_t1 <- extract_tableau_worksheets(parse_tableau_chunks(b_t1$raw))
 
-b_map <- fetch_tableau_bootstrap("https://public.tableau.com", "", "MeaslesDashboardDraft_Hide", "CountyMapPage")
-ws_map <- extract_tableau_worksheets(parse_tableau_chunks(b_map$raw))
+b_map <- fetch_tableau_bootstrap("https://public.tableau.com", "", "MeaslesDashboardDraft_Hide", "CountyMapPage", cj = tempfile(fileext = ".cookies"))
+map_objs <- parse_tableau_chunks(b_map$raw)
+ws_map <- extract_tableau_worksheets(map_objs)
+
+# The county map opens on "Past Month" (parameter "Select date range applied to
+# the Map": Year to Date / Past 3 Months / Past Month). Switch the session to
+# "Year to Date" so the county counts match the YTD "Case KPI"; the sum check
+# further down still guards the write. Added 2026-12-17.
+map_range <- "Past Month"
+ytd_resp <- tryCatch(
+  tableau_set_parameter(b_map, "[Parameters].[Parameter 1]", "Year to Date"),
+  error = function(e) { message("VA: could not set the county map to Year to Date: ", conditionMessage(e)); NULL }
+)
+if (!is.null(ytd_resp)) {
+  ws_ytd <- extract_tableau_worksheets(map_objs, list(ytd_resp))
+  zn <- tableau_zone_names(map_objs)
+  hit <- names(ws_ytd) %in% names(zn)
+  names(ws_ytd)[hit] <- unname(zn[names(ws_ytd)[hit]])
+  if (!is.null(ws_ytd[["County Map (2)"]])) {
+    ws_map[["County Map (2)"]] <- ws_ytd[["County Map (2)"]]
+    if (!is.null(ws_ytd[["Time Range"]])) ws_map[["Time Range"]] <- ws_ytd[["Time Range"]]
+    map_range <- "Year to Date"
+  } else {
+    message("VA: Year to Date response had no county map; keeping the default view")
+  }
+}
+unlink(b_map$cj)
 
 f_raw <- "raw/va_tableau.json"
 jsonlite::write_json(
   list(
     kpi = ws_kpi[intersect(names(ws_kpi), c("Case KPI", "Update Date"))],
     table1 = ws_t1[intersect(names(ws_t1), c("Age Group Tables", "Region Tables"))],
-    county_map = ws_map[intersect(names(ws_map), c("County Map (2)", "Update Date_Titles"))]
+    county_map_range = map_range,
+    county_map = ws_map[intersect(names(ws_map), c("County Map (2)", "Time Range", "Update Date_Titles"))]
   ),
   f_raw, auto_unbox = TRUE, pretty = TRUE
 )
@@ -359,15 +418,16 @@ if (!identical(process$raw_state, raw_state)) {
         group_by(geography, time, source_update_date) %>%
         summarize(value = max(value, na.rm = TRUE), .groups = "drop") %>%
         select(geography, time, value, source_update_date)
-      # VDH's "County Map (2)" defaults its onset filter to a trailing 28-day window,
-      # while "Case KPI" is year-to-date. A 28-day count is not a cumulative county
-      # count (QC: Buckingham 11 vs 138 in VMoC), so county rows are only written when
-      # the map sums to the YTD state total, i.e. when the map is not window-filtered.
+      # VDH's "County Map (2)" defaults its onset filter to "Past Month", while
+      # "Case KPI" is year-to-date; the map is switched to "Year to Date" above.
+      # A windowed count is not a cumulative county count (QC: Buckingham 11 vs
+      # 138 in VMoC), so county rows are only written when the map sums to the
+      # YTD state total.
       cty_sum <- sum(cty_df$value, na.rm = TRUE)
       if (nrow(cty_df) > 0 && !is.na(tot_val) && cty_sum == tot_val) {
         vroom::vroom_write(append_snapshot(cty_df, "standard/data_county.csv.gz", c("geography", "time")), "standard/data_county.csv.gz", delim = ",")
       } else if (nrow(cty_df) > 0) {
-        message(sprintf("VA county map sums to %s vs YTD KPI %s: window-filtered map, county rows not written", cty_sum, tot_val))
+        message(sprintf("VA county map (%s) sums to %s vs YTD KPI %s: county rows not written", map_range, cty_sum, tot_val))
       }
     }
   }
