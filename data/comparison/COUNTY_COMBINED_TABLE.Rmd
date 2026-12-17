@@ -1,12 +1,12 @@
 ---
 title: "Combined county table: VMoC briefs + direct scrapers"
-subtitle: "What is in data/tables/us_county_cases_combined.csv, and do the two sources agree?"
 date: "`r format(Sys.Date(), '%B %d, %Y')`"
 output:
   html_document:
     toc: false
 params:
   repo: "../.."
+knit: (function(input, ...) { out <- file.path(Sys.getenv("USERPROFILE", Sys.getenv("HOME")), "Desktop", "PopHIVE", "VMOC Measles reports"); rmarkdown::render(input, output_dir = if (dir.exists(out)) out else dirname(input), envir = globalenv()) })
 ---
 
 ```{r setup, include = FALSE}
@@ -60,9 +60,6 @@ latest_scraper <- max(ct$as_of_date[ct$source == "direct_scraper"])
 
 # Results {.tabset}
 
-## Summary of issues
-
-*Checks of Dec 16, 2026: the scraper data from the run that finished at 4:39 PM ET, compared with the state totals spreadsheet as of 3:52 PM ET. Each difference was checked against the state's own page that day, and the year-split questions were settled with the VMoC team. Details are in the other two tabs.*
 
 Of the 50 jurisdictions in the spreadsheet, 39 have a scraper. After the checks, fixes and decisions below, no open questions remain: Wyoming's state page is used, and the two small 2025 differences (Kentucky, Texas) are accepted.
 
@@ -106,12 +103,6 @@ Each was checked for timing: whether the scraper's value was older than the spre
 * **Utah and Idaho county counts** cover 2025–26 combined (the sources publish no county counts by year); they are marked "Confirmed, 2025-26 combined" in the case definition column and fill only the 2025–26 combined column.
 
 ## County table
-
-The combined county table has every US county row extracted from the Yale VMoC briefs, unchanged, plus the county counts from the direct scrapers whose numbers mean the same thing as the briefs' columns. It is rebuilt after each daily scraper run, like the combined state table.
-
-The newest brief in the table is dated **`r latest_brief`**; the newest scraper value is as of **`r latest_scraper`**.
-
-**Which scraper counties are included.** A scraper's county file is added when the scraper-to-VMoC mapping (direct_scrapers/vmoc_mapping.csv) says it counts confirmed cases for a calendar year; those values fill the 2025 or 2026 column. Idaho and Utah publish counts since their 2025 outbreaks began, with no year split; those fill only the 2025–26 combined column. Left out: Ohio (last 365 days), South Carolina (one outbreak), Wisconsin (includes probable cases), Alaska (a 2025 bulletin), and Virginia (no county file at present). County values a source hides (for example Kansas's "1–5") are left out.
 
 ### 1. What is in the table
 
@@ -269,33 +260,6 @@ head_c %>% filter(status != "Agrees (within 2 cases)") %>%
 
 **Collier County, Florida** is marked *not comparable*: its brief rows are marked **"Confirmed + probable"** in the table's case definition column, and the scraper counts confirmed cases only. Florida's case query (FLHealthCHARTS, data through Dec 5, 2026) gives Collier 99 confirmed and 14 probable cases in 2026; all 14 of Florida's probable cases are in Collier. The brief's 107 (May 31) falls between the two. The briefs' Florida county slides (Feb–Jun 2026) footnote this: "136 confirmed cases throughout Florida and 14 probable cases in Collier County". No other county in the briefs includes probable cases. Indiana's counties marked *newer than the latest brief* are growing outbreak counties reported after the newest brief.
 
-#### Over time, where both sources overlap
-
-Each panel is one county's 2026 count so far, as each source reported it through the year. The orange line joins the weekly briefs; the blue dots are the scraper's readings, labelled with their value. The scrapers started saving county counts in December 2026, so most counties have only one or two blue dots, at the right edge. Shown: the 12 counties with the most 2026 cases among those that have 2026 values from both sources. (2025 counts are compared in the tables above: the briefs stopped listing 2025 counties in mid-2025, while the scraper has only each state's final 2025 total, posted in 2026.)
-
-```{r overlap-lines, fig.height = 8.5}
-both26 <- head_c %>% filter(measure == "2026")
-top <- both26 %>% group_by(county_fips) %>% summarize(m = max(value, vmoc)) %>% slice_max(m, n = 12, with_ties = FALSE)
-ts <- long %>% filter(county_fips %in% top$county_fips, measure == "2026", year(as_of_date) == 2026) %>%
-  mutate(panel = paste0(admin2, ", ", state))
-ord <- ts %>% group_by(panel) %>% summarize(m = max(value)) %>% arrange(desc(m)) %>% pull(panel)
-ts <- ts %>% mutate(panel = factor(panel, ord))
-last_scr <- ts %>% filter(source == "direct_scraper") %>% group_by(panel) %>% slice_max(as_of_date, n = 1, with_ties = FALSE) %>% ungroup()
-ggplot(ts, aes(as_of_date, value, colour = Source)) +
-  geom_line(data = ~ filter(.x, source == "vmoc_brief"), linewidth = .7) +
-  geom_point(data = ~ filter(.x, source == "vmoc_brief"), size = 1.2) +
-  geom_point(data = ~ filter(.x, source == "direct_scraper"), size = 2.8) +
-  geom_text(data = last_scr, aes(label = value), hjust = 1.4, vjust = -0.4, size = 3.2, show.legend = FALSE) +
-  facet_wrap(~ panel, scales = "free_y", ncol = 3) +
-  scale_colour_manual(values = COL_SRC, name = NULL) +
-  scale_x_date(limits = as.Date(c("2026-01-01", "2026-12-31")), date_breaks = "3 months", date_labels = "%b",
-               expand = expansion(mult = c(0.02, 0.04))) +
-  scale_y_continuous(limits = c(0, NA), breaks = scales::breaks_pretty(n = 4), labels = scales::label_number(accuracy = 1),
-                     expand = expansion(mult = c(0, 0.18))) +
-  labs(x = "2026 (date the counts are as of)", y = "2026 cases so far",
-       title = "2026 cases so far in each county: VMoC briefs (line) and direct scraper (dots)")
-```
-
 ### 3. Checks on the scraper rows
 
 #### Do the county counts add up to the state total?
@@ -321,30 +285,6 @@ sums %>% transmute(Scraper = if_else(scraper == "nyc", "New York City", State), 
   arrange(Check, Scraper) %>% kable()
 ```
 
-The table lists every scraper with county values that fill a yearly column, at its latest date. "Cases in year" is the year the cases count toward; "Date the source posted it" is when that count was published. A 2025 row with a 2026 date is the source's full-year 2025 total as it stood on that date (states keep revising last year's total). Idaho and Utah are not included because their county counts cover 2025–26 combined and their state totals are split by year.
-
-#### Do any county counts go down?
-
-The counts are cumulative for the year, so a county's value should not drop from one scraper date to the next within the same year. Every drop is listed.
-
-```{r drops, results = "asis"}
-drops <- sc %>% arrange(county_fips, measure, as_of_date) %>% group_by(county_fips, measure) %>%
-  mutate(prev = lag(value), prev_date = lag(as_of_date)) %>% ungroup() %>% filter(!is.na(prev), value < prev)
-if (nrow(drops) == 0) {
-  cat("No scraper county value is lower than the one before it.\n")
-} else {
-  print(kable(drops %>% transmute(State = admin1, County = admin2, Year = measure, `Earlier date` = prev_date, Earlier = prev,
-                                  `Later date` = as_of_date, Later = value, Change = value - prev) %>% arrange(State, County)))
-}
-```
-
-### 4. Things to know when using the table
-
-* **Check the case definition column first.** Almost every row counts confirmed cases ("Confirmed"). Two kinds of rows do not, and are marked: Collier County, Florida in the VMoC briefs ("Confirmed + probable"; the slides include its 14 probable cases) and the Idaho and Utah scraper rows ("Confirmed, 2025-26 combined"). A note column says why. Filter to "Confirmed" before comparing sources or adding counties up.
-* **Use the source column.** Brief and scraper rows for the same county sit side by side; pick one source per county or year, or the most recent value, rather than adding them up.
-* **Dates.** The data date (as_of_date) is when the source's counts are as of. On brief rows it comes from the slide's "data as of" note; on scraper rows it is the date the source posted the update, or the day the scraper first saw it.
-* **Idaho and Utah** fill only the 2025–26 combined column. Some Utah health districts cover several counties; their counts are filed under the district's main county.
-* **Scraper rows fill only case counts.** Deaths, incidence, vaccination coverage and the other brief columns are blank on scraper rows.
 
 ## State totals vs the Dec 16 spreadsheet
 
@@ -431,7 +371,6 @@ xc <- xl %>% select(abbr, x25 = c25, x26 = c26, x2526 = c2526, xp26 = p26, new) 
          name = st_nm[abbr])
 ```
 
-The spreadsheet *`r basename(XL_FILE)`* (state totals as of 3:52 PM ET on Dec 16, 2026) has confirmed 2025, confirmed 2026, the 2025–26 total, probable cases and new cases for `r nrow(xl)` jurisdictions; it has no counties. Each state's confirmed 2025 and 2026 counts are compared with the newest scraper value for that year in the combined state table, from the scraper run of `r format(latest_run, tz = "America/New_York", "%b %d at %I:%M %p")` ET. A year the scraper doesn't report is not counted as a difference.
 
 ```{r xl-brief-check, results = "asis"}
 chk <- xc %>% filter(!is.na(new), new > 0)
@@ -502,16 +441,6 @@ none %>% left_join(mp, by = "abbr") %>% left_join(bind_rows(lapply(none$abbr, ra
 ```
 
 **Wisconsin** is no longer in this list: its scraper now saves the confirmed count (2,614 on Dec 15) instead of the confirmed + probable total (2,625), so it is in the combined table again.
-
-### Does the spreadsheet add up?
-
-States where confirmed 2025 + confirmed 2026 is not the spreadsheet's own 2025–26 total.
-
-```{r xl-selfcheck}
-xc %>% filter(x25 + x26 != x2526) %>%
-  transmute(State = name, `Confirmed 2025` = x25, `Confirmed 2026` = x26, `Sum` = x25 + x26,
-            `2025–26 total in the spreadsheet` = x2526, Difference = x2526 - (x25 + x26)) %>% kable()
-```
 
 ### Every state
 
