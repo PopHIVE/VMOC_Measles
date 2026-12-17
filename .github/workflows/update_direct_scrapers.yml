@@ -143,6 +143,12 @@ jobs:
         if: steps.tz_guard.outputs.should_run == 'true'
         run: Rscript direct_scrapers/scripts/build_combined_state_table.R
 
+      # Same for counties: data/tables/us_county_cases_combined.csv (see the
+      # script header for which county datasets are used).
+      - name: Rebuild combined VMoC + direct scraper county table
+        if: steps.tz_guard.outputs.should_run == 'true'
+        run: Rscript direct_scrapers/scripts/build_combined_county_table.R
+
       - name: Commit and push updated dcf packages
         if: steps.tz_guard.outputs.should_run == 'true' && inputs.dry_run != true
         env:
@@ -150,9 +156,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add direct_scrapers/ data/tables/us_state_cases_combined.csv
+          git add direct_scrapers/ data/tables/us_state_cases_combined.csv data/tables/us_county_cases_combined.csv
           if git diff --cached --quiet; then
-            echo "No changes in direct_scrapers/ or the combined table to commit."
+            echo "No changes in direct_scrapers/ or the combined tables to commit."
             exit 0
           fi
           DATA_CHANGED_COUNT="$(git diff --cached --name-only -- 'direct_scrapers/data/*/standard/*.csv.gz' 'direct_scrapers/data/bundle_measles/dist/*' | wc -l | tr -d ' ')"
