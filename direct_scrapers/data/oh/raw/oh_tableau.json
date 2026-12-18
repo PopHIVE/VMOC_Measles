@@ -1,7 +1,7 @@
 {
-  "source_update_date": "2026-12-08",
+  "source_update_date": "2026-12-15",
   "ytd": {
-    "window": "1/1/2026 - 2026-12-08",
+    "window": "1/1/2026 - 2026-12-15",
     "worksheets": {
       "zone_17": [
         {
@@ -18,7 +18,7 @@
         },
         {
           "County (group)": "Wayne",
-          "AGG(Case Count)": "67",
+          "AGG(Case Count)": "87",
           "Latitude (generated)": "40.826",
           "Longitude (generated)": "-81.887"
         },
@@ -42,7 +42,7 @@
         },
         {
           "County (group)": "Trumbull",
-          "AGG(Case Count)": "21",
+          "AGG(Case Count)": "22",
           "Latitude (generated)": "41.320",
           "Longitude (generated)": "-80.760"
         },
@@ -51,6 +51,12 @@
           "AGG(Case Count)": "1",
           "Latitude (generated)": "40.812",
           "Longitude (generated)": "-81.368"
+        },
+        {
+          "County (group)": "Richland",
+          "AGG(Case Count)": "1",
+          "Latitude (generated)": "40.774",
+          "Longitude (generated)": "-82.552"
         },
         {
           "County (group)": "Putnam",
@@ -83,6 +89,12 @@
           "Longitude (generated)": "-83.208"
         },
         {
+          "County (group)": "Noble",
+          "AGG(Case Count)": "1",
+          "Latitude (generated)": "39.764",
+          "Longitude (generated)": "-81.507"
+        },
+        {
           "County (group)": "Morrow",
           "AGG(Case Count)": "13",
           "Latitude (generated)": "40.535",
@@ -102,7 +114,7 @@
         },
         {
           "County (group)": "Mercer",
-          "AGG(Case Count)": "12",
+          "AGG(Case Count)": "16",
           "Latitude (generated)": "40.542",
           "Longitude (generated)": "-84.629"
         },
@@ -114,7 +126,7 @@
         },
         {
           "County (group)": "Medina",
-          "AGG(Case Count)": "54",
+          "AGG(Case Count)": "74",
           "Latitude (generated)": "41.132",
           "Longitude (generated)": "-81.928"
         },
@@ -123,6 +135,12 @@
           "AGG(Case Count)": "2",
           "Latitude (generated)": "41.019",
           "Longitude (generated)": "-80.759"
+        },
+        {
+          "County (group)": "Logan",
+          "AGG(Case Count)": "1",
+          "Latitude (generated)": "40.386",
+          "Longitude (generated)": "-83.769"
         },
         {
           "County (group)": "Knox",
@@ -138,7 +156,7 @@
         },
         {
           "County (group)": "Holmes",
-          "AGG(Case Count)": "16",
+          "AGG(Case Count)": "18",
           "Latitude (generated)": "40.560",
           "Longitude (generated)": "-81.923"
         },
@@ -149,6 +167,12 @@
           "Longitude (generated)": "-81.105"
         },
         {
+          "County (group)": "Hardin",
+          "AGG(Case Count)": "1",
+          "Latitude (generated)": "40.658",
+          "Longitude (generated)": "-83.650"
+        },
+        {
           "County (group)": "Hancock",
           "AGG(Case Count)": "1",
           "Latitude (generated)": "41.000",
@@ -156,13 +180,13 @@
         },
         {
           "County (group)": "Geauga",
-          "AGG(Case Count)": "77",
+          "AGG(Case Count)": "78",
           "Latitude (generated)": "41.529",
           "Longitude (generated)": "-81.197"
         },
         {
           "County (group)": "Gallia",
-          "AGG(Case Count)": "38",
+          "AGG(Case Count)": "39",
           "Latitude (generated)": "38.809",
           "Longitude (generated)": "-82.389"
         },
@@ -192,7 +216,7 @@
         },
         {
           "County (group)": "Ashtabula",
-          "AGG(Case Count)": "66",
+          "AGG(Case Count)": "78",
           "Latitude (generated)": "41.734",
           "Longitude (generated)": "-80.762"
         },
@@ -209,24 +233,9 @@
           "Longitude (generated)": "-84.139"
         }
       ],
-      "zone_184": [
-        {
-          "blank": " "
-        }
-      ],
       "zone_216": [
         {
-          "AGG(Case Count)": "495"
-        }
-      ],
-      "zone_36": [
-        {
-          "Icons": "Image"
-        }
-      ],
-      "zone_37": [
-        {
-          "1=1": "True"
+          "AGG(Case Count)": "560"
         }
       ],
       "zone_84": [
@@ -240,7 +249,7 @@
         },
         {
           "County (group)": "Wayne",
-          "AGG(Case Count)": "67"
+          "AGG(Case Count)": "87"
         },
         {
           "County (group)": "Vinton",
@@ -256,10 +265,14 @@
         },
         {
           "County (group)": "Trumbull",
-          "AGG(Case Count)": "21"
+          "AGG(Case Count)": "22"
         },
         {
           "County (group)": "Stark",
+          "AGG(Case Count)": "1"
+        },
+        {
+          "County (group)": "Richland",
           "AGG(Case Count)": "1"
         },
         {
@@ -283,6 +296,10 @@
           "AGG(Case Count)": "1"
         },
         {
+          "County (group)": "Noble",
+          "AGG(Case Count)": "1"
+        },
+        {
           "County (group)": "Morrow",
           "AGG(Case Count)": "13"
         },
@@ -296,7 +313,7 @@
         },
         {
           "County (group)": "Mercer",
-          "AGG(Case Count)": "12"
+          "AGG(Case Count)": "16"
         },
         {
           "County (group)": "Meigs",
@@ -304,11 +321,15 @@
         },
         {
           "County (group)": "Medina",
-          "AGG(Case Count)": "54"
+          "AGG(Case Count)": "74"
         },
         {
           "County (group)": "Mahoning",
           "AGG(Case Count)": "2"
+        },
+        {
+          "County (group)": "Logan",
+          "AGG(Case Count)": "1"
         },
         {
           "County (group)": "Knox",
@@ -320,11 +341,15 @@
         },
         {
           "County (group)": "Holmes",
-          "AGG(Case Count)": "16"
+          "AGG(Case Count)": "18"
         },
         {
           "County (group)": "Harrison",
           "AGG(Case Count)": "18"
+        },
+        {
+          "County (group)": "Hardin",
+          "AGG(Case Count)": "1"
         },
         {
           "County (group)": "Hancock",
@@ -332,11 +357,11 @@
         },
         {
           "County (group)": "Geauga",
-          "AGG(Case Count)": "77"
+          "AGG(Case Count)": "78"
         },
         {
           "County (group)": "Gallia",
-          "AGG(Case Count)": "38"
+          "AGG(Case Count)": "39"
         },
         {
           "County (group)": "Franklin",
@@ -356,7 +381,7 @@
         },
         {
           "County (group)": "Ashtabula",
-          "AGG(Case Count)": "66"
+          "AGG(Case Count)": "78"
         },
         {
           "County (group)": "Ashland",
@@ -365,11 +390,6 @@
         {
           "County (group)": "Allen",
           "AGG(Case Count)": "1"
-        }
-      ],
-      "zone_9": [
-        {
-          "Icons": "Image"
         }
       ]
     }
@@ -427,9 +447,24 @@
           "Longitude (generated)": "-84.139"
         }
       ],
+      "zone_184": [
+        {
+          "blank": " "
+        }
+      ],
       "zone_216": [
         {
           "AGG(Case Count)": "45"
+        }
+      ],
+      "zone_36": [
+        {
+          "Icons": "Image"
+        }
+      ],
+      "zone_37": [
+        {
+          "1=1": "True"
         }
       ],
       "zone_84": [
@@ -464,6 +499,11 @@
         {
           "County (group)": "Allen",
           "AGG(Case Count)": "1"
+        }
+      ],
+      "zone_9": [
+        {
+          "Icons": "Image"
         }
       ]
     }

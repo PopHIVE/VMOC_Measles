@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 111,
-      "encoding": "windows-1252",
-      "md5": "1509905f8518686aaf4b374f4d3acbd9",
+      "bytes": 151,
+      "encoding": "windows-1250",
+      "md5": "b8ae553a5e55c17fc206c1190783cc4e",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
@@ -43,38 +43,39 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.221858",
-      "last_modified": "2026-12-16 18:28:52.221858",
+      "created": "2026-12-18 14:30:02.500409",
+      "last_modified": "2026-12-18 14:30:02.500409",
       "vintage": {},
-      "row_count": 3,
+      "row_count": 6,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 2,
+            "duplicates": 5,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "06": 3
+              "06": 6
             }
           },
           {
             "name": "time",
-            "duplicates": 2,
+            "duplicates": 4,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
+              "2026-10-05": 3,
               "2026-12-07": 3
             }
           },
           {
             "name": "age",
-            "duplicates": 0,
+            "duplicates": 2,
             "info": {
               "id": "age",
               "short_name": "Age Group",
@@ -91,18 +92,19 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "20+ years": 1,
-              "5-19 years": 1,
+              "20+ years": 2,
+              "5-19 years": 2,
+              "Under 5 years": 1,
               "Under 5 years": 1
             }
           },
           {
             "name": "value",
-            "duplicates": 1,
+            "duplicates": 4,
             "info": {
               "id": "value",
               "short_name": "Measles Cases",
@@ -120,17 +122,17 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "integer",
             "missing": 0,
             "mean": 20,
-            "sd": 6.928203,
+            "sd": 6.196773,
             "min": 16,
             "max": 28
           },
           {
             "name": "source_update_date",
-            "duplicates": 2,
+            "duplicates": 4,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
@@ -147,21 +149,48 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
+              "2026-10-05": 3,
               "2026-12-07": 3
+            }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 4,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "california_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 3,
+            "table": {
+              "2026-12-18": 3
             }
           }
         ]
       },
-      "sha512": "a28bdb136cf39668fdcee7bafb546151782cf837887360847439bcbab568430de8967e3e920162b14d9d119d814818ea9b2531f854eb901266b2b6704234315e"
+      "sha512": "5e59c655b6fcdcca97ddc4f5a904515566aff0e02eba1a1a44022049733b3aa850d7d22c2461e133a1855c89f83f0219091b642f8efccccd3c2f1b4b28f4ea04"
     },
     {
-      "bytes": 76,
+      "bytes": 107,
       "encoding": "windows-1252",
-      "md5": "e0dcfdf65dab43df93befc407feba5ec",
+      "md5": "3bf96ec63ab35554e29efdf8f02d715e",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -193,32 +222,33 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.222597",
-      "last_modified": "2026-12-16 18:28:52.222597",
+      "created": "2026-12-18 14:30:02.494863",
+      "last_modified": "2026-12-18 14:30:02.494863",
       "vintage": {},
-      "row_count": 1,
+      "row_count": 2,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 0,
+            "duplicates": 1,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
-              "06": 1
+              "06": 2
             }
           },
           {
             "name": "time",
             "duplicates": 0,
             "info": [],
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
+              "2026-10-05": 1,
               "2026-12-07": 1
             }
           },
@@ -242,12 +272,12 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "integer",
             "missing": 0,
-            "mean": 60,
-            "sd": "NA",
-            "min": 60,
+            "mean": 59.5,
+            "sd": 0.707107,
+            "min": 59,
             "max": 60
           },
           {
@@ -269,16 +299,43 @@
                 }
               ]
             },
-            "time_range": [0, 0],
+            "time_range": [0, 1],
             "type": "string",
             "missing": 0,
             "table": {
+              "2026-10-05": 1,
               "2026-12-07": 1
+            }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 0,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "california_measles"
+                }
+              ]
+            },
+            "time_range": [0, 0],
+            "type": "string",
+            "missing": 1,
+            "table": {
+              "2026-12-18": 1
             }
           }
         ]
       },
-      "sha512": "a4c835787ce0f9fae6399ec5b1d8dd5eb491ab85b1c4d61361fc0e0bdde695c1dfae43a2ac3b90dfb863ec9e96c51d2f2dbc5100dc85878ec06797de9cf9f3ad"
+      "sha512": "c255407b52440be87d3312118f0120a5f2a43b734999773e8c5a32e61b2723dc66d2c67d1a41b22372ab9be02337ff751b54bcd310b9bb1fef90ec2eba57e3ef"
     }
   ],
   "measure_info": {
@@ -381,10 +438,70 @@
   },
   "change_report": {
     "data_age.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-10-05",
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "Under 5 years",
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-10-05",
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     },
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-10-05",
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-10-05",
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     }
   }
 }
