@@ -219,6 +219,19 @@ if (!identical(process$raw_state, raw_state)) {
   m_headline <- str_match(txt, "(?i)As\\s+of\\s+(?:12PM\\s+on\\s+)?([A-Za-z]+\\s+\\d{1,2},\\s+202\\d)[^.]{0,60}?(\\d+)\\s+confirmed\\s+measles\\s+cases")
   src_date <- if (!is.na(m_headline[1, 2])) format(mdy(m_headline[1, 2]), "%Y-%m-%d") else extract_meta_or_hdr_date(doc, txt, lm_hdr)
   if (is.na(src_date)) src_date <- posting_date_fallback()
+  # CDPH sometimes dates a revised count earlier than the count it replaces
+  # (Dec 18, 2026: 60 "as of December 7" became 59 "as of October 5"). Saved
+  # under that date, the revision would sort before the newer row and never be
+  # the latest value. Date it by this run instead, as for a page with no
+  # posting date (source_update_date is left blank).
+  if (!posting_date_missing && file.exists("standard/data_state.csv.gz")) {
+    old_st <- vroom::vroom("standard/data_state.csv.gz", show_col_types = FALSE, col_types = vroom::cols(.default = "c"))
+    old_t <- old_st$time[!grepl("-12-31$", old_st$time) & substr(old_st$time, 1, 4) == substr(src_date, 1, 4)]
+    if (length(old_t) > 0 && src_date < max(old_t)) {
+      message(sprintf("CA page date %s is earlier than the newest saved date %s; dating this snapshot by the run.", src_date, max(old_t)))
+      src_date <- posting_date_fallback()
+    }
+  }
   tot_val <- if (!is.na(m_headline[1, 3])) as.numeric(m_headline[1, 3]) else NA_real_
 
   tables <- html_table(doc, fill = TRUE)
@@ -226,7 +239,7 @@ if (!identical(process$raw_state, raw_state)) {
 
   for (tb in tables) {
     if (ncol(tb) < 2 || nrow(tb) == 0) next
-    c1 <- gsub("[\u200b\ufeff]", "", as.character(tb[[1]]))
+    c1 <- gsub("\u00a0", " ", gsub("[\u200b\ufeff]", "", as.character(tb[[1]])))
     c2 <- gsub("[\u200b\ufeff]", "", as.character(tb[[2]]))
     h1 <- tolower(str_trim(gsub("[\u200b\ufeff]", "", names(tb)[1])))
 
