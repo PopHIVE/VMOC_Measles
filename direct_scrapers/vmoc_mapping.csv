@@ -49,7 +49,7 @@ mi,county,ytd_confirmed,cases_YYYY,yes,
 mi,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
 mn,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 mn,county,ytd_confirmed,cases_YYYY,yes,
-mo,state,ytd_confirmed,cases_YYYY_confirmed,yes,
+mo,state,ytd_confirmed,cases_YYYY_confirmed,yes,"State page used (decided 2026-12-18): the page (Dec 17) and its county table say 58; VMoC's Dec 18 spreadsheet has 59."
 mo,county,ytd_confirmed,cases_YYYY,yes,
 mt,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 mt,county,ytd_confirmed,cases_YYYY,yes,
@@ -102,7 +102,7 @@ vt,county,ytd_confirmed,cases_YYYY,yes,
 wa,state,ytd_confirmed,cases_YYYY_confirmed,yes,
 wa,county,ytd_confirmed,cases_YYYY,yes,
 wa,age,ytd_confirmed,,no,Age bins differ by jurisdiction; harmonize to 0-4 / 5-17 / 18+ before appending.
-wi,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-16: the dashboard total includes probable cases (2625 = 2614 confirmed + 11 probable on Dec 15); the scraper now saves the confirmed count from the weekly chart, which splits each week by confirmed / probable. Dec 8 snapshot dropped (split unknown)."
+wi,state,ytd_confirmed,cases_YYYY_confirmed,yes,"Fixed 2026-12-16: the dashboard total includes probable cases (2625 = 2614 confirmed + 11 probable on Dec 15); the scraper now saves the confirmed count from the weekly chart, which splits each week by confirmed / probable. Dec 8 snapshot dropped (split unknown). Fixed 2026-12-18: the weekly chart moved to its own dashboard tab ('Measles by Week'); Dec 18 = 2714 confirmed + 11 probable = 2725."
 wi,county,ytd_confirmed_plus_probable,,mapped,Includes probable cases.
 wv,state,no_numeric_value,,no,Homepage URL with no case count; value is NA. Needs a new source.
 wy,state,ytd_confirmed,cases_YYYY_confirmed,yes,"State page is accurate; keep the scraper values (decided 2026-12-16). 2026 = 31 on 12/14 (Weston 29) vs VMoC 6: VMoC lagging. The drop from 36 (12/12) is the state reclassifying 4 Teton County cases as out-of-state residents."

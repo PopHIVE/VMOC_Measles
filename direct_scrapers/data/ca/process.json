@@ -20,12 +20,12 @@
     "data/ca/standard/data_state.csv.gz": []
   },
   "standalone": false,
-  "raw_state": {
-    "hash": "08342881c58906f6ac5fd2cc83031850"
-  },
   "standard_state": {
     "./data/ca/measure_info.json": "e950622fb1dc61490f88c25de19e44ff",
     "./data/ca/standard/data_age.csv.gz": "b8ae553a5e55c17fc206c1190783cc4e",
     "./data/ca/standard/data_state.csv.gz": "3bf96ec63ab35554e29efdf8f02d715e"
+  },
+  "raw_state": {
+    "hash": "08342881c58906f6ac5fd2cc83031850"
   }
 }

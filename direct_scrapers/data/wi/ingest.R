@@ -110,7 +110,9 @@ load_county_lookup <- function(state_fips) {
     mutate(county_clean = clean_county_key(geography_name))
 }
 
-fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL) {
+# `sheet` is the dashboard tab's display name ("County YTD"); a wrong name
+# silently opens the default tab
+fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL, sheet = view) {
   own_cj <- is.null(cj)
   if (own_cj) {
     cj <- tempfile(fileext = ".cookies")
@@ -134,7 +136,7 @@ fetch_tableau_bootstrap <- function(host, site, wb, view, cj = NULL) {
     httr2::req_method("POST") %>%
     httr2::req_user_agent(ua_str) %>%
     httr2::req_cookie_preserve(cj) %>%
-    httr2::req_body_form(sheet_id = view) %>%
+    httr2::req_body_form(sheet_id = sheet) %>%
     httr2::req_timeout(90)
 
   if (!is.null(gsh) && !is.na(gsh) && nzchar(gsh)) {
@@ -283,8 +285,14 @@ parse_any_date <- function(x) {
 }
 
 
-boot <- fetch_tableau_bootstrap("https://bi.wisconsin.gov", "/t/DHS", "Measles_updated", "CountyYTD")
+boot <- fetch_tableau_bootstrap("https://bi.wisconsin.gov", "/t/DHS", "Measles_updated", "CountyYTD", sheet = "County YTD")
 ws <- extract_tableau_worksheets(parse_tableau_chunks(boot$raw))
+# Since Dec 18, 2026 the weekly confirmed / probable chart ("Week") is on its
+# own dashboard tab, "Measles by Week", no longer on "County YTD"
+if (is.null(ws[["Week"]])) {
+  boot_wk <- fetch_tableau_bootstrap("https://bi.wisconsin.gov", "/t/DHS", "Measles_updated", "MeaslesbyWeek", sheet = "Measles by Week")
+  ws[["Week"]] <- extract_tableau_worksheets(parse_tableau_chunks(boot_wk$raw))[["Week"]]
+}
 
 f_raw <- "raw/wi_tableau.json"
 jsonlite::write_json(list(worksheets = ws), f_raw, auto_unbox = TRUE, pretty = TRUE)
