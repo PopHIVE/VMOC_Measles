@@ -28,10 +28,7 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": [
-      "a053ced7d1cb29f5e8cbdf58038642f4",
-      "b6f142692ea5a0aa7f16338a648f3a9e"
-    ]
+    "hash": ["a053ced7d1cb29f5e8cbdf58038642f4", "b6f142692ea5a0aa7f16338a648f3a9e"]
   },
   "standard_state": {
     "./data/il/measure_info.json": "8b289e97e5ec1ca77d26394c04f26239",

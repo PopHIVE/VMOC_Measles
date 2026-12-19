@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 82,
+      "bytes": 106,
       "encoding": "windows-1252",
-      "md5": "41e97c3a09a174bf9a2d1ea60a7ca0d5",
+      "md5": "ee0a6438d9e3d7da4aa4a5119791b059",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -47,39 +47,40 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.239689",
-      "last_modified": "2026-12-16 18:28:52.239689",
+      "created": "2026-12-19 13:42:14.786972",
+      "last_modified": "2026-12-19 13:42:14.786972",
       "vintage": {},
-      "row_count": 2,
+      "row_count": 3,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 1,
+            "duplicates": 2,
             "info": [],
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
-              "41": 2
+              "41": 3
             }
           },
           {
             "name": "time",
             "duplicates": 0,
             "info": [],
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-02": 1,
-              "2026-12-09": 1
+              "2026-12-09": 1,
+              "2026-12-18": 1
             }
           },
           {
             "name": "value",
-            "duplicates": 1,
+            "duplicates": 2,
             "info": {
               "id": "value",
               "short_name": "Measles Cases",
@@ -97,7 +98,7 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "integer",
             "missing": 0,
             "mean": 60,
@@ -124,17 +125,44 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-02": 1,
-              "2026-12-09": 1
+              "2026-12-09": 1,
+              "2026-12-18": 1
+            }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 1,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "oregon_measles"
+                }
+              ]
+            },
+            "time_range": [2, 2],
+            "type": "string",
+            "missing": 2,
+            "table": {
+              "2026-12-19": 1
             }
           }
         ]
       },
-      "sha512": "5c1110efd7b4c063adaf47fd46ef2181eb8f6f3fdbd7c93d3c49b927df06d261409f7bdbd8367d57fae9b3c44379ccc7637b5910d79f4a24d6b4cf220889e5a1"
+      "sha512": "22a7c2e911560f686124d579253f633aa0581e6ed6f207a9f61ddfca6a4dcf647d6bc0277928bb2dd972c8f0885edd9e40d988bcc18c273d7a47ec0b28b47d05"
     }
   ],
   "measure_info": {
@@ -219,7 +247,34 @@
   },
   "change_report": {
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-18",
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-18",
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     }
   }
 }

@@ -110,8 +110,8 @@ flowchart LR
     end
     subgraph ia["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ia" target="_blank" rel="noreferrer">ia</a></strong>`"]
         direction LR
-        n23["`data_age.csv.gz`"]:::pass
-        n24["`data_state.csv.gz`"]:::pass
+        n23["`data_age.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n24["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph id["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/id" target="_blank" rel="noreferrer">id</a></strong>`"]
         direction LR
@@ -195,7 +195,7 @@ flowchart LR
     end
     subgraph ne["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ne" target="_blank" rel="noreferrer">ne</a></strong>`"]
         direction LR
-        n60["`data_state.csv.gz`"]:::pass
+        n60["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph nj["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nj" target="_blank" rel="noreferrer">nj</a></strong>`"]
         direction LR
@@ -220,9 +220,9 @@ flowchart LR
     end
     subgraph nyc["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nyc" target="_blank" rel="noreferrer">nyc</a></strong>`"]
         direction LR
-        n70["`data_age.csv.gz`"]:::pass
-        n71["`data_county.csv.gz`"]:::pass
-        n72["`data_state.csv.gz`"]:::pass
+        n70["`data_age.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n71["`data_county.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n72["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph oh["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/oh" target="_blank" rel="noreferrer">oh</a></strong>`"]
         direction LR
@@ -293,8 +293,8 @@ flowchart LR
     end
     subgraph wi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wi" target="_blank" rel="noreferrer">wi</a></strong>`"]
         direction LR
-        n104["`data_county.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
-        n105["`data_state.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: Failed to perform HTTP request.`"]:::fail
+        n104["`data_county.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.`"]:::fail
+        n105["`data_state.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.`"]:::fail
     end
     subgraph wv["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wv" target="_blank" rel="noreferrer">wv</a></strong>`"]
         direction LR

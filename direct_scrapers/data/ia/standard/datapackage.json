@@ -9,26 +9,30 @@
   },
   "resources": [
     {
-      "bytes": 146,
+      "bytes": 168,
       "encoding": "windows-1252",
-      "md5": "e956434f2f419ffd8d4087c7f477f0ca",
+      "md5": "41817336e9dc1b63ad522eef4a701247",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
       "versions": {
         "hash": [
+          "bbed3bbb7e58ba9df9f22759c35ce8fb60133f4d",
           "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Wed Dec 16 18:36:39 2026 +0000",
           "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): daily dcf source update (2026-12-16, 86 data file(s) updated); not updated: ky",
           "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
@@ -43,39 +47,40 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:33:01.123543",
-      "last_modified": "2026-12-16 18:33:01.123543",
+      "created": "2026-12-19 13:41:22.721009",
+      "last_modified": "2026-12-19 13:41:22.721009",
       "vintage": {},
-      "row_count": 6,
+      "row_count": 9,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 5,
+            "duplicates": 8,
             "info": [],
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
-              "19": 6
+              "19": 9
             }
           },
           {
             "name": "time",
-            "duplicates": 4,
+            "duplicates": 6,
             "info": [],
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
               "2025-12-31": 3,
-              "2026-12-10": 3
+              "2026-12-10": 3,
+              "2026-12-18": 3
             }
           },
           {
             "name": "age",
-            "duplicates": 3,
+            "duplicates": 6,
             "info": {
               "id": "age",
               "short_name": "Age Group",
@@ -92,18 +97,18 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
-              "20+ years": 2,
-              "5-19 years": 2,
-              "Under 5 years": 2
+              "20+ years": 3,
+              "5-19 years": 3,
+              "Under 5 years": 3
             }
           },
           {
             "name": "value",
-            "duplicates": 1,
+            "duplicates": 3,
             "info": {
               "id": "value",
               "short_name": "Measles Cases",
@@ -121,17 +126,17 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "integer",
             "missing": 0,
-            "mean": 16.333333,
-            "sd": 17.511901,
+            "mean": 20.888889,
+            "sd": 17.186073,
             "min": 2,
             "max": 46
           },
           {
             "name": "source_update_date",
-            "duplicates": 5,
+            "duplicates": 7,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
@@ -148,16 +153,17 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-10": 6
+              "2026-12-10": 3,
+              "2026-12-18": 6
             }
           },
           {
             "name": "retrieved_date",
-            "duplicates": 5,
+            "duplicates": 7,
             "info": {
               "id": "retrieved_date",
               "short_name": "Date First Retrieved",
@@ -174,35 +180,42 @@
                 }
               ]
             },
-            "time_range": [-1, -1],
-            "type": "unknown",
-            "missing": 6
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 3,
+            "table": {
+              "2026-12-19": 6
+            }
           }
         ]
       },
-      "sha512": "a317afaa9eccbf6736d5156f4324271cd75a3caeb2781fd5b514e4b1b6340648b3b608bab58ccd50d68f5551c9f182a6d97fbb8ad8125cad8e07d3ef245325ab"
+      "sha512": "a03c0913fe4dc06f708268dc5e40df0223cd5c2c7d4dd46ea4d7fba8d352cfd55ec7bca98beb22ac0bad78b2e4abba70a760eee81e4bebf78c3e42703e8f6692"
     },
     {
-      "bytes": 99,
+      "bytes": 111,
       "encoding": "windows-1252",
-      "md5": "aee7987934b4f7e147cb964bd7feee59",
+      "md5": "c8e160d238e94c23ff5a6a2cdbee3b5a",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
         "hash": [
+          "bbed3bbb7e58ba9df9f22759c35ce8fb60133f4d",
           "b3eb8b1f5e2b4f667a791ff51309bc3db48a82bd",
           "dcecc7dd6d90bf3d08f34e274920d81a82dfbcfd"
         ],
         "author": [
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Wed Dec 16 18:36:39 2026 +0000",
           "Sat Dec 12 20:34:31 2026 +0000",
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): daily dcf source update (2026-12-16, 86 data file(s) updated); not updated: ky",
           "chore(direct-scrapers): weekly dcf source update (2026-12-12, 96 data file(s) updated); not updated: ky",
           "feat(direct-scrapers): add 48 dcf jurisdiction scrapers, bundle dist, county comparisons, and weekly Sat 3am workflow"
         ]
@@ -217,34 +230,35 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:33:01.119617",
-      "last_modified": "2026-12-16 18:33:01.119617",
+      "created": "2026-12-19 13:41:22.717913",
+      "last_modified": "2026-12-19 13:41:22.717913",
       "vintage": {},
-      "row_count": 2,
+      "row_count": 3,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 1,
+            "duplicates": 2,
             "info": [],
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
-              "19": 2
+              "19": 3
             }
           },
           {
             "name": "time",
             "duplicates": 0,
             "info": [],
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
               "2025-12-31": 1,
-              "2026-12-10": 1
+              "2026-12-10": 1,
+              "2026-12-18": 1
             }
           },
           {
@@ -267,13 +281,13 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "integer",
             "missing": 0,
-            "mean": 49,
-            "sd": 56.568542,
+            "mean": 62.666667,
+            "sd": 46.479386,
             "min": 9,
-            "max": 89
+            "max": 90
           },
           {
             "name": "source_update_date",
@@ -294,11 +308,12 @@
                 }
               ]
             },
-            "time_range": [0, 1],
+            "time_range": [0, 2],
             "type": "string",
             "missing": 0,
             "table": {
-              "2026-12-10": 2
+              "2026-12-10": 1,
+              "2026-12-18": 2
             }
           },
           {
@@ -320,13 +335,16 @@
                 }
               ]
             },
-            "time_range": [-1, -1],
-            "type": "unknown",
-            "missing": 2
+            "time_range": [0, 2],
+            "type": "string",
+            "missing": 1,
+            "table": {
+              "2026-12-19": 2
+            }
           }
         ]
       },
-      "sha512": "0f453790b0a1a6dfadfd9c26d36c56f8c71e0ba96a240f7eaadc7d5862bd494c25566a6f68c7323a66b74b79f77fe0f9f894bb041bb965b9db951bbc3159d69b"
+      "sha512": "fc76dda0ef547278b89dff5ffa87d2944b1262b3607e6bef4dc3aa5bcf0b091e396d5c0b2fa5db24cc0b2f5ce3e30199e559196255c2dded7eb1d8c5a7399827"
     }
   ],
   "measure_info": {
@@ -440,7 +458,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-18",
           "dropped_levels": []
         },
         "age": {
@@ -456,11 +474,13 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-18",
           "dropped_levels": []
         },
         "retrieved_date": {
-          "status": "added"
+          "status": "present",
+          "same_type": false,
+          "added_levels": "2026-12-19"
         }
       }
     },
@@ -476,7 +496,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-18",
           "dropped_levels": []
         },
         "value": {
@@ -486,11 +506,13 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": [],
+          "added_levels": "2026-12-18",
           "dropped_levels": []
         },
         "retrieved_date": {
-          "status": "added"
+          "status": "present",
+          "same_type": false,
+          "added_levels": "2026-12-19"
         }
       }
     }
