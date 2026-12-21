@@ -1545,5 +1545,22 @@
     "file_size_bytes": 4406324,
     "sha256": "2f04680daa1ee108d0900d4074a017ca5780a141ebe5dbc3a7b4fe24fcfc83e7",
     "archive_method": "native_pdf_download"
+  },
+  {
+    "report_id": "2026-12-20_speakerdeck_3b240409b32e",
+    "report_date": "2026-12-20",
+    "published_utc": "2026-12-21 00:00:00 UTC",
+    "source_platform": "speakerdeck",
+    "source_id": "3b240409b32e48049dc0d9763ed22721",
+    "title": "YSPH_VMOC_Measles_Americas_20_DEC_2026_.pdf",
+    "source_url": "https://speakerdeck.com/ysph_vmoc/ysph-vmoc-measles-americas-20-dec-2026",
+    "collection_url": "https://speakerdeck.com/ysph_vmoc/collections/yale-school-of-public-health-virtual-medical-operations-center-briefs",
+    "direct_asset_url": "https://files.speakerdeck.com/presentations/3b240409b32e48049dc0d9763ed22721/YSPH_VMOC_Measles_Americas_20_DEC_2026_.pdf",
+    "slide_count": 31,
+    "pdf_filename": "2026-12-20_speakerdeck_3b240409b32e_vmoc-measles-americas.pdf",
+    "transcript_filename": "",
+    "file_size_bytes": 2774249,
+    "sha256": "1f564faee210cc0c3d778f0fef5eeacb010b1ce9988400f4a4681045d7e6a412",
+    "archive_method": "native_pdf_download"
   }
 ]

@@ -587,3 +587,11 @@ report_date,report_id,country,admin1,reference_period,metric_category,stratum,co
 2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
 2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
 2026-12-13,2026-12-13_speakerdeck_b0579ba697ff,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,96.0,5
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,Guatemala,National,2026,case_vaccination_status,No data,,0.1,29
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,Guatemala,National,2026,case_vaccination_status,Not eligible,,3.4,29
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,Guatemala,National,2026,case_vaccination_status,Unknown,,24.9,29
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,Guatemala,National,2026,case_vaccination_status,Unvaccinated,,67.8,29
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,Guatemala,National,2026,case_vaccination_status,Vaccinated,,3.8,29
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
+2026-12-20,2026-12-20_speakerdeck_3b240409b32e,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,97.0,5
