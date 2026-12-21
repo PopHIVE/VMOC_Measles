@@ -1,14 +1,14 @@
 {
-  "source_update_date": "2026-12-18",
+  "source_update_date": "2026-12-21",
   "worksheets": {
     "# Confirmed cases": [
       {
-        "SUM(#Confirmed cases)": "319"
+        "SUM(#Confirmed cases)": "325"
       }
     ],
     "# Hospitalizations": [
       {
-        "SUM(Hospitalization_Yes (copy))": "47"
+        "SUM(Hospitalization_Yes (copy))": "51"
       }
     ],
     "# deaths": [
@@ -20,7 +20,7 @@
       {
         "blank": "",
         "Case Rpt Mmwr Yr (copy)": "2026",
-        "SUM(#Confirmed cases)": "319"
+        "SUM(#Confirmed cases)": "325"
       },
       {
         "blank": "",
@@ -101,7 +101,7 @@
     "Confirmed cases by Age (2)": [
       {
         "Measure Names": ">=18",
-        "Measure Values": "148"
+        "Measure Values": "152"
       },
       {
         "Measure Names": "<5 years _t (copy)",
@@ -109,7 +109,7 @@
       },
       {
         "Measure Names": "<5 years _t",
-        "Measure Values": "51"
+        "Measure Values": "53"
       }
     ],
     "Confirmed cases by Age (3)": [
@@ -140,7 +140,7 @@
       {
         "blank": "",
         "JURISDICTION_NM": "Bath County",
-        "AGG(Confirmed)": "44"
+        "AGG(Confirmed)": "47"
       },
       {
         "blank": "",
@@ -155,7 +155,7 @@
       {
         "blank": "",
         "JURISDICTION_NM": "Christian County",
-        "AGG(Confirmed)": "87"
+        "AGG(Confirmed)": "90"
       },
       {
         "blank": "",
@@ -1162,7 +1162,7 @@
         "Latitude (generated)": "38.6152",
         "Longitude (generated)": "36.910",
         "County.": "Christian County",
-        "AGG(# Cases_f)": "87",
+        "AGG(# Cases_f)": "90",
         "AGG(Case category (copy))": "6+ Cases"
       },
       {
@@ -1186,7 +1186,7 @@
         "Latitude (generated)": "37.7743",
         "Longitude (generated)": "38.148",
         "County.": "Bath County",
-        "AGG(# Cases_f)": "44",
+        "AGG(# Cases_f)": "47",
         "AGG(Case category (copy))": "6+ Cases"
       },
       {
@@ -1208,11 +1208,11 @@
     ],
     "Epi Curve": [
       {
-        "CNTD(INV_LOCAL_ID)": "12",
+        "CNTD(INV_LOCAL_ID)": "14",
         "MONTH(MMWR WY)": "Dec"
       },
       {
-        "CNTD(INV_LOCAL_ID)": "91",
+        "CNTD(INV_LOCAL_ID)": "95",
         "MONTH(MMWR WY)": "Nov"
       },
       {
@@ -1247,7 +1247,7 @@
       },
       {
         "Measure Names": "Unknown/unvaccinated",
-        "Measure Values": "317"
+        "Measure Values": "323"
       }
     ],
     "today": [

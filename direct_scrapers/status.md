@@ -195,11 +195,11 @@ flowchart LR
     end
     subgraph ne["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ne" target="_blank" rel="noreferrer">ne</a></strong>`"]
         direction LR
-        n60["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n60["`data_state.csv.gz`"]:::pass
     end
     subgraph nj["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nj" target="_blank" rel="noreferrer">nj</a></strong>`"]
         direction LR
-        n61["`data_state.csv.gz`"]:::pass
+        n61["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph nm["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nm" target="_blank" rel="noreferrer">nm</a></strong>`"]
         direction LR

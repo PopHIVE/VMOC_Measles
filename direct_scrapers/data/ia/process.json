@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-20 13:53:18",
+      "last_run": "2026-12-21 17:21:39",
       "frequency": 0,
-      "run_time": 0.596,
+      "run_time": 0.43,
       "last_status": {
         "log": [],
         "success": true
@@ -26,8 +26,8 @@
   "standalone": false,
   "raw_state": {
     "hash": [
-      "6e3f0059fe2294c44b2200f3b6532866",
-      "5db3af2203acd0ef27b4e2fb13ef210d"
+      "02e40ea4be495ae0b22b60c567f1942e",
+      "679a7df55d0f4eedc968012f0f8b7655"
     ]
   },
   "standard_state": {

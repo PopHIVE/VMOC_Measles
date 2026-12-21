@@ -5,25 +5,27 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-20 13:53:38",
+      "last_run": "2026-12-21 17:22:00",
       "frequency": 0,
-      "run_time": 0.145,
+      "run_time": 0.428,
       "last_status": {
         "log": [],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-11 12:30:12",
+  "checked": "2026-12-21 17:22:00",
   "check_results": {
-    "data/nj/standard/data_state.csv.gz": []
+    "data/nj/standard/data_state.csv.gz": {
+      "measures": "type_changed: retrieved_date"
+    }
   },
   "standalone": false,
   "raw_state": {
-    "hash": "82b18e67afd610cc8289ed79c56f6bdd"
+    "hash": "073fc5047ed3682fc3ca3f5d736e1b3b"
   },
   "standard_state": {
     "./data/nj/measure_info.json": "21b1ecd2f425c1549d8c5861884bf25b",
-    "./data/nj/standard/data_state.csv.gz": "040341730edd2d9974a2e5a8c559a4c2"
+    "./data/nj/standard/data_state.csv.gz": "c818db56f5c7cb3630067e96b4d9308f"
   }
 }
