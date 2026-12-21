@@ -11,7 +11,7 @@ This repository pulls together several key measles resources
 
 (3) An additional script combines the recent scraper data with the historical VMOC data
  
-(4) Vetted table of guidance information is drawn from a Google doc, which is updated regularly and scraped via 09_fetch_dose0_guidance.py. The url for the doc is saved as a Github secret
+(4) Vetted table of dose-0 guidance information is drawn from a Google doc and scraped daily. This now lives in the PopHIVE/measles_resources repository (scripts/fetch_dose0_guidance.py, workflow fetch_dose0_guidance.yml; the doc ID is a GitHub secret there).
 
 ## Repository Structure
 
