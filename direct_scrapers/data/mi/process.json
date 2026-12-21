@@ -5,16 +5,16 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-20 13:53:33",
+      "last_run": "2026-12-21 17:21:55",
       "frequency": 0,
-      "run_time": 2.634,
+      "run_time": 1.998,
       "last_status": {
         "log": [],
         "success": true
       }
     }
   ],
-  "checked": "2026-12-20 13:54:38",
+  "checked": "2026-12-21 17:23:02",
   "check_results": {
     "data/mi/standard/data_age.csv.gz": {
       "measures": ["levels_changed: source_update_date", "levels_changed: retrieved_date"]
@@ -25,7 +25,7 @@
   "standalone": false,
   "raw_state": {
     "hash": [
-      "5ac41e56e4bc621ad2e291a7b5b4d8f8",
+      "84257333fd3bbb22c86ee94809e5b075",
       "816920b8d215a5d7cf492424c1653d12"
     ]
   },
