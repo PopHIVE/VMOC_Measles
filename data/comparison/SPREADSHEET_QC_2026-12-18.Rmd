@@ -1,0 +1,188 @@
+---
+title: "State totals: direct scrapers vs VMoC's Dec 18 numbers (4:00 PM)"
+date: "`r format(Sys.Date(), '%B %d, %Y')`"
+output:
+  html_document:
+    toc: false
+params:
+  repo: "../.."
+knit: (function(input, ...) { out <- file.path(Sys.getenv("USERPROFILE", Sys.getenv("HOME")), "Desktop", "PopHIVE", "VMOC Measles reports"); rmarkdown::render(input, output_dir = if (dir.exists(out)) out else dirname(input), envir = globalenv()) })
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 9, fig.height = 5, dpi = 110)
+options(knitr.kable.NA = "—")
+```
+
+```{r load}
+library(dplyr); library(tidyr); library(vroom); library(knitr); library(readxl); library(ggplot2)
+
+rd <- function(p) vroom::vroom(file.path(params$repo, p), col_types = vroom::cols(.default = "c"), show_col_types = FALSE)
+num <- function(v) suppressWarnings(as.numeric(gsub(",", "", v)))
+st_ab <- c(setNames(state.abb, toupper(state.name)), "NEW YORK CITY" = "NYC", "DISTRICT OF COLUMBIA" = "DC", "D.C." = "DC")
+st_nm <- c(setNames(state.name, state.abb), NYC = "New York City", DC = "District of Columbia")
+clean_vmoc <- function(x) {
+  names(x) <- c("state", "new", "c2526", "c26", "p26", "c25", "p25")
+  x %>% mutate(state = trimws(toupper(state)), abbr = st_ab[state], across(c(new, c2526, c26, p26, c25), num)) %>%
+    filter(!is.na(abbr))
+}
+
+# 4:00 PM: VMoC's slide "MEASLES CASES - AS OF 18 DEC 2026 (4 PM)". Its table was copied
+# from the .pptx (saved next to it) into a csv, column for column.
+VMOC_4PM <- "data/comparison/inputs/state_totals_2026-12-18_1600.csv"
+xl <- clean_vmoc(rd(VMOC_4PM)[, 1:7])
+# 3:00 PM: the spreadsheet "Measles Count 18 - 1500 hrs - DEC 2026" (no header row)
+xl3 <- clean_vmoc(read_excel(file.path(params$repo, "data/comparison/inputs/state_totals_2026-12-18_1500.xlsx"),
+                             col_names = FALSE, col_types = "text", .name_repair = "minimal")[, 1:7])
+
+cb <- rd("data/tables/us_state_cases_combined.csv")
+scs <- cb %>% filter(source == "direct_scraper") %>%
+  mutate(c25 = as.numeric(cases_2025_confirmed), c26 = as.numeric(cases_2026_confirmed), d = as.Date(as_of_date))
+s25 <- scs %>% filter(!is.na(c25)) %>% group_by(abbr = state_abbr) %>% slice_max(d, n = 1, with_ties = FALSE) %>% ungroup() %>% select(abbr, s25 = c25, s25_date = d)
+s26 <- scs %>% filter(!is.na(c26)) %>% group_by(abbr = state_abbr) %>% slice_max(d, n = 1, with_ties = FALSE) %>% ungroup() %>% select(abbr, s26 = c26, s26_date = d)
+brief_date <- max(cb$report_date[cb$source == "vmoc_brief"])
+vb <- cb %>% filter(source == "vmoc_brief", report_date == brief_date) %>%
+  transmute(abbr = state_abbr, b25 = as.numeric(cases_2025_confirmed), b26 = as.numeric(cases_2026_confirmed))
+
+mp_state <- rd("direct_scrapers/vmoc_mapping.csv") %>% filter(dataset == "state")
+deferred <- toupper(mp_state$source[mp_state$definition == "vmoc_year_split"])
+raw_years <- function(a) {
+  d <- vroom::vroom(file.path(params$repo, "direct_scrapers", "data", tolower(a), "standard", "data_state.csv.gz"),
+                    col_types = vroom::cols(.default = "c"), show_col_types = FALSE) %>%
+    filter(!is.na(value), value != "NA") %>% arrange(source_update_date, time)
+  y25 <- d %>% filter(time == "2025-12-31") %>% tail(1)
+  y26 <- d %>% filter(substr(time, 1, 4) == "2026") %>% tail(1)
+  tibble(abbr = a, r25 = as.numeric(y25$value[1]), r26 = as.numeric(y26$value[1]),
+         r_date = as.Date(max(c(y25$source_update_date, y26$source_update_date))))
+}
+raw_def <- bind_rows(lapply(deferred, raw_years))
+
+# Each difference checked by hand against the source's own page on Dec 18, 2026
+# (about 3:30 PM ET; Wisconsin again at about 5:55 PM)
+LIVE <- c(PA = 1978, IN = 492, IA = 90, WI = 2714, CA = 59, MO = 58)
+TIMING <- c("PA", "IN", "IA")
+ACCEPTED <- c("KY", "TX")    # 2025 differences accepted on Dec 16
+WHY <- c(
+  PA = "Timing. The dashboard updated on Dec 18 (after the 9:30 AM scraper run) and now shows 1,978 year to date, as VMoC has.",
+  IN = "Timing. The state page now reads \"As of Dec. 18, there are 492 known measles cases in Indiana this year\"; the morning run still saw Dec 17's 482.",
+  IA = "Timing. The page now reads \"Measles Case Counts: Updated 12/18/2026\" with 90 cases in 2026; the morning run still saw the Dec 10 update (89).",
+  WI = "Fixed Dec 18; one case apart. The dashboard (updated Dec 18, checked again at 5:55 PM) splits its 2,725 cases into 2,714 confirmed + 11 probable in its weekly chart, which moved to a separate \"Measles by Week\" tab on Dec 18 and stopped the scraper that morning. The scraper now reads that tab and saves 2,714. VMoC's 4 PM table has 2,715 confirmed + 10 probable: the same 2,725 in all, with one case counted as confirmed rather than probable. (At 3 PM VMoC had 2,725 confirmed + 11 probable.)",
+  CA = "Fixed Dec 18. The state lowered its count: the page went from \"As of 12PM on December 7, 2026, there have been 60 confirmed measles cases\" to \"As of 12PM on October 5, 2026, there have been 59\". The scraper had saved the 59 under Oct 5, behind the Dec 7 value of 60. It now dates a value by the day it saw it when the page's date goes backwards, so the table shows 59 as of Dec 18, as VMoC has.",
+  KY = "2025 only: the dashboard's 2025 count is 13 (accepted on Dec 16). 2026 matches (319).",
+  TX = "2025 only: Texas's 2025 report counts 803 cases in Texas residents (accepted on Dec 16).",
+  AZ = "VMoC's year split used (decided Dec 16).", NE = "VMoC's year split used (decided Dec 16).", SD = "VMoC's year split used (decided Dec 16).")
+
+STATUS_ORDER <- c("Matches", "Scraper fixed today; now matches", "Year counts differ; VMoC's counts used",
+                  "Scraper fixed today; one case apart (confirmed vs probable)",
+                  "Timing: the source posted after the scraper ran",
+                  "Minor 2025 difference, accepted Dec 16", "Differs", "No scraper value in the combined table")
+xc <- xl %>% select(abbr, x25 = c25, x26 = c26, x2526 = c2526, xp26 = p26, new) %>%
+  left_join(s25, by = "abbr") %>% left_join(s26, by = "abbr") %>% left_join(vb, by = "abbr") %>%
+  left_join(raw_def, by = "abbr") %>%
+  mutate(s25 = coalesce(s25, r25), s26 = coalesce(s26, r26),
+         s25_date = if_else(is.na(s25_date) & !is.na(r25), r_date, s25_date),
+         s26_date = if_else(is.na(s26_date) & !is.na(r26), r_date, s26_date),
+         d25 = s25 - x25, d26 = s26 - x26,
+         status = case_when(
+           abbr %in% deferred ~ "Year counts differ; VMoC's counts used",
+           is.na(s25) & is.na(s26) ~ "No scraper value in the combined table",
+           abbr == "CA" & coalesce(d26, 0) == 0 ~ "Scraper fixed today; now matches",
+           coalesce(d25, 0) == 0 & coalesce(d26, 0) == 0 ~ "Matches",
+           abbr == "WI" & abs(d26) <= 1 ~ "Scraper fixed today; one case apart (confirmed vs probable)",
+           abbr %in% TIMING ~ "Timing: the source posted after the scraper ran",
+           abbr %in% ACCEPTED & coalesce(d26, 0) == 0 ~ "Minor 2025 difference, accepted Dec 16",
+           TRUE ~ "Differs"),
+         live = LIVE[abbr],
+         posted = pmax(s25_date, s26_date, na.rm = TRUE),
+         name = st_nm[abbr])
+
+# What changed between VMoC's 3 PM spreadsheet and its 4 PM table
+chg <- xl3 %>% select(abbr, c26_3 = c26, p26_3 = p26, c25_3 = c25, new_3 = new) %>%
+  full_join(xl %>% select(abbr, c26_4 = c26, p26_4 = p26, c25_4 = c25, new_4 = new), by = "abbr") %>%
+  filter(!(coalesce(c26_3, -1) == coalesce(c26_4, -1) & coalesce(p26_3, -1) == coalesce(p26_4, -1) &
+             coalesce(c25_3, -1) == coalesce(c25_4, -1))) %>%
+  left_join(s26, by = "abbr") %>% mutate(name = st_nm[abbr])
+```
+
+# Summary
+
+VMoC's 4:00 PM table ("Measles cases – as of 18 Dec 2026 (4 PM)", one slide) was compared with the newest value from each state's scraper in the combined state table. It replaces the 3:00 PM spreadsheet checked earlier today; only `r nrow(chg)` states changed between the two (below). The scrapers last ran at 9:30 AM ET on Dec 18. California and Wisconsin were re-run after their fixes this afternoon, and Pennsylvania, Indiana and Iowa, whose sources posted after the morning run, were re-run at about 6 PM and now match. Each state that did not match was checked by hand against its source's page.
+
+```{r summary}
+xc %>% count(status) %>% mutate(status = factor(status, STATUS_ORDER)) %>% arrange(status) %>%
+  mutate(States = sapply(as.character(status), function(s) paste(sort(xc$abbr[xc$status == s]), collapse = ", "))) %>%
+  kable(col.names = c("Scraper vs VMoC (4 PM)", "Jurisdictions", "Which"))
+```
+
+**Changed between VMoC's 3 PM and 4 PM numbers:**
+
+```{r changes}
+chg %>% transmute(State = name, `Confirmed 2026, 3 PM` = c26_3, `Confirmed 2026, 4 PM` = c26_4,
+                  `Probable 2026, 3 PM` = p26_3, `Probable 2026, 4 PM` = p26_4, `Scraper 2026` = s26) %>% kable()
+```
+
+* **Missouri** now matches: VMoC's 4 PM table has the state page's 58 (it had 59 at 3 PM).
+* **Wisconsin** is one case apart: VMoC moved from 2,725 confirmed + 11 probable (3 PM) to 2,715 + 10 (4 PM). The dashboard still shows 2,714 + 11 at 5:55 PM. The total, 2,725, is the same in both; they differ on whether one case is confirmed or probable.
+
+**Fixes made today (Dec 18):**
+
+1. **California: fixed.** The state lowered its count from 60 ("as of December 7") to 59, and dated the new count "as of 12PM on October 5" (possibly a typo). The scraper dates each value by the page's "as of" date, so the 59 had been saved *before* the 60 and the table kept showing 60. **Fix:** when the page's date is earlier than the newest one already saved, the scraper now dates the value by the day it saw it. The table shows **59 as of Dec 18**, as VMoC has. (The page also stopped using a non-breaking space in "Under 5 years", which would have saved a duplicate age row; the scraper now reads both spellings the same way.)
+2. **Wisconsin: fixed.** On Dec 18 the dashboard moved its weekly chart, which splits each week's cases into confirmed and probable, to a separate "Measles by Week" tab, and the morning run stopped rather than save the mixed total. The scraper now reads that tab: **2,714 confirmed + 11 probable = 2,725**, the dashboard's total. The table shows 2,714 as of Dec 18. (Wisconsin's county counts include probable cases, as before; they add up to 2,725.)
+3. **Missouri: state page used (58)**, decided Dec 18; VMoC's 4 PM table now agrees.
+
+4. **Pennsylvania, Indiana and Iowa: re-run.** Their sources posted Dec 18 updates after the 9:30 AM run (Pennsylvania 1,978, Indiana 492, Iowa 90). The scrapers were re-run at about 6 PM and now match VMoC.
+
+**Resolved since Dec 16:** Wyoming now matches (VMoC adopted the state page's 48), and Kentucky's 2026 count matches (319) now that the scraper runs again.
+
+**Also noticed:**
+
+* **Michigan's latest scraper value is dated Dec 19**, a day after these numbers. That is the dashboard's own "Case Date", the end of the reporting week (Dec 5, 12 and 19 are all Saturdays), not an error. The value (79) matches.
+
+```{r brief-check, results = "asis"}
+chk <- xc %>% filter(!is.na(new), new != 0)
+ok <- with(chk, sum(b26 + new == x26, na.rm = TRUE))
+sums_ok <- with(xc, sum(x25 + x26 == x2526, na.rm = TRUE))
+cat(sprintf("* **VMoC's table adds up.** Its 2026 column is the %s brief plus its new cases for %d of the %d states with new cases, and confirmed 2025 + confirmed 2026 equals its 2025–26 total for %d of %d jurisdictions.\n",
+            format(as.Date(brief_date), "%b %d"), ok, nrow(chk), sums_ok, nrow(xc)))
+```
+
+# Every state that does not match
+
+"Scraper" is the newest value in the combined table. "Source page now" is what the source showed when checked by hand on Dec 18 (about 3:30 PM ET; Wisconsin at about 5:55 PM). A dash means the year matches or was not checked.
+
+```{r differs}
+xc %>% filter(!status %in% c("Matches", "No scraper value in the combined table")) %>%
+  transmute(State = name, Result = status,
+            `Scraper 2025` = s25, `VMoC 2025` = x25,
+            `Scraper 2026` = s26, `Scraper 2026 date` = s26_date, `VMoC 2026 (4 PM)` = x26,
+            `Source page now (2026)` = live, Explanation = coalesce(WHY[abbr], "")) %>%
+  arrange(factor(Result, STATUS_ORDER), State) %>% kable()
+```
+
+```{r gap-plot, fig.height = 4}
+gp <- xc %>% filter(!is.na(live)) %>%
+  select(name, Scraper = s26, `VMoC (4 PM)` = x26, `Source page now` = live) %>%
+  pivot_longer(-name, names_to = "What", values_to = "Cases") %>%
+  group_by(name) %>% mutate(rel = Cases - Cases[What == "VMoC (4 PM)"]) %>% ungroup()
+ggplot(gp, aes(rel, reorder(name, abs(rel)), colour = What, shape = What)) +
+  geom_vline(xintercept = 0, colour = "#c2c2c2") +
+  geom_point(size = 3.2, alpha = .9, position = position_dodge(width = .4)) +
+  scale_colour_manual(values = c(Scraper = "#257de0", `VMoC (4 PM)` = "#f47230", `Source page now` = "#00b894"), name = NULL) +
+  scale_shape_manual(values = c(Scraper = 16, `VMoC (4 PM)` = 17, `Source page now` = 15), name = NULL) +
+  labs(x = "2026 confirmed cases, minus VMoC's 4 PM value", y = NULL,
+       title = "2026 counts checked by hand, relative to VMoC's 4 PM table",
+       caption = "Points at 0 agree with VMoC. Pennsylvania, Indiana and Iowa posted after the morning scraper run; re-run at about 6 PM, they match.") +
+  theme_minimal(base_size = 12) + theme(panel.grid.minor = element_blank(), legend.position = "top",
+                                        plot.title.position = "plot", plot.caption = element_text(colour = "#666666", hjust = 0))
+```
+
+# Every state
+
+```{r all}
+xc %>% transmute(State = name, Result = status, `Scraper 2025` = s25, `VMoC 2025` = x25,
+                 `Scraper 2026` = s26, `VMoC 2026 (4 PM)` = x26, `VMoC new cases` = new,
+                 `Source last posted` = posted) %>%
+  arrange(State) %>% kable()
+```
+
+For Arizona, Nebraska and South Dakota the scraper values are shown for reference only: the combined table uses VMoC's counts for them (decided Dec 16). States with no scraper value have a scraper whose source gives no usable count, or no scraper; see the Dec 16 report for each one's reason.
