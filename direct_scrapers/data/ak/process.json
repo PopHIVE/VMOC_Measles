@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-21 17:21:28",
+      "last_run": "2026-12-21 20:13:59",
       "frequency": 0,
-      "run_time": 1.381,
+      "run_time": 1.791,
       "last_status": {
         "log": ["", "Attaching package: ‘dplyr’", "", "The following objects are masked from ‘package:stats’:", "", "    filter, lag", "", "The following objects are masked from ‘package:base’:", "", "    intersect, setdiff, setequal, union", "", "", "Attaching package: ‘lubridate’", "", "The following objects are masked from ‘package:base’:", "", "    date, intersect, setdiff, union", ""],
         "success": true
@@ -22,7 +22,7 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "139505716669d0e9608e68c491b376a3"
+    "hash": "31947a7ac538c6644a898adb4ff0aef8"
   },
   "standard_state": {
     "./data/ak/measure_info.json": "1d6bc1d1fa4c64d4bfc3f4cefa91c706",

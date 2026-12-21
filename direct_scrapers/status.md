@@ -293,8 +293,8 @@ flowchart LR
     end
     subgraph wi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wi" target="_blank" rel="noreferrer">wi</a></strong>`"]
         direction LR
-        n104["`data_county.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.`"]:::fail
-        n105["`data_state.csv.gz<br /><br />Script Failed:<br />Not updated: ingest.R failed: WI dashboard has no weekly confirmed/probable chart; cannot separate confirmed cases from the total.`"]:::fail
+        n104["`data_county.csv.gz`"]:::pass
+        n105["`data_state.csv.gz`"]:::pass
     end
     subgraph wv["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/wv" target="_blank" rel="noreferrer">wv</a></strong>`"]
         direction LR
