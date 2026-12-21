@@ -25,7 +25,7 @@
   },
   "standard_state": {
     "./data/ca/measure_info.json": "e950622fb1dc61490f88c25de19e44ff",
-    "./data/ca/standard/data_age.csv.gz": "c4ac82b257869ddb6a57268e7f5b55d1",
-    "./data/ca/standard/data_state.csv.gz": "1977e132e693435a3d607da3931f093c"
+    "./data/ca/standard/data_age.csv.gz": "de19deea5e64d6ab804bc8216b4000f1",
+    "./data/ca/standard/data_state.csv.gz": "fbed74b0c51e6c6880cccf8f9ef06388"
   }
 }
