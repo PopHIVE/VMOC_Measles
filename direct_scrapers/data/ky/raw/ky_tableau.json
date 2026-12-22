@@ -1,5 +1,5 @@
 {
-  "source_update_date": "2026-12-21",
+  "source_update_date": "2026-12-22",
   "worksheets": {
     "# Confirmed cases": [
       {
@@ -8,7 +8,7 @@
     ],
     "# Hospitalizations": [
       {
-        "SUM(Hospitalization_Yes (copy))": "51"
+        "SUM(Hospitalization_Yes (copy))": "52"
       }
     ],
     "# deaths": [

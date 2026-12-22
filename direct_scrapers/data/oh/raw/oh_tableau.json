@@ -233,24 +233,9 @@
           "Longitude (generated)": "-84.139"
         }
       ],
-      "zone_184": [
-        {
-          "blank": " "
-        }
-      ],
       "zone_216": [
         {
           "AGG(Case Count)": "560"
-        }
-      ],
-      "zone_36": [
-        {
-          "Icons": "Image"
-        }
-      ],
-      "zone_37": [
-        {
-          "1=1": "True"
         }
       ],
       "zone_84": [
@@ -406,11 +391,6 @@
           "County (group)": "Allen",
           "AGG(Case Count)": "1"
         }
-      ],
-      "zone_9": [
-        {
-          "Icons": "Image"
-        }
       ]
     }
   },
@@ -467,24 +447,9 @@
           "Longitude (generated)": "-84.139"
         }
       ],
-      "zone_184": [
-        {
-          "blank": " "
-        }
-      ],
       "zone_216": [
         {
           "AGG(Case Count)": "45"
-        }
-      ],
-      "zone_36": [
-        {
-          "Icons": "Image"
-        }
-      ],
-      "zone_37": [
-        {
-          "1=1": "True"
         }
       ],
       "zone_84": [
@@ -519,11 +484,6 @@
         {
           "County (group)": "Allen",
           "AGG(Case Count)": "1"
-        }
-      ],
-      "zone_9": [
-        {
-          "Icons": "Image"
         }
       ]
     }

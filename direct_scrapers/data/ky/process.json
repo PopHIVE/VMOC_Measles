@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-21 17:21:51",
+      "last_run": "2026-12-22 15:33:20",
       "frequency": 0,
-      "run_time": 2.585,
+      "run_time": 2.423,
       "last_status": {
         "log": [],
         "success": true
@@ -22,12 +22,12 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "f9be27789b0670df9093d5ce9a06a1f2"
+    "hash": "6432fc2969c8c5efb5c7a0bc0ac02508"
   },
   "standard_state": {
     "./data/ky/measure_info.json": "76d2ad803406eefded4c9dc9e7c44444",
-    "./data/ky/standard/data_age.csv.gz": "d10c81c9858026e85c80143175d99322",
-    "./data/ky/standard/data_county.csv.gz": "439cd6dccfa2127e99eb8203eccf2e11",
-    "./data/ky/standard/data_state.csv.gz": "9e26bdab56b7b8a9b2c014ccf825b015"
+    "./data/ky/standard/data_age.csv.gz": "b667b496d8ef3c1e199ea56f33a2f846",
+    "./data/ky/standard/data_county.csv.gz": "9533e5af73e7e3cbd4ec9ec37e5ac19a",
+    "./data/ky/standard/data_state.csv.gz": "c22210c848dc1b6ebdd3160181358b8f"
   }
 }
