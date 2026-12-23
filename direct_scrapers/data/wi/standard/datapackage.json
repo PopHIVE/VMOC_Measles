@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 948,
+      "bytes": 1260,
       "encoding": "windows-1252",
-      "md5": "a5892cf61ba5576f9314ed77c248371c",
+      "md5": "f42a00213337de9bb3fae6723894569e",
       "format": "csv",
       "name": "data_county.csv",
       "filename": "data_county.csv.gz",
@@ -51,111 +51,112 @@
       "id_length": 5,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-21 20:12:30.393862",
-      "last_modified": "2026-12-21 20:12:30.393862",
+      "created": "2026-12-23 15:29:26.016534",
+      "last_modified": "2026-12-23 15:29:26.016534",
       "vintage": {},
-      "row_count": 216,
+      "row_count": 288,
       "entity_count": 72,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 144,
+            "duplicates": 216,
             "info": [],
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "string",
             "missing": 0,
             "table": {
-              "55001": 3,
-              "55003": 3,
-              "55005": 3,
-              "55007": 3,
-              "55009": 3,
-              "55011": 3,
-              "55013": 3,
-              "55015": 3,
-              "55017": 3,
-              "55019": 3,
-              "55021": 3,
-              "55023": 3,
-              "55025": 3,
-              "55027": 3,
-              "55029": 3,
-              "55031": 3,
-              "55033": 3,
-              "55035": 3,
-              "55037": 3,
-              "55039": 3,
-              "55041": 3,
-              "55043": 3,
-              "55045": 3,
-              "55047": 3,
-              "55049": 3,
-              "55051": 3,
-              "55053": 3,
-              "55055": 3,
-              "55057": 3,
-              "55059": 3,
-              "55061": 3,
-              "55063": 3,
-              "55065": 3,
-              "55067": 3,
-              "55069": 3,
-              "55071": 3,
-              "55073": 3,
-              "55075": 3,
-              "55077": 3,
-              "55078": 3,
-              "55079": 3,
-              "55081": 3,
-              "55083": 3,
-              "55085": 3,
-              "55087": 3,
-              "55089": 3,
-              "55091": 3,
-              "55093": 3,
-              "55095": 3,
-              "55097": 3,
-              "55099": 3,
-              "55101": 3,
-              "55103": 3,
-              "55105": 3,
-              "55107": 3,
-              "55109": 3,
-              "55111": 3,
-              "55113": 3,
-              "55115": 3,
-              "55117": 3,
-              "55119": 3,
-              "55121": 3,
-              "55123": 3,
-              "55125": 3,
-              "55127": 3,
-              "55129": 3,
-              "55131": 3,
-              "55133": 3,
-              "55135": 3,
-              "55137": 3,
-              "55139": 3,
-              "55141": 3
+              "55001": 4,
+              "55003": 4,
+              "55005": 4,
+              "55007": 4,
+              "55009": 4,
+              "55011": 4,
+              "55013": 4,
+              "55015": 4,
+              "55017": 4,
+              "55019": 4,
+              "55021": 4,
+              "55023": 4,
+              "55025": 4,
+              "55027": 4,
+              "55029": 4,
+              "55031": 4,
+              "55033": 4,
+              "55035": 4,
+              "55037": 4,
+              "55039": 4,
+              "55041": 4,
+              "55043": 4,
+              "55045": 4,
+              "55047": 4,
+              "55049": 4,
+              "55051": 4,
+              "55053": 4,
+              "55055": 4,
+              "55057": 4,
+              "55059": 4,
+              "55061": 4,
+              "55063": 4,
+              "55065": 4,
+              "55067": 4,
+              "55069": 4,
+              "55071": 4,
+              "55073": 4,
+              "55075": 4,
+              "55077": 4,
+              "55078": 4,
+              "55079": 4,
+              "55081": 4,
+              "55083": 4,
+              "55085": 4,
+              "55087": 4,
+              "55089": 4,
+              "55091": 4,
+              "55093": 4,
+              "55095": 4,
+              "55097": 4,
+              "55099": 4,
+              "55101": 4,
+              "55103": 4,
+              "55105": 4,
+              "55107": 4,
+              "55109": 4,
+              "55111": 4,
+              "55113": 4,
+              "55115": 4,
+              "55117": 4,
+              "55119": 4,
+              "55121": 4,
+              "55123": 4,
+              "55125": 4,
+              "55127": 4,
+              "55129": 4,
+              "55131": 4,
+              "55133": 4,
+              "55135": 4,
+              "55137": 4,
+              "55139": 4,
+              "55141": 4
             }
           },
           {
             "name": "time",
-            "duplicates": 213,
+            "duplicates": 284,
             "info": [],
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-08": 72,
               "2026-12-11": 72,
-              "2026-12-18": 72
+              "2026-12-18": 72,
+              "2026-12-22": 72
             }
           },
           {
             "name": "value",
-            "duplicates": 158,
+            "duplicates": 220,
             "info": {
               "id": "value",
               "short_name": "Measles Cases",
@@ -173,17 +174,17 @@
                 }
               ]
             },
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "integer",
             "missing": 0,
-            "mean": 31.393519,
-            "sd": 82.530264,
+            "mean": 33.600694,
+            "sd": 88.063429,
             "min": 0,
             "max": 503
           },
           {
             "name": "source_update_date",
-            "duplicates": 213,
+            "duplicates": 284,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
@@ -200,18 +201,19 @@
                 }
               ]
             },
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-08": 72,
               "2026-12-11": 72,
-              "2026-12-18": 72
+              "2026-12-18": 72,
+              "2026-12-22": 72
             }
           },
           {
             "name": "retrieved_date",
-            "duplicates": 214,
+            "duplicates": 285,
             "info": {
               "id": "retrieved_date",
               "short_name": "Date First Retrieved",
@@ -228,21 +230,22 @@
                 }
               ]
             },
-            "time_range": [2, 2],
+            "time_range": [2, 3],
             "type": "string",
             "missing": 144,
             "table": {
-              "2026-12-18": 72
+              "2026-12-18": 72,
+              "2026-12-23": 72
             }
           }
         ]
       },
-      "sha512": "f1f985c973bed94b2776217a70a563834227a3e001c0d20fd51c157f63499226684167d5d518b18baca3acb9cd5bfb5c1bf8e9f1bf00d5bc8335246ef31772ba"
+      "sha512": "f8a8361d1e5511796b83fdd1e521ecf69941414d503e2d9b88806172716f4c15e6d7bbc2aff277aa39b9db9d6333b1d2bba104be0ad45f25c2ff7a36d9b2f7af"
     },
     {
-      "bytes": 114,
-      "encoding": "windows-1253",
-      "md5": "c57ad3287dd75eaee5a4987d39ff917a",
+      "bytes": 122,
+      "encoding": "windows-1252",
+      "md5": "4305d432d55923d6d2e04478b23d897c",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -290,35 +293,36 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-21 20:12:30.394036",
-      "last_modified": "2026-12-21 20:12:30.394036",
+      "created": "2026-12-23 15:29:25.989857",
+      "last_modified": "2026-12-23 15:29:25.989857",
       "vintage": {},
-      "row_count": 3,
+      "row_count": 4,
       "entity_count": 1,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 2,
+            "duplicates": 3,
             "info": [],
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "string",
             "missing": 0,
             "table": {
-              "55": 3
+              "55": 4
             }
           },
           {
             "name": "time",
             "duplicates": 0,
             "info": [],
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-11": 1,
               "2026-12-15": 1,
-              "2026-12-18": 1
+              "2026-12-18": 1,
+              "2026-12-22": 1
             }
           },
           {
@@ -341,13 +345,13 @@
                 }
               ]
             },
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "integer",
             "missing": 0,
-            "mean": 2568.333333,
-            "sd": 173.07898,
+            "mean": 2646.75,
+            "sd": 211.110358,
             "min": 2377,
-            "max": 2714
+            "max": 2882
           },
           {
             "name": "source_update_date",
@@ -368,13 +372,14 @@
                 }
               ]
             },
-            "time_range": [0, 2],
+            "time_range": [0, 3],
             "type": "string",
             "missing": 0,
             "table": {
               "2026-12-11": 1,
               "2026-12-15": 1,
-              "2026-12-18": 1
+              "2026-12-18": 1,
+              "2026-12-22": 1
             }
           },
           {
@@ -396,17 +401,18 @@
                 }
               ]
             },
-            "time_range": [1, 2],
+            "time_range": [1, 3],
             "type": "string",
             "missing": 1,
             "table": {
               "2026-12-16": 1,
-              "2026-12-18": 1
+              "2026-12-18": 1,
+              "2026-12-23": 1
             }
           }
         ]
       },
-      "sha512": "252c729bbe5a9fce1bd03d38afd0d0cc5484afefd74276e633a809a4d77cd84d42576ca26d0f3721fe22fd19b3f5e5880df55c49f6018bc9df30f46f42ecefaf"
+      "sha512": "c64e0499e5acd2270a4c1bd4f668789bc9d45b0382ecb56e2e18e266b351233aff7ed131eda1d6a849efad1b05defc3387933241207a0d166fb018206481e363"
     }
   ],
   "measure_info": {
@@ -503,7 +509,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-18",
+          "added_levels": "2026-12-22",
           "dropped_levels": []
         },
         "value": {
@@ -513,11 +519,14 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-18",
+          "added_levels": "2026-12-22",
           "dropped_levels": []
         },
         "retrieved_date": {
-          "status": "added"
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-23",
+          "dropped_levels": []
         }
       }
     },
@@ -533,7 +542,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-18",
+          "added_levels": "2026-12-22",
           "dropped_levels": []
         },
         "value": {
@@ -543,13 +552,13 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-18",
+          "added_levels": "2026-12-22",
           "dropped_levels": []
         },
         "retrieved_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-18",
+          "added_levels": "2026-12-23",
           "dropped_levels": []
         }
       }

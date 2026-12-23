@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-22 15:33:50",
+      "last_run": "2026-12-23 15:28:25",
       "frequency": 0,
-      "run_time": 1.885,
+      "run_time": 1.514,
       "last_status": {
         "log": [],
         "success": true
@@ -22,14 +22,14 @@
   "standalone": false,
   "raw_state": {
     "hash": [
-      "ece03e3f24f1e8b47cf2bcdd69b1cf1e",
-      "a0a19dd7f8c34ac635289d676889e7ee",
-      "62379c92229bfb41119f1d372d6403ee"
+      "e9a6f21cc681539764a33c391e6912b9",
+      "6e527055ad2e6fd09d87e40dde7ddd43",
+      "46f5f60c87034ca77adc476f513b1877"
     ]
   },
   "standard_state": {
     "./data/ny/measure_info.json": "ca3e6ddc190fa3ea87a65865f294bff6",
-    "./data/ny/standard/data_county.csv.gz": "5978b832da93c461e5ea410ab581f098",
-    "./data/ny/standard/data_state.csv.gz": "5c38718c90de11b4b6c2fb9338596174"
+    "./data/ny/standard/data_county.csv.gz": "4bd12b3dffdb54ecc3c55c008d709662",
+    "./data/ny/standard/data_state.csv.gz": "8c351d0a03b632a688d7b9292f697e7a"
   }
 }

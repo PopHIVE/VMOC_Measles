@@ -5,9 +5,9 @@
     {
       "path": "ingest.R",
       "manual": false,
-      "last_run": "2026-12-22 15:33:49",
+      "last_run": "2026-12-23 15:28:23",
       "frequency": 0,
-      "run_time": 2.183,
+      "run_time": 2.355,
       "last_status": {
         "log": [],
         "success": true
@@ -22,7 +22,7 @@
   },
   "standalone": false,
   "raw_state": {
-    "hash": "78d4771b982dae30d50dd92113dc15e4"
+    "hash": "3d46d797d98c6f7e92b7fe7f5d69aa49"
   },
   "standard_state": {
     "./data/nv/measure_info.json": "63115456c602b5c3921f79300e6cbc3c",

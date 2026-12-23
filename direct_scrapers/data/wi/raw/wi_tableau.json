@@ -8,7 +8,7 @@
     ],
     "Hospitalizations": [
       {
-        "SUM(Hosp Cases)": "71",
+        "SUM(Hosp Cases)": "75",
         "SUM(Percent Hosp)": "2.6",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       }
@@ -18,8 +18,8 @@
         "County": "Monroe",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "449",
-        "SUM(Cases in County_White)": "449",
+        "SUM(CASES (countyrates.sas7bdat))": "462",
+        "SUM(Cases in County_White)": "462",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "43.943",
         "Longitude (generated)": "-90.612",
@@ -51,8 +51,8 @@
         "County": "Jackson",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "213",
-        "SUM(Cases in County_White)": "213",
+        "SUM(CASES (countyrates.sas7bdat))": "336",
+        "SUM(Cases in County_White)": "336",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "44.331",
         "Longitude (generated)": "-90.742",
@@ -84,8 +84,8 @@
         "County": "Grant",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "503",
-        "SUM(Cases in County_White)": "503",
+        "SUM(CASES (countyrates.sas7bdat))": "502",
+        "SUM(Cases in County_White)": "502",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "42.862",
         "Longitude (generated)": "-90.763",
@@ -95,8 +95,8 @@
         "County": "Columbia",
         "Case Count Legend": "100+ reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "134",
-        "SUM(Cases in County_White)": "134",
+        "SUM(CASES (countyrates.sas7bdat))": "133",
+        "SUM(Cases in County_White)": "133",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "43.461",
         "Longitude (generated)": "-89.304",
@@ -117,8 +117,8 @@
         "County": "Vernon",
         "Case Count Legend": "50-99 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "61",
-        "SUM(Cases in County_White)": "61",
+        "SUM(CASES (countyrates.sas7bdat))": "73",
+        "SUM(Cases in County_White)": "73",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "43.577",
         "Longitude (generated)": "-90.771",
@@ -139,8 +139,8 @@
         "County": "Clark",
         "Case Count Legend": "50-99 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "69",
-        "SUM(Cases in County_White)": "69",
+        "SUM(CASES (countyrates.sas7bdat))": "73",
+        "SUM(Cases in County_White)": "73",
         "SUM(Cases in County_Black)": "%null%",
         "Latitude (generated)": "44.732",
         "Longitude (generated)": "-90.619",
@@ -183,9 +183,9 @@
         "County": "Shawano",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "34",
+        "SUM(CASES (countyrates.sas7bdat))": "42",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "34",
+        "SUM(Cases in County_Black)": "42",
         "Latitude (generated)": "44.807",
         "Longitude (generated)": "-88.738",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -227,9 +227,9 @@
         "County": "Marathon",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "19",
+        "SUM(CASES (countyrates.sas7bdat))": "20",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "19",
+        "SUM(Cases in County_Black)": "20",
         "Latitude (generated)": "44.895",
         "Longitude (generated)": "-89.769",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -249,9 +249,9 @@
         "County": "Eau Claire",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "32",
+        "SUM(CASES (countyrates.sas7bdat))": "36",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "32",
+        "SUM(Cases in County_Black)": "36",
         "Latitude (generated)": "44.731",
         "Longitude (generated)": "-91.286",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -271,9 +271,9 @@
         "County": "Barron",
         "Case Count Legend": "10–49 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "38",
+        "SUM(CASES (countyrates.sas7bdat))": "44",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "38",
+        "SUM(Cases in County_Black)": "44",
         "Latitude (generated)": "45.427",
         "Longitude (generated)": "-91.849",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -282,9 +282,9 @@
         "County": "Wood",
         "Case Count Legend": "1–9 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "5",
+        "SUM(CASES (countyrates.sas7bdat))": "6",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "5",
+        "SUM(Cases in County_Black)": "6",
         "Latitude (generated)": "44.469",
         "Longitude (generated)": "-90.021",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -392,9 +392,9 @@
         "County": "Burnett",
         "Case Count Legend": "1–9 reported cases",
         "STATE (countyrates.sas7bdat)": "Wisconsin",
-        "SUM(CASES (countyrates.sas7bdat))": "8",
+        "SUM(CASES (countyrates.sas7bdat))": "9",
         "SUM(Cases in County_White)": "%null%",
-        "SUM(Cases in County_Black)": "8",
+        "SUM(Cases in County_Black)": "9",
         "Latitude (generated)": "45.899",
         "Longitude (generated)": "-92.363",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
@@ -809,443 +809,475 @@
     ],
     "Title": [
       {
-        "Date Updated": "12/18/2026",
+        "Date Updated": "12/22/2026",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       }
     ],
     "Total Cases": [
       {
-        "SUM(CASES (casecount.sas7bdat))": "2725",
+        "SUM(CASES (casecount.sas7bdat))": "2896",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       }
     ],
     "Vax_No": [
       {
-        "SUM(CASES (unvaccinated.sas7bdat))": "2700",
+        "SUM(CASES (unvaccinated.sas7bdat))": "2878",
         "ATTR(YEAR (casecount.sas7bdat))": "2026",
-        "AGG(Percent Deaths)": "0.990825688073395"
+        "AGG(Percent Deaths)": "0.99378453038674"
       }
     ],
     "Week": [
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
+        "RESOLUTION_STATUS": " probable",
+        "SUM(Case Count)": "1",
+        "WEEK(First Of Week)": "12/13",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
+        "RESOLUTION_STATUS": " probable",
+        "SUM(Case Count)": "1",
+        "WEEK(First Of Week)": "11/29",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
+        "RESOLUTION_STATUS": " probable",
+        "SUM(Case Count)": "1",
+        "WEEK(First Of Week)": "11/15",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " probable",
         "SUM(Case Count)": "4",
         "WEEK(First Of Week)": "9/27",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " probable",
         "SUM(Case Count)": "1",
         "WEEK(First Of Week)": "9/13",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " probable",
         "SUM(Case Count)": "6",
         "WEEK(First Of Week)": "8/16",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
-        "SUM(Case Count)": "31",
+        "SUM(Case Count)": "8",
+        "WEEK(First Of Week)": "12/20",
+        "ATTR(YEAR (casecount.sas7bdat))": "2026"
+      },
+      {
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
+        "RESOLUTION_STATUS": " confirmed",
+        "SUM(Case Count)": "99",
         "WEEK(First Of Week)": "12/13",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
-        "SUM(Case Count)": "147",
+        "SUM(Case Count)": "177",
         "WEEK(First Of Week)": "12/06",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
-        "SUM(Case Count)": "507",
+        "SUM(Case Count)": "557",
         "WEEK(First Of Week)": "11/29",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
-        "SUM(Case Count)": "365",
+        "SUM(Case Count)": "368",
         "WEEK(First Of Week)": "11/22",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
-        "SUM(Case Count)": "386",
+        "SUM(Case Count)": "395",
         "WEEK(First Of Week)": "11/15",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "180",
         "WEEK(First Of Week)": "11/08",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "333",
         "WEEK(First Of Week)": "11/01",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "80",
         "WEEK(First Of Week)": "10/25",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "96",
         "WEEK(First Of Week)": "10/18",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "124",
         "WEEK(First Of Week)": "10/11",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "64",
         "WEEK(First Of Week)": "10/04",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "100",
         "WEEK(First Of Week)": "9/27",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "63",
         "WEEK(First Of Week)": "9/20",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "49",
         "WEEK(First Of Week)": "9/13",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "10",
         "WEEK(First Of Week)": "9/06",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "31",
         "WEEK(First Of Week)": "8/30",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "60",
         "WEEK(First Of Week)": "8/23",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "19",
         "WEEK(First Of Week)": "8/16",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "36",
         "WEEK(First Of Week)": "8/09",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "20",
         "WEEK(First Of Week)": "8/02",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "7",
         "WEEK(First Of Week)": "7/26",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "2",
         "WEEK(First Of Week)": "7/12",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "2",
         "WEEK(First Of Week)": "7/05",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "1",
         "WEEK(First Of Week)": "1/25",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": " confirmed",
         "SUM(Case Count)": "1",
         "WEEK(First Of Week)": "1/18",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "7/19",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "6/28",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "6/21",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "6/14",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "6/07",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "5/31",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "5/24",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "5/17",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "5/10",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "5/03",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "4/26",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "4/19",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "4/12",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "4/05",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "3/29",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "3/22",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "3/15",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "3/08",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "3/01",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "2/22",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "2/15",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "2/08",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "2/01",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "1/11",
         "ATTR(YEAR (casecount.sas7bdat))": "2026"
       },
       {
-        "ReferenceBandMin": "11/22/2026",
-        "ReferenceBandMax": "12/20/2026",
+        "ReferenceBandMin": "11/29/2026",
+        "ReferenceBandMax": "12/27/2026",
         "RESOLUTION_STATUS": "%null%",
         "SUM(Case Count)": "0",
         "WEEK(First Of Week)": "1/04",
