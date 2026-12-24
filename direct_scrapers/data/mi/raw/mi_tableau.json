@@ -2,7 +2,7 @@
   "worksheets": {
     "Case count": [
       {
-        "SUM(cases (By!Date))": "79"
+        "SUM(cases (By!Date))": "104"
       }
     ],
     "Case map": [
@@ -15,7 +15,7 @@
         "ATTR(County)": "Wexford",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -26,7 +26,7 @@
         "ATTR(County)": "Wayne",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -37,18 +37,18 @@
         "ATTR(County)": "Washtenaw",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Van Buren",
-        "SUM(County case count)": "2",
+        "SUM(County case count)": "6",
         "Latitude (generated)": "42.246",
         "Longitude (generated)": "-86.064",
         "ATTR(County)": "Van Buren",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -59,18 +59,18 @@
         "ATTR(County)": "Tuscola",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "St. Joseph",
-        "SUM(County case count)": "25",
+        "SUM(County case count)": "38",
         "Latitude (generated)": "41.916",
         "Longitude (generated)": "-85.526",
         "ATTR(County)": "St. Joseph",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -81,7 +81,7 @@
         "ATTR(County)": "St. Clair",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -92,7 +92,7 @@
         "ATTR(County)": "Shiawassee",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -103,7 +103,7 @@
         "ATTR(County)": "Schoolcraft",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -114,7 +114,7 @@
         "ATTR(County)": "Sanilac",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -125,7 +125,7 @@
         "ATTR(County)": "Saginaw",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -136,7 +136,7 @@
         "ATTR(County)": "Roscommon",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -147,7 +147,7 @@
         "ATTR(County)": "Presque Isle",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -158,7 +158,7 @@
         "ATTR(County)": "Ottawa",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -169,7 +169,7 @@
         "ATTR(County)": "Otsego",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -180,7 +180,7 @@
         "ATTR(County)": "Oscoda",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -191,7 +191,7 @@
         "ATTR(County)": "Osceola",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -202,7 +202,7 @@
         "ATTR(County)": "Ontonagon",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -213,7 +213,7 @@
         "ATTR(County)": "Ogemaw",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -224,7 +224,7 @@
         "ATTR(County)": "Oceana",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -235,18 +235,18 @@
         "ATTR(County)": "Oakland",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Newaygo",
-        "SUM(County case count)": "0",
+        "SUM(County case count)": "1",
         "Latitude (generated)": "43.556",
         "Longitude (generated)": "-85.801",
         "ATTR(County)": "Newaygo",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -257,7 +257,7 @@
         "ATTR(County)": "Muskegon",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -268,7 +268,7 @@
         "ATTR(County)": "Montmorency",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -279,7 +279,7 @@
         "ATTR(County)": "Montcalm",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -290,7 +290,7 @@
         "ATTR(County)": "Monroe",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -301,7 +301,7 @@
         "ATTR(County)": "Missaukee",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -312,7 +312,7 @@
         "ATTR(County)": "Midland",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -323,18 +323,18 @@
         "ATTR(County)": "Menominee",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Mecosta",
-        "SUM(County case count)": "6",
+        "SUM(County case count)": "8",
         "Latitude (generated)": "43.641",
         "Longitude (generated)": "-85.324",
         "ATTR(County)": "Mecosta",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -345,7 +345,7 @@
         "ATTR(County)": "Mason",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -356,7 +356,7 @@
         "ATTR(County)": "Marquette",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -367,7 +367,7 @@
         "ATTR(County)": "Manistee",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -378,7 +378,7 @@
         "ATTR(County)": "Macomb",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -389,7 +389,7 @@
         "ATTR(County)": "Mackinac",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -400,7 +400,7 @@
         "ATTR(County)": "Luce",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -411,18 +411,18 @@
         "ATTR(County)": "Livingston",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Lenawee",
-        "SUM(County case count)": "0",
+        "SUM(County case count)": "1",
         "Latitude (generated)": "41.896",
         "Longitude (generated)": "-84.066",
         "ATTR(County)": "Lenawee",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -433,7 +433,7 @@
         "ATTR(County)": "Leelanau",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -444,7 +444,7 @@
         "ATTR(County)": "Lapeer",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -455,7 +455,7 @@
         "ATTR(County)": "Lake",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -466,7 +466,7 @@
         "ATTR(County)": "Keweenaw",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -477,7 +477,7 @@
         "ATTR(County)": "Kent",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -488,7 +488,7 @@
         "ATTR(County)": "Kalkaska",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -499,7 +499,7 @@
         "ATTR(County)": "Kalamazoo",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -510,7 +510,7 @@
         "ATTR(County)": "Jackson",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -521,7 +521,7 @@
         "ATTR(County)": "Isabella",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -532,7 +532,7 @@
         "ATTR(County)": "Iron",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -543,7 +543,7 @@
         "ATTR(County)": "Iosco",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -554,7 +554,7 @@
         "ATTR(County)": "Ionia",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -565,7 +565,7 @@
         "ATTR(County)": "Ingham",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -576,7 +576,7 @@
         "ATTR(County)": "Huron",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -587,7 +587,7 @@
         "ATTR(County)": "Houghton",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -598,7 +598,7 @@
         "ATTR(County)": "Hillsdale",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -609,7 +609,7 @@
         "ATTR(County)": "Gratiot",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -620,7 +620,7 @@
         "ATTR(County)": "Grand Traverse",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -631,7 +631,7 @@
         "ATTR(County)": "Gogebic",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -642,7 +642,7 @@
         "ATTR(County)": "Gladwin",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -653,7 +653,7 @@
         "ATTR(County)": "Genesee",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -664,7 +664,7 @@
         "ATTR(County)": "Emmet",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -675,7 +675,7 @@
         "ATTR(County)": "Eaton",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -686,7 +686,7 @@
         "ATTR(County)": "Dickinson",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -697,7 +697,7 @@
         "ATTR(County)": "Delta",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -708,7 +708,7 @@
         "ATTR(County)": "Crawford",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -719,7 +719,7 @@
         "ATTR(County)": "Clinton",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -730,7 +730,7 @@
         "ATTR(County)": "Clare",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -741,7 +741,7 @@
         "ATTR(County)": "Chippewa",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -752,7 +752,7 @@
         "ATTR(County)": "Cheboygan",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -763,7 +763,7 @@
         "ATTR(County)": "Charlevoix",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -774,29 +774,29 @@
         "ATTR(County)": "Cass",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Calhoun",
-        "SUM(County case count)": "3",
+        "SUM(County case count)": "5",
         "Latitude (generated)": "42.245",
         "Longitude (generated)": "-85.007",
         "ATTR(County)": "Calhoun",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Branch",
-        "SUM(County case count)": "5",
+        "SUM(County case count)": "6",
         "Latitude (generated)": "41.916",
         "Longitude (generated)": "-85.059",
         "ATTR(County)": "Branch",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -807,7 +807,7 @@
         "ATTR(County)": "Berrien",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -818,7 +818,7 @@
         "ATTR(County)": "Benzie",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -829,7 +829,7 @@
         "ATTR(County)": "Bay",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -840,7 +840,7 @@
         "ATTR(County)": "Barry",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -851,7 +851,7 @@
         "ATTR(County)": "Baraga",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -862,18 +862,18 @@
         "ATTR(County)": "Arenac",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
         "County": "Antrim",
-        "SUM(County case count)": "0",
+        "SUM(County case count)": "1",
         "Latitude (generated)": "45.011",
         "Longitude (generated)": "-85.114",
         "ATTR(County)": "Antrim",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -884,7 +884,7 @@
         "ATTR(County)": "Alpena",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -895,7 +895,7 @@
         "ATTR(County)": "Allegan",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -906,7 +906,7 @@
         "ATTR(County)": "Alger",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       },
       {
         "State": "Michigan",
@@ -917,7 +917,7 @@
         "ATTR(County)": "Alcona",
         "AGG(Year title heading)": "2026",
         "Was there a case in the last 30 days?": "Michigan",
-        "AGG(cases by county map)": "79"
+        "AGG(cases by county map)": "104"
       }
     ],
     "Case map__pane2": [
@@ -928,20 +928,20 @@
         "Latitude (generated)": "42.253",
         "Longitude (generated)": "-83.838",
         "ATTR(County)": "Washtenaw",
-        "AGG(Year title heading)": "10/17/26",
+        "AGG(Year title heading)": "10/10/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "7"
       },
       {
         "State": "Yes",
         "County": "Van Buren",
-        "SUM(County case count)": "2",
+        "SUM(County case count)": "6",
         "Latitude (generated)": "42.246",
         "Longitude (generated)": "-86.064",
         "ATTR(County)": "Van Buren",
-        "AGG(Year title heading)": "10/31/26",
+        "AGG(Year title heading)": "11/14/26",
         "Was there a case in the last 30 days?": "Yes",
-        "AGG(cases by county map)": "2"
+        "AGG(cases by county map)": "6"
       },
       {
         "State": "No",
@@ -950,20 +950,20 @@
         "Latitude (generated)": "43.468",
         "Longitude (generated)": "-83.404",
         "ATTR(County)": "Tuscola",
-        "AGG(Year title heading)": "11/7/26",
+        "AGG(Year title heading)": "10/24/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "1"
       },
       {
         "State": "Yes",
         "County": "St. Joseph",
-        "SUM(County case count)": "25",
+        "SUM(County case count)": "38",
         "Latitude (generated)": "41.916",
         "Longitude (generated)": "-85.526",
         "ATTR(County)": "St. Joseph",
-        "AGG(Year title heading)": "10/10/26",
+        "AGG(Year title heading)": "10/3/26",
         "Was there a case in the last 30 days?": "Yes",
-        "AGG(cases by county map)": "25"
+        "AGG(cases by county map)": "38"
       },
       {
         "State": "No",
@@ -972,7 +972,7 @@
         "Latitude (generated)": "43.423",
         "Longitude (generated)": "-82.823",
         "ATTR(County)": "Sanilac",
-        "AGG(Year title heading)": "11/28/26",
+        "AGG(Year title heading)": "11/21/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "3"
       },
@@ -983,7 +983,7 @@
         "Latitude (generated)": "42.988",
         "Longitude (generated)": "-86.006",
         "ATTR(County)": "Ottawa",
-        "AGG(Year title heading)": "12/12/26",
+        "AGG(Year title heading)": "11/7/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "4"
       },
@@ -994,7 +994,7 @@
         "Latitude (generated)": "43.989",
         "Longitude (generated)": "-85.325",
         "ATTR(County)": "Osceola",
-        "AGG(Year title heading)": "11/7/26",
+        "AGG(Year title heading)": "10/24/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "1"
       },
@@ -1008,6 +1008,17 @@
         "AGG(Year title heading)": "%null%",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "%null%"
+      },
+      {
+        "State": "Yes",
+        "County": "Newaygo",
+        "SUM(County case count)": "1",
+        "Latitude (generated)": "43.556",
+        "Longitude (generated)": "-85.801",
+        "ATTR(County)": "Newaygo",
+        "AGG(Year title heading)": "10/24/26",
+        "Was there a case in the last 30 days?": "Yes",
+        "AGG(cases by county map)": "1"
       },
       {
         "State": "No",
@@ -1038,7 +1049,7 @@
         "Latitude (generated)": "41.908",
         "Longitude (generated)": "-83.551",
         "ATTR(County)": "Monroe",
-        "AGG(Year title heading)": "11/7/26",
+        "AGG(Year title heading)": "10/24/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "1"
       },
@@ -1049,20 +1060,20 @@
         "Latitude (generated)": "44.338",
         "Longitude (generated)": "-85.096",
         "ATTR(County)": "Missaukee",
-        "AGG(Year title heading)": "11/7/26",
+        "AGG(Year title heading)": "10/24/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "1"
       },
       {
         "State": "Yes",
         "County": "Mecosta",
-        "SUM(County case count)": "6",
+        "SUM(County case count)": "8",
         "Latitude (generated)": "43.641",
         "Longitude (generated)": "-85.324",
         "ATTR(County)": "Mecosta",
-        "AGG(Year title heading)": "11/21/26",
+        "AGG(Year title heading)": "11/28/26",
         "Was there a case in the last 30 days?": "Yes",
-        "AGG(cases by county map)": "6"
+        "AGG(cases by county map)": "8"
       },
       {
         "State": "No",
@@ -1082,9 +1093,20 @@
         "Latitude (generated)": "42.653",
         "Longitude (generated)": "-82.899",
         "ATTR(County)": "Macomb",
-        "AGG(Year title heading)": "10/31/26",
+        "AGG(Year title heading)": "12/19/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "2"
+      },
+      {
+        "State": "Yes",
+        "County": "Lenawee",
+        "SUM(County case count)": "1",
+        "Latitude (generated)": "41.896",
+        "Longitude (generated)": "-84.066",
+        "ATTR(County)": "Lenawee",
+        "AGG(Year title heading)": "10/24/26",
+        "Was there a case in the last 30 days?": "Yes",
+        "AGG(cases by county map)": "1"
       },
       {
         "State": "No",
@@ -1115,7 +1137,7 @@
         "Latitude (generated)": "41.891",
         "Longitude (generated)": "-84.594",
         "ATTR(County)": "Hillsdale",
-        "AGG(Year title heading)": "10/3/26",
+        "AGG(Year title heading)": "9/26/26",
         "Was there a case in the last 30 days?": "Yes",
         "AGG(cases by county map)": "10"
       },
@@ -1137,31 +1159,31 @@
         "Latitude (generated)": "45.855",
         "Longitude (generated)": "-87.171",
         "ATTR(County)": "Delta",
-        "AGG(Year title heading)": "10/24/26",
+        "AGG(Year title heading)": "10/17/26",
         "Was there a case in the last 30 days?": "No",
         "AGG(cases by county map)": "5"
       },
       {
         "State": "Yes",
         "County": "Calhoun",
-        "SUM(County case count)": "3",
+        "SUM(County case count)": "5",
         "Latitude (generated)": "42.245",
         "Longitude (generated)": "-85.007",
         "ATTR(County)": "Calhoun",
-        "AGG(Year title heading)": "11/28/26",
+        "AGG(Year title heading)": "10/17/26",
         "Was there a case in the last 30 days?": "Yes",
-        "AGG(cases by county map)": "3"
+        "AGG(cases by county map)": "5"
       },
       {
         "State": "Yes",
         "County": "Branch",
-        "SUM(County case count)": "5",
+        "SUM(County case count)": "6",
         "Latitude (generated)": "41.916",
         "Longitude (generated)": "-85.059",
         "ATTR(County)": "Branch",
-        "AGG(Year title heading)": "10/24/26",
+        "AGG(Year title heading)": "11/14/26",
         "Was there a case in the last 30 days?": "Yes",
-        "AGG(cases by county map)": "5"
+        "AGG(cases by county map)": "6"
       },
       {
         "State": "Yes",
@@ -1170,9 +1192,20 @@
         "Latitude (generated)": "42.002",
         "Longitude (generated)": "-86.389",
         "ATTR(County)": "Berrien",
-        "AGG(Year title heading)": "11/28/26",
+        "AGG(Year title heading)": "11/21/26",
         "Was there a case in the last 30 days?": "Yes",
         "AGG(cases by county map)": "3"
+      },
+      {
+        "State": "Yes",
+        "County": "Antrim",
+        "SUM(County case count)": "1",
+        "Latitude (generated)": "45.011",
+        "Longitude (generated)": "-85.114",
+        "ATTR(County)": "Antrim",
+        "AGG(Year title heading)": "10/24/26",
+        "Was there a case in the last 30 days?": "Yes",
+        "AGG(cases by county map)": "1"
       },
       {
         "State": "No",
@@ -1196,6 +1229,13 @@
       },
       {
         "Was there a case in the last 30 days?": "Yes",
+        "County": "Antrim",
+        "ATTR(County)": "Antrim",
+        "Measure Names": "County case count",
+        "Measure Values": "1"
+      },
+      {
+        "Was there a case in the last 30 days?": "Yes",
         "County": "Berrien",
         "ATTR(County)": "Berrien",
         "Measure Names": "County case count",
@@ -1206,14 +1246,14 @@
         "County": "Branch",
         "ATTR(County)": "Branch",
         "Measure Names": "County case count",
-        "Measure Values": "5"
+        "Measure Values": "6"
       },
       {
         "Was there a case in the last 30 days?": "Yes",
         "County": "Calhoun",
         "ATTR(County)": "Calhoun",
         "Measure Names": "County case count",
-        "Measure Values": "3"
+        "Measure Values": "5"
       },
       {
         "Was there a case in the last 30 days?": "No",
@@ -1251,6 +1291,13 @@
         "Measure Values": "0"
       },
       {
+        "Was there a case in the last 30 days?": "Yes",
+        "County": "Lenawee",
+        "ATTR(County)": "Lenawee",
+        "Measure Names": "County case count",
+        "Measure Values": "1"
+      },
+      {
         "Was there a case in the last 30 days?": "No",
         "County": "Macomb",
         "ATTR(County)": "Macomb",
@@ -1269,7 +1316,7 @@
         "County": "Mecosta",
         "ATTR(County)": "Mecosta",
         "Measure Names": "County case count",
-        "Measure Values": "6"
+        "Measure Values": "8"
       },
       {
         "Was there a case in the last 30 days?": "No",
@@ -1298,6 +1345,13 @@
         "ATTR(County)": "Muskegon",
         "Measure Names": "County case count",
         "Measure Values": "0"
+      },
+      {
+        "Was there a case in the last 30 days?": "Yes",
+        "County": "Newaygo",
+        "ATTR(County)": "Newaygo",
+        "Measure Names": "County case count",
+        "Measure Values": "1"
       },
       {
         "Was there a case in the last 30 days?": "No",
@@ -1332,7 +1386,7 @@
         "County": "St. Joseph",
         "ATTR(County)": "St. Joseph",
         "Measure Names": "County case count",
-        "Measure Values": "25"
+        "Measure Values": "38"
       },
       {
         "Was there a case in the last 30 days?": "No",
@@ -1346,7 +1400,7 @@
         "County": "Van Buren",
         "ATTR(County)": "Van Buren",
         "Measure Names": "County case count",
-        "Measure Values": "2"
+        "Measure Values": "6"
       },
       {
         "Was there a case in the last 30 days?": "No",
@@ -1359,19 +1413,24 @@
     "Death count": [
       {
         "SUM(cases (By!Died))": "0",
-        "SUM(cases (By!Hospitalization))": "79"
+        "SUM(cases (By!Hospitalization))": "104"
       }
     ],
     "Epi curve figure": [
       {
         "Most recent case date (bars)": "True",
+        "Case Date": "12/26/26",
+        "SUM(cases (By!Date))": "2"
+      },
+      {
+        "Most recent case date (bars)": "False",
         "Case Date": "12/19/26",
-        "SUM(cases (By!Date))": "4"
+        "SUM(cases (By!Date))": "23"
       },
       {
         "Most recent case date (bars)": "False",
         "Case Date": "12/12/26",
-        "SUM(cases (By!Date))": "21"
+        "SUM(cases (By!Date))": "25"
       },
       {
         "Most recent case date (bars)": "False",
@@ -1621,13 +1680,18 @@
     ],
     "Epi curve table": [
       {
+        "Case Date": "12/26/26",
+        "SUM(cases (By!Date))": "2",
+        "Measure Names": "[federated.0ngcdlk1niqwj2131j3ud1j8drlp]"
+      },
+      {
         "Case Date": "12/19/26",
-        "SUM(cases (By!Date))": "4",
+        "SUM(cases (By!Date))": "23",
         "Measure Names": "[federated.0ngcdlk1niqwj2131j3ud1j8drlp]"
       },
       {
         "Case Date": "12/12/26",
-        "SUM(cases (By!Date))": "21",
+        "SUM(cases (By!Date))": "25",
         "Measure Names": "[federated.0ngcdlk1niqwj2131j3ud1j8drlp]"
       },
       {
@@ -1878,13 +1942,13 @@
     ],
     "Hospitalized count": [
       {
-        "SUM(cases (By!Hospitalization))": "8"
+        "SUM(cases (By!Hospitalization))": "12"
       }
     ],
     "Refresh": [
       {
-        "Case Date": "12/19/2026",
-        "Last updated": "12/23/2026"
+        "Case Date": "12/26/2026",
+        "Last updated": "12/24/2026"
       }
     ],
     "Year heading": [
