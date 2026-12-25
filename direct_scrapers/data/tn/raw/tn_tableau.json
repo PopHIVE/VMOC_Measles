@@ -7,7 +7,7 @@
     ],
     "Annual Cases": [
       {
-        "CNT(Case Count)": "12",
+        "CNT(Case Count)": "18",
         "ATTR(Year Text)": "2026",
         "AGG(Tooltip Year)": " in 2026"
       }
@@ -15,35 +15,35 @@
     "Cases by Age": [
       {
         "Age Group": "0-4 Years",
-        "SUM(Case Count)": "0",
+        "SUM(Case Count)": "2",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0",
+        "AGG(%)": "0.111111111111111",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "0%"
+        "Measure Values": "11%"
       },
       {
         "Age Group": "5-17 Years",
-        "SUM(Case Count)": "3",
+        "SUM(Case Count)": "5",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0.25",
+        "AGG(%)": "0.277777777777778",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "25%"
+        "Measure Values": "28%"
       },
       {
         "Age Group": "18-49 Years",
-        "SUM(Case Count)": "8",
+        "SUM(Case Count)": "10",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0.666666666666667",
+        "AGG(%)": "0.555555555555556",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "67%"
+        "Measure Values": "56%"
       },
       {
         "Age Group": "50+ Years",
         "SUM(Case Count)": "1",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0.0833333333333333",
+        "AGG(%)": "0.0555555555555556",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "8%"
+        "Measure Values": "6%"
       },
       {
         "Age Group": "Unknown",
@@ -71,9 +71,9 @@
         "ATTR(Public Health Region)": "East Tennessee Region",
         "AGG(ZN(SUM([Case Count])))": "7",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(% )": "0.583333333333333",
+        "AGG(% )": "0.388888888888889",
         "Measure Names": "%",
-        "Measure Values": "58%"
+        "Measure Values": "39%"
       },
       {
         "Public Health Region": "Jackson-Madison County Region",
@@ -101,19 +101,19 @@
         "ATTR(Public Health Region)": "Memphis-Shelby County Region",
         "AGG(ZN(SUM([Case Count])))": "1",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(% )": "0.0833333333333333",
+        "AGG(% )": "0.0555555555555556",
         "Measure Names": "%",
-        "Measure Values": "8%"
+        "Measure Values": "6%"
       },
       {
         "Public Health Region": "Mid-Cumberland Region",
-        "SUM(Case Count)": "1",
+        "SUM(Case Count)": "2",
         "ATTR(Public Health Region)": "Mid-Cumberland Region",
-        "AGG(ZN(SUM([Case Count])))": "1",
+        "AGG(ZN(SUM([Case Count])))": "2",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(% )": "0.0833333333333333",
+        "AGG(% )": "0.111111111111111",
         "Measure Names": "%",
-        "Measure Values": "8%"
+        "Measure Values": "11%"
       },
       {
         "Public Health Region": "Nashville-Davidson County Region",
@@ -121,9 +121,9 @@
         "ATTR(Public Health Region)": "Nashville-Davidson County Region",
         "AGG(ZN(SUM([Case Count])))": "2",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(% )": "0.166666666666667",
+        "AGG(% )": "0.111111111111111",
         "Measure Names": "%",
-        "Measure Values": "17%"
+        "Measure Values": "11%"
       },
       {
         "Public Health Region": "Northeast Region",
@@ -157,13 +157,13 @@
       },
       {
         "Public Health Region": "Upper Cumberland Region",
-        "SUM(Case Count)": "1",
+        "SUM(Case Count)": "6",
         "ATTR(Public Health Region)": "Upper Cumberland Region",
-        "AGG(ZN(SUM([Case Count])))": "1",
+        "AGG(ZN(SUM([Case Count])))": "6",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(% )": "0.0833333333333333",
+        "AGG(% )": "0.333333333333333",
         "Measure Names": "%",
-        "Measure Values": "8%"
+        "Measure Values": "33%"
       },
       {
         "Public Health Region": "West Tennessee Region",
@@ -177,6 +177,18 @@
       }
     ],
     "Cases by Symptom Onset": [
+      {
+        "SUM(Case Count)": "5",
+        "WEEK(Rash Onset / Specimen Collection)": "12/20/26",
+        "ATTR(Rash Onset)": "*",
+        "ATTR(Speciman Date)": "12/23/2026"
+      },
+      {
+        "SUM(Case Count)": "1",
+        "WEEK(Rash Onset / Specimen Collection)": "12/13/26",
+        "ATTR(Rash Onset)": "12/19/2026",
+        "ATTR(Speciman Date)": "12/21/2026"
+      },
       {
         "SUM(Case Count)": "1",
         "WEEK(Rash Onset / Specimen Collection)": "12/6/26",
@@ -229,7 +241,7 @@
     "Data Last Updated": [
       {
         "''": "",
-        "DAY(LUD-Friday)": "December 18, 2026"
+        "DAY(LUD-Friday)": "December 25, 2026"
       }
     ],
     "Deaths": [
@@ -252,11 +264,11 @@
     "Vacc Status by Case": [
       {
         "Vaccination Status": "Unvaccinated",
-        "SUM(Case Count)": "8",
+        "SUM(Case Count)": "14",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0.666666666666667",
+        "AGG(%)": "0.777777777777778",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "67%"
+        "Measure Values": "78%"
       },
       {
         "Vaccination Status": "1 MMR Dose",
@@ -270,17 +282,17 @@
         "Vaccination Status": "2 MMR Doses",
         "SUM(Case Count)": "3",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0.25",
+        "AGG(%)": "0.166666666666667",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "25%"
+        "Measure Values": "17%"
       },
       {
         "Vaccination Status": "Unknown",
         "SUM(Case Count)": "1",
         "AGG(Tooltip Year)": " in 2026",
-        "AGG(%)": "0.0833333333333333",
+        "AGG(%)": "0.0555555555555556",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "8%"
+        "Measure Values": "6%"
       }
     ]
   }

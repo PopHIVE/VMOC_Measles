@@ -1,7 +1,7 @@
 {
-  "source_update_date": "2026-12-15",
+  "source_update_date": "2026-12-22",
   "ytd": {
-    "window": "1/1/2026 - 2026-12-15",
+    "window": "1/1/2026 - 2026-12-22",
     "worksheets": {
       "zone_17": [
         {
@@ -18,7 +18,7 @@
         },
         {
           "County (group)": "Wayne",
-          "AGG(Case Count)": "87",
+          "AGG(Case Count)": "120",
           "Latitude (generated)": "40.826",
           "Longitude (generated)": "-81.887"
         },
@@ -30,19 +30,19 @@
         },
         {
           "County (group)": "Van Wert",
-          "AGG(Case Count)": "4",
+          "AGG(Case Count)": "5",
           "Latitude (generated)": "40.838",
           "Longitude (generated)": "-84.571"
         },
         {
           "County (group)": "Tuscarawas",
-          "AGG(Case Count)": "15",
+          "AGG(Case Count)": "16",
           "Latitude (generated)": "40.442",
           "Longitude (generated)": "-81.490"
         },
         {
           "County (group)": "Trumbull",
-          "AGG(Case Count)": "22",
+          "AGG(Case Count)": "23",
           "Latitude (generated)": "41.320",
           "Longitude (generated)": "-80.760"
         },
@@ -108,13 +108,13 @@
         },
         {
           "County (group)": "Monroe",
-          "AGG(Case Count)": "1",
+          "AGG(Case Count)": "2",
           "Latitude (generated)": "39.705",
           "Longitude (generated)": "-81.057"
         },
         {
           "County (group)": "Mercer",
-          "AGG(Case Count)": "16",
+          "AGG(Case Count)": "19",
           "Latitude (generated)": "40.542",
           "Longitude (generated)": "-84.629"
         },
@@ -126,7 +126,7 @@
         },
         {
           "County (group)": "Medina",
-          "AGG(Case Count)": "74",
+          "AGG(Case Count)": "75",
           "Latitude (generated)": "41.132",
           "Longitude (generated)": "-81.928"
         },
@@ -144,7 +144,7 @@
         },
         {
           "County (group)": "Knox",
-          "AGG(Case Count)": "5",
+          "AGG(Case Count)": "7",
           "Latitude (generated)": "40.405",
           "Longitude (generated)": "-82.414"
         },
@@ -156,7 +156,7 @@
         },
         {
           "County (group)": "Holmes",
-          "AGG(Case Count)": "18",
+          "AGG(Case Count)": "21",
           "Latitude (generated)": "40.560",
           "Longitude (generated)": "-81.923"
         },
@@ -168,7 +168,7 @@
         },
         {
           "County (group)": "Hardin",
-          "AGG(Case Count)": "1",
+          "AGG(Case Count)": "8",
           "Latitude (generated)": "40.658",
           "Longitude (generated)": "-83.650"
         },
@@ -180,13 +180,13 @@
         },
         {
           "County (group)": "Geauga",
-          "AGG(Case Count)": "78",
+          "AGG(Case Count)": "80",
           "Latitude (generated)": "41.529",
           "Longitude (generated)": "-81.197"
         },
         {
           "County (group)": "Gallia",
-          "AGG(Case Count)": "39",
+          "AGG(Case Count)": "47",
           "Latitude (generated)": "38.809",
           "Longitude (generated)": "-82.389"
         },
@@ -210,13 +210,13 @@
         },
         {
           "County (group)": "Coshocton",
-          "AGG(Case Count)": "10",
+          "AGG(Case Count)": "12",
           "Latitude (generated)": "40.306",
           "Longitude (generated)": "-81.906"
         },
         {
           "County (group)": "Ashtabula",
-          "AGG(Case Count)": "78",
+          "AGG(Case Count)": "84",
           "Latitude (generated)": "41.734",
           "Longitude (generated)": "-80.762"
         },
@@ -240,7 +240,7 @@
       ],
       "zone_216": [
         {
-          "AGG(Case Count)": "560"
+          "AGG(Case Count)": "631"
         }
       ],
       "zone_36": [
@@ -264,7 +264,7 @@
         },
         {
           "County (group)": "Wayne",
-          "AGG(Case Count)": "87"
+          "AGG(Case Count)": "120"
         },
         {
           "County (group)": "Vinton",
@@ -272,15 +272,15 @@
         },
         {
           "County (group)": "Van Wert",
-          "AGG(Case Count)": "4"
+          "AGG(Case Count)": "5"
         },
         {
           "County (group)": "Tuscarawas",
-          "AGG(Case Count)": "15"
+          "AGG(Case Count)": "16"
         },
         {
           "County (group)": "Trumbull",
-          "AGG(Case Count)": "22"
+          "AGG(Case Count)": "23"
         },
         {
           "County (group)": "Stark",
@@ -324,11 +324,11 @@
         },
         {
           "County (group)": "Monroe",
-          "AGG(Case Count)": "1"
+          "AGG(Case Count)": "2"
         },
         {
           "County (group)": "Mercer",
-          "AGG(Case Count)": "16"
+          "AGG(Case Count)": "19"
         },
         {
           "County (group)": "Meigs",
@@ -336,7 +336,7 @@
         },
         {
           "County (group)": "Medina",
-          "AGG(Case Count)": "74"
+          "AGG(Case Count)": "75"
         },
         {
           "County (group)": "Mahoning",
@@ -348,7 +348,7 @@
         },
         {
           "County (group)": "Knox",
-          "AGG(Case Count)": "5"
+          "AGG(Case Count)": "7"
         },
         {
           "County (group)": "Jackson",
@@ -356,7 +356,7 @@
         },
         {
           "County (group)": "Holmes",
-          "AGG(Case Count)": "18"
+          "AGG(Case Count)": "21"
         },
         {
           "County (group)": "Harrison",
@@ -364,7 +364,7 @@
         },
         {
           "County (group)": "Hardin",
-          "AGG(Case Count)": "1"
+          "AGG(Case Count)": "8"
         },
         {
           "County (group)": "Hancock",
@@ -372,11 +372,11 @@
         },
         {
           "County (group)": "Geauga",
-          "AGG(Case Count)": "78"
+          "AGG(Case Count)": "80"
         },
         {
           "County (group)": "Gallia",
-          "AGG(Case Count)": "39"
+          "AGG(Case Count)": "47"
         },
         {
           "County (group)": "Franklin",
@@ -392,11 +392,11 @@
         },
         {
           "County (group)": "Coshocton",
-          "AGG(Case Count)": "10"
+          "AGG(Case Count)": "12"
         },
         {
           "County (group)": "Ashtabula",
-          "AGG(Case Count)": "78"
+          "AGG(Case Count)": "84"
         },
         {
           "County (group)": "Ashland",
