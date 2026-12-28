@@ -163,7 +163,7 @@ flowchart LR
     end
     subgraph mi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/mi" target="_blank" rel="noreferrer">mi</a></strong>`"]
         direction LR
-        n46["`data_age.csv.gz<br/><br/><ul><li><code>levels_changed: source_update_date, retrieved_date</code></li></ul>`"]:::warn
+        n46["`data_age.csv.gz`"]:::pass
         n47["`data_county.csv.gz`"]:::pass
         n48["`data_state.csv.gz`"]:::pass
     end

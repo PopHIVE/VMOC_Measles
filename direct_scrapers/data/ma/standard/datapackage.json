@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 96,
+      "bytes": 109,
       "encoding": "windows-1252",
-      "md5": "dbe39a2f28d87477a719a6a1a5088c68",
+      "md5": "b6c24c0538e80176fa584f86c833ca99",
       "format": "csv",
       "name": "data_age.csv",
       "filename": "data_age.csv.gz",
@@ -43,8 +43,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.230885",
-      "last_modified": "2026-12-16 18:28:52.230885",
+      "created": "2026-12-28 20:57:32.783993",
+      "last_modified": "2026-12-28 20:57:32.783993",
       "vintage": {},
       "row_count": 2,
       "entity_count": 1,
@@ -152,15 +152,38 @@
             "table": {
               "2026-02-27": 2
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 1,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "massachusetts_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 2
           }
         ]
       },
-      "sha512": "520f08a599413359ddabc9690db96dfd89a01dd7610e4d114dfaccf3fae0996c59e92dabdc51b0b69f49aee365d89653dadbb33db915f3d81cea57755e9c42ef"
+      "sha512": "d79ec8a1ae172acabdd4f389feedcca277e5fb73b51bfc683509ef2bfe21045c07f35c84c900a4189f24e670f4c5871cedfdc91db0327186353cd1b52e82c374"
     },
     {
-      "bytes": 75,
+      "bytes": 89,
       "encoding": "windows-1252",
-      "md5": "494466cf249a2d3cb4724266ac1f07e9",
+      "md5": "406f294c97ebee13add7e84fe98f4329",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
@@ -192,8 +215,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-16 18:28:52.231615",
-      "last_modified": "2026-12-16 18:28:52.231615",
+      "created": "2026-12-28 20:57:32.776557",
+      "last_modified": "2026-12-28 20:57:32.776557",
       "vintage": {},
       "row_count": 1,
       "entity_count": 1,
@@ -274,10 +297,33 @@
             "table": {
               "2026-02-27": 1
             }
+          },
+          {
+            "name": "retrieved_date",
+            "duplicates": 0,
+            "info": {
+              "id": "retrieved_date",
+              "short_name": "Date First Retrieved",
+              "long_name": "Date the Scraper First Retrieved This Value",
+              "category": "infectious_disease",
+              "short_description": "Date (YYYY-MM-DD) of the first daily scraper run that saw this value with this posting date.",
+              "long_description": "ISO 8601 date (YYYY-MM-DD) of the first scraper run that retrieved this value with this source_update_date. The scrapers run daily, so a value was posted at most about a day before this date. NA for rows collected before retrieval dates were recorded (December 2026).",
+              "measure_type": "Date",
+              "unit": "Date",
+              "time_resolution": "Day",
+              "sources": [
+                {
+                  "id": "massachusetts_measles"
+                }
+              ]
+            },
+            "time_range": [-1, -1],
+            "type": "unknown",
+            "missing": 1
           }
         ]
       },
-      "sha512": "e41d9b2836b9e1d1806e104ba0c7094d79cb1387797a744a00c091976feddbb410fb066f3c94b4029d52b7079205d371f1491f275e355d8b0313144cf1741939"
+      "sha512": "61902da2d1fe4f09af97a8ef70a9e368115eb0d63cf28d3ed5de3fe96cf4987261357258504bc71795246cce0193b9987a6e5e6278d15816187dd366c051f5ab"
     }
   ],
   "measure_info": {
@@ -380,10 +426,70 @@
   },
   "change_report": {
     "data_age.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     },
     "data_state.csv.gz": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "added"
+        }
+      }
     }
   }
 }
