@@ -220,9 +220,9 @@ flowchart LR
     end
     subgraph nyc["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/nyc" target="_blank" rel="noreferrer">nyc</a></strong>`"]
         direction LR
-        n70["`data_age.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
-        n71["`data_county.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
-        n72["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n70["`data_age.csv.gz`"]:::pass
+        n71["`data_county.csv.gz`"]:::pass
+        n72["`data_state.csv.gz`"]:::pass
     end
     subgraph oh["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/oh" target="_blank" rel="noreferrer">oh</a></strong>`"]
         direction LR

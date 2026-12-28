@@ -9,9 +9,9 @@
   },
   "resources": [
     {
-      "bytes": 33009,
+      "bytes": 33397,
       "encoding": "UTF-16BE",
-      "md5": "0071ac8e9221d5e3746f9e288a10c76e",
+      "md5": "e42d08286b60f25499a8b36452677be0",
       "format": "parquet",
       "name": "measles_direct",
       "filename": "measles_direct.parquet",
@@ -99,16 +99,16 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-27 14:57:18.821502",
-      "last_modified": "2026-12-27 14:57:18.821502",
+      "created": "2026-12-28 18:18:27.538131",
+      "last_modified": "2026-12-28 18:18:27.538131",
       "vintage": {},
-      "row_count": 4833,
+      "row_count": 4849,
       "entity_count": 885,
       "schema": {
         "fields": [
           {
             "name": "geography",
-            "duplicates": 3948,
+            "duplicates": 3964,
             "info": {
               "id": "geography",
               "short_name": "Geography FIPS / Place Code",
@@ -120,7 +120,7 @@
               "unit": "FIPS",
               "time_resolution": "Day"
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
@@ -385,16 +385,16 @@
               "29215": 3,
               "29225": 3,
               "29229": 3,
-              "30": 32,
+              "30": 36,
               "30007": 1,
-              "30009": 7,
+              "30009": 8,
               "30013": 1,
-              "30027": 7,
+              "30027": 8,
               "30029": 1,
               "30031": 1,
-              "30037": 7,
+              "30037": 8,
               "30041": 1,
-              "30049": 8,
+              "30049": 9,
               "30111": 1,
               "31": 5,
               "32": 144,
@@ -452,7 +452,7 @@
               "35061": 1,
               "36": 3,
               "36003": 3,
-              "36005": 2,
+              "36005": 3,
               "36009": 3,
               "36011": 3,
               "36013": 3,
@@ -463,18 +463,18 @@
               "36031": 3,
               "36043": 3,
               "36045": 3,
-              "36047": 2,
+              "36047": 3,
               "36049": 3,
               "36053": 3,
               "36057": 3,
               "36059": 3,
-              "36061": 2,
+              "36061": 3,
               "36065": 3,
               "36069": 3,
               "36075": 3,
               "36077": 3,
-              "36081": 2,
-              "36085": 2,
+              "36081": 3,
+              "36085": 3,
               "36087": 3,
               "36089": 3,
               "36097": 3,
@@ -483,7 +483,7 @@
               "36107": 3,
               "36117": 3,
               "36123": 3,
-              "3651000": 6,
+              "3651000": 9,
               "37": 28,
               "37001": 9,
               "37003": 9,
@@ -1013,7 +1013,7 @@
           },
           {
             "name": "geography_name",
-            "duplicates": 4099,
+            "duplicates": 4115,
             "info": {
               "id": "geography_name",
               "short_name": "Geography Name",
@@ -1025,7 +1025,7 @@
               "unit": "Name",
               "time_resolution": "Day"
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1106,7 +1106,7 @@
               "Brewster County": 1,
               "Bristol city": 3,
               "Broadwater County": 1,
-              "Bronx County": 2,
+              "Bronx County": 3,
               "Brookings County": 3,
               "Broomfield County": 1,
               "Broward County": 4,
@@ -1132,7 +1132,7 @@
               "Camden County": 9,
               "Campbell County": 3,
               "Canyon County": 3,
-              "Carbon County": 10,
+              "Carbon County": 11,
               "Caroline County": 3,
               "Carroll County": 11,
               "Carson City": 16,
@@ -1254,7 +1254,7 @@
               "Fannin County": 1,
               "Fauquier County": 3,
               "Fayette County": 8,
-              "Fergus County": 7,
+              "Fergus County": 8,
               "Fillmore County": 3,
               "Finney County": 1,
               "Flathead County": 1,
@@ -1289,7 +1289,7 @@
               "Gladwin County": 4,
               "Gloucester County": 3,
               "Gogebic County": 4,
-              "Golden Valley County": 7,
+              "Golden Valley County": 8,
               "Goochland County": 3,
               "Graham County": 9,
               "Grand Traverse County": 4,
@@ -1386,7 +1386,7 @@
               "King County": 1,
               "King George County": 3,
               "King William County": 3,
-              "Kings County": 2,
+              "Kings County": 3,
               "Kiowa County": 1,
               "Kittitas County": 1,
               "Kittson County": 3,
@@ -1414,7 +1414,7 @@
               "Lenawee County": 4,
               "Lenoir County": 9,
               "Leon County": 1,
-              "Lewis and Clark County": 8,
+              "Lewis and Clark County": 9,
               "Lewis County": 11,
               "Lexington city": 3,
               "Lincoln County": 31,
@@ -1479,7 +1479,7 @@
               "Missouri": 3,
               "Mitchell County": 9,
               "Monroe County": 11,
-              "Montana": 32,
+              "Montana": 36,
               "Montcalm County": 4,
               "Montgomery County": 50,
               "Montmorency County": 4,
@@ -1503,8 +1503,8 @@
               "New Kent County": 3,
               "New Mexico": 5,
               "New York": 3,
-              "New York City": 6,
-              "New York County": 2,
+              "New York City": 9,
+              "New York County": 3,
               "Newaygo County": 4,
               "Newport News city": 3,
               "Nicholas County": 5,
@@ -1582,7 +1582,7 @@
               "Pulaski County": 3,
               "Putnam County": 14,
               "Quay County": 1,
-              "Queens County": 2,
+              "Queens County": 3,
               "Racine County": 4,
               "Radford city": 3,
               "Rains County": 1,
@@ -1595,7 +1595,7 @@
               "Rhode Island": 2,
               "Richland County": 6,
               "Richmond city": 3,
-              "Richmond County": 14,
+              "Richmond County": 15,
               "Rio Arriba County": 1,
               "Ripley County": 8,
               "Roanoke city": 3,
@@ -1767,7 +1767,7 @@
           },
           {
             "name": "state",
-            "duplicates": 4786,
+            "duplicates": 4802,
             "info": {
               "id": "state",
               "short_name": "State Postal Code",
@@ -1779,7 +1779,7 @@
               "unit": "Postal Code",
               "time_resolution": "Day"
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
@@ -1807,14 +1807,14 @@
               "MI": 340,
               "MN": 62,
               "MO": 52,
-              "MT": 67,
+              "MT": 75,
               "NC": 928,
               "ND": 1,
               "NE": 5,
               "NJ": 3,
               "NM": 38,
               "NV": 416,
-              "NY": 100,
+              "NY": 108,
               "OH": 122,
               "OR": 3,
               "PA": 378,
@@ -1834,7 +1834,7 @@
           },
           {
             "name": "geography_level",
-            "duplicates": 4830,
+            "duplicates": 4846,
             "info": {
               "id": "geography_level",
               "short_name": "Geographic Level",
@@ -1860,18 +1860,18 @@
                 }
               }
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
-              "city": 6,
-              "county": 3945,
-              "state": 882
+              "city": 9,
+              "county": 3954,
+              "state": 886
             }
           },
           {
             "name": "dataset",
-            "duplicates": 4830,
+            "duplicates": 4846,
             "info": {
               "id": "dataset",
               "short_name": "Standard Dataset Stratum",
@@ -1935,20 +1935,20 @@
                 }
               }
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
-              "age": 651,
-              "county": 3945,
-              "state": 237
+              "age": 656,
+              "county": 3954,
+              "state": 239
             }
           },
           {
             "name": "time",
-            "duplicates": 4769,
+            "duplicates": 4784,
             "info": [],
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
@@ -2014,13 +2014,14 @@
               "2026-12-22": 483,
               "2026-12-23": 242,
               "2026-12-24": 46,
-              "2026-12-25": 18,
-              "2026-12-26": 84
+              "2026-12-25": 26,
+              "2026-12-26": 84,
+              "2026-12-28": 8
             }
           },
           {
             "name": "age",
-            "duplicates": 4731,
+            "duplicates": 4747,
             "info": {
               "id": "age",
               "short_name": "Age Group",
@@ -2032,7 +2033,7 @@
               "unit": "Category",
               "time_resolution": "Day"
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
@@ -2043,11 +2044,11 @@
               "<5 years": 7,
               "≥18 years": 1,
               "0 - 4 yrs": 1,
-              "0-18 years": 2,
+              "0-18 years": 3,
               "0-4": 9,
               "0-4 years": 7,
               "0-4 Years": 8,
-              "0-4 years old": 8,
+              "0-4 years old": 9,
               "0-9 years": 1,
               "00-04": 4,
               "05-09": 4,
@@ -2074,13 +2075,13 @@
               "18+ years": 18,
               "18+ Years": 5,
               "18+ yrs": 1,
-              "19+ years": 2,
+              "19+ years": 3,
               "20-24": 4,
               "20-24 years": 3,
               "20-29": 16,
               "20-29 years": 19,
               "20+ years": 7,
-              "20+ years old": 8,
+              "20+ years old": 9,
               "25-29": 4,
               "25-29 years": 3,
               "25-34": 1,
@@ -2108,7 +2109,7 @@
               "5-17 years": 10,
               "5-17 Years": 4,
               "5-19 years": 6,
-              "5-19 years old": 8,
+              "5-19 years old": 9,
               "5-9": 7,
               "5-9 years": 22,
               "5–17 years": 1,
@@ -2135,14 +2136,14 @@
               "Adults": 4,
               "Children": 4,
               "Pending": 1,
-              "Total": 4182,
+              "Total": 4193,
               "Under 5 years": 7,
               "Unknown": 4
             }
           },
           {
             "name": "value",
-            "duplicates": 4612,
+            "duplicates": 4628,
             "info": {
               "id": "value",
               "short_name": "Reported Measles Cases",
@@ -2301,17 +2302,17 @@
                 }
               ]
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "integer",
             "missing": 15,
-            "mean": 22.252802,
-            "sd": 126.725148,
+            "mean": 22.19156,
+            "sd": 126.519815,
             "min": 0,
             "max": 2882
           },
           {
             "name": "source_update_date",
-            "duplicates": 4793,
+            "duplicates": 4808,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
@@ -2323,7 +2324,7 @@
               "unit": "Date",
               "time_resolution": "Day"
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 2,
             "table": {
@@ -2363,14 +2364,15 @@
               "2026-12-21": 232,
               "2026-12-22": 509,
               "2026-12-23": 255,
-              "2026-12-24": 68,
-              "2026-12-25": 18,
-              "2026-12-26": 88
+              "2026-12-24": 57,
+              "2026-12-25": 26,
+              "2026-12-26": 88,
+              "2026-12-28": 19
             }
           },
           {
             "name": "retrieved_date",
-            "duplicates": 4823,
+            "duplicates": 4838,
             "info": {
               "id": "retrieved_date",
               "short_name": "Date First Retrieved",
@@ -2382,7 +2384,7 @@
               "unit": "Date",
               "time_resolution": "Day"
             },
-            "time_range": [36, 41],
+            "time_range": [36, 43],
             "type": "string",
             "missing": 1678,
             "table": {
@@ -2394,12 +2396,13 @@
               "2026-12-22": 148,
               "2026-12-23": 298,
               "2026-12-24": 402,
-              "2026-12-25": 131
+              "2026-12-25": 120,
+              "2026-12-28": 27
             }
           },
           {
             "name": "source",
-            "duplicates": 4785,
+            "duplicates": 4801,
             "info": {
               "id": "source",
               "short_name": "Jurisdiction Scraper Source ID",
@@ -2893,7 +2896,7 @@
                 }
               }
             },
-            "time_range": [41, 57],
+            "time_range": [43, 58],
             "type": "string",
             "missing": 0,
             "table": {
@@ -2921,7 +2924,7 @@
               "mi": 340,
               "mn": 62,
               "mo": 52,
-              "mt": 67,
+              "mt": 75,
               "nc": 928,
               "nd": 1,
               "ne": 5,
@@ -2929,7 +2932,7 @@
               "nm": 38,
               "nv": 416,
               "ny": 84,
-              "nyc": 16,
+              "nyc": 24,
               "oh": 122,
               "or": 3,
               "pa": 378,
@@ -2949,7 +2952,7 @@
           }
         ]
       },
-      "sha512": "2ed96261ca9945a59dc30485f2acc59fae944341e6cde8112c145c997f0bc6f06d715130177c01a02ef0b1110d54c521c9bc4aeacd65a9d890f243ca37ac0480"
+      "sha512": "0bc40d5535b273173995e98cea43bf5e0089cff6c0da77be5be82d533a9cf0a3a3fc71953e662593293e5fae5528350ecd10d6e6b9d1d4cff6f9568f1da3e363"
     }
   ],
   "measure_info": {
@@ -4414,7 +4417,73 @@
   },
   "change_report": {
     "measles_direct.parquet": {
-      "state": "unchanged"
+      "state": "changed",
+      "variables": {
+        "geography": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "geography_name": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "state": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "geography_level": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "dataset": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "time": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-28",
+          "dropped_levels": []
+        },
+        "age": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        },
+        "value": {
+          "status": "present",
+          "same_type": true
+        },
+        "source_update_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-28",
+          "dropped_levels": []
+        },
+        "retrieved_date": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": "2026-12-28",
+          "dropped_levels": []
+        },
+        "source": {
+          "status": "present",
+          "same_type": true,
+          "added_levels": [],
+          "dropped_levels": []
+        }
+      }
     }
   }
 }
