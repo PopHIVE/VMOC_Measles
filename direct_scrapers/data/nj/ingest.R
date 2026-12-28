@@ -81,7 +81,7 @@ append_snapshot <- function(new_df, path, key_cols) {
   combined[do.call(order, combined[key_cols]), , drop = FALSE]
 }
 
-fetch_html_resilient <- function(url, dest) {
+fetch_html_attempts <- function(url, dest) {
   resp <- tryCatch(
     httr::GET(
       url,
@@ -136,6 +136,24 @@ fetch_html_resilient <- function(url, dest) {
   }
   redact_tokens(dest)
   NULL
+}
+
+# Downloads to a new temporary file, so a failed download can never be mistaken
+# for the copy of the page already saved in raw/. That copy is replaced only when
+# a real page comes back; otherwise the source fails and is reported as not updated.
+fetch_html_resilient <- function(url, dest) {
+  tmp <- tempfile(fileext = ".html")
+  on.exit(unlink(tmp))
+  last_modified <- fetch_html_attempts(url, tmp)
+  if (!file.exists(tmp) || file.info(tmp)$size == 0) {
+    stop("could not download ", url)
+  }
+  blocked <- "<title>\\s*(access denied|403|forbidden|just a moment|attention required|request rejected)|id=\"main-frame-error\""
+  if (any(grepl(blocked, readLines(tmp, warn = FALSE), ignore.case = TRUE, useBytes = TRUE))) {
+    stop("blocked or error page returned by ", url)
+  }
+  file.copy(tmp, dest, overwrite = TRUE)
+  last_modified
 }
 
 load_county_lookup <- function(state_fips) {
