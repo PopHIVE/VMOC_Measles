@@ -595,3 +595,6 @@ report_date,report_id,country,admin1,reference_period,metric_category,stratum,co
 2026-12-20,2026-12-20_speakerdeck_3b240409b32e,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,5
 2026-12-20,2026-12-20_speakerdeck_3b240409b32e,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,5
 2026-12-20,2026-12-20_speakerdeck_3b240409b32e,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,97.0,5
+2026-12-27,2026-12-27_speakerdeck_c491f50df996,United States,National,2026,case_vaccination_status,1 MMR dose,,2.0,4
+2026-12-27,2026-12-27_speakerdeck_c491f50df996,United States,National,2026,case_vaccination_status,2 MMR doses,,2.0,4
+2026-12-27,2026-12-27_speakerdeck_c491f50df996,United States,National,2026,case_vaccination_status,Unvaccinated or Unknown,,97.0,4

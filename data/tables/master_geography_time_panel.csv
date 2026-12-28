@@ -9809,3 +9809,236 @@ report_date,data_as_of,admin_level,country,iso3,admin1,admin2,cases_2025,cases_2
 2026-12-20,2026-12-20,country,Peru,PER,,,5,3429,3434,,,0,1,1,,,2026-12-20_speakerdeck_3b240409b32e,1
 2026-12-20,2026-12-20,country,United States,USA,,,2289,9616,11905,,,3,22,25,,,2026-12-20_speakerdeck_3b240409b32e,1
 2026-12-20,2026-12-20,country,Uruguay,URY,,,13,2,15,,,0,0,0,,,2026-12-20_speakerdeck_3b240409b32e,1
+2026-12-27,19 DEC 2026,admin1,Canada,CAN,Ontario,,26,25,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,14
+2026-12-27,2026-12-27,admin1,United States,USA,Alabama,,1,2,3,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Alaska,,4,1,5,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Arizona,,222,123,345,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Arkansas,,8,0,8,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,California,,26,60,86,1,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Colorado,,35,27,62,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Connecticut,,1,3,4,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Delaware,,0,26,26,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Florida,,7,150,157,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Georgia,,10,29,39,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Hawaii,,2,0,2,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Idaho,,14,10,24,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Illinois,,14,35,49,2,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Indiana,,11,546,557,54,128,,3,3,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Iowa,,9,93,102,3,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Kansas,,91,40,131,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Kentucky,,14,331,345,12,54,,1,1,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Louisiana,,3,1,4,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Maine,,0,6,6,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Maryland,,3,80,83,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Massachusetts,,0,2,2,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Michigan,,30,104,134,25,12,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Minnesota,,26,408,434,78,7,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Missouri,,7,72,79,14,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Montana,,36,12,48,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Nebraska,,5,1,6,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Nevada,,2,0,2,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,New Jersey,,12,2,14,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,New Mexico,,100,18,118,0,,1,,1,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,New York,,28,501,529,52,56,,2,2,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,New York City,,20,8,28,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,North Carolina,,2,23,25,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,North Dakota,,36,38,74,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Ohio,,45,631,676,71,61,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Oklahoma,,17,1,18,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Oregon,,1,60,61,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Pennsylvania,,16,2018,2034,40,444,,11,11,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Rhode Island,,1,2,3,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,South Carolina,,333,672,1005,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,South Dakota,,16,11,27,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Tennessee,,8,12,20,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Texas,,805,192,997,0,,2,,2,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Utah,,197,528,725,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Vermont,,2,16,18,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Virginia,,6,257,263,8,15,,1,1,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Washington,,12,61,73,3,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,West Virginia,,0,2,2,0,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Wisconsin,,36,2882,2918,171,75,,4,4,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,2026-12-27,admin1,United States,USA,Wyoming,,15,54,69,6,,,,,,,2026-12-27_speakerdeck_c491f50df996,4
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Adams,,87,87,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Allen,,76,76,,,,,,,,2026-12-27_speakerdeck_c491f50df996,12
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Allen,,93,93,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Carroll,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Clark,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Daviess,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,DeKalb,,14,14,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Elkhart,,16,16,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Fayette,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Fountain,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Franklin,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Henry,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Howard,,0,0,,,,,,,,2026-12-27_speakerdeck_c491f50df996,12
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Howard,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Huntington,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Jay,,16,16,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Jefferson,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Jennings,,13,13,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Kosciusko,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,LaGrange,,96,96,,,,,,,,2026-12-27_speakerdeck_c491f50df996,12
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,LaGrange,,103,103,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Lawrence,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Madison,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Marshall,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Miami,,10,10,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Montgomery,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Noble,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Ohio,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Parke,,51,51,,,,,,,,2026-12-27_speakerdeck_c491f50df996,12
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Parke,,55,55,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Porter,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Putnam,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Randolph,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Ripley,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Scott,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Starke,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Steuben,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Switzerland,,16,16,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Wabash,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Washington,,10,10,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Wayne,,40,40,,,,,,,,2026-12-27_speakerdeck_c491f50df996,12
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Wayne,,46,46,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Wells,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,23 DEC 2026,admin2,United States,USA,Indiana,Whitley,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,13
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,1 Owen,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,2 Trimble,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,29 Washington,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,4 Todd,,13,13,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,56 Trigg,,42,42,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Barren,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Bath,,44,44,,,,,,,,2026-12-27_speakerdeck_c491f50df996,18
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Bath,,47,47,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Caldwell,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Carroll,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Christian,,87,87,,,,,,,,2026-12-27_speakerdeck_c491f50df996,18
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Christian,,95,95,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Laurel,,56,56,,,,,,,,2026-12-27_speakerdeck_c491f50df996,18
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Logan,,29,29,,,,,,,,2026-12-27_speakerdeck_c491f50df996,18
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Other 13 counties,,61,61,,,,,,,,2026-12-27_speakerdeck_c491f50df996,18
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,Trigg,,42,42,,,,,,,,2026-12-27_speakerdeck_c491f50df996,18
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,aurel,,56,56,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,enderson,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,essamine,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,ewis,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,25 DEC 2026,admin2,United States,USA,Kentucky,ogan,,29,29,,,,,,,,2026-12-27_speakerdeck_c491f50df996,19
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Antrim,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Berrien,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Branch,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Calhoun,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Delta,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Hillsdale,,10,10,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Lenawee,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Macomb,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Mecosta,,8,8,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Missaukee,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Monroe,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Newaygo,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Osceola,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Ottawa,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Sanilac,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,St. Joseph,,38,38,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Tuscola,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Van Buren,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,26 DEC 2026,admin2,United States,USA,Michigan,Washtenaw,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,23
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Aitkin,,0,0,,,,,,,,2026-12-27_speakerdeck_c491f50df996,16
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Aitkin,,12,12,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Anoka,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Clearwater,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Crow Wing,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Dakota,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Fillmore,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Hennepin,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Kanabec,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,16
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Kanabec,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Kittson,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Mille Lacs,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,16
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Mille Lacs,,11,11,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Morrison,,10,10,,,,,,,,2026-12-27_speakerdeck_c491f50df996,16
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Morrison,,15,15,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Polk,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Ramsey,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Scott,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Todd,,266,266,,,,,,,,2026-12-27_speakerdeck_c491f50df996,16
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Todd,,323,323,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Unknown,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,16
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Winona,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,24 DEC 2026,admin2,United States,USA,Minnesota,Wright,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,17
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Allegany,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Cattaraugus,,6,6,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Cayuga,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Chautauqua,,12,12,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Chemung,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Chenango,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Cortland,,5,5,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Erie,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Essex,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Herkimer,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Jefferson,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Lewis,,16,16,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Madison,,10,10,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Montgomery,,17,17,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Nassau,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Oneida,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Ontario,,26,26,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Oswego,,23,23,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Otsego,,36,36,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Rockland,,4,4,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Schuyler,,2,2,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Seneca,,194,194,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,St. Lawrence,,8,8,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Steuben,,47,47,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Tioga,,1,1,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Wayne,,10,10,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,28 DEC 2026,admin2,United States,USA,New York,Yates,,52,52,,,,,,,,2026-12-27_speakerdeck_c491f50df996,15
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Ashtabula,,84,84,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Coshocton,,12,12,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Gallia,,47,47,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Geauga,,80,80,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Hardin,,8,8,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Holmes,,21,21,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Knox,,7,7,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Medina,,75,75,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Mercer,,19,19,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Trumbull,,23,23,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Tuscarawas,,16,16,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,22 DEC 2026,admin2,United States,USA,Ohio,Wayne,,120,120,,,,,,,,2026-12-27_speakerdeck_c491f50df996,10
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Adams,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Bedford,,3,3,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Centre,,69,69,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Chester,,128,128,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Clinton,,76,76,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Dauphin,,37,37,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Indiana,,80,80,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Jefferson,,127,127,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Juniata,,42,42,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Lancaster,,701,701,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Lycoming,,19,19,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Mifflin,,217,217,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,Statewide,,1978,1978,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,23 DEC 2026,admin2,United States,USA,Pennsylvania,York,,49,49,,,,,,,,2026-12-27_speakerdeck_c491f50df996,8
+2026-12-27,22 DEC 2026,admin2,United States,USA,Wisconsin,Barron,,38,38,,,,,,,,2026-12-27_speakerdeck_c491f50df996,6
+2026-12-27,22 DEC 2026,admin2,United States,USA,Wisconsin,Jackson,,213,213,,,,,,,,2026-12-27_speakerdeck_c491f50df996,6
+2026-12-27,22 DEC 2026,admin2,United States,USA,Wisconsin,Monroe,,449,449,,,,,,,,2026-12-27_speakerdeck_c491f50df996,6
+2026-12-27,22 DEC 2026,admin2,United States,USA,Wisconsin,Shawano,,34,34,,,,,,,,2026-12-27_speakerdeck_c491f50df996,6
+2026-12-27,22 DEC 2026,admin2,United States,USA,Wisconsin,Vernon,,61,61,,,,,,,,2026-12-27_speakerdeck_c491f50df996,6
+2026-12-27,2026-12-27,country,Argentina,ARG,,,36,2,38,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Belize,BLZ,,,44,23,67,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Bolivia,BOL,,,444,79,523,,,0,1,1,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Bonaire,BES,,,0,1,1,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Brazil,BRA,,,38,85,123,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Canada,CAN,,,5462,1132,6594,,,2,0,2,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Chile,CHL,,,1,2,3,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Colombia,COL,,,0,18,18,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Costa Rica,CRI,,,1,5,6,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,El Salvador,SLV,,,1,58,59,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Guatemala,GTM,,,6,35337,35343,,,0,53,53,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Honduras,HND,,,0,20,20,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Mexico,MEX,,,6614,14204,20818,,,27,23,50,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Panama,PAN,,,3,9,12,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Paraguay,PRY,,,50,0,50,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Peru,PER,,,5,3462,3467,,,0,1,1,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,United States,USA,,,2289,10152,12441,,,3,22,25,,,2026-12-27_speakerdeck_c491f50df996,1
+2026-12-27,2026-12-27,country,Uruguay,URY,,,13,2,15,,,0,0,0,,,2026-12-27_speakerdeck_c491f50df996,1
