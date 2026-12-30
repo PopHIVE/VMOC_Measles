@@ -2,13 +2,13 @@
   "kpi": {
     "Case KPI": [
       {
-        "SUM(Case_Count)": "257",
+        "SUM(Case_Count)": "263",
         "ATTR(CASE_RPT_MMWR_YR)": "2026"
       }
     ],
     "Update Date": [
       {
-        "Update Date": "12/22/2026"
+        "Update Date": "12/29/2026"
       }
     ]
   },
@@ -18,7 +18,7 @@
         " .": "Age Group",
         "Age Group": "18+ Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "33%"
+        "Measure Values": "35%"
       },
       {
         " .": "Age Group",
@@ -30,19 +30,19 @@
         " .": "Age Group",
         "Age Group": "5-12 Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "32%"
+        "Measure Values": "31%"
       },
       {
         " .": "Age Group",
         "Age Group": "0-4 Years",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "20%"
+        "Measure Values": "19%"
       },
       {
         " .": "Age Group",
         "Age Group": "18+ Years",
         "Measure Names": "Number of Cases",
-        "Measure Values": "86"
+        "Measure Values": "92"
       },
       {
         " .": "Age Group",
@@ -68,7 +68,7 @@
         " .  ": "Region",
         "Region": "Southwest",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "5%"
+        "Measure Values": "6%"
       },
       {
         " .  ": "Region",
@@ -80,7 +80,7 @@
         " .  ": "Region",
         "Region": "Northern",
         "Measure Names": "Percent of Cases",
-        "Measure Values": "4%"
+        "Measure Values": "3%"
       },
       {
         " .  ": "Region",
@@ -98,13 +98,13 @@
         " .  ": "Region",
         "Region": "Southwest",
         "Measure Names": "Number of Cases",
-        "Measure Values": "14"
+        "Measure Values": "16"
       },
       {
         " .  ": "Region",
         "Region": "Northwest",
         "Measure Names": "Number of Cases",
-        "Measure Values": "10"
+        "Measure Values": "11"
       },
       {
         " .  ": "Region",
@@ -122,7 +122,7 @@
         " .  ": "Region",
         "Region": "Central",
         "Measure Names": "Number of Cases",
-        "Measure Values": "222"
+        "Measure Values": "225"
       }
     ]
   },
@@ -1348,14 +1348,14 @@
       {
         "FIPS": "51143",
         "Locality": "Pittsylvania",
-        "SUM(Number of Cases)": "6",
-        "SUM(Case Count text)": "6",
+        "SUM(Number of Cases)": "8",
+        "SUM(Case Count text)": "8",
         "Latitude (generated)": "36.827",
         "Longitude (generated)": "-79.383",
         "ATTR(citycounty)": "Pittsylvania",
         "AGG(Cases buckets)": "6-10 Cases",
         "AGG(case/cases Text)": "cases",
-        "AGG(Number of Cases Removing 0s black)": "6",
+        "AGG(Number of Cases Removing 0s black)": "8",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51143",
         "ATTR(Locality 2)": "Pittsylvania County",
@@ -2184,15 +2184,15 @@
       {
         "FIPS": "51049",
         "Locality": "Cumberland",
-        "SUM(Number of Cases)": "25",
-        "SUM(Case Count text)": "25",
+        "SUM(Number of Cases)": "27",
+        "SUM(Case Count text)": "27",
         "Latitude (generated)": "37.496",
         "Longitude (generated)": "-78.247",
         "ATTR(citycounty)": "Cumberland",
         "AGG(Cases buckets)": "11-30 Cases",
         "AGG(case/cases Text)": "cases",
         "AGG(Number of Cases Removing 0s black)": "%null%",
-        "AGG(Number of Cases Removing 0s White)": "25",
+        "AGG(Number of Cases Removing 0s White)": "27",
         "ATTR(FIPS)": "51049",
         "ATTR(Locality 2)": "Cumberland County",
         "Update Date": "108",
@@ -2279,15 +2279,15 @@
       {
         "FIPS": "51037",
         "Locality": "Charlotte",
-        "SUM(Number of Cases)": "39",
-        "SUM(Case Count text)": "39",
+        "SUM(Number of Cases)": "40",
+        "SUM(Case Count text)": "40",
         "Latitude (generated)": "37.086",
         "Longitude (generated)": "-78.650",
         "ATTR(citycounty)": "Charlotte",
         "AGG(Cases buckets)": "31-60 Cases",
         "AGG(case/cases Text)": "cases",
         "AGG(Number of Cases Removing 0s black)": "%null%",
-        "AGG(Number of Cases Removing 0s White)": "39",
+        "AGG(Number of Cases Removing 0s White)": "40",
         "ATTR(FIPS)": "51037",
         "ATTR(Locality 2)": "Charlotte County",
         "Update Date": "113",
@@ -2507,14 +2507,14 @@
       {
         "FIPS": "51015",
         "Locality": "Augusta",
-        "SUM(Number of Cases)": "1",
-        "SUM(Case Count text)": "1",
+        "SUM(Number of Cases)": "2",
+        "SUM(Case Count text)": "2",
         "Latitude (generated)": "38.115",
         "Longitude (generated)": "-79.094",
         "ATTR(citycounty)": "Augusta",
         "AGG(Cases buckets)": "1-5 Cases",
-        "AGG(case/cases Text)": "case",
-        "AGG(Number of Cases Removing 0s black)": "1",
+        "AGG(case/cases Text)": "cases",
+        "AGG(Number of Cases Removing 0s black)": "2",
         "AGG(Number of Cases Removing 0s White)": "%null%",
         "ATTR(FIPS)": "51015",
         "ATTR(Locality 2)": "Augusta County",
@@ -2665,7 +2665,7 @@
     ],
     "Update Date_Titles": [
       {
-        "Update Date": "12/22/2026"
+        "Update Date": "12/29/2026"
       }
     ]
   }

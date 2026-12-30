@@ -106,7 +106,7 @@ flowchart LR
     end
     subgraph hi["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/hi" target="_blank" rel="noreferrer">hi</a></strong>`"]
         direction LR
-        n22["`data_state.csv.gz`"]:::pass
+        n22["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
     end
     subgraph ia["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ia" target="_blank" rel="noreferrer">ia</a></strong>`"]
         direction LR
