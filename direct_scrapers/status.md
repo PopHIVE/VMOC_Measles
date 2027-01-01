@@ -145,7 +145,7 @@ flowchart LR
     end
     subgraph la["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/la" target="_blank" rel="noreferrer">la</a></strong>`"]
         direction LR
-        n40["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n40["`data_state.csv.gz`"]:::pass
     end
     subgraph ma["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/ma" target="_blank" rel="noreferrer">ma</a></strong>`"]
         direction LR
@@ -154,7 +154,7 @@ flowchart LR
     end
     subgraph md["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/md" target="_blank" rel="noreferrer">md</a></strong>`"]
         direction LR
-        n43["`data_state.csv.gz<br/><br/><ul><li><code>type_changed: retrieved_date</code></li></ul>`"]:::warn
+        n43["`data_state.csv.gz`"]:::pass
     end
     subgraph me["`<strong><a href="https://github.com/PopHIVE/VMOC_Measles/tree/main/data/me" target="_blank" rel="noreferrer">me</a></strong>`"]
         direction LR

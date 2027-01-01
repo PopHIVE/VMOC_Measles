@@ -9,14 +9,15 @@
   },
   "resources": [
     {
-      "bytes": 124,
-      "encoding": "windows-1250",
-      "md5": "bcc9c6c8b56136f23bc45aa5eacf16c0",
+      "bytes": 129,
+      "encoding": "windows-1252",
+      "md5": "e8771e7b1481de558a014458d18d7ba7",
       "format": "csv",
       "name": "data_state.csv",
       "filename": "data_state.csv.gz",
       "versions": {
         "hash": [
+          "fc4de7a58f418a0d5ecdd17e2c3b5bf00ed7b034",
           "b153c9558895a7f4859d6b1a61e8dea254eb72bc",
           "96c4fdbd6700e09ec15e85395f1709f9171467a7",
           "04ac9e5ce135a05c164cf33171fac7e82bf37456",
@@ -28,9 +29,11 @@
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Mon Dec 21 17:23:07 2026 +0000",
           "Sat Dec 19 13:42:50 2026 +0000",
           "Wed Dec 16 21:39:37 2026 +0000",
           "Sat Dec 12 23:31:13 2026 +0000",
@@ -38,6 +41,7 @@
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): daily dcf source update (2026-12-21, 13 data file(s) updated); not updated: wi",
           "chore(direct-scrapers): daily dcf source update (2026-12-19, 22 data file(s) updated); not updated: wi",
           "chore(direct-scrapers): daily dcf source update (2026-12-16, 12 data file(s) updated); not updated: ky",
           "chore(direct-scrapers): weekly dcf source update (2026-12-12, 5 data file(s) updated); not updated: ky",
@@ -55,8 +59,8 @@
       "id_length": 2,
       "time": "time",
       "profile": "data-resource",
-      "created": "2026-12-21 17:22:00.133458",
-      "last_modified": "2026-12-21 17:22:00.133458",
+      "created": "2027-01-01 16:12:58.026183",
+      "last_modified": "2027-01-01 16:12:58.026183",
       "vintage": {},
       "row_count": 5,
       "entity_count": 1,
@@ -118,7 +122,7 @@
           },
           {
             "name": "source_update_date",
-            "duplicates": 1,
+            "duplicates": 0,
             "info": {
               "id": "source_update_date",
               "short_name": "Source Data Update Date",
@@ -142,12 +146,13 @@
               "2026-12-04": 1,
               "2026-12-11": 1,
               "2026-12-18": 1,
-              "2026-12-21": 2
+              "2026-12-21": 1,
+              "2026-12-31": 1
             }
           },
           {
             "name": "retrieved_date",
-            "duplicates": 2,
+            "duplicates": 1,
             "info": {
               "id": "retrieved_date",
               "short_name": "Date First Retrieved",
@@ -169,12 +174,13 @@
             "missing": 2,
             "table": {
               "2026-12-19": 1,
-              "2026-12-21": 2
+              "2026-12-21": 1,
+              "2027-01-01": 1
             }
           }
         ]
       },
-      "sha512": "a4cdf3bfa83c43accf4dabd023aea38eb879fef8827e29ca3f189854caafdce5565fef8b43a9d3a99e8a9f0ada4a08c06b6996a36ff6b8d838969680503450aa"
+      "sha512": "e0da09c69e4a8d7dd9a27053f44e14e285bbf498d8973e932c2d85cc9322746f83512e4964f0796174461ce91819271c5a4281501fe7817dbb8df465370fc22e"
     }
   ],
   "measure_info": {
@@ -270,7 +276,7 @@
         "time": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-21",
+          "added_levels": [],
           "dropped_levels": []
         },
         "value": {
@@ -280,13 +286,13 @@
         "source_update_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-21",
+          "added_levels": "2026-12-31",
           "dropped_levels": []
         },
         "retrieved_date": {
           "status": "present",
           "same_type": true,
-          "added_levels": "2026-12-21",
+          "added_levels": "2027-01-01",
           "dropped_levels": []
         }
       }
