@@ -17,6 +17,7 @@
       "filename": "measles_direct.parquet",
       "versions": {
         "hash": [
+          "726c89348a32676a1fd7346c656104650fd757b0",
           "324ddf68fb44b33d8f2d09a0715fad9bbdaa9ffa",
           "f6907d10e5beb992dee83f4d694c341b3d8ae4b5",
           "5e735c54aef3762930449224ba1067564c3d6ad6",
@@ -56,6 +57,7 @@
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
+          "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "anshap32 <ashapiro32@gmail.com>",
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
           "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>",
@@ -63,6 +65,7 @@
           "weinbergerlab <dweinber@gmail.com>"
         ],
         "date": [
+          "Fri Jan 1 16:14:12 2027 +0000",
           "Thu Dec 31 15:53:14 2026 +0000",
           "Wed Dec 30 15:40:31 2026 +0000",
           "Tue Dec 29 16:06:06 2026 +0000",
@@ -86,6 +89,7 @@
           "Fri Dec 11 17:06:52 2026 -0500"
         ],
         "message": [
+          "chore(direct-scrapers): daily dcf source update (2027-01-01, 22 data file(s) updated)",
           "chore(direct-scrapers): daily dcf source update (2026-12-31, 30 data file(s) updated)",
           "chore(direct-scrapers): daily dcf source update (2026-12-30, 22 data file(s) updated)",
           "chore(direct-scrapers): daily dcf source update (2026-12-29, 5 data file(s) updated)",
@@ -119,8 +123,8 @@
       "id_length": 0,
       "time": "time",
       "profile": "data-resource",
-      "created": "2027-01-01 16:14:03.07319",
-      "last_modified": "2027-01-01 16:14:03.07319",
+      "created": "2027-01-02 14:56:55.708672",
+      "last_modified": "2027-01-02 14:56:55.708672",
       "vintage": {},
       "row_count": 5762,
       "entity_count": 890,
@@ -4456,73 +4460,7 @@
   },
   "change_report": {
     "measles_direct.parquet": {
-      "state": "changed",
-      "variables": {
-        "geography": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "39001",
-          "dropped_levels": []
-        },
-        "geography_name": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "state": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "geography_level": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "dataset": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "time": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "2027-01-01",
-          "dropped_levels": []
-        },
-        "age": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        },
-        "value": {
-          "status": "present",
-          "same_type": true
-        },
-        "source_update_date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "2027-01-01",
-          "dropped_levels": []
-        },
-        "retrieved_date": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": "2027-01-01",
-          "dropped_levels": []
-        },
-        "source": {
-          "status": "present",
-          "same_type": true,
-          "added_levels": [],
-          "dropped_levels": []
-        }
-      }
+      "state": "unchanged"
     }
   }
 }
